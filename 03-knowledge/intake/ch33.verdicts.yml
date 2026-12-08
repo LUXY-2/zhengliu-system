@@ -153,3 +153,90 @@ entries:
     line_end: 147
     quote: 获得成功的报纸期刊《黑人世界》（Negro World）
   note: 按第33章正文原文判读。
+- name: 皮内特-拉普拉特学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id004
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 93
+    line_end: 93
+    quote: 技工学校——皮内特-拉普拉特学校（the École Pinet-Laprade），在这里学生们开始学习手工技艺
+  note: c059：原文有独立对象及专属陈述，库内无同名卡。
+- name: 米勒手动压油机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id006
+    made_artifact: true
+  evidence:
+  - line_start: 137
+    line_end: 137
+    quote: 该部门生产出米勒手动压油机（Miller Hand Press）。由于担心即将爆发的战争可能会切断duchscher压油机的供应，政府采用了米勒手动压油机
+  note: c078：原文有独立对象及专属陈述，库内无同名卡。
+- name: 黑人制造公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 147
+    line_end: 147
+    quote: 黑人制造公司的主旨是在美国主要城市建立工厂，为非裔美国人提供工作
+  note: c085：原文有独立对象及专属陈述，库内无同名卡。
+- name: 卡萨布兰卡美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 181
+    line_end: 181
+    quote: 法国政府创建了卡萨布兰卡美术学院（Casablanca School of Fine Arts），培训摩洛哥高中毕业生成为应用艺术方面的职业人才
+  note: c105：原文有独立对象及专属陈述，库内无同名卡。
+- name: 的黎波里贸易展览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features:
+    one_time_occurrence: true
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 的黎波里贸易展览会源于的黎波里塔尼亚（Tripolitania）和昔兰尼加（Cyrenaica）经济发展的宏伟计划，该计划由朱塞佩·沃尔皮（Giuseppe
+      Volpi）在1921年至1925年担任州长期间发起
+  note: c123：原文有独立对象及专属陈述，库内无同名卡。
+- name: 工人先驱
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id005
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 357
+    line_end: 357
+    quote: 《工人先驱》（Workers'Herald）是较为激进的报纸之一，它不定期地以四种语言发行
+  note: c216：原文有独立对象及专属陈述，库内无同名卡。
+- name: 西非飞行员
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 363
+    line_end: 363
+    quote: 创办了另一个尼日利亚报纸《西非飞行员》
+  note: c236：原文有独立对象及专属陈述，库内无同名卡。
+- name: 访问摩洛哥
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 426
+    line_end: 426
+    quote: 海报《访问摩洛哥》正体现了这一点。该海报以一个带有尖塔的风格化建筑为主题形象，小船作为背景，还融入了大号无衬线字母
+  note: c303：原文有独立对象及专属陈述，库内无同名卡。

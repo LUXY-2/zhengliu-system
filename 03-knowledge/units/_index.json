@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-08",
-  "count": 6845,
+  "count": 6889,
   "by_type": {
-    "event": 155,
-    "institution": 1552,
-    "person": 2908,
+    "event": 158,
+    "institution": 1561,
+    "person": 2919,
     "place": 100,
     "procedure": 18,
-    "publication": 775,
-    "term": 538,
-    "work": 799
+    "publication": 789,
+    "term": 541,
+    "work": 803
   },
   "units": [
     {
@@ -176,6 +176,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/events/battle-of-kadesh.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "berlin-conference-ch33",
+      "type": "event",
+      "type_dir": "events",
+      "title": "柏林会议",
+      "sub_type": null,
+      "path": "03-knowledge/units/events/berlin-conference-ch33.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -1525,6 +1537,18 @@
       "out_edges": 0
     },
     {
+      "ku": "siamese-kingdom-exhibition",
+      "type": "event",
+      "type_dir": "events",
+      "title": "1925年暹罗王国展览会",
+      "sub_type": null,
+      "path": "03-knowledge/units/events/siamese-kingdom-exhibition.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "smyrna-fire",
       "type": "event",
       "type_dir": "events",
@@ -1687,6 +1711,18 @@
       "title": "特里亚农条约",
       "sub_type": null,
       "path": "03-knowledge/units/events/treaty-of-trianon.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "tripoli-trade-fair",
+      "type": "event",
+      "type_dir": "events",
+      "title": "的黎波里贸易展览会",
+      "sub_type": null,
+      "path": "03-knowledge/units/events/tripoli-trade-fair.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -2036,6 +2072,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/institutions/academy-of-fine-arts-chile.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "achimoto-college",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "阿奇莫塔学院",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/achimoto-college.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -3709,6 +3757,18 @@
       "out_edges": 0
     },
     {
+      "ku": "berhanena-salam",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "摄政王出版社",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/berhanena-salam.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "berlings",
       "type": "institution",
       "type_dir": "institutions",
@@ -4819,6 +4879,18 @@
       "title": "卡塔尔·塔丹",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/casa-tardan.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "casablanca-school-of-fine-arts",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "卡萨布兰卡美术学院",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/casablanca-school-of-fine-arts.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -12409,6 +12481,18 @@
       "out_edges": 0
     },
     {
+      "ku": "lotus-film-company",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "莲花电影公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/lotus-film-company.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "louis-poulsen",
       "type": "institution",
       "type_dir": "institutions",
@@ -12716,6 +12800,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/institutions/majmaedaralsanayeh.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "makerere-college",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "马凯雷雷学院",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/makerere-college.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -13969,6 +14065,18 @@
       "out_edges": 0
     },
     {
+      "ku": "negro-factories-corporation",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "黑人制造公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/negro-factories-corporation.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "nessen-studio",
       "type": "institution",
       "type_dir": "institutions",
@@ -14360,6 +14468,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/institutions/officine-grafiche-ricordi.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "ohlange-institute",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "欧兰芝研究所",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/ohlange-institute.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -15247,6 +15367,18 @@
       "title": "皮尔金顿兄弟公司",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/pilkington-brothers.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "pinet-laprade-school",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "皮内特-拉普拉特学校",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/pinet-laprade-school.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -16832,6 +16964,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/institutions/sherwood-school-furniture.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "shiseido-ch36",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "资生堂",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/shiseido-ch36.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -24157,6 +24301,18 @@
       "out_edges": 0
     },
     {
+      "ku": "aw-boon-haw",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "胡文虎",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/aw-boon-haw.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "axel-salto",
       "type": "person",
       "type_dir": "persons",
@@ -26473,6 +26629,18 @@
       "out_edges": 0
     },
     {
+      "ku": "chen-zhifo-ch35",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "陈之佛",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/chen-zhifo-ch35.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "cheops",
       "type": "person",
       "type_dir": "persons",
@@ -27200,6 +27368,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/persons/cyrus-the-great.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "d-g-phalke",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "D.G.帕克",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/d-g-phalke.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -30181,6 +30361,18 @@
       "out_edges": 0
     },
     {
+      "ku": "felice-nori-ch33",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "菲利斯·诺里",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/felice-nori-ch33.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "felix-man",
       "type": "person",
       "type_dir": "persons",
@@ -31777,6 +31969,18 @@
       "out_edges": 0
     },
     {
+      "ku": "fukuhara-shinzo-ch36",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "福原信三",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/fukuhara-shinzo-ch36.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "fukuzawa-yukichi",
       "type": "person",
       "type_dir": "persons",
@@ -31928,6 +32132,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/persons/galileo-galilei.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "gandhi-ch34",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "甘地",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/gandhi-ch34.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -38497,6 +38713,18 @@
       "out_edges": 0
     },
     {
+      "ku": "john-langalibalele-dube",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "约翰·杜比",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/john-langalibalele-dube.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "john-lockwood-kipling",
       "type": "person",
       "type_dir": "persons",
@@ -43381,6 +43609,18 @@
       "out_edges": 0
     },
     {
+      "ku": "margaret-trowell",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "玛格丽特·特罗韦尔",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/margaret-trowell.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 1
+    },
+    {
       "ku": "margherita-sarfatti",
       "type": "person",
       "type_dir": "persons",
@@ -44516,6 +44756,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/persons/menci-klement-crncic.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "menelik-ii-ch33",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "莫纳利克二世",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/menelik-ii-ch33.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -51577,6 +51829,18 @@
       "out_edges": 0
     },
     {
+      "ku": "tao-yuanqing",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "陶元庆",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/tao-yuanqing.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "tarsila-do-amaral",
       "type": "person",
       "type_dir": "persons",
@@ -55201,6 +55465,18 @@
       "out_edges": 0
     },
     {
+      "ku": "yanagi-soetsu-ch36",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "柳宗悦",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/yanagi-soetsu-ch36.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "yaqub-sanu",
       "type": "person",
       "type_dir": "persons",
@@ -56977,6 +57253,18 @@
       "out_edges": 0
     },
     {
+      "ku": "african-arts-and-crafts-schools",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "非洲艺术与手工艺：在学校的发展",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/african-arts-and-crafts-schools.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 1
+    },
+    {
       "ku": "agitation-and-advertising",
       "type": "publication",
       "type_dir": "publications",
@@ -57608,6 +57896,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/publications/bangkok-recorder.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "bantu-world-ch33",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "班图世界",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/bantu-world-ch33.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -60457,6 +60757,18 @@
       "out_edges": 0
     },
     {
+      "ku": "folklore-taiwan-ch36",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "民俗台湾",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/folklore-taiwan-ch36.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "fon-fon",
       "type": "publication",
       "type_dir": "publications",
@@ -60805,6 +61117,18 @@
       "out_edges": 0
     },
     {
+      "ku": "gold-coast-leader",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "黄金海岸领袖",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/gold-coast-leader.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "golden-hills-news",
       "type": "publication",
       "type_dir": "publications",
@@ -61028,6 +61352,30 @@
       "sub_type": null,
       "path": "03-knowledge/units/publications/hanimlara-mahsus-gazette.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "hanseong-sunbo",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "汉城新闻报",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/hanseong-sunbo.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "hanseong-weekly-ch36",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "汉城周刊",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/hanseong-weekly-ch36.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -61328,6 +61676,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/publications/il-risorgimento-grafico.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "illanga-lase-natal",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "本命太阳",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/illanga-lase-natal.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -62293,6 +62653,18 @@
       "out_edges": 0
     },
     {
+      "ku": "liangyou-huabao",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "良友画报",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/liangyou-huabao.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "life-magazine",
       "type": "publication",
       "type_dir": "publications",
@@ -62713,6 +63085,18 @@
       "out_edges": 0
     },
     {
+      "ku": "modern-sketch-ch35",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "时代漫画",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/modern-sketch-ch35.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "modern-typography-and-layout",
       "type": "publication",
       "type_dir": "publications",
@@ -62900,6 +63284,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/publications/negro-artisan.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "negro-world-ch33",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "黑人世界",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/negro-world-ch33.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -64369,6 +64765,18 @@
       "out_edges": 0
     },
     {
+      "ku": "shiseido-monthly",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "资生堂月刊",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/shiseido-monthly.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "sic-revue",
       "type": "publication",
       "type_dir": "publications",
@@ -65605,6 +66013,18 @@
       "out_edges": 0
     },
     {
+      "ku": "tuan-goucheng-ch35",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "图案过程",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/tuan-goucheng-ch35.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "typo-new-zealand",
       "type": "publication",
       "type_dir": "publications",
@@ -65893,6 +66313,18 @@
       "out_edges": 0
     },
     {
+      "ku": "west-african-pilot-ch33",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "西非飞行员",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/west-african-pilot-ch33.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "wissenschaft-industrie-und-kunst",
       "type": "publication",
       "type_dir": "publications",
@@ -65911,6 +66343,18 @@
       "title": "女性世界",
       "sub_type": null,
       "path": "03-knowledge/units/publications/womansworld.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "workers-herald-ch33",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "工人先驱",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/workers-herald-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -69829,6 +70273,18 @@
       "out_edges": 0
     },
     {
+      "ku": "mobo-ch36",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "现代男孩",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/mobo-ch36.md",
+      "status": "unverified",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "moche-culture",
       "type": "term",
       "type_dir": "terms",
@@ -69848,6 +70304,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/terms/modernisme.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "moga-ch36",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "现代女孩",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/moga-ch36.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -71672,6 +72140,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/terms/sussex-chairs.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "swadeshi-movement-ch34",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "抵制英国货运动",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/swadeshi-movement-ch34.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -78361,6 +78841,18 @@
       "out_edges": 0
     },
     {
+      "ku": "miller-hand-press",
+      "type": "work",
+      "type_dir": "works",
+      "title": "米勒手动压油机",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/miller-hand-press.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "mk-travel-chair",
       "type": "work",
       "type_dir": "works",
@@ -78416,6 +78908,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/works/model-v-vacuum.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "modern-sketch-first-cover",
+      "type": "work",
+      "type_dir": "works",
+      "title": "《时代漫画》创刊号封面",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/modern-sketch-first-cover.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -79688,6 +80192,18 @@
       "sub_type": null,
       "path": "03-knowledge/units/works/radio-kyn-taniya.md",
       "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "raja-harishchandra",
+      "type": "work",
+      "type_dir": "works",
+      "title": "哈里什昌德拉国王",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/raja-harishchandra.md",
+      "status": "unverified",
       "status_source": "derived",
       "evidence_rows": 1,
       "out_edges": 0
@@ -81763,6 +82279,18 @@
       "title": "参观芬兰赫尔辛基",
       "sub_type": null,
       "path": "03-knowledge/units/works/visit-helsinki.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "visit-morocco-poster-ch33",
+      "type": "work",
+      "type_dir": "works",
+      "title": "访问摩洛哥",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/visit-morocco-poster-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,

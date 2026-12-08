@@ -18,9 +18,16 @@ source_count: 1
 last_verified: 2026-12-08
 review_due: 2027-06-08
 version: 1
-evidence_status: unverified
+evidence_status: source_backed
 status_source: derived
 verification_level: L6
+relations:
+- relation_type: author_of
+  target: ../publications/african-arts-and-crafts-schools.md
+  target_type: publication
+  note: 第33章 L105 明记特罗韦尔于1937年出版《非洲艺术与手工艺：在学校的发展》。
+  relation_source: explicit
+  review_status: evidence_backed_relation
 ---
 
 # 玛格丽特·特罗韦尔

@@ -100,6 +100,13 @@
       "path": "03-knowledge/units/events/battle-of-kadesh.md"
     },
     {
+      "id": "berlin-conference-ch33",
+      "type": "event",
+      "title": "柏林会议",
+      "status": "unverified",
+      "path": "03-knowledge/units/events/berlin-conference-ch33.md"
+    },
+    {
       "id": "bloody-sunday",
       "type": "event",
       "title": "血腥周日",
@@ -884,6 +891,13 @@
       "path": "03-knowledge/units/events/semana-de-arte-moderna.md"
     },
     {
+      "id": "siamese-kingdom-exhibition",
+      "type": "event",
+      "title": "1925年暹罗王国展览会",
+      "status": "unverified",
+      "path": "03-knowledge/units/events/siamese-kingdom-exhibition.md"
+    },
+    {
       "id": "smyrna-fire",
       "type": "event",
       "title": "士麦那大火",
@@ -980,6 +994,13 @@
       "title": "特里亚农条约",
       "status": "source_backed",
       "path": "03-knowledge/units/events/treaty-of-trianon.md"
+    },
+    {
+      "id": "tripoli-trade-fair",
+      "type": "event",
+      "title": "的黎波里贸易展览会",
+      "status": "source_backed",
+      "path": "03-knowledge/units/events/tripoli-trade-fair.md"
     },
     {
       "id": "turner",
@@ -1183,6 +1204,13 @@
       "title": "美术学院",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/academy-of-fine-arts-chile.md"
+    },
+    {
+      "id": "achimoto-college",
+      "type": "institution",
+      "title": "阿奇莫塔学院",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/achimoto-college.md"
     },
     {
       "id": "acme-dalmonte",
@@ -2158,6 +2186,13 @@
       "path": "03-knowledge/units/institutions/bentley.md"
     },
     {
+      "id": "berhanena-salam",
+      "type": "institution",
+      "title": "摄政王出版社",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/berhanena-salam.md"
+    },
+    {
       "id": "berlings",
       "type": "institution",
       "title": "贝尔林铸造厂",
@@ -2807,6 +2842,13 @@
       "title": "卡塔尔·塔丹",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/casa-tardan.md"
+    },
+    {
+      "id": "casablanca-school-of-fine-arts",
+      "type": "institution",
+      "title": "卡萨布兰卡美术学院",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/casablanca-school-of-fine-arts.md"
     },
     {
       "id": "castleton-china-company",
@@ -7233,6 +7275,13 @@
       "path": "03-knowledge/units/institutions/lot.md"
     },
     {
+      "id": "lotus-film-company",
+      "type": "institution",
+      "title": "莲花电影公司",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/lotus-film-company.md"
+    },
+    {
       "id": "louis-poulsen",
       "type": "institution",
       "title": "路易斯·波尔森",
@@ -7413,6 +7462,13 @@
       "title": "第二所学校手工艺品工艺美术学校",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/majmaedaralsanayeh.md"
+    },
+    {
+      "id": "makerere-college",
+      "type": "institution",
+      "title": "马凯雷雷学院",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/makerere-college.md"
     },
     {
       "id": "makers-of-simple-furniture",
@@ -8143,6 +8199,13 @@
       "path": "03-knowledge/units/institutions/necchi.md"
     },
     {
+      "id": "negro-factories-corporation",
+      "type": "institution",
+      "title": "黑人制造公司",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/negro-factories-corporation.md"
+    },
+    {
       "id": "nessen-studio",
       "type": "institution",
       "title": "内森工作室",
@@ -8372,6 +8435,13 @@
       "title": "印刷车间的回忆",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/officine-grafiche-ricordi.md"
+    },
+    {
+      "id": "ohlange-institute",
+      "type": "institution",
+      "title": "欧兰芝研究所",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/ohlange-institute.md"
     },
     {
       "id": "olano",
@@ -8890,6 +8960,13 @@
       "title": "皮尔金顿兄弟公司",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/pilkington-brothers.md"
+    },
+    {
+      "id": "pinet-laprade-school",
+      "type": "institution",
+      "title": "皮内特-拉普拉特学校",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/pinet-laprade-school.md"
     },
     {
       "id": "pipecompany",
@@ -9814,6 +9891,13 @@
       "title": "舍伍德学校家具公司",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/sherwood-school-furniture.md"
+    },
+    {
+      "id": "shiseido-ch36",
+      "type": "institution",
+      "title": "资生堂",
+      "status": "unverified",
+      "path": "03-knowledge/units/institutions/shiseido-ch36.md"
     },
     {
       "id": "short-brothers",
@@ -14086,6 +14170,13 @@
       "path": "03-knowledge/units/persons/avigdor-hameiri.md"
     },
     {
+      "id": "aw-boon-haw",
+      "type": "person",
+      "title": "胡文虎",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/aw-boon-haw.md"
+    },
+    {
       "id": "axel-salto",
       "type": "person",
       "title": "阿克塞尔·索尔托",
@@ -15437,6 +15528,13 @@
       "path": "03-knowledge/units/persons/chauncey-h-griffith.md"
     },
     {
+      "id": "chen-zhifo-ch35",
+      "type": "person",
+      "title": "陈之佛",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/chen-zhifo-ch35.md"
+    },
+    {
       "id": "cheops",
       "type": "person",
       "title": "基奥普斯",
@@ -15862,6 +15960,13 @@
       "title": "居鲁士大帝",
       "status": "source_backed",
       "path": "03-knowledge/units/persons/cyrus-the-great.md"
+    },
+    {
+      "id": "d-g-phalke",
+      "type": "person",
+      "title": "D.G.帕克",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/d-g-phalke.md"
     },
     {
       "id": "dabo",
@@ -17600,6 +17705,13 @@
       "path": "03-knowledge/units/persons/feininger.md"
     },
     {
+      "id": "felice-nori-ch33",
+      "type": "person",
+      "title": "菲利斯·诺里",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/felice-nori-ch33.md"
+    },
+    {
       "id": "felix-man",
       "type": "person",
       "title": "菲利克斯·曼",
@@ -18531,6 +18643,13 @@
       "path": "03-knowledge/units/persons/fritz-spannagel.md"
     },
     {
+      "id": "fukuhara-shinzo-ch36",
+      "type": "person",
+      "title": "福原信三",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/fukuhara-shinzo-ch36.md"
+    },
+    {
       "id": "fukuzawa-yukichi",
       "type": "person",
       "title": "福泽谕吉",
@@ -18620,6 +18739,13 @@
       "title": "伽利略·伽利莱",
       "status": "source_backed",
       "path": "03-knowledge/units/persons/galileo-galilei.md"
+    },
+    {
+      "id": "gandhi-ch34",
+      "type": "person",
+      "title": "甘地",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/gandhi-ch34.md"
     },
     {
       "id": "ganz",
@@ -22451,6 +22577,13 @@
       "path": "03-knowledge/units/persons/john-l-hooper.md"
     },
     {
+      "id": "john-langalibalele-dube",
+      "type": "person",
+      "title": "约翰·杜比",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/john-langalibalele-dube.md"
+    },
+    {
       "id": "john-lockwood-kipling",
       "type": "person",
       "title": "约翰·洛克伍德·吉卜林",
@@ -25300,6 +25433,13 @@
       "path": "03-knowledge/units/persons/margaret-sangster.md"
     },
     {
+      "id": "margaret-trowell",
+      "type": "person",
+      "title": "玛格丽特·特罗韦尔",
+      "status": "source_backed",
+      "path": "03-knowledge/units/persons/margaret-trowell.md"
+    },
+    {
       "id": "margherita-sarfatti",
       "type": "person",
       "title": "玛格丽塔·萨尔法季",
@@ -25963,6 +26103,13 @@
       "title": "蒙西·克勒蒙特·克里切特",
       "status": "source_backed",
       "path": "03-knowledge/units/persons/menci-klement-crncic.md"
+    },
+    {
+      "id": "menelik-ii-ch33",
+      "type": "person",
+      "title": "莫纳利克二世",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/menelik-ii-ch33.md"
     },
     {
       "id": "menzieshotel",
@@ -30081,6 +30228,13 @@
       "path": "03-knowledge/units/persons/takayama-kosuke.md"
     },
     {
+      "id": "tao-yuanqing",
+      "type": "person",
+      "title": "陶元庆",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/tao-yuanqing.md"
+    },
+    {
       "id": "tarsila-do-amaral",
       "type": "person",
       "title": "塔马拉·杜·阿马拉尔",
@@ -32195,6 +32349,13 @@
       "path": "03-knowledge/units/persons/yakov-ruklevsky.md"
     },
     {
+      "id": "yanagi-soetsu-ch36",
+      "type": "person",
+      "title": "柳宗悦",
+      "status": "unverified",
+      "path": "03-knowledge/units/persons/yanagi-soetsu-ch36.md"
+    },
+    {
       "id": "yaqub-sanu",
       "type": "person",
       "title": "雅库布·萨努",
@@ -33231,6 +33392,13 @@
       "path": "03-knowledge/units/publications/advertising-arts.md"
     },
     {
+      "id": "african-arts-and-crafts-schools",
+      "type": "publication",
+      "title": "非洲艺术与手工艺：在学校的发展",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/african-arts-and-crafts-schools.md"
+    },
+    {
       "id": "agitation-and-advertising",
       "type": "publication",
       "title": "鼓动与广告",
@@ -33600,6 +33768,13 @@
       "title": "曼谷记录者",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/bangkok-recorder.md"
+    },
+    {
+      "id": "bantu-world-ch33",
+      "type": "publication",
+      "title": "班图世界",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/bantu-world-ch33.md"
     },
     {
       "id": "barricada-chile",
@@ -35261,6 +35436,13 @@
       "path": "03-knowledge/units/publications/folha-carioca.md"
     },
     {
+      "id": "folklore-taiwan-ch36",
+      "type": "publication",
+      "title": "民俗台湾",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/folklore-taiwan-ch36.md"
+    },
+    {
       "id": "fon-fon",
       "type": "publication",
       "title": "Fon-Fon",
@@ -35464,6 +35646,13 @@
       "path": "03-knowledge/units/publications/godeys-ladys-book.md"
     },
     {
+      "id": "gold-coast-leader",
+      "type": "publication",
+      "title": "黄金海岸领袖",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/gold-coast-leader.md"
+    },
+    {
       "id": "golden-hills-news",
       "type": "publication",
       "title": "金山新闻",
@@ -35595,6 +35784,20 @@
       "title": "女子公报",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/hanimlara-mahsus-gazette.md"
+    },
+    {
+      "id": "hanseong-sunbo",
+      "type": "publication",
+      "title": "汉城新闻报",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/hanseong-sunbo.md"
+    },
+    {
+      "id": "hanseong-weekly-ch36",
+      "type": "publication",
+      "title": "汉城周刊",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/hanseong-weekly-ch36.md"
     },
     {
       "id": "hardings-new-zealand-almanac",
@@ -35770,6 +35973,13 @@
       "title": "图形文艺复兴",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/il-risorgimento-grafico.md"
+    },
+    {
+      "id": "illanga-lase-natal",
+      "type": "publication",
+      "title": "本命太阳",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/illanga-lase-natal.md"
     },
     {
       "id": "illustrated-australian-news",
@@ -36332,6 +36542,13 @@
       "path": "03-knowledge/units/publications/lettering-and-photography-in-advertising.md"
     },
     {
+      "id": "liangyou-huabao",
+      "type": "publication",
+      "title": "良友画报",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/liangyou-huabao.md"
+    },
+    {
       "id": "life-magazine",
       "type": "publication",
       "title": "生活",
@@ -36577,6 +36794,13 @@
       "path": "03-knowledge/units/publications/modern-ornamentation.md"
     },
     {
+      "id": "modern-sketch-ch35",
+      "type": "publication",
+      "title": "时代漫画",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/modern-sketch-ch35.md"
+    },
+    {
       "id": "modern-typography-and-layout",
       "type": "publication",
       "title": "现代排版与布局",
@@ -36687,6 +36911,13 @@
       "title": "黑人工匠",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/negro-artisan.md"
+    },
+    {
+      "id": "negro-world-ch33",
+      "type": "publication",
+      "title": "黑人世界",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/negro-world-ch33.md"
     },
     {
       "id": "nejmensi-byt",
@@ -37543,6 +37774,13 @@
       "path": "03-knowledge/units/publications/shenbao.md"
     },
     {
+      "id": "shiseido-monthly",
+      "type": "publication",
+      "title": "资生堂月刊",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/shiseido-monthly.md"
+    },
+    {
       "id": "sic-revue",
       "type": "publication",
       "title": "SIC 杂志",
@@ -38264,6 +38502,13 @@
       "path": "03-knowledge/units/publications/true-principles-pointed-architecture.md"
     },
     {
+      "id": "tuan-goucheng-ch35",
+      "type": "publication",
+      "title": "图案过程",
+      "status": "unverified",
+      "path": "03-knowledge/units/publications/tuan-goucheng-ch35.md"
+    },
+    {
       "id": "typo-new-zealand",
       "type": "publication",
       "title": "排字工",
@@ -38432,6 +38677,13 @@
       "path": "03-knowledge/units/publications/wendingen.md"
     },
     {
+      "id": "west-african-pilot-ch33",
+      "type": "publication",
+      "title": "西非飞行员",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/west-african-pilot-ch33.md"
+    },
+    {
       "id": "wissenschaft-industrie-und-kunst",
       "type": "publication",
       "title": "科学、工业与艺术",
@@ -38444,6 +38696,13 @@
       "title": "女性世界",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/womansworld.md"
+    },
+    {
+      "id": "workers-herald-ch33",
+      "type": "publication",
+      "title": "工人先驱",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/workers-herald-ch33.md"
     },
     {
       "id": "works-of-geoffrey-chaucer",
@@ -40728,6 +40987,13 @@
       "path": "03-knowledge/units/terms/mission-style.md"
     },
     {
+      "id": "mobo-ch36",
+      "type": "term",
+      "title": "现代男孩",
+      "status": "unverified",
+      "path": "03-knowledge/units/terms/mobo-ch36.md"
+    },
+    {
       "id": "moche-culture",
       "type": "term",
       "title": "莫切文化",
@@ -40740,6 +41006,13 @@
       "title": "现代主义",
       "status": "source_backed",
       "path": "03-knowledge/units/terms/modernisme.md"
+    },
+    {
+      "id": "moga-ch36",
+      "type": "term",
+      "title": "现代女孩",
+      "status": "unverified",
+      "path": "03-knowledge/units/terms/moga-ch36.md"
     },
     {
       "id": "mon-crest",
@@ -41804,6 +42077,13 @@
       "title": "萨塞克斯椅",
       "status": "source_backed",
       "path": "03-knowledge/units/terms/sussex-chairs.md"
+    },
+    {
+      "id": "swadeshi-movement-ch34",
+      "type": "term",
+      "title": "抵制英国货运动",
+      "status": "unverified",
+      "path": "03-knowledge/units/terms/swadeshi-movement-ch34.md"
     },
     {
       "id": "swadeshi",
@@ -45705,6 +45985,13 @@
       "path": "03-knowledge/units/works/mikado-locomotive.md"
     },
     {
+      "id": "miller-hand-press",
+      "type": "work",
+      "title": "米勒手动压油机",
+      "status": "source_backed",
+      "path": "03-knowledge/units/works/miller-hand-press.md"
+    },
+    {
       "id": "mk-travel-chair",
       "type": "work",
       "title": "MK旅行椅",
@@ -45738,6 +46025,13 @@
       "title": "V型真空吸尘器",
       "status": "source_backed",
       "path": "03-knowledge/units/works/model-v-vacuum.md"
+    },
+    {
+      "id": "modern-sketch-first-cover",
+      "type": "work",
+      "title": "《时代漫画》创刊号封面",
+      "status": "unverified",
+      "path": "03-knowledge/units/works/modern-sketch-first-cover.md"
     },
     {
       "id": "modernistic",
@@ -46480,6 +46774,13 @@
       "title": "无线电",
       "status": "source_backed",
       "path": "03-knowledge/units/works/radio-kyn-taniya.md"
+    },
+    {
+      "id": "raja-harishchandra",
+      "type": "work",
+      "title": "哈里什昌德拉国王",
+      "status": "unverified",
+      "path": "03-knowledge/units/works/raja-harishchandra.md"
     },
     {
       "id": "red-and-blue-chair",
@@ -47693,6 +47994,13 @@
       "path": "03-knowledge/units/works/visit-helsinki.md"
     },
     {
+      "id": "visit-morocco-poster-ch33",
+      "type": "work",
+      "title": "访问摩洛哥",
+      "status": "source_backed",
+      "path": "03-knowledge/units/works/visit-morocco-poster-ch33.md"
+    },
+    {
       "id": "voiturette",
       "type": "work",
       "title": "沃驱尔特",
@@ -47940,6 +48248,12 @@
       "source": "louis-leakey",
       "target": "olduvai-gorge",
       "predicate": "discovered_at",
+      "verdict": "supported"
+    },
+    {
+      "source": "african-arts-and-crafts-schools",
+      "target": "margaret-trowell",
+      "predicate": "authored_by",
       "verdict": "supported"
     },
     {

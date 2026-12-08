@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-08",
-  "count": 8,
+  "count": 9,
   "by_verdict": {
-    "supported": 7,
+    "supported": 8,
     "pending": 1,
     "rejected": 0,
     "unreviewed": 0
@@ -10,6 +10,29 @@
   "missing_reverse": [],
   "duplicate_reviews": [],
   "edges": [
+    {
+      "edge_id": "african-arts-and-crafts-schools--authored_by--margaret-trowell",
+      "subject": "african-arts-and-crafts-schools",
+      "predicate": "authored_by",
+      "object": "margaret-trowell",
+      "sides": [
+        {
+          "ku": "margaret-trowell",
+          "predicate": "author_of"
+        },
+        {
+          "ku": "african-arts-and-crafts-schools",
+          "predicate": "authored_by"
+        }
+      ],
+      "back_note": "第33章 L105 明记特罗韦尔于1937年出版《非洲艺术与手工艺：在学校的发展》。",
+      "note": "第33章 L105 明记特罗韦尔于1937年出版《非洲艺术与手工艺：在学校的发展》。",
+      "fingerprint": "db26b3f1ef6d",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "ch33 L105「1937年，特罗韦尔（Trowell）出版了一本重要著作——《非洲艺术与手工艺：在学校的发展》」"
+    },
     {
       "edge_id": "christian-jurgensen-thomsen--proposes--three-age-system",
       "subject": "christian-jurgensen-thomsen",
