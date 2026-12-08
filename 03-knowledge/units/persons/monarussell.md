@@ -11,7 +11,7 @@ sources:
     line_start: 188
     line_end: 188
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L188以莫纳·拉塞尔为对象陈述：如莫纳·拉塞尔（Mona Russell）所指出的，此类书籍如弗朗西斯（L188）。
+原文记载：「如莫纳·拉塞尔（Mona Russell）所指出的，此类书籍如弗朗西斯·米哈伊尔（Francis Mikhail）的《家庭组织》（Household Organization）和安通·阿尔-葛马依（Antun al-Gamayyil）的《女孩》（The Girl）和《家》（the Home），其内容提供了包括室内家具建议等多种话题。」（L188）
 
 ## 原文陈述
 
-- 莫纳·拉塞尔（L188）
+- 如莫纳·拉塞尔（Mona Russell）所指出的，此类书籍如弗朗西斯·米哈伊尔（Francis Mikhail）的《家庭组织》（Household Organization）和安通·阿尔-葛马依（Antun al-Gamayyil）的《女孩》（The Girl）和《家》（the Home），其内容提供了包括室内家具建议等多种话题。（L188）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 962
     line_end: 962
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L962以卡比尔为对象陈述：沙哈（Nasser al-Din Shah）支持西方自然科学和教育方式，其首相埃米尔·卡比尔（Amir Kabir）建立了波斯（L962）。
+本条目前保留原文指称及其局部语境，供定位核对。（L962）
 
 ## 原文陈述
 
-- 卡比尔（L962）
+- 卡比尔（Amir Kabir（L962）
 
 ## 类型专有字段
 

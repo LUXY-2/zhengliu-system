@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-almusawartheillustrated-001 | almusawartheillustrated | title_original | ch32-near-middle-east | L238 | 插画 | entity_identity_only | book_design-history-zh | — |
+| evd-almusawartheillustrated-001 | almusawartheillustrated | title_original | ch32-near-middle-east | L238 | 《插画》（al-Musawar | entity_identity_only | book_design-history-zh | — |

@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-izmir-001 | izmir | term_original | ch32-near-middle-east | L11 | 伊兹密尔 | entity_identity_only | book_design-history-zh | — |
+| evd-izmir-001 | izmir | term_original | ch32-near-middle-east | L11 | 伊兹密尔（Izmir | entity_identity_only | book_design-history-zh | — |

@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-karkurt-001 | karkurt | term_original | ch32-near-middle-east | L35 | 卡库特 | entity_identity_only | book_design-history-zh | — |
+| evd-karkurt-001 | karkurt | term_original | ch32-near-middle-east | L35 | 这里保留了一定数量的机车、客运及货运车，在这些生产和维修零部件的经验基础上，1961年建立了土耳其第一辆蒸汽机车——卡库特（Karkurt）。 | source_claim | book_design-history-zh | — |

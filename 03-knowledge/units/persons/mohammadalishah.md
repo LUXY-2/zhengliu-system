@@ -11,7 +11,7 @@ sources:
     line_start: 964
     line_end: 964
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L964以继承者穆罕默德为对象陈述：纳赛尔·阿-丁·沙哈（Nasser al-Din Shah）于1896年遭人暗杀，他的儿子莫扎法（Mozaffar-e-din Shah）是个无能的君主。波斯没有税收，从俄国两次借来的巨额贷款都被莫扎法（Mozaffar-e-din Shah）挥霍一空。没有合理分配当地物资用于国家发展，而是廉…（L964）。
+原文记载：「然而，在那之后，莫扎法（Mozaffar-e-din）的儿子、继承者穆罕默德（Mohammad Ali Shah）试图废除宪法，此后波斯分裂，被俄国和英国纳入自己的势力版图——阻止了君主立宪制的诞生。」（L964）
 
 ## 原文陈述
 
-- 继承者穆罕默德（L964）
+- 然而，在那之后，莫扎法（Mozaffar-e-din）的儿子、继承者穆罕默德（Mohammad Ali Shah）试图废除宪法，此后波斯分裂，被俄国和英国纳入自己的势力版图——阻止了君主立宪制的诞生。（L964）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 367
     line_end: 367
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章将此处的金属镶嵌表述为起源于大马士革的金属切割技艺，并记载贝扎雷学校开设了相应工作室（L367）。
+本章将此处的金属镶嵌表述为起源于大马士革的金属切割技艺，并记载贝扎雷学校开设了相应工作室。（L367）
 
 ## 原文陈述
 

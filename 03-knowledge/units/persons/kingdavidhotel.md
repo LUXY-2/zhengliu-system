@@ -11,7 +11,7 @@ sources:
     line_start: 653
     line_end: 653
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L653以大卫国王酒店为对象陈述：他还为大卫国王酒店（King David Hotel）和耶路撒冷基督教青年会（Jerusalem YMCA）等耶路撒冷建筑设计了建筑类装饰物件，为堪萨斯城（Kansa（L653）。
+原文记载：「他还为大卫国王酒店（King David Hotel）和耶路撒冷基督教青年会（Jerusalem YMCA）等耶路撒冷建筑设计了建筑类装饰物件，为堪萨斯城（Kansas City）和特拉维夫市的犹太教堂设计了彩色玻璃窗。」（L653）
 
 ## 原文陈述
 
-- 大卫国王酒店（L653）
+- 他还为大卫国王酒店（King David Hotel）和耶路撒冷基督教青年会（Jerusalem YMCA）等耶路撒冷建筑设计了建筑类装饰物件，为堪萨斯城（Kansas City）和特拉维夫市的犹太教堂设计了彩色玻璃窗。（L653）
 
 ## 类型专有字段
 

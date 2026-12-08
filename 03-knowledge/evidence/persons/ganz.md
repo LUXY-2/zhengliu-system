@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-ganz-001 | ganz | name_original | ch32-near-middle-east | L203 | 甘茨 | entity_identity_only | book_design-history-zh | — |
+| evd-ganz-001 | ganz | name_original | ch32-near-middle-east | L203 | 轨道车辆来自法国 的国际卧车公司生产（International Sleeping Car Company），还有来自匈牙利的甘茨(Ganz)公司，以及美国的卧车公司（the Pullman Company）。 | source_claim | book_design-history-zh | — |

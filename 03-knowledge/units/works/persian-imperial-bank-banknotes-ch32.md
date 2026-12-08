@@ -11,7 +11,7 @@ sources:
     line_start: 1020
     line_end: 1020
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章记载的波斯纸币由英国工厂印刷，票面有装饰及纳赛尔·阿-丁、狮子和宝剑的轮廓画（L1020）。
+本章记载的波斯纸币由英国工厂印刷，票面有装饰及纳赛尔·阿-丁、狮子和宝剑的轮廓画。（L1020）
 
 ## 原文陈述
 

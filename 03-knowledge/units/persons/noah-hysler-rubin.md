@@ -11,7 +11,7 @@ sources:
     line_start: 424
     line_end: 424
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L424以罗宾为对象陈述：历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划，因为他没能实现自己最初设想的大多数工程（L424）。
+原文记载：「历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划，因为他没能实现自己最初设想的大多数工程。」（L424）
 
 ## 原文陈述
 
-- 罗宾（L424）
+- 历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划，因为他没能实现自己最初设想的大多数工程。（L424）
 
 ## 类型专有字段
 

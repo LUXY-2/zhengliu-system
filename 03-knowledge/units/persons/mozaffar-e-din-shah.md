@@ -11,7 +11,7 @@ sources:
     line_start: 964
     line_end: 964
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L964以莫扎法为对象陈述：纳赛尔·阿-丁·沙哈（Nasser al-Din Shah）于1896年遭人暗杀，他的儿子莫扎法（Mozaffar-e-din Shah）是个无能的君主（L964）。
+本条目前保留原文指称及其局部语境，供定位核对。（L964）
 
 ## 原文陈述
 
-- 莫扎法（L964）
+- 96年遭人暗杀，他的儿子莫扎法（Mozaffar-e-（L964）
 
 ## 类型专有字段
 

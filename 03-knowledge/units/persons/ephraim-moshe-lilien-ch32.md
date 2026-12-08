@@ -11,7 +11,7 @@ sources:
     line_start: 369
     line_end: 369
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-埃弗兰·摩西·利林在贝扎雷学校创立时加入，曾在该校教授艺术（L369）。
+埃弗兰·摩西·利林在贝扎雷学校创立时加入，曾在该校教授艺术。（L369）
 
 ## 原文陈述
 

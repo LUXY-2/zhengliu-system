@@ -11,7 +11,7 @@ sources:
     line_start: 721
     line_end: 721
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L721以达弗纳为对象陈述：他们为达弗纳（Dafna）香烟和卡塔夫（Katav）钢笔等犹太人的产品设计各种报纸广告，为雪佛兰（Chevrolet）设（L721）。
+原文记载：「他们为达弗纳（Dafna）香烟和卡塔夫（Katav）钢笔等犹太人的产品设计各种报纸广告，为雪佛兰（Chevrolet）设计广告。」（L721）
 
 ## 原文陈述
 
-- 达弗纳（L721）
+- 他们为达弗纳（Dafna）香烟和卡塔夫（Katav）钢笔等犹太人的产品设计各种报纸广告，为雪佛兰（Chevrolet）设计广告。（L721）
 
 ## 类型专有字段
 

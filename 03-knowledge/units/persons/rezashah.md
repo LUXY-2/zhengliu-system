@@ -11,7 +11,7 @@ sources:
     line_start: 29
     line_end: 29
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L29以雷扎·沙为对象陈述：因此他成为该地区最与众不同的领袖人物，只有波斯的雷扎·沙（Reza Shah），在1925年掌权后效仿前者的做法（L29）。
+原文记载：「因此他成为该地区最与众不同的领袖人物，只有波斯的雷扎·沙（Reza Shah），在1925年掌权后效仿前者的做法。」（L29）
 
 ## 原文陈述
 
-- 雷扎·沙（L29）
+- 因此他成为该地区最与众不同的领袖人物，只有波斯的雷扎·沙（Reza Shah），在1925年掌权后效仿前者的做法。（L29）
 
 ## 类型专有字段
 

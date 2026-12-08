@@ -11,7 +11,7 @@ sources:
     line_start: 719
     line_end: 719
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L719以马克西姆·沙美尔为对象陈述：加布里埃尔（Gabriel）和马克西姆·沙美尔（Maxim Shamir）在到达巴勒斯坦以前，都在柏林的应用艺术学校（Kunstgewerbeschule）学习（L719）。
+原文记载：「加布里埃尔（Gabriel）和马克西姆·沙美尔（Maxim Shamir）在到达巴勒斯坦以前，都在柏林的应用艺术学校（Kunstgewerbeschule）学习。」（L719）
 
 ## 原文陈述
 
-- 马克西姆·沙美尔（L719）
+- 加布里埃尔（Gabriel）和马克西姆·沙美尔（Maxim Shamir）在到达巴勒斯坦以前，都在柏林的应用艺术学校（Kunstgewerbeschule）学习。（L719）
 
 ## 类型专有字段
 

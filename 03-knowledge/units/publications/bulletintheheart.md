@@ -11,7 +11,7 @@ sources:
     line_start: 305
     line_end: 305
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L305以心中的子弹为对象陈述：其典型手法是描绘男女主角的面部，如《心中的子弹》（Bullet in the Heart）的海报中所塑造的著名歌星穆罕默德·阿卜杜尔·瓦哈布（Mohammad Ab（L305）。
+原文记载：「其典型手法是描绘男女主角的面部，如《心中的子弹》（Bullet in the Heart）的海报中所塑造的著名歌星穆罕默德·阿卜杜尔·瓦哈布（Mohammad Abdel Wahab）那样（彩图63），这种手法也明显地应用在诸多的电影海报中。」（L305）
 
 ## 原文陈述
 
-- 心中的子弹（L305）
+- 其典型手法是描绘男女主角的面部，如《心中的子弹》（Bullet in the Heart）的海报中所塑造的著名歌星穆罕默德·阿卜杜尔·瓦哈布（Mohammad Abdel Wahab）那样（彩图63），这种手法也明显地应用在诸多的电影海报中。（L305）
 
 ## 类型专有字段
 

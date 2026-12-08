@@ -11,7 +11,7 @@ sources:
     line_start: 31
     line_end: 31
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章在L31以革命人民党为对象陈述：阿塔图尔克与一群拥护西方文化的知识分子创建了自己的政党，即革命人民党（Revolutionary People's Party，RPP），自上而下实行了阿塔图尔克的改革举措，促使革命人民党在文化、法律、经济领域畅通无阻地实行变革（L31）。
+本条目前保留原文指称及其局部语境，供定位核对。（L31）
 
 ## 原文陈述
 

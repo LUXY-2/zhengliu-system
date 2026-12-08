@@ -11,7 +11,7 @@ sources:
     line_start: 238
     line_end: 238
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L238以罗莎琳德·罗素为对象陈述：《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治…（L238）。
+原文记载：「《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。」（L238）
 
 ## 原文陈述
 
-- 罗莎琳德·罗素（L238）
+- 《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。（L238）
 
 ## 类型专有字段
 

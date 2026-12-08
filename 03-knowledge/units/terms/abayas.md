@@ -11,7 +11,7 @@ sources:
     line_start: 349
     line_end: 349
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L349以阿巴亚为对象陈述：称为阿巴亚（abayas）（阿拉伯长袍）的贝都因人服装与织毯和地毯一同被织造，贝（L349）。
+原文记载：「称为阿巴亚（abayas）（阿拉伯长袍）的贝都因人服装与织毯和地毯一同被织造，贝都因织工同时制作 iqals 或头饰（head dresses）并编织皮带（plaited belts）。」（L349）
 
 ## 原文陈述
 
-- 阿巴亚（L349）
+- 称为阿巴亚（abayas）（阿拉伯长袍）的贝都因人服装与织毯和地毯一同被织造，贝都因织工同时制作 iqals 或头饰（head dresses）并编织皮带（plaited belts）。（L349）
 
 ## 类型专有字段
 

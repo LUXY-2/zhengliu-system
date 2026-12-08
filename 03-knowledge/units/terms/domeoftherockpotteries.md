@@ -11,7 +11,7 @@ sources:
     line_start: 426
     line_end: 426
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L426以创建圆顶清真寺陶瓷为对象陈述：阿什比（Ashbee）建立了一家编织工作室——耶路撒冷纺织厂，大量的学徒使用红十字会捐献的织布机进行练习。他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业。在阿什比（Ashbee）看来，吹制玻璃是最优美、最富特色的巴基斯坦手工艺之一。他谴责了该行业在西方工业化影响下的衰败，鼓励对其进行恢…（L426）。
+原文记载：「阿什比（Ashbee）复兴传统手工艺最雄心勃勃的行为，是创建圆顶清真寺陶瓷（Dome of the Rock Potteries）来为圣殿山的圆顶清真寺修补瓷砖，此处是耶路撒冷最神圣的圣地所在。」（L426）
 
 ## 原文陈述
 
-- 创建圆顶清真寺陶瓷（L426）
+- 阿什比（Ashbee）复兴传统手工艺最雄心勃勃的行为，是创建圆顶清真寺陶瓷（Dome of the Rock Potteries）来为圣殿山的圆顶清真寺修补瓷砖，此处是耶路撒冷最神圣的圣地所在。（L426）
 
 ## 类型专有字段
 

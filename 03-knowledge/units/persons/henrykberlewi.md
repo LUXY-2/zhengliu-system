@@ -11,7 +11,7 @@ sources:
     line_start: 685
     line_end: 685
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L685以亨里克·布列维为对象陈述：他也许早就熟知俄罗斯和波兰的犹太先锋派艺术家，如埃尔·利西斯基（El Lissitzky）和亨里克·布列维（Henryk Berlewi）的作品（L685）。
+原文记载：「他也许早就熟知俄罗斯和波兰的犹太先锋派艺术家，如埃尔·利西斯基（El Lissitzky）和亨里克·布列维（Henryk Berlewi）的作品。」（L685）
 
 ## 原文陈述
 
-- 亨里克·布列维（L685）
+- 他也许早就熟知俄罗斯和波兰的犹太先锋派艺术家，如埃尔·利西斯基（El Lissitzky）和亨里克·布列维（Henryk Berlewi）的作品。（L685）
 
 ## 类型专有字段
 

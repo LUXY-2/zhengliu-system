@@ -11,7 +11,7 @@ sources:
     line_start: 984
     line_end: 984
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L984以礼萨国王为对象陈述：即使在礼萨国王（Reza Khan）成为伊朗国王之前，政府官员就开始考虑工业发 展和出口问题（L984）。
+原文记载：「即使在礼萨国王（Reza Khan）成为伊朗国王之前，政府官员就开始考虑工业发 展和出口问题。」（L984）
 
 ## 原文陈述
 
-- 礼萨国王（L984）
+- 即使在礼萨国王（Reza Khan）成为伊朗国王之前，政府官员就开始考虑工业发 展和出口问题。（L984）
 
 ## 类型专有字段
 

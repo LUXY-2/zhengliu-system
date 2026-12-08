@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-kalak-001 | kalak | name_original | ch32-near-middle-east | L341 | 卡拉克 | entity_identity_only | book_design-history-zh | — |
+| evd-kalak-001 | kalak | name_original | ch32-near-middle-east | L341 | 卡拉克（kalak | entity_identity_only | book_design-history-zh | — |

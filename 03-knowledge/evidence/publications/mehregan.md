@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-mehregan-001 | mehregan | title_original | ch32-near-middle-east | L1052 | 迈赫尔甘 | entity_identity_only | book_design-history-zh | — |
+| evd-mehregan-001 | mehregan | title_original | ch32-near-middle-east | L1052 | 迈赫尔甘》(Mehregan | entity_identity_only | book_design-history-zh | — |

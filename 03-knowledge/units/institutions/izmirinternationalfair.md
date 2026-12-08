@@ -11,7 +11,7 @@ sources:
     line_start: 71
     line_end: 71
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L71以伊兹密尔国际博览会为对象陈述：土耳其共和国最具雄心的展览项目是伊兹密尔国际博览会（Izmir International Fair），其脱胎于1927年以来一年一度的工业展览（L71）。
+本条目前保留原文指称及其局部语境，供定位核对。（L71）
 
 ## 原文陈述
 
-- 伊兹密尔国际博览会（L71）
+- 伊兹密尔国际博览会（Izmir International Fair（L71）
 
 ## 类型专有字段
 

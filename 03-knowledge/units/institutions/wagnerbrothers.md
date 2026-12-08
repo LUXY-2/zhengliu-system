@@ -11,7 +11,7 @@ sources:
     line_start: 477
     line_end: 477
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L477以瓦格纳兄弟公司为对象陈述：这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Br（L477）。
+原文记载：「这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。」（L477）
 
 ## 原文陈述
 
-- 瓦格纳兄弟公司（L477）
+- 这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。（L477）
 
 ## 类型专有字段
 

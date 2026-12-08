@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-alhilalthecrescent-001 | alhilalthecrescent | title_original | ch32-near-middle-east | L234 | 新月 | entity_identity_only | book_design-history-zh | — |
+| evd-alhilalthecrescent-001 | alhilalthecrescent | title_original | ch32-near-middle-east | L234 | Bulletin）和《新月》（al-Hilal, | entity_identity_only | book_design-history-zh | — |

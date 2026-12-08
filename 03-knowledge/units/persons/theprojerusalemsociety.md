@@ -11,7 +11,7 @@ sources:
     line_start: 424
     line_end: 424
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L424以耶路撒冷支持社团为对象陈述：历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划，因为他没能实现自己最初设想的大多数工程。在推进手工艺时，阿什比（Ashbee）已经对…（L424）。
+原文记载：「尽管如此，1921年，在阿什比（Ashbee）为耶路撒冷支持社团（the Pro-Jerusalem Society）组织的巴勒斯坦第一次工艺品及行业展览会上，仍将贝扎雷的展品放在了突出的位置上。」（L424）
 
 ## 原文陈述
 
-- 耶路撒冷支持社团（L424）
+- 尽管如此，1921年，在阿什比（Ashbee）为耶路撒冷支持社团（the Pro-Jerusalem Society）组织的巴勒斯坦第一次工艺品及行业展览会上，仍将贝扎雷的展品放在了突出的位置上。（L424）
 
 ## 类型专有字段
 

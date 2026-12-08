@@ -11,7 +11,7 @@ sources:
     line_start: 976
     line_end: 976
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L976以美术系为对象陈述：这些手工艺一般通过学徒拜师学艺来传承，有些人还是觉得只有创办正规的手工艺学校才能确保这些技术不会失传。1905年至1906年的宪法改革之后的一段时间里，画家穆罕默德·哈法瑞（Mohammad Ghaffari, 1848—1940，也被人称为Kamal-al-Molk）成立了Kamal-al-…（L976）。
+原文记载：「穆罕默德·哈法瑞去世后，他的学校改名为工艺美术学校（the School of Arts and Crafts），并于1940年与建筑学校合并，称为德黑兰大学的美术系（the Faculty of Fine Arts）。」（L976）
 
 ## 原文陈述
 
-- 美术系（L976）
+- 穆罕默德·哈法瑞去世后，他的学校改名为工艺美术学校（the School of Arts and Crafts），并于1940年与建筑学校合并，称为德黑兰大学的美术系（the Faculty of Fine Arts）。（L976）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 512
     line_end: 512
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L512以应用艺术学校为对象陈述：主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工（L512）。
+原文记载：「主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工。」（L512）
 
 ## 原文陈述
 
-- 应用艺术学校（L512）
+- 主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工。（L512）
 
 ## 类型专有字段
 

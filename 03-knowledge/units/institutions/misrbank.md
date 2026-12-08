@@ -11,7 +11,7 @@ sources:
     line_start: 184
     line_end: 184
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L184以银行为对象陈述：随后，私有制的埃及银行（Misr Bank）于1920年由埃及政府出资建立（L184）。
+本条目前保留原文指称及其局部语境，供定位核对。（L184）
 
 ## 原文陈述
 
-- 银行（L184）
+- 其微。随后，私有制的埃及银行（Misr Bank）于（L184）
 
 ## 类型专有字段
 

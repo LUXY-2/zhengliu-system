@@ -1,10 +1,11 @@
-# 行级判读：只属于本卡。
 meta:
   ku_id: palmolive-ch32
   level: row_level
   contract: 01-domain/evidence-schema.yml
 rows:
 - evidence_id: evd-palmolive-ch32-001
-  claim_ids: [clm-palmolive-ch32-01, clm-palmolive-ch32-02]
+  claim_ids:
+  - clm-palmolive-ch32-01
+  - clm-palmolive-ch32-02
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L291；引文支持该行列出的来源陈述和指称。

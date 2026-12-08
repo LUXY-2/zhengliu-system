@@ -11,7 +11,7 @@ sources:
     line_start: 33
     line_end: 33
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L33以他们于开塞利为对象陈述：他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂（L33）。
+原文记载：「他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂。」（L33）
 
 ## 原文陈述
 
-- 他们于开塞利（L33）
+- 他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂。（L33）
 
 ## 类型专有字段
 

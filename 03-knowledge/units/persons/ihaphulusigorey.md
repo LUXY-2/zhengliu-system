@@ -11,7 +11,7 @@ sources:
     line_start: 85
     line_end: 85
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L85以伊哈珀·胡鲁斯·戈里为对象陈述：伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey, 1898—1986）是个例外，他出身于开罗的一个土耳其裔家庭，并在那里度过了早年时光，后来去往（L85）。
+本条目前保留原文指称及其局部语境，供定位核对。（L85）
 
 ## 原文陈述
 
-- 伊哈珀·胡鲁斯·戈里（L85）
+- 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey（L85）
 
 ## 类型专有字段
 

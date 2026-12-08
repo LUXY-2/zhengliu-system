@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-newmen-001 | newmen | name_original | ch32-near-middle-east | L735 | 新人类 | entity_identity_only | book_design-history-zh | — |
+| evd-newmen-001 | newmen | name_original | ch32-near-middle-east | L735 | 海报和广告，用夸张的手法描绘了犹太移民的“新人类”（new men）形象——强壮的农业工作者。 | source_claim | book_design-history-zh | — |

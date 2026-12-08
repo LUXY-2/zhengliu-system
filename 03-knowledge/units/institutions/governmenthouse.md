@@ -11,7 +11,7 @@ sources:
     line_start: 445
     line_end: 445
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L445以政府大厦为对象陈述：1920年，他指导了对政府大厦（Government House）的重新装修，这是托管期高级专员（High Commissioner）的府邸（L445）。
+原文记载政府大厦于 1920 年重新装修，并称其为托管期高级专员的府邸。（L445）
 
 ## 原文陈述
 
-- 政府大厦（L445）
+- 1920年，他指导了对政府大厦（Government House）的重新装修，这是托管期高级专员（High Commissioner）的府邸。（L445）
 
 ## 类型专有字段
 

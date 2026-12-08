@@ -11,7 +11,7 @@ sources:
     line_start: 797
     line_end: 797
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L797以无衬线字体为对象陈述：1929年，波兰图形艺术家扬·勒维特（Jan LeWitt, 1907—1991）设计了一种与无衬线字体（san serif）相仿的字体，并同样命名为哈伊姆（L797）。
+原文记载：「1929年，波兰图形艺术家扬·勒维特（Jan LeWitt, 1907—1991）设计了一种与无衬线字体（san serif）相仿的字体，并同样命名为哈伊姆。」（L797）
 
 ## 原文陈述
 
-- 无衬线字体（L797）
+- 1929年，波兰图形艺术家扬·勒维特（Jan LeWitt, 1907—1991）设计了一种与无衬线字体（san serif）相仿的字体，并同样命名为哈伊姆。（L797）
 
 ## 类型专有字段
 

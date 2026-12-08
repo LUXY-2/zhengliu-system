@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-thebaghdad-001 | thebaghdad | official_name | ch32-near-middle-east | L17 | 巴格达铁路 | entity_identity_only | book_design-history-zh | — |
+| evd-thebaghdad-001 | thebaghdad | official_name | ch32-near-middle-east | L17 | 巴格达铁路（The Baghdad）于1903年开始施工，但直到1940年都没有完成。 | source_claim | book_design-history-zh | — |

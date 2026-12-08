@@ -11,7 +11,7 @@ sources:
     line_start: 858
     line_end: 858
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L858以东正教教堂为对象陈述：18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物（L858）。
+原文记载：「18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物。」（L858）
 
 ## 原文陈述
 
-- 东正教教堂（L858）
+- 18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物。（L858）
 
 ## 类型专有字段
 

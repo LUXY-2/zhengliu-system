@@ -11,7 +11,7 @@ sources:
     line_start: 613
     line_end: 613
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L613以十诫为对象陈述：他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）（L613）。
+原文记载：「他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）。」（L613）
 
 ## 原文陈述
 
-- 十诫（L613）
+- 他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）。（L613）
 
 ## 类型专有字段
 

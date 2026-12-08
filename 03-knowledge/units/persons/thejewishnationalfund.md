@@ -11,7 +11,7 @@ sources:
     line_start: 717
     line_end: 717
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L717以犹太国家基金会为对象陈述：在那之前（1936—1957），科恩在犹太国家基金会（the Jewish Nat（L717）。
+本条目前保留原文指称及其局部语境，供定位核对。（L717）
 
 ## 原文陈述
 
-- 犹太国家基金会（L717）
+- 犹太国家基金会（the Jewish National Fund（L717）
 
 ## 类型专有字段
 

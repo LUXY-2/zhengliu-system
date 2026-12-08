@@ -11,7 +11,7 @@ sources:
     line_start: 203
     line_end: 203
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L203以甘茨为对象陈述：及的最早的铁路，也是非洲大陆的首条铁路，于1956年启动。这条铁路由埃及总督阿巴斯一世举行了开始仪式，由罗伯特·史蒂芬森（Robert Stephenson, 1803—1859）负责建造，他的父亲是第一辆蒸汽机车的发明者乔治·史蒂芬森。到20世纪末期时，继任的埃及总督们陆续完成了不同线路的修…（L203）。
+原文记载：「轨道车辆来自法国 的国际卧车公司生产（International Sleeping Car Company），还有来自匈牙利的甘茨(Ganz)公司，以及美国的卧车公司（the Pullman Company）。」（L203）
 
 ## 原文陈述
 
-- 甘茨（L203）
+- 轨道车辆来自法国 的国际卧车公司生产（International Sleeping Car Company），还有来自匈牙利的甘茨(Ganz)公司，以及美国的卧车公司（the Pullman Company）。（L203）
 
 ## 类型专有字段
 

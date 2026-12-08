@@ -11,7 +11,7 @@ sources:
     line_start: 449
     line_end: 449
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L449以大英帝国展览会为对象陈述：1924年，在温布利（Wembley）举办的大英帝国展览会（the British Empire Exhibition）中，英国委托设计的巴勒斯坦展馆呈现出一种永恒的世外桃源的形象（L449）。
+原文记载：「1924年，在温布利（Wembley）举办的大英帝国展览会（the British Empire Exhibition）中，英国委托设计的巴勒斯坦展馆呈现出一种永恒的世外桃源的形象。」（L449）
 
 ## 原文陈述
 
-- 大英帝国展览会（L449）
+- 1924年，在温布利（Wembley）举办的大英帝国展览会（the British Empire Exhibition）中，英国委托设计的巴勒斯坦展馆呈现出一种永恒的世外桃源的形象。（L449）
 
 ## 类型专有字段
 

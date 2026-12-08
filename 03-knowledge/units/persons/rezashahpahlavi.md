@@ -11,7 +11,7 @@ sources:
     line_start: 988
     line_end: 988
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L988以巴列维国王为对象陈述：巴列维国王（Reza Shah Pahlavi）为波斯的现代化设计了雄心勃勃的计划（L988）。
+原文记载：「巴列维国王（Reza Shah Pahlavi）为波斯的现代化设计了雄心勃勃的计划。」（L988）
 
 ## 原文陈述
 
-- 巴列维国王（L988）
+- 巴列维国王（Reza Shah Pahlavi）为波斯的现代化设计了雄心勃勃的计划。（L988）
 
 ## 类型专有字段
 

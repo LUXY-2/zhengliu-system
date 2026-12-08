@@ -11,7 +11,7 @@ sources:
     line_start: 230
     line_end: 230
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L230以亚密·阿亚隆为对象陈述：正如亚密·阿亚隆（Ami Ayalon）所说（L230）。
+原文记载：「正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。」（L230）
 
 ## 原文陈述
 
-- 亚密·阿亚隆（L230）
+- 正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。（L230）
 
 ## 类型专有字段
 

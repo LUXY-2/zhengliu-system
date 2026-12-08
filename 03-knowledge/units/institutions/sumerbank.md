@@ -11,7 +11,7 @@ sources:
     line_start: 59
     line_end: 59
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L59以苏美尔银行为对象陈述：在国家主义成为国家经济方针后，政府建立了苏美尔银行（Sumerbank），其职责是监管现 有国营工厂和企业，建立新的国营工厂和企业，并参与与个体工商业的合营事务（L59）。
+本条目前保留原文指称及其局部语境，供定位核对。（L59）
 
 ## 原文陈述
 
-- 苏美尔银行（L59）
+- 苏美尔银行（Sumerbank（L59）
 
 ## 类型专有字段
 

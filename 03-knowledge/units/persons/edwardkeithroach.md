@@ -11,7 +11,7 @@ sources:
     line_start: 485
     line_end: 485
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L485以罗奇为对象陈述：根据哈利·卢克爵士（Sir Harry Luke）和爱德华·基斯-罗奇（Edward Keith-Roach）所述，当时巴勒斯坦的工厂和作坊总数达到 5300 家，而在第一次世界大战以前，只有 1236（L485）。
+原文记载：「根据哈利·卢克爵士（Sir Harry Luke）和爱德华·基斯-罗奇（Edward Keith-Roach）所述，当时巴勒斯坦的工厂和作坊总数达到 5300 家，而在第一次世界大战以前，只有 1236 家。」（L485）
 
 ## 原文陈述
 
-- 罗奇（L485）
+- 根据哈利·卢克爵士（Sir Harry Luke）和爱德华·基斯-罗奇（Edward Keith-Roach）所述，当时巴勒斯坦的工厂和作坊总数达到 5300 家，而在第一次世界大战以前，只有 1236 家。（L485）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 896
     line_end: 896
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L896以爱国主义为对象陈述：爆发后，新的出版物的命名比较大胆，如《革命》（al-Inquilab）、《自由》（al-Hurriya）和《爱国主义》（al-Wataniyya）（L896）。
+原文记载：「爆发后，新的出版物的命名比较大胆，如《革命》（al-Inquilab）、《自由》（al-Hurriya）和《爱国主义》（al-Wataniyya）。」（L896）
 
 ## 原文陈述
 
-- 爱国主义（L896）
+- 爆发后，新的出版物的命名比较大胆，如《革命》（al-Inquilab）、《自由》（al-Hurriya）和《爱国主义》（al-Wataniyya）。（L896）
 
 ## 类型专有字段
 

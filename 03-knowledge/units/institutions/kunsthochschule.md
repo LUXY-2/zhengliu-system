@@ -11,7 +11,7 @@ sources:
     line_start: 737
     line_end: 737
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L737以艺术学院为对象陈述：来自德国的设计师还有奥斯卡·莱克斯（Oskar Lachs），他为1936年的黎凡特（Levant）展会设计了一幅海报，1938年为短暂运营的巴勒斯坦航空公司设计过海报。艺术家埃丝特·约尔-柏林（Esther Yoel-Berlin，生卒不详）和表现主义画家路德维希·迈德讷（Ludwig Me…（L737）。
+原文记载：「艺术家埃丝特·约尔-柏林（Esther Yoel-Berlin，生卒不详）和表现主义画家路德维希·迈德讷（Ludwig Meidner）都毕业于汉堡的艺术学院（Kunsthochschule），并于1925年移居巴勒斯坦。」（L737）
 
 ## 原文陈述
 
-- 艺术学院（L737）
+- 艺术家埃丝特·约尔-柏林（Esther Yoel-Berlin，生卒不详）和表现主义画家路德维希·迈德讷（Ludwig Meidner）都毕业于汉堡的艺术学院（Kunsthochschule），并于1925年移居巴勒斯坦。（L737）
 
 ## 类型专有字段
 

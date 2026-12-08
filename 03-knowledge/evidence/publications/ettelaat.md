@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-ettelaat-001 | ettelaat | title_original | ch32-near-middle-east | L1050 | 信息 | entity_identity_only | book_design-history-zh | — |
+| evd-ettelaat-001 | ettelaat | title_original | ch32-near-middle-east | L1050 | 构的影响。领先的日报是《信息》（Ettela'at） | entity_identity_only | book_design-history-zh | — |

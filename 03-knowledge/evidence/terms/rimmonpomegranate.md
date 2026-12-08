@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-rimmonpomegranate-001 | rimmonpomegranate | term_original | ch32-near-middle-east | L387 | 石榴 | entity_identity_only | book_design-history-zh | — |
+| evd-rimmonpomegranate-001 | rimmonpomegranate | term_original | ch32-near-middle-east | L387 | 事在丝绸和天鹅绒上绘画；石榴（Rimmon，Pome | entity_identity_only | book_design-history-zh | — |

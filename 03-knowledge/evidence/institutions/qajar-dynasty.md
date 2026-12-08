@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-qajar-dynasty-001 | qajar-dynasty | official_name | ch32-near-middle-east | L1018 | 卡加王朝 | entity_identity_only | book_design-history-zh | — |
+| evd-qajar-dynasty-001 | qajar-dynasty | official_name | ch32-near-middle-east | L1018 | 卡加王朝（Qajar | entity_identity_only | book_design-history-zh | — |

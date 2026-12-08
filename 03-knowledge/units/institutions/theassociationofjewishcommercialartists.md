@@ -11,7 +11,7 @@ sources:
     line_start: 739
     line_end: 739
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L739以犹太人商业艺术家联盟为对象陈述：1935年，一群图形设计师在弗朗茨（Franz Krausz）、鲁迪（Rudy Deutsch）等人的带领下，在巴勒斯坦创立了犹太人商业艺术家联盟（the Association of Jewish Commercial Artists）（L739）。
+原文记载：「1935年，一群图形设计师在弗朗茨（Franz Krausz）、鲁迪（Rudy Deutsch）等人的带领下，在巴勒斯坦创立了犹太人商业艺术家联盟（the Association of Jewish Commercial Artists）。」（L739）
 
 ## 原文陈述
 
-- 犹太人商业艺术家联盟（L739）
+- 1935年，一群图形设计师在弗朗茨（Franz Krausz）、鲁迪（Rudy Deutsch）等人的带领下，在巴勒斯坦创立了犹太人商业艺术家联盟（the Association of Jewish Commercial Artists）。（L739）
 
 ## 类型专有字段
 

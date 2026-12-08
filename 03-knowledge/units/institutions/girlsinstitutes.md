@@ -11,7 +11,7 @@ sources:
     line_start: 77
     line_end: 77
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L77以若干女子学院为对象陈述：为应对婚姻生活中的多重任务，教育部（Ministry of Education）开设了若干女子学院（Girls' Institutes），城市中产阶级家庭的女孩在这里接受关于烹饪、家务、（L77）。
+原文记载教育部开设女子学院，为城市中产家庭的女孩提供烹饪、家务和育儿等教育。（L77）
 
 ## 原文陈述
 
-- 若干女子学院（L77）
+- 为应对婚姻生活中的多重任务，教育部（Ministry of Education）开设了若干女子学院（Girls' Institutes），城市中产阶级家庭的女孩在这里接受关于烹饪、家务、育儿等内容的系统教育。（L77）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 763
     line_end: 763
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L763以斯坦伯格兄弟为对象陈述：很有可能，来自美国和欧洲的海报以及苏联的斯坦伯格兄弟（Stenberg Brothers）设计的海报影响了特拉维夫市的艺术家们（L763）。
+原文记载：「很有可能，来自美国和欧洲的海报以及苏联的斯坦伯格兄弟（Stenberg Brothers）设计的海报影响了特拉维夫市的艺术家们。」（L763）
 
 ## 原文陈述
 
-- 斯坦伯格兄弟（L763）
+- 很有可能，来自美国和欧洲的海报以及苏联的斯坦伯格兄弟（Stenberg Brothers）设计的海报影响了特拉维夫市的艺术家们。（L763）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 735
     line_end: 735
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L735以新人类为对象陈述：海报和广告，用夸张的手法描绘了犹太移民的“新人类”（new men）形象——强壮的农业工作者（L735）。
+原文记载：「海报和广告，用夸张的手法描绘了犹太移民的“新人类”（new men）形象——强壮的农业工作者。」（L735）
 
 ## 原文陈述
 
-- 新人类（L735）
+- 海报和广告，用夸张的手法描绘了犹太移民的“新人类”（new men）形象——强壮的农业工作者。（L735）
 
 ## 类型专有字段
 

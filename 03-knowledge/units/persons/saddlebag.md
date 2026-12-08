@@ -11,7 +11,7 @@ sources:
     line_start: 707
     line_end: 707
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L707以鞍囊为对象陈述：鲁迪·多伊奇（Rudy Deutsch，别名 Rudy Dayan）曾在慕尼黑艺术学院学习雕刻。前往巴勒斯坦以前，他是一名商业艺术家。因此，他在特拉维夫市的创作直接采用了欧洲商业艺术的风格。虽然克劳兹（Franz Krausz）因海报而闻名，多伊奇的设计作品涵盖了标志、海报、包装、小册子、杂志…（L707）。
+原文记载：「海报描绘了一只骆驼背着两罐Izhar橄榄油，而不是传统的鞍囊（saddlebag）（图32.34）。」（L707）
 
 ## 原文陈述
 
-- 鞍囊（L707）
+- 海报描绘了一只骆驼背着两罐Izhar橄榄油，而不是传统的鞍囊（saddlebag）（图32.34）。（L707）
 
 ## 类型专有字段
 

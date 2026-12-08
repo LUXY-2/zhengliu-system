@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-jhughjschonfield-001 | jhughjschonfield | name_original | ch32-near-middle-east | L820 | 休·科恩菲尔德 | entity_identity_only | book_design-history-zh | — |
+| evd-jhughjschonfield-001 | jhughjschonfield | name_original | ch32-near-middle-east | L820 | 1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议。 | source_claim | book_design-history-zh | — |

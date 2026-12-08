@@ -11,7 +11,7 @@ sources:
     line_start: 651
     line_end: 651
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L651以阿里为对象陈述：的乌托邦小说《重建耶路撒冷》（Jerusalem Rebuilt）——设计了书名页并制作插图。书名页描绘了一个身穿圣经服装的强壮人物正在召唤身穿现代服饰的斯科特斯（Schatz），坐在那里的斯科特斯（Schatz）面对着一个巨型的犹太族灯台。两个人位于一个有锯齿形墙壁的建筑物上方，很像耶路撒冷…（L651）。
+本条目前保留原文指称及其局部语境，供定位核对。（L651）
 
 ## 原文陈述
 
-- 阿里（L651）
+- 罗宾的合作者迈耶·古尔-阿里（MeierGur-Ar（L651）
 
 ## 类型专有字段
 

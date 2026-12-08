@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-baruch-001 | baruch | name_original | ch32-near-middle-east | L791 | 巴鲁克 | entity_identity_only | book_design-history-zh | — |
+| evd-baruch-001 | baruch | name_original | ch32-near-middle-east | L791 | 巴鲁克（Francesca Baruch | entity_identity_only | book_design-history-zh | — |

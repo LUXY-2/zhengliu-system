@@ -11,7 +11,7 @@ sources:
     line_start: 497
     line_end: 497
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L497以布德科为对象陈述：新贝扎雷学校的第一任主管是约瑟夫·布德科（Joseph Budko, 1880—1940），一名德国艺术家，曾参加过木板印刷的复兴（L497）。
+本条目前保留原文指称及其局部语境，供定位核对。（L497）
 
 ## 原文陈述
 
-- 布德科（L497）
+- 布德科（Joseph Budko（L497）
 
 ## 类型专有字段
 

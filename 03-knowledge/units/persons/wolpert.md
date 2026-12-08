@@ -11,7 +11,7 @@ sources:
     line_start: 514
     line_end: 514
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L514以尽管沃尔珀特为对象陈述：尽管沃尔珀特（Wolpert）致力于现代美学，但他仍然是一个从事现代宗教工艺品的手工艺（L514）。
+原文记载：「尽管沃尔珀特（Wolpert）致力于现代美学，但他仍然是一个从事现代宗教工艺品的手工艺者。」（L514）
 
 ## 原文陈述
 
-- 尽管沃尔珀特（L514）
+- 尽管沃尔珀特（Wolpert）致力于现代美学，但他仍然是一个从事现代宗教工艺品的手工艺者。（L514）
 
 ## 类型专有字段
 

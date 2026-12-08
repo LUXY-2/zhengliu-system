@@ -11,7 +11,7 @@ sources:
     line_start: 687
     line_end: 687
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L687以霍夫曼·艾恩工作室为对象陈述：潘沙耶·埃沙（Irshay）在巴勒斯坦期间因标志、杂志报头、书籍封面、海报和宣传册等各种广告资料的设计而知名。他曾经设计过标记、海报以及为他的朋友阿维格多·哈梅利（Avigdor Hameiri）的讽刺喜剧《烧水壶》（The Teakettle）设计配景图。他的标志通常包括固定风格的字母和图像…（L687）。
+原文记载：「为帕切特和霍夫曼·艾恩工作室（Pachter and Hoffmann Iron Works）设计的标记就是这种图像与字母相结合的实例（图32.32）。」（L687）
 
 ## 原文陈述
 
-- 霍夫曼·艾恩工作室（L687）
+- 为帕切特和霍夫曼·艾恩工作室（Pachter and Hoffmann Iron Works）设计的标记就是这种图像与字母相结合的实例（图32.32）。（L687）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 148
     line_end: 148
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L148以插画月刊为对象陈述：《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母（L148）。
+原文记载：「《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母。」（L148）
 
 ## 原文陈述
 
-- 插画月刊（L148）
+- 《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母。（L148）
 
 ## 类型专有字段
 

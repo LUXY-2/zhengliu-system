@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-pesachirshay-001 | pesachirshay | name_original | ch32-near-middle-east | L795 | 潘沙耶·埃沙依 | entity_identity_only | book_design-history-zh | — |
+| evd-pesachirshay-001 | pesachirshay | name_original | ch32-near-middle-east | L795 | 潘沙耶·埃沙依（Pesach Irshay | entity_identity_only | book_design-history-zh | — |

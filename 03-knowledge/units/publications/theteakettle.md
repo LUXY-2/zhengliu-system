@@ -11,7 +11,7 @@ sources:
     line_start: 687
     line_end: 687
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L687以烧水壶为对象陈述：他曾经设计过标记、海报以及为他的朋友阿维格多·哈梅利（Avigdor Hameiri）的讽刺喜剧《烧水壶》（The Teakettle）设计配景图（L687）。
+原文记载：「他曾经设计过标记、海报以及为他的朋友阿维格多·哈梅利（Avigdor Hameiri）的讽刺喜剧《烧水壶》（The Teakettle）设计配景图。」（L687）
 
 ## 原文陈述
 
-- 烧水壶（L687）
+- 他曾经设计过标记、海报以及为他的朋友阿维格多·哈梅利（Avigdor Hameiri）的讽刺喜剧《烧水壶》（The Teakettle）设计配景图。（L687）
 
 ## 类型专有字段
 

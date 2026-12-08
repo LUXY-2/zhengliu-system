@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-governmenthouse-001 | governmenthouse | official_name | ch32-near-middle-east | L445 | 政府大厦 | entity_identity_only | book_design-history-zh | — |
+| evd-governmenthouse-001 | governmenthouse | official_name | ch32-near-middle-east | L445 | 1920年，他指导了对政府大厦（Government House）的重新装修，这是托管期高级专员（High Commissioner）的府邸。 | source_claim | book_design-history-zh | — |

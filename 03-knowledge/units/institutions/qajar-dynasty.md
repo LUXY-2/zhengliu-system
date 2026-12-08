@@ -11,7 +11,7 @@ sources:
     line_start: 1018
     line_end: 1018
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1018以卡加王朝为对象陈述：19 世纪的卡加王朝（Qajar）君主纳赛尔·阿丁·沙哈（Naser al-Din Shah）允许天主教和新 教教徒在那布里斯、德黑兰、伊斯法罕和其他城市建立出版社（L1018）。
+本条目前保留原文指称及其局部语境，供定位核对。（L1018）
 
 ## 原文陈述
 
-- 卡加王朝（L1018）
+- 卡加王朝（Qajar（L1018）
 
 ## 类型专有字段
 

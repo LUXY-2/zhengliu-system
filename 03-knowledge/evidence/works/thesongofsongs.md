@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-thesongofsongs-001 | thesongofsongs | title_original | ch32-near-middle-east | L630 | 歌中歌 | entity_identity_only | book_design-history-zh | — |
+| evd-thesongofsongs-001 | thesongofsongs | title_original | ch32-near-middle-east | L630 | 歌中歌》（The Song of Songs | entity_identity_only | book_design-history-zh | — |

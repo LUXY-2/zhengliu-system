@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-greteschuttelihotzky-001 | greteschuttelihotzky | term_original | ch32-near-middle-east | L77 | 丽奥茨基 | entity_identity_only | book_design-history-zh | — |
+| evd-greteschuttelihotzky-001 | greteschuttelihotzky | term_original | ch32-near-middle-east | L77 | 丽奥茨基（Grete Schütte-Lihotzky | entity_identity_only | book_design-history-zh | — |

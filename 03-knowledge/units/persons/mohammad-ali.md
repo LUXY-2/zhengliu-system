@@ -11,7 +11,7 @@ sources:
     line_start: 966
     line_end: 966
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L966以统治者穆罕默德为对象陈述：第一次世界大战期间，波斯被外国军队占领，严重破坏了当时的统治者穆罕默德（Mohammad Ali）的儿子艾哈迈德（Ahmad Shah）的权威，1921年，波斯的一个军队将领Reza Khan发起了国家政变，于1925年代替艾哈迈德（Ahmad Shah）成为波斯国王（L966）。
+原文记载：「第一次世界大战期间，波斯被外国军队占领，严重破坏了当时的统治者穆罕默德（Mohammad Ali）的儿子艾哈迈德（Ahmad Shah）的权威，1921年，波斯的一个军队将领Reza Khan发起了国家政变，于1925年代替艾哈迈德（Ahmad Shah）成为波斯国王。」（L966）
 
 ## 原文陈述
 
-- 统治者穆罕默德（L966）
+- 第一次世界大战期间，波斯被外国军队占领，严重破坏了当时的统治者穆罕默德（Mohammad Ali）的儿子艾哈迈德（Ahmad Shah）的权威，1921年，波斯的一个军队将领Reza Khan发起了国家政变，于1925年代替艾哈迈德（Ahmad Shah）成为波斯国王。（L966）
 
 ## 类型专有字段
 

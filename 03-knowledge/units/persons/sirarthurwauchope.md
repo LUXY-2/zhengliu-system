@@ -11,7 +11,7 @@ sources:
     line_start: 594
     line_end: 594
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L594以亚瑟·沃科普为对象陈述：阿拉伯印刷字体中的一个特例，是亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希 尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员（L594）。
+本条目前保留原文指称及其局部语境，供定位核对。（L594）
 
 ## 原文陈述
 
-- 亚瑟·沃科普（L594）
+- 亚瑟·沃科普（Sir Arthur Wauchope（L594）
 
 ## 类型专有字段
 

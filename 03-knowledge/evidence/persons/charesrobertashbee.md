@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-charesrobertashbee-001 | charesrobertashbee | name_original | ch32-near-middle-east | L411 | 阿什比 | entity_identity_only | book_design-history-zh | — |
+| evd-charesrobertashbee-001 | charesrobertashbee | name_original | ch32-near-middle-east | L411 | 阿什比（Chares Robert Ashbee | entity_identity_only | book_design-history-zh | — |

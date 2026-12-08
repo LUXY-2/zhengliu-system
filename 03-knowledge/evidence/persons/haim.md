@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-haim-001 | haim | name_original | ch32-near-middle-east | L795 | 哈伊姆 | entity_identity_only | book_design-history-zh | — |
+| evd-haim-001 | haim | name_original | ch32-near-middle-east | L795 | 哈伊姆·克罗克马尔·比亚利克（Haim | entity_identity_only | book_design-history-zh | — |

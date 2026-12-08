@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-katav-001 | katav | name_original | ch32-near-middle-east | L721 | 卡塔夫 | entity_identity_only | book_design-history-zh | — |
+| evd-katav-001 | katav | name_original | ch32-near-middle-east | L721 | 他们为达弗纳（Dafna）香烟和卡塔夫（Katav）钢笔等犹太人的产品设计各种报纸广告，为雪佛兰（Chevrolet）设计广告。 | source_claim | book_design-history-zh | — |

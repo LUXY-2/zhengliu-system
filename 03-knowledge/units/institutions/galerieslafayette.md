@@ -11,7 +11,7 @@ sources:
     line_start: 178
     line_end: 178
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L178以开罗建成一个像拉菲德百货商店为对象陈述：开罗以及埃及其他地方的百货公司，出售来自巴黎、伦敦和欧洲其他国家首都的最新商品。对于那些受过教育的埃及人来说，法国是文化和时尚的“麦加”，如建筑师瑟德纳欧（Sednaoui）、奥塞迪-班克（Orsodi-Back，后更名为奥马·艾迪芬Omar Effendi）、Les Grands Magas…（L178）。
+原文将拉菲德百货商店列为开罗百货经营者希望仿效的样板之一。（L178）
 
 ## 原文陈述
 
-- 开罗建成一个像拉菲德百货商店（L178）
+- 对于那些受过教育的埃及人来说，法国是文化和时尚的“麦加”，如建筑师瑟德纳欧（Sednaoui）、奥塞迪-班克（Orsodi-Back，后更名为奥马·艾迪芬Omar Effendi）、Les Grands Magasins Cicurel & Oreco以及Tiring都致力于如下目标，即在开罗建成一个像拉菲德百货商店（Galeries Lafayette）、好商家百货公司（Bon Marché）和巴黎春天百货公司（Printemps）一样的百货公司。（L178）
 
 ## 类型专有字段
 

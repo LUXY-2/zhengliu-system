@@ -11,7 +11,7 @@ sources:
     line_start: 611
     line_end: 611
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L611以奥博列·比亚兹莱为对象陈述：第一位采用圣经风格的犹太复国主义图形艺术家是以法谨·摩西·利林（Ephraim Moshe Lilien, 1874—1925），他来自加利西亚（Galicia，那时是奥匈帝国的一部分）。利林曾经是慕尼黑《青年风格》（Jugendstil）杂志的插画师，为许多犹太主题的书籍制作插画，为犹太复国…（L611）。
+原文记载：「利林此时的绘画风格呼应了奥博列·比亚兹莱（Aubrey Beardsley）的细线条手法， 将不同历史阶段的各种细节融入到对历史主题和事件的刻画中。」（L611）
 
 ## 原文陈述
 
-- 奥博列·比亚兹莱（L611）
+- 利林此时的绘画风格呼应了奥博列·比亚兹莱（Aubrey Beardsley）的细线条手法， 将不同历史阶段的各种细节融入到对历史主题和事件的刻画中。（L611）
 
 ## 类型专有字段
 

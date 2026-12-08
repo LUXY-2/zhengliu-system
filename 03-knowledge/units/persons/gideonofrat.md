@@ -11,7 +11,7 @@ sources:
     line_start: 655
     line_end: 655
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L655以艺术史家吉迪恩·奥夫亚特为对象陈述：艺术史家吉迪恩·奥夫亚特（Gideon Ofrat）指出，耶路撒冷与特拉维夫之 间在20世纪20年代呈现差异（L655）。
+原文记载：「艺术史家吉迪恩·奥夫亚特（Gideon Ofrat）指出，耶路撒冷与特拉维夫之 间在20世纪20年代呈现差异。」（L655）
 
 ## 原文陈述
 
-- 艺术史家吉迪恩·奥夫亚特（L655）
+- 艺术史家吉迪恩·奥夫亚特（Gideon Ofrat）指出，耶路撒冷与特拉维夫之 间在20世纪20年代呈现差异。（L655）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 341
     line_end: 341
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L341以提克里特为对象陈述：在提克里特（Tikrit）专门制造卡拉克（kalaks），（L341）。
+原文记载：「在提克里特（Tikrit）专门制造卡拉克（kalaks），一种由充气羊皮支撑的木筏。」（L341）
 
 ## 原文陈述
 
-- 提克里特（L341）
+- 在提克里特（Tikrit）专门制造卡拉克（kalaks），一种由充气羊皮支撑的木筏。（L341）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 250
     line_end: 250
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L250以泰比依为对象陈述：在阿尔-泰比依（al-Tabi'i）担任主编期间，（L250）。
+本条目前保留原文指称及其局部语境，供定位核对。（L250）
 
 ## 原文陈述
 
-- 泰比依（L250）
+- 图32.14）。在阿尔-泰比依（al-Tabi'i）担（L250）
 
 ## 类型专有字段
 

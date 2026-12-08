@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-nitzanbud-001 | nitzanbud | term_original | ch32-near-middle-east | L387 | 蓓蕾 | entity_identity_only | book_design-history-zh | — |
+| evd-nitzanbud-001 | nitzanbud | term_original | ch32-near-middle-east | L387 | 括象牙雕刻、木雕和石刻；蓓蕾（Nitzan，Bud） | entity_identity_only | book_design-history-zh | — |

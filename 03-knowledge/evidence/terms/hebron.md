@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-hebron-001 | hebron | term_original | ch32-near-middle-east | L426 | 老城希伯伦 | entity_identity_only | book_design-history-zh | — |
+| evd-hebron-001 | hebron | term_original | ch32-near-middle-east | L426 | 他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业。 | source_claim | book_design-history-zh | — |

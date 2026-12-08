@@ -11,7 +11,7 @@ sources:
     line_start: 234
     line_end: 234
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L234以瑞里·斯科特为对象陈述：和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至…（L234）。
+原文记载：「瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。」（L234）
 
 ## 原文陈述
 
-- 瑞里·斯科特（L234）
+- 瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。（L234）
 
 ## 类型专有字段
 

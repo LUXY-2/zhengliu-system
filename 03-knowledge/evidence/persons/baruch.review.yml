@@ -1,10 +1,10 @@
-# 行级判读：只属于本卡。
 meta:
   ku_id: baruch
   level: row_level
   contract: 01-domain/evidence-schema.yml
 rows:
 - evidence_id: evd-baruch-001
-  claim_ids: [clm-baruch-01, clm-baruch-02]
+  claim_ids:
+  - clm-baruch-01
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L791；证据仅保留文本指称，原事实陈述已撤回并留档。

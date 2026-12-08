@@ -11,7 +11,7 @@ sources:
     line_start: 928
     line_end: 928
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L928以猎人为对象陈述：和埃及一样，黎巴嫩有自己的讽刺类周刊，包括《黄蜂》（al-Dabbur，诗人Yusuf Mukarzal创建于1923年）、《猎人》（al-Sayyad，创建于1943年，同年黎巴嫩独立）（L928）。
+本条目前保留原文指称及其局部语境，供定位核对。（L928）
 
 ## 原文陈述
 
-- 猎人（L928）
+- l创建于1923年）、《猎人》（al-Sayyad，（L928）
 
 ## 类型专有字段
 

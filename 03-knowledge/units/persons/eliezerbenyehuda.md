@@ -11,7 +11,7 @@ sources:
     line_start: 818
     line_end: 818
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L818以耶胡达为对象陈述：希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者（L818）。
+原文记载：「希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。」（L818）
 
 ## 原文陈述
 
-- 耶胡达（L818）
+- 希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。（L818）
 
 ## 类型专有字段
 

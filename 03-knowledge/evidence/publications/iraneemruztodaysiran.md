@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-iraneemruztodaysiran-001 | iraneemruztodaysiran | title_original | ch32-near-middle-east | L1059 | 今日伊朗 | entity_identity_only | book_design-history-zh | — |
+| evd-iraneemruztodaysiran-001 | iraneemruztodaysiran | title_original | ch32-near-middle-east | L1059 | za国王自己创办的杂志《今日伊朗》(Iran-e Emr | entity_identity_only | book_design-history-zh | — |

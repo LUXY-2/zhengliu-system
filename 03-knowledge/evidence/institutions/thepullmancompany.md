@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-thepullmancompany-001 | thepullmancompany | official_name | ch32-near-middle-east | L203 | 卧车公司 | entity_identity_only | book_design-history-zh | — |
+| evd-thepullmancompany-001 | thepullmancompany | official_name | ch32-near-middle-east | L203 | 卧车公司生产（International Sleeping Car Company），还有来自匈牙利的甘茨(Ganz)公司，以及美国的卧车公司（the Pullman Company | entity_identity_only | book_design-history-zh | — |

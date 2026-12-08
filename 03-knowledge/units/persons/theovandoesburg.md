@@ -11,7 +11,7 @@ sources:
     line_start: 808
     line_end: 808
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L808以特奥·凡·杜斯伯格为对象陈述：的字母（图32.40），因此与使用相对更加规整的直线构成的荷兰风格派（De Stijl）字母表有所不同，后者是特奥·凡·杜斯伯格（Theo van Doesburg）设计的（L808）。
+原文记载：「的字母（图32.40），因此与使用相对更加规整的直线构成的荷兰风格派（De Stijl）字母表有所不同，后者是特奥·凡·杜斯伯格（Theo van Doesburg）设计的。」（L808）
 
 ## 原文陈述
 
-- 特奥·凡·杜斯伯格（L808）
+- 的字母（图32.40），因此与使用相对更加规整的直线构成的荷兰风格派（De Stijl）字母表有所不同，后者是特奥·凡·杜斯伯格（Theo van Doesburg）设计的。（L808）
 
 ## 类型专有字段
 

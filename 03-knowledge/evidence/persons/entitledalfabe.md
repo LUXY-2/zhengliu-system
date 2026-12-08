@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-entitledalfabe-001 | entitledalfabe | name_original | ch32-near-middle-east | L137 | 初级读本 | entity_identity_only | book_design-history-zh | — |
+| evd-entitledalfabe-001 | entitledalfabe | name_original | ch32-near-middle-east | L137 | 初级读本（Entitled Alfabe | entity_identity_only | book_design-history-zh | — |

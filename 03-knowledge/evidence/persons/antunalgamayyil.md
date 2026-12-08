@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-antunalgamayyil-001 | antunalgamayyil | name_original | ch32-near-middle-east | L188 | 葛马依 | entity_identity_only | book_design-history-zh | — |
+| evd-antunalgamayyil-001 | antunalgamayyil | name_original | ch32-near-middle-east | L188 | 葛马依（Antun al-Gamayyil | entity_identity_only | book_design-history-zh | — |

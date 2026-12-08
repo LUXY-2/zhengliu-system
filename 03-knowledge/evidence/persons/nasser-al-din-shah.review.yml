@@ -1,10 +1,10 @@
-# 行级判读：只属于本卡。
 meta:
   ku_id: nasser-al-din-shah
   level: row_level
   contract: 01-domain/evidence-schema.yml
 rows:
 - evidence_id: evd-nasser-al-din-shah-001
-  claim_ids: [clm-nasser-al-din-shah-01, clm-nasser-al-din-shah-02]
+  claim_ids:
+  - clm-nasser-al-din-shah-01
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L962；证据仅保留文本指称，原事实陈述已撤回并留档。

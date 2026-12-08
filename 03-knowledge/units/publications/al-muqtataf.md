@@ -11,7 +11,7 @@ sources:
     line_start: 234
     line_end: 234
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L234以公报为对象陈述：早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）（L234）。
+本条目前保留原文指称及其局部语境，供定位核对。（L234）
 
 ## 原文陈述
 
-- 公报（L234）
+- 方面面。早期的杂志包括《公报》（al-Muqtata（L234）
 
 ## 类型专有字段
 

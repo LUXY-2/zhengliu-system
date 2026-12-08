@@ -11,7 +11,7 @@ sources:
     line_start: 693
     line_end: 693
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L693以吕西安·伯恩哈德为对象陈述：克劳兹吸收了德国海报风格或商业海报风格的设计理念，这种理念是由吕西安·伯恩哈德（Lucien Bernhard）、路德维希·豪威尔（Ludwig Hohlwein）等人引进的（L693）。
+原文记载：「克劳兹吸收了德国海报风格或商业海报风格的设计理念，这种理念是由吕西安·伯恩哈德（Lucien Bernhard）、路德维希·豪威尔（Ludwig Hohlwein）等人引进的。」（L693）
 
 ## 原文陈述
 
-- 吕西安·伯恩哈德（L693）
+- 克劳兹吸收了德国海报风格或商业海报风格的设计理念，这种理念是由吕西安·伯恩哈德（Lucien Bernhard）、路德维希·豪威尔（Ludwig Hohlwein）等人引进的。（L693）
 
 ## 类型专有字段
 

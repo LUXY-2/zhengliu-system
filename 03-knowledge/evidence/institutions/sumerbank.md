@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-sumerbank-001 | sumerbank | official_name | ch32-near-middle-east | L59 | 苏美尔银行 | entity_identity_only | book_design-history-zh | — |
+| evd-sumerbank-001 | sumerbank | official_name | ch32-near-middle-east | L59 | 苏美尔银行（Sumerbank | entity_identity_only | book_design-history-zh | — |

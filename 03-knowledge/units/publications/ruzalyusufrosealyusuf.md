@@ -11,7 +11,7 @@ sources:
     line_start: 250
     line_end: 250
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章在L250以罗斯·阿尔-约瑟夫为对象陈述：《剪贴报》（al-Kashkul, Scrapbook）的主 要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）（L250）。
+本条目前保留原文指称及其局部语境，供定位核对。（L250）
 
 ## 原文陈述
 

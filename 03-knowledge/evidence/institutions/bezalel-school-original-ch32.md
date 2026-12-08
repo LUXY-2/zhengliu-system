@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-bezalel-school-original-ch32-001 | bezalel-school-original-ch32 | official_name | ch32-near-middle-east | L367 | 1909年，贝扎雷学校拥有银器工艺、木石雕刻、木工等专业，以及一个专门研究镶嵌画的部门 | entity_identity_only | book_design-history-zh | — |
+| evd-bezalel-school-original-ch32-001 | bezalel-school-original-ch32 | official_name | ch32-near-middle-east | L367 | 1909年，贝扎雷学校拥有银器工艺、木石雕刻、木工等专业，以及一个专门研究镶嵌画的部门 | source_claim | book_design-history-zh | — |

@@ -1,10 +1,10 @@
-# 行级判读：只属于本卡。
 meta:
   ku_id: sednaoui-department-store
   level: row_level
   contract: 01-domain/evidence-schema.yml
 rows:
 - evidence_id: evd-sednaoui-department-store-001
-  claim_ids: [clm-sednaoui-department-store-01, clm-sednaoui-department-store-02]
+  claim_ids:
+  - clm-sednaoui-department-store-01
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L176；证据仅保留文本指称，原事实陈述已撤回并留档。

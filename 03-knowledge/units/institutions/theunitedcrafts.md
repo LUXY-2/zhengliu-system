@@ -11,7 +11,7 @@ sources:
     line_start: 385
     line_end: 385
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L385以手工联盟为对象陈述：它们被称 为贝扎雷手工制品联合商店，这个名字与“手工联盟”（the United Crafts）类似，后者由（L385）。
+原文记载：「它们被称 为贝扎雷手工制品联合商店，这个名字与“手工联盟”（the United Crafts）类似，后者由美国人古斯塔夫·斯蒂克利（Gustav Stickley）于19世纪晚期在美国创立。」（L385）
 
 ## 原文陈述
 
-- 手工联盟（L385）
+- 它们被称 为贝扎雷手工制品联合商店，这个名字与“手工联盟”（the United Crafts）类似，后者由美国人古斯塔夫·斯蒂克利（Gustav Stickley）于19世纪晚期在美国创立。（L385）
 
 ## 类型专有字段
 

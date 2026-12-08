@@ -11,7 +11,7 @@ sources:
     line_start: 190
     line_end: 190
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L190以博通为对象陈述：埃及自1904年起进口汽车，最初主要来自法国，制造商主要有迪昂-博通（Dion-Bouton）、标致（Peugeot）、雷诺（Renault）、庞瓦尔-勒瓦索尔（Panhard-Levassor）、克拉蒙特-巴亚德（Clement-B（L190）。
+原文记载：「埃及自1904年起进口汽车，最初主要来自法国，制造商主要有迪昂-博通（Dion-Bouton）、标致（Peugeot）、雷诺（Renault）、庞瓦尔-勒瓦索尔（Panhard-Levassor）、克拉蒙特-巴亚德（Clement-Bayard）和德亚（Darraq）。」（L190）
 
 ## 原文陈述
 
-- 博通（L190）
+- 埃及自1904年起进口汽车，最初主要来自法国，制造商主要有迪昂-博通（Dion-Bouton）、标致（Peugeot）、雷诺（Renault）、庞瓦尔-勒瓦索尔（Panhard-Levassor）、克拉蒙特-巴亚德（Clement-Bayard）和德亚（Darraq）。（L190）
 
 ## 类型专有字段
 

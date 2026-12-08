@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-budko-001 | budko | name_original | ch32-near-middle-east | L497 | 布德科 | entity_identity_only | book_design-history-zh | — |
+| evd-budko-001 | budko | name_original | ch32-near-middle-east | L497 | 布德科（Joseph Budko | entity_identity_only | book_design-history-zh | — |

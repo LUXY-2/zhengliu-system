@@ -11,7 +11,7 @@ sources:
     line_start: 17
     line_end: 17
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L17以苏丹阿卜杜勒·哈密德二世为对象陈述：苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hami（L17）。
+原文记载：「苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义。」（L17）
 
 ## 原文陈述
 
-- 苏丹阿卜杜勒·哈密德二世（L17）
+- 苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义。（L17）
 
 ## 类型专有字段
 

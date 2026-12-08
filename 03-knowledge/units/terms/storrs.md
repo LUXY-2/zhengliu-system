@@ -11,7 +11,7 @@ sources:
     line_start: 430
     line_end: 430
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L430以斯托尔斯为对象陈述：艺术史学家努瑞斯·迦南-凯达尔（Nurith Kenaan-Kedar）曾指出，欧迪安（Ohannessian）在耶路撒冷的产品结合了他个人对土耳其的穆斯林工艺传统的认知、英国官员阿什比（Ashbee）和斯托尔斯（Storrs）等引进的艺术观念，以及耶路撒冷的独特本质所造就的思想（L430）。
+本条目前保留原文指称及其局部语境，供定位核对。（L430）
 
 ## 原文陈述
 
-- 斯托尔斯（L430）
+- 斯托尔斯（Storrs（L430）
 
 ## 类型专有字段
 

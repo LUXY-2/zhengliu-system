@@ -11,7 +11,7 @@ sources:
     line_start: 248
     line_end: 248
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L248以剪贴报为对象陈述：632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年（L248）。
+本条目前保留原文指称及其局部语境，供定位核对。（L248）
 
 ## 原文陈述
 
-- 剪贴报（L248）
+- 候曾与另外一本幽默杂志《剪贴报》（al-Kashkul（L248）
 
 ## 类型专有字段
 

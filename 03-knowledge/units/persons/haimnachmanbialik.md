@@ -11,7 +11,7 @@ sources:
     line_start: 795
     line_end: 795
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L795以并用诗人哈伊姆·克罗克马尔·比亚利克为对象陈述：犹太先锋派艺术家尝试使用20世纪20年代早期出现的手绘无衬线体(san serif)希伯来字母，作为东欧犹太文艺复兴的一部分，但是他们设计的出版物使用的都是意第绪语。在巴勒斯坦，潘沙耶·埃沙依（Pesach Irshay）于1927年左右为阿维格多·哈梅瑞（Avigdor Hameiri）的文…（L795）。
+原文记载：「他还为无衬线体（san serif）希伯来字母表设计了一些新的字母，并用诗人哈伊姆·克罗克马尔·比亚利克（Haim Nachman Bialik）的名字将新的字母命名为哈伊姆（Haim），但是这些设计从来没有成为一种字体。」（L795）
 
 ## 原文陈述
 
-- 并用诗人哈伊姆·克罗克马尔·比亚利克（L795）
+- 他还为无衬线体（san serif）希伯来字母表设计了一些新的字母，并用诗人哈伊姆·克罗克马尔·比亚利克（Haim Nachman Bialik）的名字将新的字母命名为哈伊姆（Haim），但是这些设计从来没有成为一种字体。（L795）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 748
     line_end: 748
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章在L748以些影院包括奥斯菲尔为对象陈述：显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograb（L748）。
+本条目前保留原文指称及其局部语境，供定位核对。（L748）
 
 ## 原文陈述
 

@@ -11,7 +11,7 @@ sources:
     line_start: 731
     line_end: 731
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L731以沙米尔兄弟工作室为对象陈述：第二次世界大战开始时，沙米尔兄弟工作室（Shamir Brothers）积极参与了招募犹太人为战争服务的插图海报活动，这些海报是为犹太守夜人军团（Jewish Watchman Corps）和英国军队设计的（L731）。
+原文记载：「第二次世界大战开始时，沙米尔兄弟工作室（Shamir Brothers）积极参与了招募犹太人为战争服务的插图海报活动，这些海报是为犹太守夜人军团（Jewish Watchman Corps）和英国军队设计的。」（L731）
 
 ## 原文陈述
 
-- 沙米尔兄弟工作室（L731）
+- 第二次世界大战开始时，沙米尔兄弟工作室（Shamir Brothers）积极参与了招募犹太人为战争服务的插图海报活动，这些海报是为犹太守夜人军团（Jewish Watchman Corps）和英国军队设计的。（L731）
 
 ## 类型专有字段
 

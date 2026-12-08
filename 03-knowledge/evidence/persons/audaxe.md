@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-audaxe-001 | audaxe | name_original | ch32-near-middle-east | L1008 | 架奥达克斯 | entity_identity_only | book_design-history-zh | — |
+| evd-audaxe-001 | audaxe | name_original | ch32-near-middle-east | L1008 | 工厂生产的第一批飞机是5架哈维兰虎蛾（Havilland Tiger Moths），接着生产了5架奥达克斯（Audaxe），仍然是小型的英式双翼飞机。 | source_claim | book_design-history-zh | — |

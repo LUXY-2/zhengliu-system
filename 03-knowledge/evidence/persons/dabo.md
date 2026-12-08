@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-dabo-001 | dabo | name_original | ch32-near-middle-east | L942 | 达沃 | entity_identity_only | book_design-history-zh | — |
+| evd-dabo-001 | dabo | name_original | ch32-near-middle-east | L942 | 贝克的考古地设计的海报与达沃（Dabo）设计的海报的 | entity_identity_only | book_design-history-zh | — |

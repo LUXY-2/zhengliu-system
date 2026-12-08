@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-iranenow-001 | iranenow | title_original | ch32-near-middle-east | L1046 | 新伊朗 | entity_identity_only | book_design-history-zh | — |
+| evd-iranenow-001 | iranenow | title_original | ch32-near-middle-east | L1046 | 新伊朗》（Iran-e Now | entity_identity_only | book_design-history-zh | — |

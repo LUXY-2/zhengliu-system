@@ -11,7 +11,7 @@ sources:
     line_start: 371
     line_end: 371
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L371以犹太复国主义者为对象陈述：艺术史学家奴瑞兹·夏伊洛·科恩（Nurith Shiloh Cohen）已经对此做过清晰的描述，并把它分为3种类型：第一种类型是犹太人及犹太复国主义者（Jewish and Zio（L371）。
+原文记载：「艺术史学家奴瑞兹·夏伊洛·科恩（Nurith Shiloh Cohen）已经对此做过清晰的描述，并把它分为3种类型：第一种类型是犹太人及犹太复国主义者（Jewish and Zionist）的符号和图像，包括六角大卫之星（the six-pointed Star of David）、西奥多·赫茨尔（Theodore Herzl）和其他犹太复国主义杰出代表的肖像画，大卫六角之星曾被作为第1次犹太复国主义大会的会徽。」（L371）
 
 ## 原文陈述
 
-- 犹太复国主义者（L371）
+- 艺术史学家奴瑞兹·夏伊洛·科恩（Nurith Shiloh Cohen）已经对此做过清晰的描述，并把它分为3种类型：第一种类型是犹太人及犹太复国主义者（Jewish and Zionist）的符号和图像，包括六角大卫之星（the six-pointed Star of David）、西奥多·赫茨尔（Theodore Herzl）和其他犹太复国主义杰出代表的肖像画，大卫六角之星曾被作为第1次犹太复国主义大会的会徽。（L371）
 
 ## 类型专有字段
 

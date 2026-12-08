@@ -11,7 +11,7 @@ sources:
     line_start: 759
     line_end: 759
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L759以塞特林为对象陈述：电影院依靠海报来宣传每周的影讯。起初，这些海报采用传统的希伯来文字印刷，张贴在特拉维夫市的每一个开阔地带。20世纪20年代末，电影院使用彩色的图像和海报。很少有人了解设计和制作这些海报的艺术家们。例如埃利泽·埃廷格（Eliezer Ettinger，生卒不详）、戴维·基利波（David Gil…（L759）。
+原文记载：「例如埃利泽·埃廷格（Eliezer Ettinger，生卒不详）、戴维·基利波（David Gilboa, 1910—1976）、依瑞埃尔·希尔施（Israel Hirsch，生卒不详）、葛特索维兹（Gertsovitz）、塞斯勒维斯基（Zaslevsky）和塞特林（Zeitlin），主要因为他们的海报设计和富有创造力的刻字技术为人们所熟知，另外还包括一些没有加入图形设计团体的艺术家。」（L759）
 
 ## 原文陈述
 
-- 塞特林（L759）
+- 例如埃利泽·埃廷格（Eliezer Ettinger，生卒不详）、戴维·基利波（David Gilboa, 1910—1976）、依瑞埃尔·希尔施（Israel Hirsch，生卒不详）、葛特索维兹（Gertsovitz）、塞斯勒维斯基（Zaslevsky）和塞特林（Zeitlin），主要因为他们的海报设计和富有创造力的刻字技术为人们所熟知，另外还包括一些没有加入图形设计团体的艺术家。（L759）
 
 ## 类型专有字段
 

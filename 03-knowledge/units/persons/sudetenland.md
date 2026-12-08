@@ -11,7 +11,7 @@ sources:
     line_start: 733
     line_end: 733
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L733以苏台德地区为对象陈述：奥特·万里斯（Otte Wallish）在1934年从德国的苏台德地区（Sudetenland）移民到了巴勒斯坦，并于1936年在特拉维夫市创办了设计工作室（L733）。
+原文记载：「奥特·万里斯（Otte Wallish）在1934年从德国的苏台德地区（Sudetenland）移民到了巴勒斯坦，并于1936年在特拉维夫市创办了设计工作室。」（L733）
 
 ## 原文陈述
 
-- 苏台德地区（L733）
+- 奥特·万里斯（Otte Wallish）在1934年从德国的苏台德地区（Sudetenland）移民到了巴勒斯坦，并于1936年在特拉维夫市创办了设计工作室。（L733）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 35
     line_end: 35
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L35以国国家铁路为对象陈述：1927年，土耳其共和国国家铁路（TCDD）创建（L35）。
+原文记载：「1927年，土耳其共和国国家铁路（TCDD）创建。」（L35）
 
 ## 原文陈述
 
-- 国国家铁路（L35）
+- 1927年，土耳其共和国国家铁路（TCDD）创建。（L35）
 
 ## 类型专有字段
 

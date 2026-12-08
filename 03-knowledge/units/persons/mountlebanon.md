@@ -11,7 +11,7 @@ sources:
     line_start: 858
     line_end: 858
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L858以黎巴嫩山为对象陈述：大约20年之后，黎巴嫩山（Mount Lebanon）的浸信会圣约翰（St. John the B（L858）。
+原文记载：「大约20年之后，黎巴嫩山（Mount Lebanon）的浸信会圣约翰（St. John the Baptist）的天主教修道院揭幕了一个阿拉伯出版社，同样专门印制宗教出版物。」（L858）
 
 ## 原文陈述
 
-- 黎巴嫩山（L858）
+- 大约20年之后，黎巴嫩山（Mount Lebanon）的浸信会圣约翰（St. John the Baptist）的天主教修道院揭幕了一个阿拉伯出版社，同样专门印制宗教出版物。（L858）
 
 ## 类型专有字段
 

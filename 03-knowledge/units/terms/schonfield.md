@@ -11,7 +11,7 @@ sources:
     line_start: 822
     line_end: 822
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L822以表示同意科恩菲尔德为对象陈述：在书籍的引进中，英国著名的印刷商斯坦利·莫里森（Stanley Morison）表示同意科恩菲尔德（Schonfield）的提议，暗示了“印刷时代的犹太人身份（Jew qua Jew）尚未到来”（L822）。
+原文记载：「在书籍的引进中，英国著名的印刷商斯坦利·莫里森（Stanley Morison）表示同意科恩菲尔德（Schonfield）的提议，暗示了“印刷时代的犹太人身份（Jew qua Jew）尚未到来”。」（L822）
 
 ## 原文陈述
 
-- 表示同意科恩菲尔德（L822）
+- 在书籍的引进中，英国著名的印刷商斯坦利·莫里森（Stanley Morison）表示同意科恩菲尔德（Schonfield）的提议，暗示了“印刷时代的犹太人身份（Jew qua Jew）尚未到来”。（L822）
 
 ## 类型专有字段
 

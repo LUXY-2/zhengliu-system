@@ -11,7 +11,7 @@ sources:
     line_start: 964
     line_end: 964
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L964以同意立宪并成立议会为对象陈述：纳赛尔·阿-丁·沙哈（Nasser al-Din Shah）于1896年遭人暗杀，他的儿子莫扎法（Mozaffar-e-din Shah）是个无能的君主。波斯没有税收，从俄国两次借来的巨额贷款都被莫扎法（Mozaffar-e-din Shah）挥霍一空。没有合理分配当地物资用于国家发展，而是廉…（L964）。
+原文记载：「为了应对公众的不满和抗议，他在1906年同意立宪并成立议会（Majles）。」（L964）
 
 ## 原文陈述
 
-- 同意立宪并成立议会（L964）
+- 为了应对公众的不满和抗议，他在1906年同意立宪并成立议会（Majles）。（L964）
 
 ## 类型专有字段
 

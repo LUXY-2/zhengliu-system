@@ -11,7 +11,7 @@ sources:
     line_start: 387
     line_end: 387
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L387以烛台为对象陈述：烛台（Menorah，Lamp）工作室，其产品包括家居用品和儿童玩具（L387）。
+本条目前保留原文指称及其局部语境，供定位核对。（L387）
 
 ## 原文陈述
 
-- 烛台（L387）
+- 工作室主要在织物上绘画；烛台（Menorah，Lam（L387）
 
 ## 类型专有字段
 

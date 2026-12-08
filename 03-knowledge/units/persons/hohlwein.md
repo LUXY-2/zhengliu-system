@@ -11,7 +11,7 @@ sources:
     line_start: 89
     line_end: 89
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L89以霍尔维恩为对象陈述：伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）早期最成功的一次设计委托项目是为拉克俱乐部（Kulup Rakisi）——著名的土耳其酒俗称为“狮子奶”的拉克酒设计标签。伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）以自己为模特（图32.02）设计了两位身着考究晚礼服的英…（L89）。
+原文记载：「与霍尔维恩（Hohlwein）类似，伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）通常在自己的海报及广告设计中加入人物形象，由此将广告中的产品、机构或者服务与特定消费群体关联起来。」（L89）
 
 ## 原文陈述
 
-- 霍尔维恩（L89）
+- 与霍尔维恩（Hohlwein）类似，伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）通常在自己的海报及广告设计中加入人物形象，由此将广告中的产品、机构或者服务与特定消费群体关联起来。（L89）
 
 ## 类型专有字段
 

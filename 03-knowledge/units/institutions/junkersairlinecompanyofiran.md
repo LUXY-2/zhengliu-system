@@ -11,7 +11,7 @@ sources:
     line_start: 994
     line_end: 994
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L994以伊朗容克斯航空公司为对象陈述：1927年，伊朗政府还同德国航空公司容克斯（Junkers）一起成立了一家商业航空公司，即伊朗容克斯航空公司（Junkers Airline Company of Iran）（L994）。
+原文记载：「1927年，伊朗政府还同德国航空公司容克斯（Junkers）一起成立了一家商业航空公司，即伊朗容克斯航空公司（Junkers Airline Company of Iran）。」（L994）
 
 ## 原文陈述
 
-- 伊朗容克斯航空公司（L994）
+- 1927年，伊朗政府还同德国航空公司容克斯（Junkers）一起成立了一家商业航空公司，即伊朗容克斯航空公司（Junkers Airline Company of Iran）。（L994）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 1050
     line_end: 1050
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1050以信息为对象陈述：领先的日报是《信息》（Ettela'at），该报纸创刊于1926年，设法与Reza国王政权保持良好的关系（L1050）。
+本条目前保留原文指称及其局部语境，供定位核对。（L1050）
 
 ## 原文陈述
 
-- 信息（L1050）
+- 构的影响。领先的日报是《信息》（Ettela'at）（L1050）
 
 ## 类型专有字段
 

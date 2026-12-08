@@ -11,7 +11,7 @@ sources:
     line_start: 832
     line_end: 832
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章记载自由法国军队于1943年占领叙利亚和黎巴嫩两处托管区（L832）。
+本章记载自由法国军队于1943年占领叙利亚和黎巴嫩两处托管区。（L832）
 
 ## 原文陈述
 
-- 1943年自由法国军队（Free French）占领了两处托管区（L832）
+- 尽管叙利亚和黎巴嫩对法国政府进行反抗，直到1943年自由法国军队（Free French）占领了两处托管区，它们也没能实现独立。（L832）
 
 ## 类型专有字段
 

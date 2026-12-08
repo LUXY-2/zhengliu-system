@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-mozaffar-e-din-shah-001 | mozaffar-e-din-shah | name_original | ch32-near-middle-east | L964 | 莫扎法 | entity_identity_only | book_design-history-zh | — |
+| evd-mozaffar-e-din-shah-001 | mozaffar-e-din-shah | name_original | ch32-near-middle-east | L964 | 96年遭人暗杀，他的儿子莫扎法（Mozaffar-e- | entity_identity_only | book_design-history-zh | — |

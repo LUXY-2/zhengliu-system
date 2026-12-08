@@ -11,7 +11,7 @@ sources:
     line_start: 748
     line_end: 748
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L748以雷纳公园为对象陈述：特拉维夫市的第一家电影院伊甸园（Eden），建于1914年。尽管电影院最终成为了特拉维夫 文化的一个必不可少的部分，但早期的犹太复国主义者对此的态度褒贬不一。显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the…（L748）。
+原文记载：「显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograbi）和雷纳公园（the Rena Park）。」（L748）
 
 ## 原文陈述
 
-- 雷纳公园（L748）
+- 显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograbi）和雷纳公园（the Rena Park）。（L748）
 
 ## 类型专有字段
 

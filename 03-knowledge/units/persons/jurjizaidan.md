@@ -11,7 +11,7 @@ sources:
     line_start: 274
     line_end: 274
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L274以朱瑞·扎依丹为对象陈述：朱瑞·扎依丹（Jurji Zaidan），《新月》（al-Hilal）杂志的创办者，是较早的杂志广告（L274）。
+原文记载：「朱瑞·扎依丹（Jurji Zaidan），《新月》（al-Hilal）杂志的创办者，是较早的杂志广告的倡导者，并发行过一些文章来赞扬这种途径的益处。」（L274）
 
 ## 原文陈述
 
-- 朱瑞·扎依丹（L274）
+- 朱瑞·扎依丹（Jurji Zaidan），《新月》（al-Hilal）杂志的创办者，是较早的杂志广告的倡导者，并发行过一些文章来赞扬这种途径的益处。（L274）
 
 ## 类型专有字段
 

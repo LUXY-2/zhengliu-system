@@ -11,7 +11,7 @@ sources:
     line_start: 528
     line_end: 528
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L528以黎凡特为对象陈述：从设计方面看，1934年的黎凡特（Levant）展览会是一个里程碑事件（L528）。
+原文记载：「从设计方面看，1934年的黎凡特（Levant）展览会是一个里程碑事件。」（L528）
 
 ## 原文陈述
 
-- 黎凡特（L528）
+- 从设计方面看，1934年的黎凡特（Levant）展览会是一个里程碑事件。（L528）
 
 ## 类型专有字段
 

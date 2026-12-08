@@ -1,10 +1,11 @@
-# 行级判读：只属于本卡。
 meta:
   ku_id: theindustrialistsassociationofpalestine
   level: row_level
   contract: 01-domain/evidence-schema.yml
 rows:
 - evidence_id: evd-theindustrialistsassociationofpalestine-001
-  claim_ids: [clm-theindustrialistsassociationofpalestine-01, clm-theindustrialistsassociationofpalestine-02]
+  claim_ids:
+  - clm-theindustrialistsassociationofpalestine-01
+  - clm-theindustrialistsassociationofpalestine-02
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L744；引文支持该行列出的来源陈述和指称。

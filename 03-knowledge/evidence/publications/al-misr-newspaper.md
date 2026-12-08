@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-al-misr-newspaper-001 | al-misr-newspaper | title_original | ch32-near-middle-east | L284 | 埃及 | entity_identity_only | book_design-history-zh | — |
+| evd-al-misr-newspaper-001 | al-misr-newspaper | title_original | ch32-near-middle-east | L284 | SOP）。由于获得了《埃及》（al-Misr）报纸 | entity_identity_only | book_design-history-zh | — |

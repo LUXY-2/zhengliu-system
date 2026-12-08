@@ -11,7 +11,7 @@ sources:
     line_start: 748
     line_end: 748
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L748以第一家电影院伊甸园为对象陈述：特拉维夫市的第一家电影院伊甸园（Eden），建于1914年（L748）。
+原文记载：「特拉维夫市的第一家电影院伊甸园（Eden），建于1914年。」（L748）
 
 ## 原文陈述
 
-- 第一家电影院伊甸园（L748）
+- 特拉维夫市的第一家电影院伊甸园（Eden），建于1914年。（L748）
 
 ## 类型专有字段
 

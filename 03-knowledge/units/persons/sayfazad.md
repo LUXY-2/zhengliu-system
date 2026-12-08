@@ -11,7 +11,7 @@ sources:
     line_start: 1054
     line_end: 1054
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1054以纳粹支持者萨义夫·阿扎德为对象陈述：有几家宣传杂志中也经常使用照片，如纳粹支持者萨义夫·阿扎德（Sayf Azad）编辑的《古代伊朗》（Iran-e Bastan, Ancient Iran）（L1054）。
+原文记载：「有几家宣传杂志中也经常使用照片，如纳粹支持者萨义夫·阿扎德（Sayf Azad）编辑的《古代伊朗》（Iran-e Bastan, Ancient Iran）。」（L1054）
 
 ## 原文陈述
 
-- 纳粹支持者萨义夫·阿扎德（L1054）
+- 有几家宣传杂志中也经常使用照片，如纳粹支持者萨义夫·阿扎德（Sayf Azad）编辑的《古代伊朗》（Iran-e Bastan, Ancient Iran）。（L1054）
 
 ## 类型专有字段
 

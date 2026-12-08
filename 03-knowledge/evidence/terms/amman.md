@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-amman-001 | amman | term_original | ch32-near-middle-east | L351 | 安曼 | entity_identity_only | book_design-history-zh | — |
+| evd-amman-001 | amman | term_original | ch32-near-middle-east | L351 | 政府试图通过在安曼（Amman）建立工艺美 | entity_identity_only | book_design-history-zh | — |

@@ -11,7 +11,7 @@ sources:
     line_start: 512
     line_end: 512
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L512以克利为对象陈述：主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工。虽然沃尔珀特致力于现代风格，但他最擅长的还是犹太教的宗教祭祀类物品（图32.23）。1940年，画家莫迪凯·阿登（Mo…（L512）。
+原文记载：「1920年至1925年间在包豪斯（Bauhaus）跟随伊登（Itten）、克利（Klee）、康定斯基（Kandinsky）和费宁格（Feininger）学习，他还曾在柏林的伊登（Itten）学校教授绘画课程。」（L512）
 
 ## 原文陈述
 
-- 克利（L512）
+- 1920年至1925年间在包豪斯（Bauhaus）跟随伊登（Itten）、克利（Klee）、康定斯基（Kandinsky）和费宁格（Feininger）学习，他还曾在柏林的伊登（Itten）学校教授绘画课程。（L512）
 
 ## 类型专有字段
 

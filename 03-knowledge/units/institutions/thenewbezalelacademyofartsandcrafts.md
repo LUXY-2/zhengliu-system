@@ -11,7 +11,7 @@ sources:
     line_start: 493
     line_end: 493
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L493以新贝扎雷工艺美术学校为对象陈述：1935年，新贝扎雷工艺美术学校（the New Bezalel Academy of Arts and Crafts）在耶路撒冷创立（L493）。
+原文记载：「1935年，新贝扎雷工艺美术学校（the New Bezalel Academy of Arts and Crafts）在耶路撒冷创立。」（L493）
 
 ## 原文陈述
 
-- 新贝扎雷工艺美术学校（L493）
+- 1935年，新贝扎雷工艺美术学校（the New Bezalel Academy of Arts and Crafts）在耶路撒冷创立。（L493）
 
 ## 类型专有字段
 

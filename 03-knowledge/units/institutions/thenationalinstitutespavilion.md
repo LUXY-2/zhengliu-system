@@ -11,7 +11,7 @@ sources:
     line_start: 534
     line_end: 534
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L534以国家学院展馆为对象陈述：展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilio（L534）。
+原文记载：「展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。」（L534）
 
 ## 原文陈述
 
-- 国家学院展馆（L534）
+- 展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。（L534）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 930
     line_end: 930
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L930以黎明为对象陈述：第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al（L930）。
+原文记载：「第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。」（L930）
 
 ## 原文陈述
 
-- 黎明（L930）
+- 第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。（L930）
 
 ## 类型专有字段
 

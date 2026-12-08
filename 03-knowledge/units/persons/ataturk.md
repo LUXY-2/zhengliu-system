@@ -11,7 +11,7 @@ sources:
     line_start: 990
     line_end: 990
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L990以阿塔图尔克为对象陈述：他和土耳其的阿塔图尔克（Ataturk）想法相同，希望伊朗在经济上自给自足（L990）。
+原文记载：「他和土耳其的阿塔图尔克（Ataturk）想法相同，希望伊朗在经济上自给自足。」（L990）
 
 ## 原文陈述
 
-- 阿塔图尔克（L990）
+- 他和土耳其的阿塔图尔克（Ataturk）想法相同，希望伊朗在经济上自给自足。（L990）
 
 ## 类型专有字段
 

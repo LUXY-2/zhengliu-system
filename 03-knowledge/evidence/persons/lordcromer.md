@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-lordcromer-001 | lordcromer | name_original | ch32-near-middle-east | L172 | 劳德·克罗莫 | entity_identity_only | book_design-history-zh | — |
+| evd-lordcromer-001 | lordcromer | name_original | ch32-near-middle-east | L172 | 劳德·克罗莫（Lord Cromer | entity_identity_only | book_design-history-zh | — |

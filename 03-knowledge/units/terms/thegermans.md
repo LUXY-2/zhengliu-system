@@ -11,7 +11,7 @@ sources:
     line_start: 7
     line_end: 7
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L7以日耳曼人为对象陈述：19世纪末时，奥斯曼帝国的疆域覆盖了近东及中东的大部分地区。帝国首都位于伊斯坦布尔（Istanbul，今土耳其西北部城市），其主要城市还有巴格达（Baghdad，今伊拉克首都）、大马士革（Damascus，今叙利亚首都）、贝鲁特（Reirut，今黎巴嫩一港口城市）、开罗（Cairo，今埃及首都…（L7）。
+原文记载：「至一战结束时，奥斯曼人与日耳曼人（the Germans）、南匈牙利人（the Austro-Hungarians）的盟军战败，帝国开始瓦解。」（L7）
 
 ## 原文陈述
 
-- 日耳曼人（L7）
+- 至一战结束时，奥斯曼人与日耳曼人（the Germans）、南匈牙利人（the Austro-Hungarians）的盟军战败，帝国开始瓦解。（L7）
 
 ## 类型专有字段
 

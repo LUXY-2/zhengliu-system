@@ -11,7 +11,7 @@ sources:
     line_start: 180
     line_end: 180
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L180以手工业者联盟为对象陈述：许多手工业者 对传统的行会组织和国外的竞争心灰意冷，积极参与到缓慢崛起的民族主义运动中，反对英国的殖民统治，加入“手工业者联盟”（the Manual Trade Worker（L180）。
+原文记载：「许多手工业者 对传统的行会组织和国外的竞争心灰意冷，积极参与到缓慢崛起的民族主义运动中，反对英国的殖民统治，加入“手工业者联盟”（the Manual Trade Workers' Union），该联盟由民族主义党派“瓦克夫”（Waqf）于1909年成立。」（L180）
 
 ## 原文陈述
 
-- 手工业者联盟（L180）
+- 许多手工业者 对传统的行会组织和国外的竞争心灰意冷，积极参与到缓慢崛起的民族主义运动中，反对英国的殖民统治，加入“手工业者联盟”（the Manual Trade Workers' Union），该联盟由民族主义党派“瓦克夫”（Waqf）于1909年成立。（L180）
 
 ## 类型专有字段
 

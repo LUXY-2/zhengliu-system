@@ -11,7 +11,7 @@ sources:
     line_start: 341
     line_end: 341
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L341以库筏为对象陈述：库筏（Guffa）是一种使用柳条编织的古老圆形船只（图32.18）（L341）。
+原文记载：「库筏（Guffa）是一种使用柳条编织的古老圆形船只（图32.18）。」（L341）
 
 ## 原文陈述
 
-- 库筏（L341）
+- 库筏（Guffa）是一种使用柳条编织的古老圆形船只（图32.18）。（L341）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 363
     line_end: 363
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L363以全球犹太教联盟为对象陈述：1882年，全球犹太教联盟（the Alliance Israélite Universelle）在耶路撒冷（Jerusalem）开设了一所学校，旨在传授犹太男青年一些实用性的技能，尤其是那些来自底层和贫困阶层的人（L363）。
+本条目前保留原文指称及其局部语境，供定位核对。（L363）
 
 ## 原文陈述
 
-- 全球犹太教联盟（L363）
+- 全球犹太教联盟（the Alliance Israélite Universelle（L363）
 
 ## 类型专有字段
 

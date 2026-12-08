@@ -11,7 +11,7 @@ sources:
     line_start: 172
     line_end: 172
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L172以劳德·克罗莫为对象陈述：劳德·克罗莫（Lord Cromer）1883年至1907年期间在埃及担任英国总理事，他之前在印度工作时，就极力阻挠印度人对工业化的努力（L172）。
+本条目前保留原文指称及其局部语境，供定位核对。（L172）
 
 ## 原文陈述
 
-- 劳德·克罗莫（L172）
+- 劳德·克罗莫（Lord Cromer（L172）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 1010
     line_end: 1010
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1010以儿子穆罕穆德·礼萨·帕列维为对象陈述：那时候，英国曾经强迫沙哈(Shah)退位，由他的儿子穆罕穆德·礼萨·帕列维（Mohammad Reza Pahlavi）取而代之担任国王（L1010）。
+原文记载：「那时候，英国曾经强迫沙哈(Shah)退位，由他的儿子穆罕穆德·礼萨·帕列维（Mohammad Reza Pahlavi）取而代之担任国王。」（L1010）
 
 ## 原文陈述
 
-- 儿子穆罕穆德·礼萨·帕列维（L1010）
+- 那时候，英国曾经强迫沙哈(Shah)退位，由他的儿子穆罕穆德·礼萨·帕列维（Mohammad Reza Pahlavi）取而代之担任国王。（L1010）
 
 ## 类型专有字段
 

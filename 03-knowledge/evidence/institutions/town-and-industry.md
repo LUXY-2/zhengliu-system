@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-town-and-industry-001 | town-and-industry | official_name | ch32-near-middle-east | L538 | 工业 | entity_identity_only | book_design-history-zh | — |
+| evd-town-and-industry-001 | town-and-industry | official_name | ch32-near-middle-east | L538 | 城市与工业”（Town & Industry | entity_identity_only | book_design-history-zh | — |

@@ -11,7 +11,7 @@ sources:
     line_start: 630
     line_end: 630
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L630以每一个希伯来字母表为对象陈述：在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页（L630）。
+原文记载：「在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页。」（L630）
 
 ## 原文陈述
 
-- 每一个希伯来字母表（L630）
+- 在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页。（L630）
 
 ## 类型专有字段
 

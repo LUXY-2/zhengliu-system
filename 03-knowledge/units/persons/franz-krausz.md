@@ -11,7 +11,7 @@ sources:
     line_start: 812
     line_end: 812
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L812以弗朗茨·克劳兹为对象陈述：Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体（L812）。
+原文记载：「Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体。」（L812）
 
 ## 原文陈述
 
-- 弗朗茨·克劳兹（L812）
+- Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体。（L812）
 
 ## 类型专有字段
 

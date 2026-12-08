@@ -11,7 +11,7 @@ sources:
     line_start: 150
     line_end: 150
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L150以穆尼·费西姆为对象陈述：穆尼·费西姆（Munip Fehim）是其中一位比较著名的插（L150）。
+原文记载：「穆尼·费西姆（Munip Fehim）是其中一位比较著名的插画家（生卒不详），同时也是一位比较积极的书籍封面设计师。」（L150）
 
 ## 原文陈述
 
-- 穆尼·费西姆（L150）
+- 穆尼·费西姆（Munip Fehim）是其中一位比较著名的插画家（生卒不详），同时也是一位比较积极的书籍封面设计师。（L150）
 
 ## 类型专有字段
 

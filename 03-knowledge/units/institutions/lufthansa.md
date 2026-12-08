@@ -11,7 +11,7 @@ sources:
     line_start: 127
     line_end: 127
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L127以航空公司为对象陈述：伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）在新土耳其国家航空公司的海报设计中，完全支持现代主义的宏图大略（L127）。
+本条目前保留原文指称及其局部语境，供定位核对。（L127）
 
 ## 原文陈述
 
-- 航空公司（L127）
+- 航空公司的海报设计中，完全支持现代主义的宏图大略。海报中展示了一架鼻翼上扬的飞机，其两侧是目光向着远方的乘客。他很有可能为航空公司设计了这个商标：一只抽象的飞行中的鸟，几乎直接脱胎于德国汉莎 航空公司(Lufthansa（L127）
 
 ## 类型专有字段
 

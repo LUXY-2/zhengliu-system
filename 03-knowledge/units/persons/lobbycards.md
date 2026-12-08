@@ -11,7 +11,7 @@ sources:
     line_start: 301
     line_end: 301
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L301以入场券为对象陈述：电影通过海报和入场券（lobby cards）进行宣传（L301）。
+本条目前保留原文指称及其局部语境，供定位核对。（L301）
 
 ## 原文陈述
 
-- 入场券（L301）
+- 入场券（lobby cards（L301）
 
 ## 类型专有字段
 

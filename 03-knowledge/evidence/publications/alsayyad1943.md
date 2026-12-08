@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-alsayyad1943-001 | alsayyad1943 | title_original | ch32-near-middle-east | L928 | 猎人 | entity_identity_only | book_design-history-zh | — |
+| evd-alsayyad1943-001 | alsayyad1943 | title_original | ch32-near-middle-east | L928 | l创建于1923年）、《猎人》（al-Sayyad， | entity_identity_only | book_design-history-zh | — |

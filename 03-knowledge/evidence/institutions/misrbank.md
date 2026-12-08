@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-misrbank-001 | misrbank | official_name | ch32-near-middle-east | L184 | 银行 | entity_identity_only | book_design-history-zh | — |
+| evd-misrbank-001 | misrbank | official_name | ch32-near-middle-east | L184 | 其微。随后，私有制的埃及银行（Misr Bank）于 | entity_identity_only | book_design-history-zh | — |

@@ -11,7 +11,7 @@ sources:
     line_start: 284
     line_end: 284
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L284以埃及为对象陈述：由于获得了《埃及》（al-Misr）报纸作为新的合作伙伴，SOP在几年后更名为“埃及广告协会”（Société Egyptienne de（L284）。
+本条目前保留原文指称及其局部语境，供定位核对。（L284）
 
 ## 原文陈述
 
-- 埃及（L284）
+- SOP）。由于获得了《埃及》（al-Misr）报纸（L284）
 
 ## 类型专有字段
 

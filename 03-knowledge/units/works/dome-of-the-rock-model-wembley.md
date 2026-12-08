@@ -11,7 +11,7 @@ sources:
     line_start: 449
     line_end: 449
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-1924年温布利大英帝国展览会的巴勒斯坦展馆附属建筑中陈列了圆顶清真寺模型（L449）。
+1924年温布利大英帝国展览会的巴勒斯坦展馆附属建筑中陈列了圆顶清真寺模型。（L449）
 
 ## 原文陈述
 

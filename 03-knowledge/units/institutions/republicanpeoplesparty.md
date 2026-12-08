@@ -11,7 +11,7 @@ sources:
     line_start: 117
     line_end: 117
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L117以人民党为对象陈述：这种对比在共和人民党（Republican People's Party）的政治宣传海报中表现得尤为显著，例如，传统服饰与现代着装，一夫多妻与单配偶婚姻（L117）。
+原文记载：「这种对比在共和人民党（Republican People's Party）的政治宣传海报中表现得尤为显著，例如，传统服饰与现代着装，一夫多妻与单配偶婚姻。」（L117）
 
 ## 原文陈述
 
-- 人民党（L117）
+- 这种对比在共和人民党（Republican People's Party）的政治宣传海报中表现得尤为显著，例如，传统服饰与现代着装，一夫多妻与单配偶婚姻。（L117）
 
 ## 类型专有字段
 

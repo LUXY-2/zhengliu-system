@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-armenians-001 | armenians | term_original | ch32-near-middle-east | L426 | 亚美尼亚人 | entity_identity_only | book_design-history-zh | — |
+| evd-armenians-001 | armenians | term_original | ch32-near-middle-east | L426 | 亚美尼亚人（Armenians | entity_identity_only | book_design-history-zh | — |

@@ -11,7 +11,7 @@ sources:
     line_start: 630
     line_end: 630
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L630以歌中歌为对象陈述：同年，罗宾为两本书籍制作插图——《歌中歌》（The Song of Songs）和Aleph Beth（L630）。
+本条目前保留原文指称及其局部语境，供定位核对。（L630）
 
 ## 原文陈述
 
-- 歌中歌（L630）
+- 歌中歌》（The Song of Songs（L630）
 
 ## 类型专有字段
 

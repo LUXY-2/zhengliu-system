@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-waqf-001 | waqf | term_original | ch32-near-middle-east | L180 | 瓦克夫 | entity_identity_only | book_design-history-zh | — |
+| evd-waqf-001 | waqf | term_original | ch32-near-middle-east | L180 | 许多手工业者 对传统的行会组织和国外的竞争心灰意冷，积极参与到缓慢崛起的民族主义运动中，反对英国的殖民统治，加入“手工业者联盟”（the Manual Trade Workers' Union），该联盟由民族主义党派“瓦克夫”（Waqf）于1909年成立。 | source_claim | book_design-history-zh | — |

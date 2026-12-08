@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-leadingnationalistparty-001 | leadingnationalistparty | official_name | ch32-near-middle-east | L248 | 国民党 | entity_identity_only | book_design-history-zh | — |
+| evd-leadingnationalistparty-001 | leadingnationalistparty | official_name | ch32-near-middle-east | L248 | 两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。 | source_claim | book_design-history-zh | — |

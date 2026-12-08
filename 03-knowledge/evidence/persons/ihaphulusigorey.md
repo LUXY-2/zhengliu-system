@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-ihaphulusigorey-001 | ihaphulusigorey | name_original | ch32-near-middle-east | L85 | 伊哈珀·胡鲁斯·戈里 | entity_identity_only | book_design-history-zh | — |
+| evd-ihaphulusigorey-001 | ihaphulusigorey | name_original | ch32-near-middle-east | L85 | 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey | entity_identity_only | book_design-history-zh | — |

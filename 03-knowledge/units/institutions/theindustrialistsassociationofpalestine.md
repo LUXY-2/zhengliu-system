@@ -11,7 +11,7 @@ sources:
     line_start: 744
     line_end: 744
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L744以同巴勒斯坦工业联盟为对象陈述：在 1936 年的黎凡特（Levant）展会上举办了他们的第一次展览，并于两年后发行了一本小册子《巴勒斯坦商业艺术》，在这本小册子里有对他们自己活动的回顾以及成员名单和作品图片、各项委托的建议价格，还有其他一些专业资料（图 32.37）。1943 年，他们联合巴勒斯坦广告联盟（the Pale…（L744）。
+原文记载：「1943 年，他们联合巴勒斯坦广告联盟（the Palestine Advertising Association，成立于 1937 年），同巴勒斯坦工业联盟（the Industrialists' Association of Palestine）一起举办了一场展览，展览名字叫“巴勒斯坦：和平与战争中的商业艺术”。」（L744）
 
 ## 原文陈述
 
-- 同巴勒斯坦工业联盟（L744）
+- 1943 年，他们联合巴勒斯坦广告联盟（the Palestine Advertising Association，成立于 1937 年），同巴勒斯坦工业联盟（the Industrialists' Association of Palestine）一起举办了一场展览，展览名字叫“巴勒斯坦：和平与战争中的商业艺术”。（L744）
 
 ## 类型专有字段
 

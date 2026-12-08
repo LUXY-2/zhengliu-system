@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-resimliay-001 | resimliay | title_original | ch32-near-middle-east | L148 | 插画月刊 | entity_identity_only | book_design-history-zh | — |
+| evd-resimliay-001 | resimliay | title_original | ch32-near-middle-east | L148 | 《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母。 | source_claim | book_design-history-zh | — |

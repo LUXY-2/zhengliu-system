@@ -11,7 +11,7 @@ sources:
     line_start: 791
     line_end: 791
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L791以基于阿什肯纳兹犹太人为对象陈述：贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，…（L791）。
+原文记载：「为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。」（L791）
 
 ## 原文陈述
 
-- 基于阿什肯纳兹犹太人（L791）
+- 为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。（L791）
 
 ## 类型专有字段
 

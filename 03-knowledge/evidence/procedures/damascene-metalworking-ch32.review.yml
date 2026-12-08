@@ -8,7 +8,7 @@ rows:
   - clm-damascene-metalworking-ch32-01
   - clm-damascene-metalworking-ch32-02
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L367；引文支持该行列出的来源陈述和指称。
 - evidence_id: evd-damascene-metalworking-ch32-002
   claim_ids:
   - clm-damascene-metalworking-ch32-03

@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-jewquajew-001 | jewquajew | term_original | ch32-near-middle-east | L822 | 犹太人身份 | entity_identity_only | book_design-history-zh | — |
+| evd-jewquajew-001 | jewquajew | term_original | ch32-near-middle-east | L822 | 在书籍的引进中，英国著名的印刷商斯坦利·莫里森（Stanley Morison）表示同意科恩菲尔德（Schonfield）的提议，暗示了“印刷时代的犹太人身份（Jew qua Jew）尚未到来”。 | source_claim | book_design-history-zh | — |

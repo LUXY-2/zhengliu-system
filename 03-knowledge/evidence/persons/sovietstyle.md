@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-sovietstyle-001 | sovietstyle | name_original | ch32-near-middle-east | L733 | 几个苏维埃式 | entity_identity_only | book_design-history-zh | — |
+| evd-sovietstyle-001 | sovietstyle | name_original | ch32-near-middle-east | L733 | 几个苏维埃式（Soviet-style | entity_identity_only | book_design-history-zh | — |

@@ -11,7 +11,7 @@ sources:
     line_start: 510
     line_end: 510
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L510以一字体来源于第二神殿为对象陈述：这一字体来源于第二神殿（the Second Temple）中的碑文和中世纪最早的手稿（L510）。
+原文记载：「这一字体来源于第二神殿（the Second Temple）中的碑文和中世纪最早的手稿。」（L510）
 
 ## 原文陈述
 
-- 一字体来源于第二神殿（L510）
+- 这一字体来源于第二神殿（the Second Temple）中的碑文和中世纪最早的手稿。（L510）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 795
     line_end: 795
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L795以潘沙耶·埃沙依为对象陈述：在巴勒斯坦，潘沙耶·埃沙依（Pesach Irshay）于1927年左右为阿维格多·哈梅瑞（Avigdor Hameiri）的文学杂志《明天》（Ha Ma（L795）。
+本条目前保留原文指称及其局部语境，供定位核对。（L795）
 
 ## 原文陈述
 
-- 潘沙耶·埃沙依（L795）
+- 潘沙耶·埃沙依（Pesach Irshay（L795）
 
 ## 类型专有字段
 

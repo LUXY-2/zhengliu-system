@@ -11,7 +11,7 @@ sources:
     line_start: 962
     line_end: 962
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L962以第二所学校手工艺品工艺美术学校为对象陈述：波斯的现代化开始于19世纪中期，当时波斯处于卡扎尔王朝（Qajar）统治者纳赛尔·阿丁·沙哈（Nasser al-Din Shah）的统治之下。卡扎尔王朝自1794年至1924年对波斯进行统治。沙哈（Nasser al-Din Shah）支持西方自然科学和教育方式，其首相埃米尔·卡比尔（Ami…（L962）。
+原文记载：「卡比尔（Kabir）还开办了第二所学校手工艺品工艺美术学校（Majma'-e Dar-al-Sanayeh），在那里，著名的艺术家向学生传授各种传统和现代的手工艺技巧和方法。」（L962）
 
 ## 原文陈述
 
-- 第二所学校手工艺品工艺美术学校（L962）
+- 卡比尔（Kabir）还开办了第二所学校手工艺品工艺美术学校（Majma'-e Dar-al-Sanayeh），在那里，著名的艺术家向学生传授各种传统和现代的手工艺技巧和方法。（L962）
 
 ## 类型专有字段
 

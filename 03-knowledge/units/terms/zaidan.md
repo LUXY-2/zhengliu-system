@@ -11,7 +11,7 @@ sources:
     line_start: 234
     line_end: 234
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L234以扎依丹为对象陈述：和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至…（L234）。
+本条目前保留原文指称及其局部语境，供定位核对。（L234）
 
 ## 原文陈述
 
-- 扎依丹（L234）
+- 扎依丹（Jurji Zaidan（L234）
 
 ## 类型专有字段
 

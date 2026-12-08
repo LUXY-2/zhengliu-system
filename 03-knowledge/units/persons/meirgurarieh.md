@@ -11,7 +11,7 @@ sources:
     line_start: 717
     line_end: 717
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L717以阿里耶为对象陈述：鲁迪·多伊奇（Rudy Deutsch）到达特拉维夫市不久，雇佣埃利亚胡·科恩（Eliyahu Koren, 1907—2001）为助手。接着，埃利亚胡·科恩成立了自己的出版公司，出版了新版本的希伯来圣经，他还为这本圣经设计了特殊的字型。在那之前（1936—1957），科恩在犹太国家基金会（t…（L717）。
+原文记载：「早些时候，基金会曾经任命罗宾（Ze'ev Raban）和迈耶·古尔-阿里耶（Meir Gur-Arieh）设计圣经犹太复国主义风格（the biblical Zionist style）的海报和其他图形图像。」（L717）
 
 ## 原文陈述
 
-- 阿里耶（L717）
+- 早些时候，基金会曾经任命罗宾（Ze'ev Raban）和迈耶·古尔-阿里耶（Meir Gur-Arieh）设计圣经犹太复国主义风格（the biblical Zionist style）的海报和其他图形图像。（L717）
 
 ## 类型专有字段
 

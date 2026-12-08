@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-aubreybeardsley-ch32-001 | aubreybeardsley-ch32 | name_original | ch32-near-middle-east | L611 | 奥博列·比亚兹莱 | entity_identity_only | book_design-history-zh | — |
+| evd-aubreybeardsley-ch32-001 | aubreybeardsley-ch32 | name_original | ch32-near-middle-east | L611 | 利林此时的绘画风格呼应了奥博列·比亚兹莱（Aubrey Beardsley）的细线条手法， 将不同历史阶段的各种细节融入到对历史主题和事件的刻画中。 | source_claim | book_design-history-zh | — |

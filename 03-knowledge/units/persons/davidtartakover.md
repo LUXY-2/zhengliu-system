@@ -11,7 +11,7 @@ sources:
     line_start: 763
     line_end: 763
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L763以评论家戴维为对象陈述：很有可能，来自美国和欧洲的海报以及苏联的斯坦伯格兄弟（Stenberg Brothers）设计的海报影响了特拉维夫市的艺术家们。从这个意义上说，特拉维夫市电影海报里的形象远远不同于“新希伯来人”，由弗朗兹（Franz Krausz）、鲁迪（Rudy Deutsch）、奥特（Otte Walli…（L763）。
+原文记载：「设计师、评论家戴维（David Tartakover）指出，影院老板自 己组织并规范他们的广告形式，将图像换成文字，减小海报的尺寸，将电影海报变成文字印刷。」（L763）
 
 ## 原文陈述
 
-- 评论家戴维（L763）
+- 设计师、评论家戴维（David Tartakover）指出，影院老板自 己组织并规范他们的广告形式，将图像换成文字，减小海报的尺寸，将电影海报变成文字印刷。（L763）
 
 ## 类型专有字段
 

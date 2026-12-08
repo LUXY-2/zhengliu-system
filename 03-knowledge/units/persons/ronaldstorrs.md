@@ -11,7 +11,7 @@ sources:
     line_start: 411
     line_end: 411
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L411以罗纳德·斯托尔斯为对象陈述：1918年，罗纳德·斯托尔斯（Ronald Storrs）时任英国在巴勒斯坦的军事长官，他邀 请英国工艺美术运动的领袖查尔斯·罗伯特·阿什比（Chares Robert Ashbee, 1863—1942）到耶路撒冷担任他的民事顾问（L411）。
+原文记载：「1918年，罗纳德·斯托尔斯（Ronald Storrs）时任英国在巴勒斯坦的军事长官，他邀 请英国工艺美术运动的领袖查尔斯·罗伯特·阿什比（Chares Robert Ashbee, 1863—1942）到耶路撒冷担任他的民事顾问。」（L411）
 
 ## 原文陈述
 
-- 罗纳德·斯托尔斯（L411）
+- 1918年，罗纳德·斯托尔斯（Ronald Storrs）时任英国在巴勒斯坦的军事长官，他邀 请英国工艺美术运动的领袖查尔斯·罗伯特·阿什比（Chares Robert Ashbee, 1863—1942）到耶路撒冷担任他的民事顾问。（L411）
 
 ## 类型专有字段
 

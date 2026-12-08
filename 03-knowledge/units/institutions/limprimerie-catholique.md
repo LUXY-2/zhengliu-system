@@ -11,7 +11,7 @@ sources:
     line_start: 862
     line_end: 862
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L862以天主教出版社为对象陈述：被称为Americani的字体生产于贝鲁特，并出售至黎巴嫩其他印刷厂，如天主教出版社（L'Imprimerie Catholique）（图32.41）（L862）。
+原文记载：「被称为Americani的字体生产于贝鲁特，并出售至黎巴嫩其他印刷厂，如天主教出版社（L'Imprimerie Catholique）（图32.41）。」（L862）
 
 ## 原文陈述
 
-- 天主教出版社（L862）
+- 被称为Americani的字体生产于贝鲁特，并出售至黎巴嫩其他印刷厂，如天主教出版社（L'Imprimerie Catholique）（图32.41）。（L862）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 363
     line_end: 363
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L363以鲍里斯·斯科特兹为对象陈述：贝扎雷并不是在巴勒斯坦开设的第一所犹太人的手工艺学校。1882年，全球犹太教联盟（the Alliance Israélite Universelle）在耶路撒冷（Jerusalem）开设了一所学校，旨在传授犹太男青年一些实用性的技能，尤其是那些来自底层和贫困阶层的人。全球犹太教联盟1860年…（L363）。
+原文记载：「联盟学校秉承实用主义，并不关心引进或者保持某种独特的理论观念或者美学观念，而这些是鲍里斯·斯科特兹（Boris Schatz）所提倡的。」（L363）
 
 ## 原文陈述
 
-- 鲍里斯·斯科特兹（L363）
+- 联盟学校秉承实用主义，并不关心引进或者保持某种独特的理论观念或者美学观念，而这些是鲍里斯·斯科特兹（Boris Schatz）所提倡的。（L363）
 
 ## 类型专有字段
 

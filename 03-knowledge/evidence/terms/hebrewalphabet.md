@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-hebrewalphabet-001 | hebrewalphabet | term_original | ch32-near-middle-east | L630 | 每一个希伯来字母表 | entity_identity_only | book_design-history-zh | — |
+| evd-hebrewalphabet-001 | hebrewalphabet | term_original | ch32-near-middle-east | L630 | 在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页。 | source_claim | book_design-history-zh | — |

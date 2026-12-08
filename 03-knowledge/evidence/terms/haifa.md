@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-haifa-001 | haifa | term_original | ch32-near-middle-east | L483 | 海法 | entity_identity_only | book_design-history-zh | — |
+| evd-haifa-001 | haifa | term_original | ch32-near-middle-east | L483 | 在1933年以前，这里是工业发展的主要中心城市，之后因新的港口建设完成，海法（Haifa）成为新的中心。 | source_claim | book_design-history-zh | — |

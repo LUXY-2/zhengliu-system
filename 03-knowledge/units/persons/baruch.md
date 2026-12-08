@@ -11,7 +11,7 @@ sources:
     line_start: 791
     line_end: 791
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L791以巴鲁克为对象陈述：贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，…（L791）。
+本条目前保留原文指称及其局部语境，供定位核对。（L791）
 
 ## 原文陈述
 
-- 巴鲁克（L791）
+- 巴鲁克（Francesca Baruch（L791）
 
 ## 类型专有字段
 

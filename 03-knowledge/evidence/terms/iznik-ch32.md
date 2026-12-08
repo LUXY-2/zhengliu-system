@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-iznik-ch32-001 | iznik-ch32 | term_original | ch32-near-middle-east | L426 | 陶瓷 | entity_identity_only | book_design-history-zh | — |
+| evd-iznik-ch32-001 | iznik-ch32 | term_original | ch32-near-middle-east | L426 | 的行为，是创建圆顶清真寺陶瓷（Dome of the | entity_identity_only | book_design-history-zh | — |

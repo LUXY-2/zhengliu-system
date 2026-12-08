@@ -11,7 +11,7 @@ sources:
     line_start: 962
     line_end: 962
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L962以沙哈为对象陈述：波斯的现代化开始于19世纪中期，当时波斯处于卡扎尔王朝（Qajar）统治者纳赛尔·阿丁·沙哈（Nasser al-Din Shah）的统治之下（L962）。
+本条目前保留原文指称及其局部语境，供定位核对。（L962）
 
 ## 原文陈述
 
-- 沙哈（L962）
+- 纳赛尔·阿丁·沙哈（Nasser al-Din Shah（L962）
 
 ## 类型专有字段
 

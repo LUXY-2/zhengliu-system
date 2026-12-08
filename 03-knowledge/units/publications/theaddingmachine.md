@@ -11,7 +11,7 @@ sources:
     line_start: 542
     line_end: 542
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L542以加算器为对象陈述：纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等（L542）。
+原文记载：「纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等。」（L542）
 
 ## 原文陈述
 
-- 加算器（L542）
+- 纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等。（L542）
 
 ## 类型专有字段
 

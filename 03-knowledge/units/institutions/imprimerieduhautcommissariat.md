@@ -11,7 +11,7 @@ sources:
     line_start: 924
     line_end: 924
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L924以最高指挥部出版社为对象陈述：法国托管行政管 理局在贝鲁特成立了自己的出版社——最高指挥部出版社（Imprimerie du Haut-Commissari（L924）。
+原文记载：「法国托管行政管 理局在贝鲁特成立了自己的出版社——最高指挥部出版社（Imprimerie du Haut-Commissariat），出版官方文件和叙利亚和黎巴嫩地图。」（L924）
 
 ## 原文陈述
 
-- 最高指挥部出版社（L924）
+- 法国托管行政管 理局在贝鲁特成立了自己的出版社——最高指挥部出版社（Imprimerie du Haut-Commissariat），出版官方文件和叙利亚和黎巴嫩地图。（L924）
 
 ## 类型专有字段
 

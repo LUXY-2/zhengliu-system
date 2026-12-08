@@ -11,7 +11,7 @@ sources:
     line_start: 170
     line_end: 170
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L170以伊斯梅尔·巴夏为对象陈述：Ali）和伊斯梅尔·巴夏（Ismael Pasha）发起了一些大胆的工业化尝试（L170）。
+原文记载：「Ali）和伊斯梅尔·巴夏（Ismael Pasha）发起了一些大胆的工业化尝试。」（L170）
 
 ## 原文陈述
 
-- 伊斯梅尔·巴夏（L170）
+- Ali）和伊斯梅尔·巴夏（Ismael Pasha）发起了一些大胆的工业化尝试。（L170）
 
 ## 类型专有字段
 

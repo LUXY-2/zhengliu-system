@@ -11,7 +11,7 @@ sources:
     line_start: 572
     line_end: 572
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L572以耶路撒冷报为对象陈述：阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）（L572）。
+本条目前保留原文指称及其局部语境，供定位核对。（L572）
 
 ## 原文陈述
 
-- 耶路撒冷报（L572）
+- 耶路撒冷报》（al-Quds（L572）
 
 ## 类型专有字段
 

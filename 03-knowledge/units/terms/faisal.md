@@ -11,7 +11,7 @@ sources:
     line_start: 347
     line_end: 347
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L347以兄弟费沙尔为对象陈述：出于政治原因，英国将所托管地区分离，并于1921年将其中的一部分交给了埃米尔·阿卜杜拉（Emir Abdullah），阿卜杜拉的兄弟费沙尔（Faisal）在同一年就任为伊拉克国王（L347）。
+原文记载：「出于政治原因，英国将所托管地区分离，并于1921年将其中的一部分交给了埃米尔·阿卜杜拉（Emir Abdullah），阿卜杜拉的兄弟费沙尔（Faisal）在同一年就任为伊拉克国王。」（L347）
 
 ## 原文陈述
 
-- 兄弟费沙尔（L347）
+- 出于政治原因，英国将所托管地区分离，并于1921年将其中的一部分交给了埃米尔·阿卜杜拉（Emir Abdullah），阿卜杜拉的兄弟费沙尔（Faisal）在同一年就任为伊拉克国王。（L347）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 948
     line_end: 948
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L948以战舰为对象陈述：对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）（L948）。
+原文记载：「对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。」（L948）
 
 ## 原文陈述
 
-- 战舰（L948）
+- 对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。（L948）
 
 ## 类型专有字段
 

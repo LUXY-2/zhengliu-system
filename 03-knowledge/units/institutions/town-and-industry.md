@@ -11,7 +11,7 @@ sources:
     line_start: 538
     line_end: 538
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L538以工业为对象陈述：黎凡特（Levant）展会参加了巴黎的两个巴勒斯坦展——1931年的殖民地展览会和1937年的世界展览会，由亚历山大·泽尔（Alexander Ezer）的“城市与工业”（Town & Industry）组织（L538）。
+本条目前保留原文指称及其局部语境，供定位核对。（L538）
 
 ## 原文陈述
 
-- 工业（L538）
+- 城市与工业”（Town & Industry（L538）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 268
     line_end: 268
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L268以亚历山大·萨罗汉恩为对象陈述：亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅，并与漫画家笔下为大家熟知并喜爱的卡通人物 al-Misri Effendi（Mr.Average Eg…（L268）。
+原文记载：「亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅，并与漫画家笔下为大家熟知并喜爱的卡通人物 al-Misri Effendi（Mr.Average Egyptian）手挽手行进，萨罗汉恩（Alexander Saroukhan）于1929年创作了这个代表保守的埃及中产阶级的漫画形象。」（L268）
 
 ## 原文陈述
 
-- 亚历山大·萨罗汉恩（L268）
+- 亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅，并与漫画家笔下为大家熟知并喜爱的卡通人物 al-Misri Effendi（Mr.Average Egyptian）手挽手行进，萨罗汉恩（Alexander Saroukhan）于1929年创作了这个代表保守的埃及中产阶级的漫画形象。（L268）
 
 ## 类型专有字段
 

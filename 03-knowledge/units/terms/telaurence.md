@@ -11,7 +11,7 @@ sources:
     line_start: 420
     line_end: 420
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L420以劳伦斯为对象陈述：Storrs 被 T. E. 劳伦斯（T. E. Laurence）认为是英国主要的东方主义者，对中东心怀浪漫主义憧憬（L420）。
+原文记载：「Storrs 被 T. E. 劳伦斯（T. E. Laurence）认为是英国主要的东方主义者，对中东心怀浪漫主义憧憬。」（L420）
 
 ## 原文陈述
 
-- 劳伦斯（L420）
+- Storrs 被 T. E. 劳伦斯（T. E. Laurence）认为是英国主要的东方主义者，对中东心怀浪漫主义憧憬。（L420）
 
 ## 类型专有字段
 

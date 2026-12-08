@@ -11,7 +11,7 @@ sources:
     line_start: 495
     line_end: 495
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L495以红旗纺织厂为对象陈述：新贝扎雷的执行委员会成员包括建筑师艾里特·门德尔松（Erich Mendelsohn, 1887—1953），他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。门德尔松曾随其他德国的理…（L495）。
+原文记载：「门德尔松曾随其他德国的理想主义者一起前往苏联，并于 1926 年设计了圣彼得堡的红旗纺织厂（the Red Flag Textile Factory）。」（L495）
 
 ## 原文陈述
 
-- 红旗纺织厂（L495）
+- 门德尔松曾随其他德国的理想主义者一起前往苏联，并于 1926 年设计了圣彼得堡的红旗纺织厂（the Red Flag Textile Factory）。（L495）
 
 ## 类型专有字段
 

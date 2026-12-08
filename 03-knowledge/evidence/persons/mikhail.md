@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-mikhail-001 | mikhail | name_original | ch32-near-middle-east | L188 | 米哈伊尔 | entity_identity_only | book_design-history-zh | — |
+| evd-mikhail-001 | mikhail | name_original | ch32-near-middle-east | L188 | 米哈伊尔（Francis Mikhail | entity_identity_only | book_design-history-zh | — |

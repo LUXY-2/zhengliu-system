@@ -11,7 +11,7 @@ sources:
     line_start: 89
     line_end: 89
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L89以拉克俱乐部为对象陈述：伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）早期最成功的一次设计委托项目是为拉克俱乐部（Kulup Rakisi）——著名的土耳其酒俗称为“狮子奶”的拉克酒设计标签（L89）。
+原文记载：「伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）早期最成功的一次设计委托项目是为拉克俱乐部（Kulup Rakisi）——著名的土耳其酒俗称为“狮子奶”的拉克酒设计标签。」（L89）
 
 ## 原文陈述
 
-- 拉克俱乐部（L89）
+- 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）早期最成功的一次设计委托项目是为拉克俱乐部（Kulup Rakisi）——著名的土耳其酒俗称为“狮子奶”的拉克酒设计标签。（L89）
 
 ## 类型专有字段
 

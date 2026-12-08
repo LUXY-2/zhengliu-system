@@ -11,7 +11,7 @@ sources:
     line_start: 974
     line_end: 974
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L974以镍银为对象陈述：铸造工人生产少量的消费产品，同时也制造镶铸在铜制品、青铜制品、黄铜制品等上的部件或其他各种物品所使用的镍银（nickel silver）（L974）。
+原文记载：「铸造工人生产少量的消费产品，同时也制造镶铸在铜制品、青铜制品、黄铜制品等上的部件或其他各种物品所使用的镍银（nickel silver）。」（L974）
 
 ## 原文陈述
 
-- 镍银（L974）
+- 铸造工人生产少量的消费产品，同时也制造镶铸在铜制品、青铜制品、黄铜制品等上的部件或其他各种物品所使用的镍银（nickel silver）。（L974）
 
 ## 类型专有字段
 

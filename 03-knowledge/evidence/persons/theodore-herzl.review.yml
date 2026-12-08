@@ -8,7 +8,7 @@ rows:
   - clm-theodore-herzl-01
   - clm-theodore-herzl-02
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L371；引文支持该行列出的来源陈述和指称。
 - evidence_id: evd-theodore-herzl-ch32-repair
   claim_ids:
   - clm-theodore-herzl-ch32-repair

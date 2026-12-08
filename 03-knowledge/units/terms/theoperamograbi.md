@@ -11,7 +11,7 @@ sources:
     line_start: 748
     line_end: 748
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L748以歌剧院为对象陈述：显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograb（L748）。
+原文记载：「显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograbi）和雷纳公园（the Rena Park）。」（L748）
 
 ## 原文陈述
 
-- 歌剧院（L748）
+- 显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the Opera Mograbi）和雷纳公园（the Rena Park）。（L748）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 250
     line_end: 250
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L250以起初支持华夫脱党为对象陈述：《剪贴报》（al-Kashkul, Scrapbook）的主 要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-T…（L250）。
+原文记载：「在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。」（L250）
 
 ## 原文陈述
 
-- 起初支持华夫脱党（L250）
+- 在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。（L250）
 
 ## 类型专有字段
 

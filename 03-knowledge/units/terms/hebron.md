@@ -11,7 +11,7 @@ sources:
     line_start: 426
     line_end: 426
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L426以老城希伯伦为对象陈述：他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业（L426）。
+原文记载：「他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业。」（L426）
 
 ## 原文陈述
 
-- 老城希伯伦（L426）
+- 他也曾试图在老城希伯伦（Hebron）恢复吹制玻璃行业。（L426）
 
 ## 类型专有字段
 

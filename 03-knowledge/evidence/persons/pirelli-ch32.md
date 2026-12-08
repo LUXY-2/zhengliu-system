@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-pirelli-ch32-001 | pirelli-ch32 | name_original | ch32-near-middle-east | L89 | 倍耐力 | entity_identity_only | book_design-history-zh | — |
+| evd-pirelli-ch32-001 | pirelli-ch32 | name_original | ch32-near-middle-east | L89 | 国外的客户主要有拜耳（Bayer）、倍耐力（Pirelli）、柯达（Kodak）。 | source_claim | book_design-history-zh | — |

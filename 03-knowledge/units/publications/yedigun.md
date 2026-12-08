@@ -11,7 +11,7 @@ sources:
     line_start: 148
     line_end: 148
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L148以周刊为对象陈述：《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母。自1928年，拉丁字母替代了阿拉伯字母以后，新的刊物如同雨后春笋般涌现。《邻里之间》（Muhit）是这期间较早刊行的，其最初的封面模仿了《星期六晚报》的字体及图绘风格（图32.07）。与《月刊…（L148）。
+原文记载：「与《月刊》（Ayda Bir）、《周刊》（Yedigun）、《现代土耳其杂志》（Modern Turkish Magazine）等同期或晚些时期出现的其他插图期刊一起，《邻里之间》（Muhit）将读者群定位在中产阶级家庭，并拥护西方现代生活方式。」（L148）
 
 ## 原文陈述
 
-- 周刊（L148）
+- 与《月刊》（Ayda Bir）、《周刊》（Yedigun）、《现代土耳其杂志》（Modern Turkish Magazine）等同期或晚些时期出现的其他插图期刊一起，《邻里之间》（Muhit）将读者群定位在中产阶级家庭，并拥护西方现代生活方式。（L148）
 
 ## 类型专有字段
 

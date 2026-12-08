@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-bezalel-ben-uri-001 | bezalel-ben-uri | name_original | ch32-near-middle-east | L361 | 贝扎雷·本·尤里 | entity_identity_only | book_design-history-zh | — |
+| evd-bezalel-ben-uri-001 | bezalel-ben-uri | name_original | ch32-near-middle-east | L361 | 贝扎雷·本·尤里（Bezalel ben Uri | entity_identity_only | book_design-history-zh | — |

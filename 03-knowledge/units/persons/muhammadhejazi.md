@@ -11,7 +11,7 @@ sources:
     line_start: 1059
     line_end: 1059
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1059以小说家穆罕默德·合扎依为对象陈述：尽管该杂志被政府停办，《古代伊朗》(Iran-e Bastan)也许一度成为了Reza国王自己创办的杂志《今日伊朗》(Iran-e Emruz, Today's Iran)的模板，后者在1939年开始发行，编辑是小说家穆罕默德·合扎依（Muhammad Hejazi），他在礼萨国王一年前成立的…（L1059）。
+原文记载：「尽管该杂志被政府停办，《古代伊朗》(Iran-e Bastan)也许一度成为了Reza国王自己创办的杂志《今日伊朗》(Iran-e Emruz, Today's Iran)的模板，后者在1939年开始发行，编辑是小说家穆罕默德·合扎依（Muhammad Hejazi），他在礼萨国王一年前成立的公共智慧局印刷委员会 担任负责人。」（L1059）
 
 ## 原文陈述
 
-- 小说家穆罕默德·合扎依（L1059）
+- 尽管该杂志被政府停办，《古代伊朗》(Iran-e Bastan)也许一度成为了Reza国王自己创办的杂志《今日伊朗》(Iran-e Emruz, Today's Iran)的模板，后者在1939年开始发行，编辑是小说家穆罕默德·合扎依（Muhammad Hejazi），他在礼萨国王一年前成立的公共智慧局印刷委员会 担任负责人。（L1059）
 
 ## 类型专有字段
 

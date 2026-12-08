@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-zaidan-001 | zaidan | term_original | ch32-near-middle-east | L234 | 扎依丹 | entity_identity_only | book_design-history-zh | — |
+| evd-zaidan-001 | zaidan | term_original | ch32-near-middle-east | L234 | 扎依丹（Jurji Zaidan | entity_identity_only | book_design-history-zh | — |

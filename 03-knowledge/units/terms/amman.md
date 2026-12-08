@@ -11,7 +11,7 @@ sources:
     line_start: 351
     line_end: 351
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L351以安曼为对象陈述：政府试图通过在安曼（Amman）建立工艺美术学校，来促进工艺制作，学校提供3至4年的理论和实践课程（L351）。
+本条目前保留原文指称及其局部语境，供定位核对。（L351）
 
 ## 原文陈述
 
-- 安曼（L351）
+- 政府试图通过在安曼（Amman）建立工艺美（L351）
 
 ## 类型专有字段
 

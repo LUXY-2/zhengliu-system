@@ -11,7 +11,7 @@ sources:
     line_start: 695
     line_end: 695
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-本章在L695以烟草商或糖果制造巨头艾力特为对象陈述：他为杜贝克（Dubek）烟草商或糖果制造巨头艾力特（Elite）工作时，通常进行产品的包装和宣传资料设计（L695）。
+本条目前保留原文指称及其局部语境，供定位核对。（L695）
 
 ## 原文陈述
 

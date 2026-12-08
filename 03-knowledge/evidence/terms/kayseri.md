@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-kayseri-001 | kayseri | term_original | ch32-near-middle-east | L33 | 他们于开塞利 | entity_identity_only | book_design-history-zh | — |
+| evd-kayseri-001 | kayseri | term_original | ch32-near-middle-east | L33 | 他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂。 | source_claim | book_design-history-zh | — |

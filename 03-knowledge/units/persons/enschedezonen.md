@@ -11,7 +11,7 @@ sources:
     line_start: 1044
     line_end: 1044
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1044以罗恩为对象陈述：邮局出版卡片、信封和报纸包装材料，通常，这些都会外包给荷兰的恩斯德赫&罗恩（Enschedé & Zonen）印刷厂（L1044）。
+原文记载：「邮局出版卡片、信封和报纸包装材料，通常，这些都会外包给荷兰的恩斯德赫&罗恩（Enschedé & Zonen）印刷厂。」（L1044）
 
 ## 原文陈述
 
-- 罗恩（L1044）
+- 邮局出版卡片、信封和报纸包装材料，通常，这些都会外包给荷兰的恩斯德赫&罗恩（Enschedé & Zonen）印刷厂。（L1044）
 
 ## 类型专有字段
 

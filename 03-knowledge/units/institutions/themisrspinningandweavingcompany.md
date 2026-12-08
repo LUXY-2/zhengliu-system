@@ -11,7 +11,7 @@ sources:
     line_start: 184
     line_end: 184
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L184以纺纱织造公司为对象陈述：这一努力使得工商业部在战后得以成立。虽然外国竞争力量回归，但是新兴的精英阶层已加入工业化阵营，认为工业化发展与实现现代化和最终独立同等重要。由于缺乏资金，政府对工业发展的介入微乎其微。随后，私有制的埃及银行（Misr Bank）于1920年由埃及政府出资建立。1920年至1930年间，该银行成…（L184）。
+原文记载：「其领军企业是成立于1927年的埃及纺纱织造公司（the Misr Spinning and Weaving Company）。」（L184）
 
 ## 原文陈述
 
-- 纺纱织造公司（L184）
+- 其领军企业是成立于1927年的埃及纺纱织造公司（the Misr Spinning and Weaving Company）。（L184）
 
 ## 类型专有字段
 

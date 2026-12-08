@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-menorahlamp-001 | menorahlamp | term_original | ch32-near-middle-east | L387 | 烛台 | entity_identity_only | book_design-history-zh | — |
+| evd-menorahlamp-001 | menorahlamp | term_original | ch32-near-middle-east | L387 | 工作室主要在织物上绘画；烛台（Menorah，Lam | entity_identity_only | book_design-history-zh | — |

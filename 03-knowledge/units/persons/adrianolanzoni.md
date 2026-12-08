@@ -11,7 +11,7 @@ sources:
     line_start: 328
     line_end: 328
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L328以阿德里亚诺·兰佐尼为对象陈述：阿德里亚诺·兰佐尼（Adriano Lanzoni）在1910年描述了大量在巴格达生产的商品，这（L328）。
+本条目前保留原文指称及其局部语境，供定位核对。（L328）
 
 ## 原文陈述
 
-- 阿德里亚诺·兰佐尼（L328）
+- 阿德里亚诺·兰佐尼（Adriano Lanzoni（L328）
 
 ## 类型专有字段
 

@@ -11,7 +11,7 @@ sources:
     line_start: 733
     line_end: 733
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L733以几个苏维埃式为对象陈述：他曾设计了几个苏维埃式（Soviet-style）（L733）。
+本条目前保留原文指称及其局部语境，供定位核对。（L733）
 
 ## 原文陈述
 
-- 几个苏维埃式（L733）
+- 几个苏维埃式（Soviet-style（L733）
 
 ## 类型专有字段
 

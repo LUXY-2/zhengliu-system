@@ -11,7 +11,7 @@ sources:
     line_start: 479
     line_end: 479
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L479以斯泰因为对象陈述：起初，斯泰因（Stein）的作坊制造金属工具、维修器材，并为手推车和货车制造轴承和轮缘（L479）。
+本条目前保留原文指称及其局部语境，供定位核对。（L479）
 
 ## 原文陈述
 
-- 斯泰因（L479）
+- 斯泰因（Stein（L479）
 
 ## 类型专有字段
 

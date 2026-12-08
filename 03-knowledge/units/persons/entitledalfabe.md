@@ -11,7 +11,7 @@ sources:
     line_start: 137
     line_end: 137
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L137以初级读本为对象陈述：初级读本（Entitled Alfabe）的封面绘制着阿塔图尔克亲自教授年轻女孩们学习拉丁字母的图画，书中也（L137）。
+本条目前保留原文指称及其局部语境，供定位核对。（L137）
 
 ## 原文陈述
 
-- 初级读本（L137）
+- 初级读本（Entitled Alfabe（L137）
 
 ## 类型专有字段
 

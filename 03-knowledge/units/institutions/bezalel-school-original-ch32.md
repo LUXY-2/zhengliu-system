@@ -11,7 +11,7 @@ sources:
     line_start: 367
     line_end: 367
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,7 +27,7 @@ verification_level: L6
 
 ## 定义
 
-1909年，旧贝扎雷学校设有银器工艺、木石雕刻和木工等专业，并设有研究镶嵌画的部门（L367）。
+1909年，旧贝扎雷学校设有银器工艺、木石雕刻和木工等专业，并设有研究镶嵌画的部门。（L367）
 
 ## 原文陈述
 

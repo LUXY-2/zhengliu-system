@@ -11,7 +11,7 @@ sources:
     line_start: 820
     line_end: 820
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L820以新的希伯来印刷为对象陈述：1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议（L820）。
+原文记载：「1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议。」（L820）
 
 ## 原文陈述
 
-- 新的希伯来印刷（L820）
+- 1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议。（L820）
 
 ## 类型专有字段
 

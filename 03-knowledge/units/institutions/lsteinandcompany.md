@@ -11,7 +11,7 @@ sources:
     line_start: 477
     line_end: 477
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L477以斯泰因公司为对象陈述：提高灌溉最为重要的就是钻井取水系统。最 初，主要由蓄力带动抽水轮子，不过很快被从欧洲引进的石油和煤炭天然气发动机取代。19世纪80年代，当地成立了两家公司从事引进必要的灌溉系统装备，对其进行组装和改造后在当地使用，同时囤积必要配件，承担维修工作。这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄…（L477）。
+原文记载：「这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。」（L477）
 
 ## 原文陈述
 
-- 斯泰因公司（L477）
+- 这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。（L477）
 
 ## 类型专有字段
 

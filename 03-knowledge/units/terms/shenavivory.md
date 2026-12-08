@@ -11,7 +11,7 @@ sources:
     line_start: 387
     line_end: 387
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L387以象牙为对象陈述：第一个贝扎雷工作室是橄榄（Zayit，Olive），制作带有镶嵌物的木制品和蜡染布料；其后开办的是枣椰树（Hatomer，Date Palm），专业从事在丝绸和天鹅绒上绘画；石榴（Rimmon，Pomegranate）工作室主要在织物上绘画；烛台（Menorah，Lamp）工作室，其产品包括家…（L387）。
+本条目前保留原文指称及其局部语境，供定位核对。（L387）
 
 ## 原文陈述
 
-- 象牙（L387）
+- wn），主要制作银、金、象牙、石、贝壳和模锻工艺产品（L387）
 
 ## 类型专有字段
 

@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-lobbycards-001 | lobbycards | name_original | ch32-near-middle-east | L301 | 入场券 | entity_identity_only | book_design-history-zh | — |
+| evd-lobbycards-001 | lobbycards | name_original | ch32-near-middle-east | L301 | 入场券（lobby cards | entity_identity_only | book_design-history-zh | — |

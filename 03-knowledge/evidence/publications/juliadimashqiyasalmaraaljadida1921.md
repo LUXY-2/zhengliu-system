@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-juliadimashqiyasalmaraaljadida1921-001 | juliadimashqiyasalmaraaljadida1921 | title_original | ch32-near-middle-east | L930 | 新女性 | entity_identity_only | book_design-history-zh | — |
+| evd-juliadimashqiyasalmaraaljadida1921-001 | juliadimashqiyasalmaraaljadida1921 | title_original | ch32-near-middle-east | L930 | 第一个创办的该类杂志是《新女性》（Julia Dima | entity_identity_only | book_design-history-zh | — |

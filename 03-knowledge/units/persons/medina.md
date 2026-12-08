@@ -11,7 +11,7 @@ sources:
     line_start: 17
     line_end: 17
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L17以朝圣者送往麦地那为对象陈述：在国外批量化生产的廉价商品冲击下，再加上奥斯曼帝国中产阶级缺乏创业意识，使得本土工业发展举步维艰。奥斯曼苏丹发起的主要工业生产项目是铁路建设。于1900年奠基，1908年竣工的汉志铁路（Hijaz，沙特阿拉伯某省名）， 在德国工程师的协助下由奥斯曼人修建完成。苏丹阿卜杜勒·哈密德二世（Sult…（L17）。
+原文记载：「苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义。」（L17）
 
 ## 原文陈述
 
-- 朝圣者送往麦地那（L17）
+- 苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义。（L17）
 
 ## 类型专有字段
 

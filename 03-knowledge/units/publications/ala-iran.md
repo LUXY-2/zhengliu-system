@@ -11,7 +11,7 @@ sources:
     line_start: 1046
     line_end: 1046
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1046以女性世界为对象陈述：《女性世界》（Ala（L1046）。
+原文记载：「《女性世界》（Alam-e Nesvan）在1913年发行第一期，日报《卡维赫》（Kaveh）支持第一次世界大战以后伊朗人民的革命，于1916年开始发行。」（L1046）
 
 ## 原文陈述
 
-- 女性世界（L1046）
+- 《女性世界》（Alam-e Nesvan）在1913年发行第一期，日报《卡维赫》（Kaveh）支持第一次世界大战以后伊朗人民的革命，于1916年开始发行。（L1046）
 
 ## 类型专有字段
 

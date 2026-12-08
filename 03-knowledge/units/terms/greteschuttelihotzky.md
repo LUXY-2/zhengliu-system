@@ -11,7 +11,7 @@ sources:
     line_start: 77
     line_end: 77
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L77以丽奥茨基为对象陈述：厨房是政府尤其关注的一个部分，认为这里对于土耳其家庭主妇们而言至关重要，她们不仅要跟上现代化发展的步伐，也要回归妻子和母亲的传统角色。为应对婚姻生活中的多重任务，教育部（Ministry of Education）开设了若干女子学院（Girls' Institutes），城市中产阶级家庭的女孩…（L77）。
+本条目前保留原文指称及其局部语境，供定位核对。（L77）
 
 ## 原文陈述
 
-- 丽奥茨基（L77）
+- 丽奥茨基（Grete Schütte-Lihotzky（L77）
 
 ## 类型专有字段
 

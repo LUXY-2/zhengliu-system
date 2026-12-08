@@ -8,7 +8,7 @@ rows:
   - clm-rezashahpahlavi-01
   - clm-rezashahpahlavi-02
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: 核对原文 L988；引文支持该行列出的来源陈述和指称。
 - evidence_id: evd-rezashahpahlavi-ch32-repair
   claim_ids:
   - clm-rezashahpahlavi-ch32-repair

@@ -11,7 +11,7 @@ sources:
     line_start: 1052
     line_end: 1052
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L1052以迈赫尔甘为对象陈述：照片开始在《迈赫尔甘》(Mehregan)等杂志中流行，《迈赫尔甘》的目标读者是十几岁的青少年读者（L1052）。
+本条目前保留原文指称及其局部语境，供定位核对。（L1052）
 
 ## 原文陈述
 
-- 迈赫尔甘（L1052）
+- 迈赫尔甘》(Mehregan（L1052）
 
 ## 类型专有字段
 

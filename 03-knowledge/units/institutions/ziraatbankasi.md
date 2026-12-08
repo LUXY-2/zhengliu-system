@@ -11,7 +11,7 @@ sources:
     line_start: 115
     line_end: 115
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 confidence: medium
 consensus: tentative
 source_count: 1
@@ -27,11 +27,11 @@ verification_level: L6
 
 ## 定义
 
-本章在L115以农业银行为对象陈述：伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）的许多工作都是为土耳其政府机构及企业做的，事实上，正是他为阿塔图尔克政权创立了整体的平面形象。其中主要的客户是国家彩票。在为土耳其实业银行（Is Bankasi）所设计的海报中，强有力地支持阿塔图尔克鼓励储蓄的政策，海报中塑造了衣着讲究…（L115）。
+原文记载：「而在农业银行（Ziraat Bankasi）的海报中，设计师描绘了一个正斜倚在座椅上的老人，一边抽烟一边沉思。」（L115）
 
 ## 原文陈述
 
-- 农业银行（L115）
+- 而在农业银行（Ziraat Bankasi）的海报中，设计师描绘了一个正斜倚在座椅上的老人，一边抽烟一边沉思。（L115）
 
 ## 类型专有字段
 

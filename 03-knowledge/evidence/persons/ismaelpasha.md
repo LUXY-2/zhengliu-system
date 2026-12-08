@@ -6,4 +6,4 @@
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
-| evd-ismaelpasha-001 | ismaelpasha | name_original | ch32-near-middle-east | L170 | 伊斯梅尔·巴夏 | entity_identity_only | book_design-history-zh | — |
+| evd-ismaelpasha-001 | ismaelpasha | name_original | ch32-near-middle-east | L170 | Ali）和伊斯梅尔·巴夏（Ismael Pasha）发起了一些大胆的工业化尝试。 | source_claim | book_design-history-zh | — |
