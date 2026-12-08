@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: african-arts-and-crafts-schools
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-african-arts-and-crafts-schools-001
+  claim_ids: [clm-african-arts-and-crafts-schools-01, clm-african-arts-and-crafts-schools-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -68,3 +68,88 @@ entries:
     line_end: 210
     quote: 由建筑师菲利斯·诺里（Felice Nori，生卒不详）设计，是整个展览的象征性入口
   note: 正文支持独立知识对象。
+- name: 玛格丽特·特罗韦尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id002
+    single_natural_person: true
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 特罗韦尔（Trowell）开始在马凯雷雷学院（Makerere College）教授一个艺术实验班，并把她的观念付诸教学实践
+  note: 按第33章正文原文判读。
+- name: 非洲艺术与手工艺：在学校的发展
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id003
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: 《非洲艺术与手工艺：在学校的发展》，她在书中提出了非洲学生的艺术教学的指导原则
+  note: 按第33章正文原文判读。
+- name: 莫纳利克二世
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 329
+    line_end: 329
+    quote: 直到1911年莫纳利克二世（Menalik）才建立了一个政府出版社，这为以后出版业的发展提供了主要动力
+  note: 按第33章正文原文判读。
+- name: 摄政王出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features:
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 331
+    line_end: 331
+    quote: 塞拉西建立的摄政王出版社（Berhanena Salam）
+  note: 按第33章正文原文判读。
+- name: 班图世界
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 353
+    line_end: 353
+    quote: 《班图世界》（Bantu World，创办于1932年）周报的目标群体
+  note: 按第33章正文原文判读。
+- name: 本命太阳
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 351
+    line_end: 351
+    quote: 创办了第一家祖鲁人的报纸《本命太阳》（Illanga Lase Natal），后来他参与了该报纸的编辑工作
+  note: 按第33章正文原文判读。
+- name: 黄金海岸领袖
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 363
+    line_end: 363
+    quote: 约瑟夫·卡斯李-福德（Joseph Casely-Hayford）联合创办了《黄金海岸领袖》
+  note: 按第33章正文原文判读。
+- name: 黑人世界
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 147
+    line_end: 147
+    quote: 获得成功的报纸期刊《黑人世界》（Negro World）
+  note: 按第33章正文原文判读。
