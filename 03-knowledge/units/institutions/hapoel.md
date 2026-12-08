@@ -27,17 +27,17 @@ verification_level: L6
 
 ## 定义
 
-本章在L731以运动机构为对象陈述：32.35）到支持由总工会的运动机构（Ha-Poel）发起的各项活动（L731）。
+原文将 Ha-Poel 称为总工会的运动机构，并提及该机构发起的活动。（L731）
 
 ## 原文陈述
 
-- 运动机构（L731）
+- 由总工会的运动机构（Ha-Poel）发起的各项活动（L731）
 
 ## 类型专有字段
 
 | 字段 | 值 | 依据 |
 |---|---|---|
-| official_name | 运动机构 | evd-hapoel-001 |
+| official_name | Ha-Poel | evd-hapoel-001 |
 | name_zh | 未核对 | 原文未给 |
 | institution_type | 未核对 | 原文未给 |
 | parent_institution | 未核对 | 原文未给 |

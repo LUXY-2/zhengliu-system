@@ -7,4 +7,4 @@ rows:
 - evidence_id: evd-hapoel-001
   claim_ids: [clm-hapoel-01, clm-hapoel-02]
   stance: supports
-  support_review: 原文逐字给出，支持对应陈述。
+  support_review: L731 原文明确称 Ha-Poel 为总工会的运动机构，并提到它发起的活动。引文未给出活动种类或次数。
