@@ -46,3 +46,14 @@ entries:
     quote: 祖鲁基督教工业学校（Zulu Christian Industrial School）的创始人，这所学校在1901年更名为欧兰芝研究所（Ohlange
       Institute）
   note: 原文语义复核，正文有对象专属陈述。
+- name: 柏林会议
+  expect: type:event
+  role: subject
+  verdict: admit
+  features:
+    one_time_occurrence: true
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆的基本规则
+  note: 正文证据支持独立知识对象。

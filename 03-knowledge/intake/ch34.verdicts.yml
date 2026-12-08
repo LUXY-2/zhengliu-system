@@ -31,3 +31,25 @@ entries:
     line_end: 250
     quote: D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra）
   note: 原文语义复核，正文有对象专属陈述。
+- name: 哈里什昌德拉国王
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 250
+    line_end: 250
+    quote: D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra）
+  note: 正文证据支持独立知识对象。
+- name: 抵制英国货运动
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 该运动号召抵制英国货并倡导自主创造及销售本土产品
+  note: 正文证据支持独立知识对象。

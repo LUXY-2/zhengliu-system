@@ -54,3 +54,24 @@ entries:
     line_end: 540
     quote: 《汉城新闻报》以汉字形式呈现，并且以不同大小字体的汉字进行排版，创造了一种视觉层次感
   note: 原文语义复核，正文有对象专属陈述。
+- name: 现代男孩
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id002
+    word_identity: true
+  evidence:
+  - line_start: 9
+    line_end: 9
+    quote: 接受现代化精神的年轻人被称为现代男孩（mobo），他们的女朋友被称为现代女孩（moga）
+  note: 正文证据支持独立知识对象。
+- name: 现代女孩
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 9
+    line_end: 9
+    quote: 接受现代化精神的年轻人被称为现代男孩（mobo），他们的女朋友被称为现代女孩（moga）
+  note: 正文证据支持独立知识对象。
