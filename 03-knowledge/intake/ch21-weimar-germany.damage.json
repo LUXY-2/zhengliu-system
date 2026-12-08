@@ -1,0 +1,170 @@
+[
+  {
+    "line": 7,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "strangle the newborn"
+  },
+  {
+    "line": 31,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "并未如柏林的达达主义者那样在1917年至"
+  },
+  {
+    "line": 124,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "用了更多先锋艺术中有关图像设计的全新探索"
+  },
+  {
+    "line": 149,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "中心，学生们根据不同的纹理雕刻木板，探讨"
+  },
+  {
+    "line": 363,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "guerite Friedlander-"
+  },
+  {
+    "line": 369,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "另一所是柏林的黎曼学校（Riemann-"
+  },
+  {
+    "line": 379,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "在法兰克福，建筑项目的规模虽然更大，但"
+  },
+  {
+    "line": 385,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "在《法兰克福记录者》(Frankfurt"
+  },
+  {
+    "line": 393,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "“新法兰克福”是一项由广告、图像和公共"
+  },
+  {
+    "line": 408,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Arts and Crafts）始自新"
+  },
+  {
+    "line": 499,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "表，以及1931年一款名为“乔治·特朗普"
+  },
+  {
+    "line": 515,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "凯萨·多梅拉（César Domela,"
+  },
+  {
+    "line": 523,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "k and Joelle Jensen."
+  },
+  {
+    "line": 532,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "strierte）、《汉堡画报》（Die"
+  },
+  {
+    "line": 552,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "见的字体（如“Georg Trump’s"
+  },
+  {
+    "line": 587,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "GOLD UND REDET BLECH"
+  },
+  {
+    "line": 740,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "vid R. Godine, 1975."
+  },
+  {
+    "line": 746,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "of Modern Art, 1996."
+  },
+  {
+    "line": 770,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nich: Prestel, 1993."
+  },
+  {
+    "line": 830,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ogne: Taschen, 2002."
+  },
+  {
+    "line": 848,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ory 5, no. 1 (1992)."
+  },
+  {
+    "line": 852,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "al 22, no. 1 (1999)."
+  },
+  {
+    "line": 854,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ry 13, no. 4 (2000)."
+  },
+  {
+    "line": 598,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 47 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

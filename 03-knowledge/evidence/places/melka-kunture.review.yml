@@ -1,0 +1,18 @@
+meta:
+  ku_id: melka-kunture
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-melka-kunture-001
+  claim_ids: [clm-melka-kunture-01]
+  stance: supports
+  support_review: 原文括注 Melka Kunrure（通行拼写 Melka Kunture，见 known_source_errors 第 3 条，照录不改）。
+- evidence_id: evd-melka-kunture-002
+  claim_ids: [clm-melka-kunture-02]
+  stance: supports
+  support_review: 「埃塞俄比亚」直接给出国别。
+- evidence_id: evd-melka-kunture-003
+  claim_ids: [clm-melka-kunture-03, clm-melka-kunture-04]
+  stance: supports
+  support_review: 「出土的奥杜韦文化砍斫器」给出该地的出土地身份；同一串兼证 place_type。原文未称洞穴或遗址群，故类型停在「出土地」。

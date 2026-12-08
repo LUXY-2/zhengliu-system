@@ -1,0 +1,415 @@
+[
+  {
+    "line": 39,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "出的实用性，用来避免弄乱精致的发型（彩图"
+  },
+  {
+    "line": 96,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·古阿曼·波马·德·阿亚拉（Felipe"
+  },
+  {
+    "line": 130,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ihuitl: aub instaub."
+  },
+  {
+    "line": 139,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ":Bicolon Icaltichon."
+  },
+  {
+    "line": 160,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "uod precor:ato;vale."
+  },
+  {
+    "line": 194,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ruinam minante arbo-"
+  },
+  {
+    "line": 196,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s conficere ,queant."
+  },
+  {
+    "line": 257,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "into ENGLISH\ni METRE"
+  },
+  {
+    "line": 264,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "the Churches of\nGod."
+  },
+  {
+    "line": 267,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " grace in your hands"
+  },
+  {
+    "line": 271,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "et him fing pfahres."
+  },
+  {
+    "line": 287,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "更改名字。自这份报纸后，版面设计开始采用"
+  },
+  {
+    "line": 291,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "em to be Separation."
+  },
+  {
+    "line": 293,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "hts, Governments are"
+  },
+  {
+    "line": 295,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d to a candid World."
+  },
+  {
+    "line": 297,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "for the public Good."
+  },
+  {
+    "line": 299,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d to attend to them."
+  },
+  {
+    "line": 301,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ble to Tyrants only."
+  },
+  {
+    "line": 303,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e with his Mestures."
+  },
+  {
+    "line": 305,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Right of the People."
+  },
+  {
+    "line": 307,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "opriations of Lands."
+  },
+  {
+    "line": 309,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ng Judiciary Powers."
+  },
+  {
+    "line": 311,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t of their Salaries."
+  },
+  {
+    "line": 313,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "out their Substance."
+  },
+  {
+    "line": 315,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "of our Legislatures."
+  },
+  {
+    "line": 317,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " to the Civil Power."
+  },
+  {
+    "line": 319,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "etended Legislation:"
+  },
+  {
+    "line": 321,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "med Troops among us:"
+  },
+  {
+    "line": 323,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tant of these Sutes:"
+  },
+  {
+    "line": 325,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "l Parts of the World"
+  },
+  {
+    "line": 327,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ithout our Confent :"
+  },
+  {
+    "line": 329,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "h of Trial by Jury :"
+  },
+  {
+    "line": 331,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " pretended Defunces:"
+  },
+  {
+    "line": 333,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "g its Boundaries, to"
+  },
+  {
+    "line": 335,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s of our Government:"
+  },
+  {
+    "line": 337,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ll Cafes whatsoever."
+  },
+  {
+    "line": 339,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ging War against us."
+  },
+  {
+    "line": 341,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Lives of cur People."
+  },
+  {
+    "line": 343,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " a civilized Nation."
+  },
+  {
+    "line": 345,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lves by their Hands."
+  },
+  {
+    "line": 347,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "exes and Conditions."
+  },
+  {
+    "line": 349,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "er of a free People."
+  },
+  {
+    "line": 351,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", in Peace, Friends."
+  },
+  {
+    "line": 353,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nd our Acured Honor."
+  },
+  {
+    "line": 355,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ali of the Congress."
+  },
+  {
+    "line": 357,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " HANCOCK, PRESIDENT."
+  },
+  {
+    "line": 363,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "NVED BY JOHN DEVLER."
+  },
+  {
+    "line": 375,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1758年，富兰克林采用了更大的纸张，并"
+  },
+  {
+    "line": 480,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "成功抵御蒙古人侵略的同时，也提升了刀剑制"
+  },
+  {
+    "line": 507,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "中贡献最大的是本阿弥光悦（Hon’ami"
+  },
+  {
+    "line": 513,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "、印刷工和装订工。插图也越来越普遍，一些"
+  },
+  {
+    "line": 517,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "神人に彼いひのえに\n無能にれやさひ不旁ち"
+  },
+  {
+    "line": 582,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "dad Nacional.\nMexico"
+  },
+  {
+    "line": 584,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Encounters 1200—1750"
+  },
+  {
+    "line": 586,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "na-Xochimilco, 1994."
+  },
+  {
+    "line": 594,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es and Hudson, 1996."
+  },
+  {
+    "line": 608,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "York: Methuen, 1983."
+  },
+  {
+    "line": 630,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Leiden: Brill, 1998."
+  },
+  {
+    "line": 549,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 29 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

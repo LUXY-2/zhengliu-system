@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ariel-editora
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ariel-editora-001
+  claim_ids: [clm-ariel-editora-01, clm-ariel-editora-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

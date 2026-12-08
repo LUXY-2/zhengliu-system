@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: herculaneum
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-herculaneum-001
+  claim_ids: [clm-herculaneum-01, clm-herculaneum-02, clm-herculaneum-03, clm-herculaneum-04, clm-herculaneum-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

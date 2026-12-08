@@ -1,0 +1,205 @@
+# 缺口登记册 v0.1
+# 用途：记录「8 类装不下」的对象集合。缺口不是候选类型 —— 候选是可能转正的 type，
+#       缺口是已确认无处安放的实例集合，必须先攒够证据并做出处置决定。
+# 铁律：缺口对象一律不得建卡，不得为了让它落位而改判成某个类型。
+# 来源：全部来自设计史第 1 章实跑（03-knowledge/intake/ch01.*），非设想。
+#
+# status: open（未处置） / decided（已决定处置方式） / closed（已解决）
+
+meta:
+  register_version: "0.1"
+  updated: "2026-11-30"
+  source_chapter: "设计史 第1章 史前时代（MinerU 导出，145 行）"
+  rule: "缺口的处置只有三种：新建 type（改 type-registry）、降为 sub_type、用字段承载。三种都不做，就必须保持 gap。"
+
+gaps:
+  # ══════════════════════════════════════════════════════
+  - code: species
+    zh: 物种／古人类种群
+    status: open
+    count: 5
+    instances:
+      - surface: 能人
+        gloss: Homo habilis
+        line: 8
+        says: "生存在 260 万年到 170 万年前的旧石器时代早期"
+      - surface: 智人
+        gloss: Homo sapiens
+        line: 18
+        says: "经过石器时代的数个阶段，人类祖先逐渐进化成智人"
+      - surface: 穴居人
+        gloss: Neanderthal
+        line: 75
+        says: "现代人或智人的一个亚种群，最初出现于 60 万到 35 万年前"
+      - surface: 东非直立人
+        gloss: ""
+        line: 38
+        says: "与能人以及亚种东非直立人、直立猿人相关的石器工具制造"
+      - surface: 直立猿人
+        gloss: ""
+        line: 38
+        says: "同上句，与奥杜韦工具并置"
+    why_not_existing:
+      person: "person 的 test 是「可指认到单个自然人」。物种由多个个体构成，不满足。person 字段 birth_death／birthplace／education／awards 也全部是按个体设计的。"
+      term: "term 有 definition／characteristics，看似可塞；但 term 无「地层年代」「分布区」「体质特征」字段，这三项是本章对该类对象的全部实质陈述。塞进去等于把时空信息写成散文。"
+    decision_needed:
+      - "新建 type species（需同时定义体质特征／地质年代／分布区／共生动物群四组字段）"
+      - "并入 term，并把年代与分布压进 definition 文本（信息降级）"
+      - "并入 place，视作「分布区」（错位：物种不是地点）"
+    recommendation: "新建 type species。5 例已超 3 例门槛，且四组字段在 8 类中无一存在。"
+    blocking: "基准文档 8 类无此类。是否破例由你决定，我不擅自改 type-registry。"
+
+  # ══════════════════════════════════════════════════════
+  - code: archaeological_culture
+    zh: 考古学文化／工业
+    status: open
+    count: 5
+    instances:
+      - surface: 奥杜韦文化
+        gloss: Oldowan
+        line: 38
+        says: "得名于坦桑尼亚的奥杜韦峡谷，路易斯·利基 20 世纪 30 年代在此发现第一批此类工具"
+      - surface: 阿舍利
+        gloss: Acheulean
+        line: 40
+        says: "170 万年前开始传播到整个非洲及欧亚，名字起源于法国亚眠的圣阿舍利"
+      - surface: 莫斯特
+        gloss: Mousterian
+        line: 75
+        says: "Mode 3，由阿舍利演变，以勒瓦卢瓦技术为特征，与穴居人有关"
+      - surface: 奥瑞纳
+        gloss: Aurignacian
+        line: 77
+        says: "Mode 4，47,000–41,000 年前欧洲与西南亚，命名于法国南部奥瑞纳克村"
+      - surface: 绳文
+        gloss: Jomon
+        line: 106
+        says: "早期绳文文化时期陶制炊具，约公元前 5000 年"
+    why_not_existing:
+      term: "term 有 proposed_by／proposed_period，能装「命名者」；但无「器物组合」「分布区」「分期序列」，而本章对每个文化讲的正是这三项（Mode 编号即分期序列）。"
+      place: "它以遗址命名，⑥ 会说「可说在……之内」；但文化不是地理实体，说「奥杜韦文化在坦桑尼亚境内」只是其命名遗址所在，不是其分布范围。这是 v0.2 判定树最容易被骗的一步。"
+      event: "有起止年代，但非一次性发生，③ 不成立。"
+    decision_needed:
+      - "新建 type archaeological_culture（需 时空范围／器物组合／命名遗址／命名者／分期序列 五组字段）"
+      - "拆成 term（命名与分期）+ place（分布）两张卡，接受信息被切碎"
+    recommendation: "新建 type。5 例，且跨 term+place 拆卡会切断「同一批器物、同一段时间、同一片区域」这一整体断言。"
+    blocking: "同上，需你裁决。"
+
+  # ══════════════════════════════════════════════════════
+  - code: artifact_type
+    zh: 器类（形制规范）
+    status: open
+    count: 8
+    instances:
+      - surface: 奥杜韦砍斫器
+        gloss: ""
+        line: 40
+        says: "用石锤击打岩心去除鳞片石，锋利边缘切割，岩心用来砍砸（图 1.01 为其中一件）"
+      - surface: 手斧
+        gloss: handaxe
+        line: 42
+        says: "心形／锥形／卵形三种变体，两端对称，故称两面器"
+      - surface: 切肉刀
+        gloss: ""
+        line: 44
+        says: "阿舍利工具中的一类"
+      - surface: 刮刀
+        gloss: ""
+        line: 44
+        says: "阿舍利工具中的一类"
+      - surface: 细石器
+        gloss: "Mode 5"
+        line: 79
+        says: "小块石头制成，作矛尖与箭头，用树脂或筋皮绑在杆上"
+      - surface: 扁斧
+        gloss: adze
+        line: 98
+        says: "带横向石片的斧，磨平或雕刻木头；复合型，石制斧头 + 木柄"
+      - surface: 镰刀
+        gloss: ""
+        line: 100
+        says: "燧石锯齿刀片插入弯曲木或骨块，拉锯式使用"
+      - surface: 陶罐
+        gloss: ""
+        line: 110
+        says: "装盛器皿，直立基本形，绳压纹装饰，功能数千年未变"
+    why_not_existing:
+      work: "work 的 test 是「可单独指认的一件制品」，字段是 dimensions／collection／current_location／instance_boundary —— 全部按单件设计。器类要的是变体谱系、分布范围、存续年代、与工序的对应。用 work 装器类，会把「手斧有三种变体」写成三个 work 条目或一段散文。"
+      procedure: "② 会把「打制手斧」当工序，但器类是物不是做法。二者是不同对象：工序可重复执行，器类是被重复造出来的形制。本章两者并存（勒瓦卢瓦技术 vs 莫斯特工具），正说明不能合并。"
+      term: "器类名可下定义，但 term 无「变体」「分布」「存续年代」字段。"
+    why_not_subtype: "sub_type 解决的是「这条 work 属于哪一小类」，不解决「以小类本身为研究对象」。8 件手斧各建一卡，得到的仍是 8 个单件，得不到「手斧」这一形制。"
+    decision_needed:
+      - "新建 type artifact_type（需 形制特征／变体划分／分布／存续年代／关联工序 五组字段）"
+      - "把器类一律写成 procedure 的产物描述，放弃器类作为独立研究对象"
+    recommendation: "新建 type。8 例，且本章有一对天然对照：图 1.01 是单件砍斫器（work），「奥杜韦砍斫器」是器类（artifact_type）。"
+    blocking: "同上。"
+
+# ══════════════════════════════════════════════════════════
+# 契约缺陷：不是类型问题，是字段或判据问题。改字段即可，不动类型表。
+defects:
+  - code: D1
+    zh: work 的「可移动」判据排除了不可移动作品
+    status: fixed_in_v03
+    evidence_count: 9
+    evidence:
+      - "拉斯科、阿尔塔米拉、佩什摩尔、哥姆洞穴、卡斯蒂约（L116）"
+      - "阿杰尔高原岩画（L126）"
+      - "中央邦礼堂洞穴石刻、欧莱里石刻、阿纳姆地岩画（L114）"
+    detail: "v0.2 的 ⑧ 要求「可移动」，壁画与摩崖石刻直接不命中，会掉进全树未命中。work 的 dimensions／collection／current_location 三个字段对不可移动作品全为空。"
+    fix: "⑧ 判据改为 made_artifact（被制作、可单独指认），可移动性降为字段 movability ∈ {movable, fixed, installed}。已改 decision-tree v0.3。"
+    remaining: "field-schema.yml 尚未加 movability 与 site_ref 两个字段 —— 属扩契约，等你确认。"
+
+  - code: D2
+    zh: place 与 work 在「洞穴壁画」上重叠
+    status: open
+    detail: "同一个洞穴既是 place（可说「在……之内」），又承载 work（画面本身）。本章 L114–L118 同时讲洞穴位置与画面内容，一段文字覆盖两个对象。"
+    fix: "不做类型层修改。建卡时用 work.instance_boundary 记「画面范围」，用 place 记洞穴；两卡以关系相连，不合并。"
+    remaining: "instance_boundary 是否足以划定「一幅画」的边界（整面洞壁？单个动物？一组？）本章未给判据，保持 open。"
+
+  - code: D3
+    zh: 原文 OCR 跨页断裂，逐句引证不可靠
+    status: open
+    evidence:
+      - "L12 段末「就像我」，句子未完即接 L14 新段"
+      - "L26 段首「统相区分」，缺前半句"
+      - "L120 段末「它们是根」，与 L126「据富有想象力的形式组合而来」应连读"
+      - "L124「文献综述」标题插在正文中间，其后仍有 8 段正文"
+    detail: "4 处，机械检测全部命中（intake.py --damage）。原因是 PDF 跨页。"
+    fix: "证据锚点不用「句子序号」，改用 line 区间 + 原文片段；涉及断裂段的引证必须标 torn。"
+    remaining: "需人工把 L120 与 L126 拼回一句，否则该段不能作为 claim 证据。"
+
+  - code: D4
+    zh: 原文自身错误（人名／地名／译名）
+    status: open
+    detail: "非 OCR 问题，是原书或译本就有错。"
+    evidence:
+      - "Melka Kunrure（L56）——埃塞俄比亚遗址，通行为 Melka Kunture"
+      - "Jurgensen Thomsen（L81）——通行为 Christian Jürgensen Thomsen"
+      - "胡哈·安那尔（L130）——Hugh Honour，通译休·昂纳"
+      - "哥姆洞穴 Font-de-Gaume（L116）——通译丰德高姆"
+      - "「中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）」（L114）——地名与州名混写，原文如此"
+    fix: "不改原文。建卡时 original 名照抄，规范名写进 aliases 并标 note，出处写「原书作 X」。"
+    remaining: "需你确认：是否允许我在卡片里给出通行拼写（会与原文不一致）。"
+
+  - code: D5
+    zh: 「文化」一词在原文有两义
+    status: open
+    detail: "L16 引芒福德，culture 指与文明相对的生活方式；L38 起「奥杜韦文化」指考古学文化。同名异义。"
+    evidence:
+      - "L16：将文化定义为与组织化生活方式的分离，这种组织方式指狩猎采集者的小社会"
+      - "L38：被考古学家称为奥杜韦文化（Oldowan）"
+    fix: "不合并为一个 term。前者属 candidates.culture（暂不启用），后者属 gap.archaeological_culture。"
+    remaining: "若建 term「文化」，必须在 distinctions 里写明两义，否则会与考古学文化混淆。"
+
+# ══════════════════════════════════════════════════════════
+# 观察：不构成缺口，但会影响后续建卡
+notes:
+  - code: N1
+    zh: 三个 Mode 编号体系与三时代体系是两套并行分期
+    detail: "L75–L79 用 Mode 1–5，L81–L83 用石器／青铜／铁器 + 旧石器早中晚。两套都要能查，故 Mode 1–5 暂作 term（体系内标记），不单列类型。"
+  - code: N2
+    zh: 「复合式工具」跨器类与工序
+    detail: "L79 定义「由两种不同材料结合组成」。既是器类判据，又是装配工序。本章只给判据未给工序，暂归 gap.artifact_type 下的判据字段，不单独立项。"
+  - code: N3
+    zh: 图版说明是独立信息源，不可当正文
+    detail: "图 1.01–1.05 的说明含出土地、年代、藏地，正文未必重复。建卡时 figure_caption 必须与正文并列作证据，不能只引正文。"

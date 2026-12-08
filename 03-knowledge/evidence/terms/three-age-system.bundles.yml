@@ -1,0 +1,37 @@
+# 组合支持：只属于本卡。
+meta:
+  ku_id: three-age-system
+  level: bundle_level
+  note: |
+    本卡有两条陈述需要合证，且两条的性质不同：
+      · narrower_terms——三个时代名分散在同段两句，缺任一句只有两个或一个时代；
+      · distinctions——「两套分期并行」的判据，一句在「简介」讲材料、一句在「最早的工具」讲
+        Mode 之外的「另外三种技术」，相距六十余行，单引任一处都看不出并存。
+    其余陈述均为单条证据支撑，不写组合。
+bundles:
+- claim_id: clm-three-age-system-05
+  evidence_ids:
+  - evd-three-age-system-003
+  - evd-three-age-system-004
+  roles:
+    evd-three-age-system-003: 给出石器时代与提出者
+    evd-three-age-system-004: 补出青铜、铁器两个时代
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: 两句同段相邻，合证只补全「三项时代名」，不提高独立印证度，整卡封顶 source_backed。
+- claim_id: clm-three-age-system-14
+  evidence_ids:
+  - evd-three-age-system-002
+  - evd-three-age-system-011
+  roles:
+    evd-three-age-system-002: 材料判据（石头、青铜、铁三种原材料）
+    evd-three-age-system-011: 同在「石器时代」句中出现另一套按技术复合体命名的 Mode 说法
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: |
+    本条是 interpretive_claim，合证只证明「原文确实两套并用」，不证明「两者可对应」——
+    原文从未给 Mode 与三时代的对应表。若今后要写对应关系，必须另找来源，不得由本 bundle 推出。

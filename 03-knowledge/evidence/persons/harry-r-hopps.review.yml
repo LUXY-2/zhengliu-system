@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: harry-r-hopps
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-harry-r-hopps-001
+  claim_ids: [clm-harry-r-hopps-01, clm-harry-r-hopps-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

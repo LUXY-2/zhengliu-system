@@ -1,0 +1,1010 @@
+# 图版页伪标题登记表 —— L8 分节的输入，不是数据
+#
+# 背景：MinerU 把图版页上的字体样本字串、外文图版标题、报纸广告抬头识别成 markdown
+# 标题（#），紧随其后的正文因此被切进「伪节」。伪节成员不足 2 卡，卡就按 thin_section
+# 进待定池——19 张卡挂不上主题，根子在这里，不在卡本身。
+#
+# 本表登记「不切节」的标题行：structure.py 与 intake.py 读到 (source, line) 命中即跳过，
+# 该行之后的内容继续归属上一个真节（falls_back 记的就是那个节，供核对）。
+#
+# 覆盖范围：全库 68 个无汉字标题行，本市只降级牵连那 19 张卡的 63 条。剩下 5 条
+# 见下方 exempt——其下没有任何卡片，降与不降都不改归属，留待与图版页一并整理。
+# 只降半套是有意为之：判定标准一致，但改动面按证据收口，免得波及无卡的图版区。
+#
+# 门禁：structure.py --check 会列出全部无汉字标题行，凡既不在 demoted 也不在 exempt
+# 的，直接失败。第 13 章进来若带新的图版标题，会先在这里被拦下，登记了才入库。
+#
+# 为什么改这里而不改原文：02-sources/_catalog.md 定了来源只追加、不改写。原文是证据，
+# 错在读取方式，就改读取方式。
+meta:
+  version: "0.1"
+  updated: "2026-12-07"
+  generator: "scripts/structure.py 分节时读取；63 条由第4—12章 19 张卡证据行反查逐条核过，第13—36章 55 条按无汉字标题行登记，其中 6 条因有卡牵连改列 demoted"
+  basis: "某行是图版页标题而非正文小节：其下若为正文段，正文段的证据卡会因此挂错节"
+  policy: "01-domain/structure-policy.yml §2 exclusion.plate_headings"
+restored:
+- source: ch18-avant-garde
+  line: 210
+  title: 意大利未来主义
+  why: 意大利未来主义一节的标题在 OCR 中丢失：该页是《费加罗报》1909年2月20日版面图（L216—L394），标题与正文同页，标题字被图版吃掉。本章参考文献一节按运动分列书目，其中
+    L778 的标题正是「意大利未来主义」，故按本章自己的说法把边界补在 L210（马里内蒂发表宣言那句之前），原文一字未改
+
+
+demoted:
+- source: ch04-medieval-islam
+  line: 207
+  raw: القَدْ بِمْزَرْخَدْ شَرْيَّة سَاعَابًا ١٠٠٠ مُحْجِفِهَا أَضَّاَةٌ ٤ٍ٠٠٥ٍ١٣١
+    النَاحِ الْمُهُ المُغْلِيلِ وَطْرَّحُ سَعْهُ وَام وَتَنْفِيٍ قَمْرَا بَالْكُ لَمْظَّلِيْمُ
+    مُفْلِيْدُ اعَلْهِ عَامِ مُحْلِيْدُ
+  falls_back: 伊斯兰的工程建造
+  cards:
+  - book-of-mechanical-devices
+  why: 图版说明栏的阿拉伯文图注被识别成章节标题
+- source: ch06-renaissance-ottoman
+  line: 217
+  raw: Secunda eras mundi
+  falls_back: 德国
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch06-renaissance-ottoman
+  line: 269
+  raw: Folium XII
+  falls_back: 德国
+  cards:
+  - hans-holbein
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch06-renaissance-ottoman
+  line: 754
+  raw: ALPHABETVM ARABICVM
+  falls_back: 书法、图书装饰与印刷
+  cards:
+  - alphabetum-arabicum
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch07-cultural-encounters
+  line: 103
+  raw: '11070'
+  falls_back: 土著人的手稿和手抄本
+  cards:
+  - nueva-coronica-buen-gobierno
+  why: 图版页/广告上的标题行被识别成章节标题
+- source: ch07-cultural-encounters
+  line: 186
+  raw: Lintrium conficiendorum ratio.
+  falls_back: 第一代美国人
+  cards:
+  - tlingit
+  why: 图版页/广告上的标题行被识别成章节标题
+- source: ch07-cultural-encounters
+  line: 289
+  raw: IN CONGRESS, JULY 4, 1776. A DECLARATION BY THE REPRESENTATIVES OF THE UNITED
+    STATES OF AMERICA, IN GENERAL CONGRESS ASSEMBLED.
+  falls_back: 美国殖民地的书籍与报纸
+  cards:
+  - benjamin-franklin
+  - join-or-die
+  - pennsylvania-gazette
+  why: 图版页/广告上的标题行被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 153
+  raw: A SPECIMEN
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 155
+  raw: By W. CASLON, Letter-Founder, in Ironmonger-Row, Old-Street, LONDON.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 165
+  raw: French Casser. Quofque tandem abutere, Catilina, pati-
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 171
+  raw: Two Lines Great Prison.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 177
+  raw: Two Lines English
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 181
+  raw: DOUBLE PICA ROMAN.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 185
+  raw: GREAT PRIMER ROMAN.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 189
+  raw: ENGLISH ROMAN.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 193
+  raw: Ріса Коман.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 197
+  raw: SMALL PICA ROMAN, No.1.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 207
+  raw: Emaa Pica Roman, No. 1
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 211
+  raw: Long Chairman Roway No1.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 222
+  raw: Luo Faimer Nvua. Nv a.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 226
+  raw: Bacchis Bonay.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 230
+  raw: Nepond Bana.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 234
+  raw: Port Station
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 246
+  raw: '[Unreadable]'
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 248
+  raw: Double Pica Italick.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 252
+  raw: Great Primer Italick.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 256
+  raw: English Italick.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 260
+  raw: Pura Indut.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 273
+  raw: (###) Put Inbld. No 1,
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 277
+  raw: Small Plus Italy, No. 2.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 281
+  raw: Leg Prime Idid. No 1.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 285
+  raw: Long Primer Stellich. No 2.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 289
+  raw: Bryar
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 293
+  raw: 'Fepes: Iddel.'
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 297
+  raw: Long Private Sector.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 299
+  raw: Pica Sexor.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 306
+  raw: Pica Black.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 310
+  raw: Dana Black
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 314
+  raw: Pia Godash.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 320
+  raw: Fiat Copyick.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 324
+  raw: Pia Arsenin.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 328
+  raw: English Syriack.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 334
+  raw: Pica Sampa-2014.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 338
+  raw: English Antibl.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 342
+  raw: '[Unreadable]'
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 346
+  raw: Heave with a Point.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 350
+  raw: Brevir Helene.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 369
+  raw: English Greek.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 373
+  raw: Pics Creek.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 377
+  raw: Long Primer Creek.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 384
+  raw: Device Creek.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 391
+  raw: 262. First Broadside Specimen issued by William Caslon, 1734 (reduced)
+  falls_back: 排版、印刷与广告
+  cards:
+  - a-rakes-progress
+  - fat-face
+  - general-history-of-quadrupeds
+  - history-of-british-birds
+  - white-line
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 457
+  raw: THE LOTTERY DRAWS Numidian time £123456789
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 466
+  raw: THEATRE OF ASTRONOMY,
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 475
+  raw: MR. LLOYD
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 488
+  raw: 2nd. GRAND SCENE.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 495
+  raw: 4th. GRAND SCENE.
+  falls_back: 排版、印刷与广告
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 508
+  raw: ALL THE SPLENDID SCENERY,
+  falls_back: 排版、印刷与广告
+  cards:
+  - grotesques
+  - tuscan
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch09-exhibition-britain
+  line: 201
+  raw: THE ILLUSTRATED
+  falls_back: 大众传媒的成长
+  why: 报纸插图与广告的抬头被识别成章节标题
+- source: ch09-exhibition-britain
+  line: 214
+  raw: OUR ADDRESS.
+  falls_back: 大众传媒的成长
+  why: 报纸插图与广告的抬头被识别成章节标题
+- source: ch09-exhibition-britain
+  line: 236
+  raw: DESTRICTION OF THE CITY OF HAMBURCH BY FIRE.
+  falls_back: 大众传媒的成长
+  cards:
+  - bubbles-painting
+  - frederick-walker
+  - royal-academy
+  why: 报纸插图与广告的抬头被识别成章节标题
+- source: ch12-art-nouveau
+  line: 348
+  raw: Die Meiterlinger von Nürnberg Sudrun NiBELUNGEN Egmont
+  falls_back: 出版物设计和印刷
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch12-art-nouveau
+  line: 358
+  raw: Ausstellung in Dülfeldorf Kunit RHEINGAU Ideal Schule von Brabant Lied RUBENS
+    Poet Roland Hamlet 5 DON JUAN 7 Frankenthal 4 GUBEN 2
+  falls_back: 出版物设计和印刷
+  cards:
+  - peter-behrens
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch13-usa
+  line: 305
+  raw: No. 219
+  falls_back: 美国工艺美术运动
+  why: 第13章图版页广告／字体样本标题被识别成章节标题，其下 27 张卡的证据行因此挂错节；降级后归回上一个真节
+  cards:
+  - dard-hunter
+  - edward-bok
+  - george-niedecken
+  - good-taste-bad-taste
+  - house-beautiful
+  - joseph-twyman
+  - ladies-home-journal
+  - morris-chair
+  - niedecken-walbridge
+  - royal-rovers
+  - the-philistine
+  - tobey-furniture
+- source: ch13-usa
+  line: 763
+  raw: harestane
+  falls_back: 380 报纸
+  why: 第13章图版页广告／字体样本标题被识别成章节标题，其下 27 张卡的证据行因此挂错节；降级后归回上一个真节
+  cards:
+  - colored-american-magazine
+  - douglass-monthly
+  - frederick-douglass
+  - j-alexandre-skeete
+  - john-henry-adams-jr
+  - la-voz-de-america
+  - north-star
+  - voice-of-the-negro
+- source: ch13-usa
+  line: 976
+  raw: OVERALLS AND SPRING BOTTOM PANTS. EVERY GARMENT GUARANTEED. EMPLOY OVER 350
+    GIRLS.
+  falls_back: 包装和商标
+  why: 第13章图版页广告／字体样本标题被识别成章节标题，其下 27 张卡的证据行因此挂错节；降级后归回上一个真节
+  cards:
+  - aunt-jemima
+  - fisk-tire
+  - francis-barraud
+  - his-masters-voice
+  - national-biscuit
+  - quaker-man
+  - uneeda-biscuit
+- source: ch13-usa
+  line: 971
+  raw: LEVI STRAUSS & CO. FACTORY-SAN FRANCISCO-CAL. COPPER RIVETED
+  falls_back: 包装和商标
+  cards:
+  - aunt-jemima
+  - fisk-tire
+  - francis-barraud
+  - his-masters-voice
+  - national-biscuit
+  - quaker-man
+  - uneeda-biscuit
+  why: 第13章图版页商品广告标题被识别成章节标题，其下 7 张卡因此挂错节；降级后归回上一个真节
+- source: ch14-canada-australia-nz
+  line: 389
+  raw: The New Zealand Graphir
+  falls_back: 早期的印刷业、出版业和广告业
+  why: 第14章图版页外文标题被识别成章节标题，其下 4 张卡的证据行因此挂错节；降级后归回上一个真节
+  cards:
+  - evening-post-wellington
+  - kapai-boot
+  - volcano-soap
+  - whitcombe-and-tombs
+- source: ch15-other-regions
+  line: 53
+  raw: NUMERO 1. CALAVERAS DEL MONTON.
+  falls_back: 广告
+  why: 第15章波萨达宽幅版画页的外文标题被识别成章节标题，其下灶君月份牌一张卡的证据行因此挂错节；降级后归回上一个真节
+  cards:
+  - zaojun-calendar
+- source: ch17-modern-design-west
+  line: 326
+  raw: Dredolino et Dinko
+  falls_back: 商业艺术
+  why: 第17章德文小说残页被识别成章节标题，其下 13 张讲战后德文铅字样与私人出版社的卡因此挂错节；降级后归回上一真节
+  cards:
+  - anna-simons
+  - cranach-presse
+  - emil-rudolf-weiss
+  - ernst-schneidler
+  - house-of-women
+  - janus-presse
+  - kabel
+  - leipzig-bugra-1914
+  - rudolf-koch
+  - ruprecht-presse
+  - stuttgart-school
+  - walter-tiemann
+  - weiss-fraktur
+- source: ch17-modern-design-west
+  line: 424
+  raw: SKEGNESS
+  falls_back: 伦敦地铁、海报和排版
+  why: 第17章斯凯格内斯海报页的英文标题被识别成章节标题，其下 4 张讲哈索尔与伦敦地铁海报的卡因此挂错节；降级后归回上一真节
+  cards:
+  - edward-johnston
+  - edward-mcknight-kauffer
+  - john-hassall
+  - skegness-poster
+- source: ch17-modern-design-west
+  line: 445
+  raw: ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijk lmnopqrstuvwxyz £1234567890 &,,;:"""?!-*()
+  falls_back: 伦敦地铁、海报和排版
+  why: 第17章铁路体字样页的字符样本被识别成章节标题，其下 4 张讲铁路体、地铁标志与印记字体的卡因此挂错节；降级后归回上一真节
+  cards:
+  - imprint
+  - johnston-typeface
+  - the-imprint
+  - underground-roundel
+- source: ch17-modern-design-west
+  line: 508
+  raw: MASSIMO D'AZEGLIO DINAMOMETRI SICUREZZA ROMANI
+  falls_back: 海报与排版
+  why: 第17章威尼斯字体字样页的样张文字被识别成章节标题，其下 5 张讲意大利海报与字体铸造的卡因此挂错节；降级后归回上一真节
+  cards:
+  - achille-mauzan
+  - inkunabula
+  - mele-cie
+  - nebiolo
+  - raffaello-bertieri
+- source: ch17-modern-design-west
+  line: 701
+  raw: Pallet
+  falls_back: 排版与印刷
+  why: 第17章字体样本页的英文样张被识别成章节标题，其下 3 张讲 ATF、中文与奥沃字体的卡因此挂错节；降级后归回上一真节
+  cards:
+  - aiga
+  - chinese-typeface
+  - hobo
+- source: ch18-avant-garde
+  line: 216
+  raw: LE FIGARO
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 231
+  raw: SOMMAIRE
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 233
+  raw: PAGE 1.2 ST.3
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 247
+  raw: PAGE 4, 5 ET 8
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 262
+  raw: Le Futurisme
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 268
+  raw: Manifesto da Futurisme
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 344
+  raw: Les Courses
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 356
+  raw: A Travers Paris
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 360
+  raw: '[Unreadable]'
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 368
+  raw: E. DE VILLIEMERANT Poulaissat
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 375
+  raw: ARCHITECT
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards: []
+- source: ch18-avant-garde
+  line: 394
+  raw: www.csc.com
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards:
+  - antonio-sant-elia
+  - ardengo-soffici
+  - carlo-carra
+  - futurist-clothing
+  - giacomo-balla
+  - gino-severini
+  - giovanni-papini
+  - in-the-evening-lying-on-her-bed
+  - leash-in-motion
+  - les-mots-en-liberte-futuristes
+  - luigi-russolo
+  - manifesto-of-futurist-architecture
+  - mario-chiattone
+  - parole-in-liberta
+  - technical-manifesto-of-futurist-literature
+  - umberto-boccioni
+  - virgilio-marchi
+  - zang-tumb-tumb
+- source: ch18-avant-garde
+  line: 461
+  raw: LACERBA
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面图被 OCR 切成多个标题，其下是未来主义正文段；未来主义一节的标题在原文里已丢失（该页被版面图替代，见 restored L210），这些伪标题不清掉，未来主义的卡会散挂到「Les
+    Courses」等版面伪节下
+  cards:
+  - al-buffet-della-stazione
+  - bif-zf-18
+  - caffe-concert-alfabeto-a-sorpresa
+  - chorus-girls
+  - francesco-cangiullo
+  - lacerba
+  - paolo-buzzi
+  - the-fist
+- source: ch18-avant-garde
+  line: 592
+  raw: LAPREMIÈRE AVENURECÉ- LÉSTEDEM AN TYPYRINEPAR T·TZARA AVEC DES·BOIS·GRA- VÉS·ETCOLORI-
+    ÉSPARMIANCO COLLECTION·DADA·F
+  falls_back: 起源于苏黎世
+  why: 第18章《安替比林先生的第一次天体冒险》封面字样被 OCR 识别成标题，其下是达达出版物正文；降级后归回「起源于苏黎世」
+  cards:
+  - galerie-corray
+  - galerie-dada
+  - la-premiere-aventure-celeste-de-mr-antipyrine
+- source: ch18-avant-garde
+  line: 373
+  raw: 1. 2014年1月1日
+  falls_back: 意大利未来主义
+  why: 第18章《费加罗报》版面里的日期抬头被 OCR 识别成标题；同 216—394 的版面伪标题，一并降级
+  cards: []
+- source: ch20-soviet-union
+  line: 358
+  raw: ПРО ЭТО
+  falls_back: 书籍和杂志
+  why: 第20章罗德琴科《关于它》封面的大字标题被 OCR 识别成一级标题，把「书籍和杂志」一节切成两段；其下是蒙太奇照片、克鲁特西斯、利西茨基排版、特林格特与儿童书籍的正文，降级后归回上一真节
+  cards:
+  - chad-gadya
+  - children-science-book-series
+  - detgiz
+  - dlia-golosa
+  - gustav-klutsis
+  - kirsanov-has-the-right-of-word
+  - kultur-lige
+  - molodaya-gvardiya
+  - novyi-lef
+  - otkuda-posuda
+  - poligraficheskoe-proizvodstvo
+  - samuil-marshak
+  - sergei-senkin
+  - sparrow
+  - the-circus
+
+- source: ch21-weimar-germany
+  line: 581
+  raw: ADOLF-DER ÜBERMENSCH
+  falls_back: 左翼平面设计
+  why: 第21章哈特菲尔德《超人阿道夫》AIZ 蒙太奇的海报外文标题（与 L587 的「SCHLUCKT GOLD UND REDET BLECH」同为图版上的字样）被 OCR 识别成一级标题，把「左翼平面设计」一节切断；降级后该蒙太奇卡归回上一真节
+  cards:
+  - adolf-the-superman
+
+- source: ch22-france
+  line: 294
+  raw: IL A GAGNÉ!
+  falls_back: 杂志和广告
+  why: 第22章 Vu 杂志 1933 年封面（图22.15）的刊头大字「IL A GAGNÉ!」连同页面上的摄影师署名、编辑名与一段公式被 OCR 排成一级标题，把「杂志和广告」一节从 L294 切断；同一图版还截断了维哥诺一句（L289「1892—」在 L307 才接「1968）」），降级后 L294—L351 归回上一真节
+  cards:
+  - il-a-gagne
+  - perugia-shoe-advertisement
+  - leonetto-cappiello
+  - jean-dylen
+  - henri-le-monnier
+  - charles-loupot
+  - l-intransigeant-poster
+  - odeon-poster
+  - pour-le-desarmement
+  - agence-de-publicite-pour-la-paix
+  - saint-raphael-posters
+  - dubonnet-logo
+  - josephine-baker
+  - mistinguett
+  - charles-gesmar
+  - lisa-duncan
+  - bernard-villemot
+  - herbert-leupin
+  - raymond-savignac
+
+
+- source: ch23-britain
+  line: 349
+  raw: 'Aa Bb Cc Dd Ee Ff Gg Hh li JJj Kk Ll Mm Nn Oo Pp Qq RRr Ss Tt Uu Vv Ww Xx & Yy Zz 1234567890!?'
+  falls_back: 排版印刷
+  why: 第23章「排版印刷」一节正文中间嵌着吉尔·桑斯字体的字样图版，OCR 把字样串识别成标题；其下紧接莫里森著录段落与《泰晤士报》新罗马字体的讨论，降级后回落到「排版印刷」
+  cards: []
+- source: ch23-britain
+  line: 366
+  raw: 'ABCDEFGHIJKLMNOPQRSTUVWXYZ 890?!£ abcdefghjklmnopqrstuvwxyz ABCDEGHKMNQRSTUWY'
+  falls_back: 排版印刷
+  why: 第23章图23.17 新罗马字体的字样图版，OCR 把字串识别成标题；其下是图注与《蒙纳纪事》段落，同属「排版印刷」一节，降级后回落
+  cards: []
+- source: ch23-britain
+  line: 387
+  raw: CHRYSLER65
+  falls_back: 广告与平面设计
+  why: 第23章图23.18 哈文登《脱帽向新克莱斯勒65致敬》海报的图版抬头，OCR 识别成标题；其下是图注与吉尼斯招贴段落，属「广告与平面设计」一节，降级后回落
+  cards: []
+- source: ch23-britain
+  line: 432
+  raw: GUINNESS
+  falls_back: 广告与平面设计
+  why: 第23章图23.21 约翰·罗伊吉尼斯海报的图版抬头，OCR 识别成标题；其下是图注与罗伊招贴段落，属「广告与平面设计」一节，降级后回落
+  cards: []
+- source: ch24-western-southern-europe
+  line: 210
+  raw: LETTERGIETERIJ HAARLEM
+  falls_back: 字体和书籍设计
+  why: 第24章图24.08 卢泰西亚体字样图版的厂名抬头，OCR 识别成标题；其下 L214 起是卢泰西亚体与凡·科里本的正文，降级后回落到「字体和书籍设计」
+  cards: []
+- source: ch24-western-southern-europe
+  line: 212
+  raw: LUTETIA ROMEIN
+  falls_back: 字体和书籍设计
+  why: 同一图版的字体名抬头（Lutetia Romein），紧随其后是 ABC 字样与字号表，整段都是图版内容；降级后回落到「字体和书籍设计」
+  cards: []
+- source: ch24-western-southern-europe
+  line: 407
+  raw: G G H L N E E M E N E O T E G I N EN 21
+  falls_back: 平面设计
+  why: 第24章图24.14 佩特斯邀请函的图版文字被 OCR 排成标题，其下是图注与「7艺术」平面设计段落，属「平面设计」一节，降级后回落
+  cards: []
+- source: ch24-western-southern-europe
+  line: 880
+  raw: Η ΠΑΝΑΓΙΑ ΜΑΖΙΤΟΥ
+  falls_back: 广告和商业艺术
+  why: 第24章图24.34 古纳罗伯勒斯海报上的希腊文标题（「圣母与他同在」）被 OCR 识别成标题，其下是图注，属「广告和商业艺术」一节，降级后回落
+  cards: []
+- source: ch25-central-eastern-europe
+  line: 584
+  raw: Mein1 Kaffee
+  falls_back: 商业艺术
+  why: 第25章图25.20 宾德尔《麦尔咖啡》海报上的广告语被 OCR 识别成一级标题；其下紧接图注与宾德尔、厄克辛尔的段落，属「商业艺术」一节，降级后回落
+  cards: []
+- source: ch25-central-eastern-europe
+  line: 805
+  raw: K<|content_end|>
+  falls_back: · 爱沙尼亚和拉脱维亚
+  why: 第25章图25.28 皮特·阿伦《黎明》海报的报头被 OCR 识别成一级标题（并夹带抓取器标记）；其下是海报上的爱沙尼亚文广告文案与图注，属「爱沙尼亚和拉脱维亚」一节，降级后回落
+  cards: []
+- source: ch27-italy-germany-ussr-portugal
+  line: 419
+  raw: A B C D E F G H I J K L M N O P Q R S T U V X Y Z
+  falls_back: 版式和书籍设计
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch27-italy-germany-ussr-portugal
+  line: 513
+  raw: Erfolge
+  falls_back: 平面设计、版式和展览
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch27-italy-germany-ussr-portugal
+  line: 519
+  raw: Tannenberg
+  falls_back: 平面设计、版式和展览
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch27-italy-germany-ussr-portugal
+  line: 525
+  raw: Tannenberg
+  falls_back: 平面设计、版式和展览
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch27-italy-germany-ussr-portugal
+  line: 581
+  raw: Ganz Deutschland hört den Führer
+  falls_back: 工业机器
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch28-usa
+  line: 789
+  raw: '"COME TOUR THE FUTURE....'
+  falls_back: 纽约世博会 1939—1940
+  cards:
+  - lucio-costa
+  - oscar-niemeyer
+  why: 图版页上的广告抬头被识别成章节标题；其下已有卡片，降级后这些卡回归上文真节
+- source: ch28-usa
+  line: 1002
+  raw: BURN DRAMATIC FINISHING
+  falls_back: 印刷设计
+  cards:
+  - robert-smith-type-designer
+  - wadsworth-a-parker
+  - henry-lewis-bullen
+  - modernistic
+  - gerry-powell
+  - stencil
+  - bernhard-gothic
+  - mac-mcgrew
+  - boul-mich
+  - john-zimmerman
+  - cubist-bold
+  - cooper-black
+  - oswald-bruce-cooper
+  - bertsch-and-cooper
+  - cooper-old-style
+  - lanston-monotype
+  - mergenthaler-linotype-company
+  - ludlow-typograph-company
+  - frederic-goudy
+  - goudy-heavyface
+  - deepdene
+  - goudy-old-style
+  - sol-hess
+  - chauncey-h-griffith
+  - ionic-no-5
+  - excelsior
+  - bell-gothic
+  - metro
+  - electra
+  - caledonia
+  - robert-hunter-middleton
+  - ernst-frederick-detterer
+  - tempo
+  - delphian-open-title
+  - stellar
+  why: 图版页上的广告抬头被识别成章节标题；其下已有卡片，降级后这些卡回归上文真节
+- source: ch29-latin-america-north
+  line: 234
+  raw: EL MUNDO | LUSTRADO
+  falls_back: 杂志、期刊和报纸
+  cards:
+  - academia-san-carlos
+  - antonio-gedovius
+  - antonio-bribiesca
+  - de-las-damas
+  - alfredo-flores
+  - seminario-ilustrado
+  - el-tiempo-ilustrado
+  - el-universal
+  - el-imparcial
+  - rafael-reyes-spindola
+  - el-hijo-de-el-ahuizote
+  - jesus-urueta
+  - multicolor
+  - la-ilustracion-semanal
+  - la-ilustracion-mexicana
+  - revista-de-arte
+  - ernesto-garcia-cabral
+  - santiago-de-la-vega
+  - atenedoro-perez-y-soto
+  - clemente-islas-allende
+  - alfredo-zalce
+  - revista-de-revistas
+  - le-rire
+  - la-vie-parisienne
+  - frivolidades
+  - zig-zag
+  - fufurifu
+  - fantoche
+  - andres-audiffred
+  - juan-arthenack
+  - adelaido-el-conquistador
+  - el-turco
+  - miguel-covarrubias
+  - la-falange
+  - policromias
+  - island-of-bali
+  - carlos-dionisio-neve
+  - tricolor
+  - revista-ilustrada-mexico
+  - nueva-era
+  - el-ilustrado
+  - el-universal-ilustrado
+  - gabriel-fernandez-ledesma
+  - jorge-duhart
+  - fernando-bolanos-cacho
+  - el-mapa
+  - rotografico
+  - rotofoto
+  - jose-pages-llergo
+  - hoy
+  - excelsior-newspaper
+  why: 图版页《世界画报》封面被识别成章节标题（L236—L242 为 OCR 噪声），其下 51 张卡属上文「杂志、期刊和报纸」一节，降级后归位
+- source: ch29-latin-america-north
+  line: 353
+  raw: CRISOL REVISTADECRITICA
+  falls_back: 书籍出版
+  cards:
+  - german-list-arzubide
+  - el-movimiento-estridentista
+  why: 图版页《熔炉：批评评论》封面标题被识别成一级标题，其下 2 张卡属上文「书籍出版」一节，降级后归位
+
+
+
+- source: ch31-commonwealth
+  line: 359
+  raw: FIRST AUSTRALIAN EXHIBITION OF WOMEN'S WORK.
+  falls_back: 艺术与工艺
+  cards:
+  - tasmanianartsandcraftssociety
+  - gracecochrane
+  - australianexhibitionofwomenswork
+  - castlemaineartgallery
+  - royalcollegeofartandtheroyalschoolofneedlework
+  - preraphaelite
+  - lucianhenry
+  - mackayhughbailliescott
+  - davidjones
+  - johnhicks
+  - beardwatsonco
+  - melbournehomeopathichospital
+  - tsquareclub
+  - menzieshotel
+  - thecafeaustralia
+  - franklloydwright
+  - newmancollege
+  why: 图版页《第一届澳大利亚妇女作品展览会》标题被识别成一级标题，其下 17 张卡属上文「艺术与工艺」一节，降级后归位
+- source: ch31-commonwealth
+  line: 490
+  raw: WALKABOUT AUSTRALIA AND THE SOUTH SEAS
+  falls_back: 旅游图片
+  cards:
+  - jillianbarnes
+  why: 图版页《徒步旅行》封面抬头被识别成一级标题，其下 1 张卡属上文「旅游图片」一节，降级后归位
+exempt:
+- source: ch06-renaissance-ottoman
+  line: 546
+  raw: OPPIANI DE VENATIONE
+  falls_back: 法国
+  why: 图版页上的外文标题被识别成章节标题
+- source: ch08-industrial-revolution
+  line: 779
+  raw: Ho for Kansas!
+  falls_back: 传单、海报与木制活字
+  why: 卡斯隆字体样本页上的样本字串与图版说明被识别成章节标题
+- source: ch10-arts-and-crafts
+  line: 330
+  raw: THE STORY OF THE GLITTER ING PLAIN OR THE LAND OF LIVING MEN CHAPTER I. OF
+    THOSE THREE WHO CAME TO THE HOUSE OF THE RAVEN
+  falls_back: 木马行会，凯尔姆斯哥特印刷厂以及私人出版运动
+  why: 图版页标题被识别成章节标题
+- source: ch10-arts-and-crafts
+  line: 361
+  raw: IN THE BEGINNING
+  falls_back: 木马行会，凯尔姆斯哥特印刷厂以及私人出版运动
+  why: 图版页标题被识别成章节标题
+- source: ch11-exhibition-elsewhere
+  line: 341
+  raw: 'L. M. ERICSSON & CO., Telegraphic Address: "MIKKOFOR, STOCKHOLM." STOCKHOLM.'
+  falls_back: 斯堪的纳维亚
+  why: 图版页标题被识别成章节标题
+- source: ch14-canada-australia-nz
+  line: 405
+  raw: TYPO
+  falls_back: 早期的印刷业、出版业和广告业
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch14-canada-australia-nz
+  line: 407
+  raw: A Monthly Newspaper and Literary Review
+  falls_back: 早期的印刷业、出版业和广告业
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch16-asia-africa-preindustrial
+  line: 47
+  raw: Railways of the Indian Empire.
+  falls_back: 印度
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch20-soviet-union
+  line: 358
+  raw: ПРО ЭТО
+  falls_back: 书籍和杂志
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch22-france
+  line: 294
+  raw: IL A GAGNÉ!
+  falls_back: 杂志和广告
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch29-latin-america-north
+  line: 656
+  raw: 'General: Arts'
+  falls_back: 图书
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch32-near-middle-east
+  line: 902
+  raw: عبدالمطبعة الاميركة الشوي
+  falls_back: 奥斯曼时期
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch34-asia-india
+  line: 189
+  raw: এ, এচ, জহরের অভিবাদন সহ প্রীতি উপহার।
+  falls_back: 广告
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外
+- source: ch36-asia-japan
+  line: 354
+  raw: · maVo
+  falls_back: 前卫和无产阶级美术
+  why: 第13—36章新入库的图版页标题、广告抬头或 OCR 噪声，被识别成章节标题；其下暂无卡片，先登记为例外

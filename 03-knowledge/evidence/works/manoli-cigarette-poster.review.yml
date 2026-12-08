@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: manoli-cigarette-poster
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-manoli-cigarette-poster-001
+  claim_ids: [clm-manoli-cigarette-poster-01, clm-manoli-cigarette-poster-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

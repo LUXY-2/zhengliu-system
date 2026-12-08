@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: cheops
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-cheops-001
+  claim_ids: [clm-cheops-01, clm-cheops-02, clm-cheops-03, clm-cheops-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

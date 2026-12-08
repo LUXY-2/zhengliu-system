@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: uncials
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-uncials-001
+  claim_ids: [clm-uncials-01, clm-uncials-02, clm-uncials-03, clm-uncials-04, clm-uncials-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

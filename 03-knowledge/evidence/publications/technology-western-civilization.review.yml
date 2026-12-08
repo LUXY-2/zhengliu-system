@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: technology-western-civilization
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-technology-western-civilization-001
+  claim_ids: [clm-technology-western-civilization-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-technology-western-civilization-002
+  claim_ids: [clm-technology-western-civilization-01, clm-technology-western-civilization-03, clm-technology-western-civilization-04, clm-technology-western-civilization-05, clm-technology-western-civilization-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

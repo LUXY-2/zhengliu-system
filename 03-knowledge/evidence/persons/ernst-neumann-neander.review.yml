@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ernst-neumann-neander
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ernst-neumann-neander-001
+  claim_ids: [clm-ernst-neumann-neander-01, clm-ernst-neumann-neander-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

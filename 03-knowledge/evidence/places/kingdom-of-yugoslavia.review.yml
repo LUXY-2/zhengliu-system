@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: kingdom-of-yugoslavia
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-kingdom-of-yugoslavia-001
+  claim_ids: [clm-kingdom-of-yugoslavia-01, clm-kingdom-of-yugoslavia-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

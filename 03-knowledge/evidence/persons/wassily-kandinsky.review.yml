@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: wassily-kandinsky
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-wassily-kandinsky-001
+  claim_ids: [clm-wassily-kandinsky-01, clm-wassily-kandinsky-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

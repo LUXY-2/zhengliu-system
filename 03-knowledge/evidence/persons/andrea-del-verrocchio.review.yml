@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: andrea-del-verrocchio
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-andrea-del-verrocchio-001
+  claim_ids: [clm-andrea-del-verrocchio-01, clm-andrea-del-verrocchio-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

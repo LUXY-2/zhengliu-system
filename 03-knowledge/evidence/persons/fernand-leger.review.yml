@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: fernand-leger
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-fernand-leger-001
+  claim_ids: [clm-fernand-leger-01, clm-fernand-leger-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: centavo-perdido
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-centavo-perdido-001
+  claim_ids: [clm-centavo-perdido-01, clm-centavo-perdido-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

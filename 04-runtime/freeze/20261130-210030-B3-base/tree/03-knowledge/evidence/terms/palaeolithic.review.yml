@@ -1,0 +1,33 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: palaeolithic
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-palaeolithic-001
+  claim_ids:
+  - clm-palaeolithic-01
+  - clm-palaeolithic-02
+  stance: supports
+  support_review: 唯一一句给年代的分句；起止两端都在，可直接作定义限定语。
+- evidence_id: evd-palaeolithic-002
+  claim_ids:
+  - clm-palaeolithic-03
+  stance: supports
+  support_review: 明示再分三段，但未给三段各自的起止，故下位概念只有名、没有界。
+- evidence_id: evd-palaeolithic-003
+  claim_ids:
+  - clm-palaeolithic-04
+  stance: supports
+  support_review: 三分句主语是石器时代，本时期为其一；上位关系由此成立。
+- evidence_id: evd-palaeolithic-004
+  claim_ids:
+  - clm-palaeolithic-05
+  - clm-palaeolithic-07
+  stance: supports
+  support_review: 同一句给两个断面：本时期晚期已有定居者（事实），以及由此推出「有无定居者不能作分界」（本系统的辨析）。
+- evidence_id: evd-palaeolithic-005
+  claim_ids:
+  - clm-palaeolithic-06
+  stance: supports
+  support_review: 限定句本身；对本时期同样适用，非转引他处。

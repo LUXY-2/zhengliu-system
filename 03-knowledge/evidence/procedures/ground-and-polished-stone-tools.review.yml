@@ -1,0 +1,20 @@
+meta:
+  ku_id: ground-and-polished-stone-tools
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-ground-and-polished-stone-tools-001
+  claim_ids: [clm-ground-and-polished-stone-tools-01]
+  stance: supports
+  support_review: 「对…石头进行打磨和抛光」直接给出工序动作。name_en 原文未给，字段记「未核对」，不另立陈述。
+- evidence_id: evd-ground-and-polished-stone-tools-002
+  claim_ids: [clm-ground-and-polished-stone-tools-02]
+  stance: supports
+  support_review: 「玄武岩和绿岩等不适合做片刀的石头」给出加工材料。
+- evidence_id: evd-ground-and-polished-stone-tools-003
+  claim_ids: [clm-ground-and-polished-stone-tools-03]
+  stance: supports
+  support_review: |-
+    「新石器时代」是句首状语，限定的是工具制造者这一做法出现的时段；
+    原文未说该工序本身何时「形成」，故 historical_context 记时段，period_developed 仍留空。

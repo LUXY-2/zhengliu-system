@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch16-asia-africa-preindustrial\\ch16-asia-africa-preindustrial.md",
+  "lines": 451,
+  "sections": 25,
+  "paragraphs": 121,
+  "candidates": 143,
+  "by_kind": {
+    "paren_gloss": 64,
+    "figure_ref": 12,
+    "figure_caption": 12,
+    "credit": 9,
+    "title_quote": 46
+  },
+  "damage": 17,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 16,
+    "R2_struct_heading_midway": 1
+  }
+}

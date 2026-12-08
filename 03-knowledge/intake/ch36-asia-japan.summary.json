@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch36-asia-japan\\ch36-asia-japan.md",
+  "lines": 940,
+  "sections": 24,
+  "paragraphs": 297,
+  "candidates": 281,
+  "by_kind": {
+    "paren_gloss": 69,
+    "title_quote": 174,
+    "figure_ref": 14,
+    "figure_caption": 13,
+    "credit": 10,
+    "date_ago": 1
+  },
+  "damage": 36,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 35,
+    "R2_struct_heading_midway": 1
+  }
+}

@@ -1,0 +1,8833 @@
+# 第29章 拉丁美洲：古巴、墨西哥和巴西 (1900—1939) 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 本表由 scripts/bulk_chapter.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第29章 拉丁美洲：古巴、墨西哥和巴西 (1900—1939)
+  source_file: ''
+  source_lines: 1396
+  source_sha256: a6a56045b8e29ca5febad40103a669679c6df4366c7d045a8e7280825dda34de
+  judged: '2026-12-08'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: Agent 逐对象判读 519 项 admit；其余 362 项机械候选按类别 reject。引文在生成时逐字校验。
+entries:
+- name: 热图利奥·瓦加斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id001
+    single_natural_person: true
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 热图利奥·瓦加斯（Getúlio Vargas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉扎罗·卡德纳斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 拉扎罗·卡德纳斯（Lázaro Cárdenas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿古斯丁·佩德罗·胡斯托
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 阿古斯丁·佩德罗·胡斯托将军
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科林·刘易斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 科林·刘易斯（Colin Lewis）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 泛美联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id002
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 泛美联盟（Pan American Union）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 睦邻政策
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id003
+    word_identity: true
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 睦邻政策
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达德利·费尔普斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 22
+    line_end: 22
+    quote: 达德利·费尔普斯（Dudley Phelps）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥的斯电梯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: 奥的斯（Otis）电梯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胜家缝纫机
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 胜家缝纫机（Singer Sewing Machines）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 联合鞋业制造公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 联合鞋业制造公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伯纳德·鲁道夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 迈克尔·凡·博伊伦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克劳斯·格拉贝
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 克劳斯·格拉贝（Klaus Grabe
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 龙舌兰纤维
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 龙舌兰纤维（ixtle）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴黎条约
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: &id004
+    one_time_occurrence: true
+  evidence:
+  - line_start: 44
+    line_end: 44
+    quote: 《巴黎条约》（The Treaty of Paris）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 普拉特修正案
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 44
+    line_end: 44
+    quote: 普拉特修正案（The Platt Amendment）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 美国有声电影公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 美国有声电影公司（The American Talking Picture Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胜利留声机公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 胜利留声机（Victor Talking Machines）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安德伍德打字机
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 安德伍德牌打字机（Underwood Typewriters）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃尔恩坎托
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 埃尔恩坎托（El Encanto）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 芙罗格拉
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 芙罗格拉（Floglar）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 世界末日公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: “世界末日”（Fin de Siglo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃尔沃斯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 沃尔沃斯（Woolworths）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 老爷车
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 54
+    line_end: 54
+    quote: “老爷车”（el fotingo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈瓦那周末
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id006
+    made_artifact: true
+  evidence:
+  - line_start: 56
+    line_end: 56
+    quote: 《哈瓦那周末》（Weekend in Havana）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔弗雷多·萨亚斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 58
+    line_end: 58
+    quote: 阿尔弗雷多·萨亚斯（Alfredo Zayas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 古巴行动方阵
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 58
+    line_end: 58
+    quote: 古巴行动方阵
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格拉多·马查多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 格拉多·马查多（Gerardo Machado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 少数民族集团
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: “少数民族集团”（Grupo Minorista）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 富尔亨西奥·巴蒂斯塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 富尔亨西奥·巴蒂斯塔(Fulgencio Batista)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 菲德尔·卡斯特罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 菲德尔·卡斯特罗（Fidel Castro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 梅耶·兰斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 梅耶·兰斯基（Meyer Lansky）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费尔南多·阿瓜多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 64
+    line_end: 64
+    quote: 费尔南多·阿瓜多（Fernando Aguado y Rico, 1859—1941）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艺术及贸易预科学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 64
+    line_end: 64
+    quote: 艺术及贸易预科学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣亚历杭德罗国家美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 66
+    line_end: 66
+    quote: 圣亚历杭德罗国家美术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡伯公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 68
+    line_end: 68
+    quote: 胡伯（H. F. Huber）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒂芙尼公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 68
+    line_end: 68
+    quote: 蒂芙尼公司（Tiffany and Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 特奥多罗·贝利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 68
+    line_end: 68
+    quote: 特奥多罗·贝利（Teodoro Bailey
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴黎国际艺术装饰博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 巴黎国际艺术装饰博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 建筑师杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id005
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 《建筑师》（El Arquitecto）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艺术与装饰杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 《艺术与装饰》（Arte y Decoración）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 百加得
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 百加得（Bacardi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 百加得大厦
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 百加得大厦（Edificio Bacardi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 洛佩兹塞拉诺大厦
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 洛佩兹塞拉诺大厦（Edificio López Serrano）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 皮和布里奥索公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 皮和布里奥索公司（Piy Brioso S.A.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杜克公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 杜克公司（Duque y Compañía）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 岛屿公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 岛屿公司（La Insular）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴索拉艺术金属制品
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 巴索拉艺术金属制品
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 恩里克·加西亚·卡布雷拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 恩里克·加西亚·卡布雷拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利·拉宾
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 亨利·拉宾（Henri Rapin, 1873—1939）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 波尔多国立美术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 波尔多国立美术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 索邦大学
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 索邦大学（Sorbonne）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克拉拉·波塞特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 克拉拉·波塞特（Clara Porset, 1895—1981）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 妇女技术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 80
+    line_end: 80
+    quote: 妇女技术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 麦卡恩-埃里克森
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 麦卡恩-埃里克森（McCann-Erikson）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西印度群岛广告公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 西印度群岛广告公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈瓦那广告公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 哈瓦那广告公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艾略特公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 艾略特公司（W. B. Elliott Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 波希米亚杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 《波希米亚》（Bohemia）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米格尔·安赫尔·克韦多·佩雷斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 米格尔·安赫尔·克韦多·佩雷斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱奥波多·罗马纳克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 莱奥波多·罗马纳克（Leopoldo Romanach, 1862—1951）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·罗德里格斯莫雷
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 安东尼奥·罗德里格斯莫雷（Antonio Rodriguez Morey, 1874—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿曼多·梅诺科尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 阿曼多·G.梅诺科尔（Armando G. Menocal, 1863—1942）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 康纳德·马萨格尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 康纳德·马萨格尔（Conrado Massaguer, 1889—1965）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳雷亚诺·罗德里格斯·卡斯特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 劳雷亚诺·罗德里格斯·卡斯特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨丘利奥广告公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 墨丘利奥（Mercurio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 图像杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 《图像》（Gráfico）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 肯萨文广告
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 肯萨文广告（Anuncios Keseven）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马萨女孩
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: 马萨女孩（Massa-Girl）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝蒂女孩
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: 美国贝蒂女孩（American Petty girl）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·安吉尔·萨里斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 98
+    line_end: 98
+    quote: 拉斐尔·安吉尔·萨里斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 若泽·曼努埃尔·阿科斯塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·布兰科
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 拉斐尔·布兰科（Rafael Blanco, 1885—1955）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 恩里克·里弗龙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 恩里克·里弗龙（Enrique Riverón, 1902—1998）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·利洛·波提特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 拉斐尔·利洛·波提特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佩佩杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 《佩-佩》（Pay-Pay）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰米·瓦尔斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 杰米·瓦尔斯（Jaime Valls, 1883—1955）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 讨论杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 《讨论》（La Discussion）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗杰奥·达尔梅
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 109
+    line_end: 109
+    quote: 罗杰奥·达尔梅（Rogelio Dalmau, 1900—1954）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海报杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 111
+    line_end: 111
+    quote: 《海报》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大拇指汤姆
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 111
+    line_end: 111
+    quote: 《大拇指汤姆》（Pulgarcito）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安德烈斯·加西亚·贝尼特斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 111
+    line_end: 111
+    quote: 安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈瓦那广告俱乐部
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 哈瓦那广告俱乐部（Havana Advertising Club）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 画家和雕塑家协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 画家和雕塑家协会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 首届幽默展
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 首届幽默展（Primer Salon de Humoristas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 前进杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 《前进杂志》（Revista De Avance）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华多·阿贝拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: 爱德华多·阿贝拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 红皮书
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 《红皮书》（Red Book）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大都市
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 《大都市》（Cosmopolitan）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 文学文摘
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 《读者文摘》（Literary Digest）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 城里城外
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 《城里城外》（Town and Country）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 橘子汁
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 橘子汁（Orange Crush）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒂沃利啤酒
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 119
+    line_end: 119
+    quote: 蒂沃利啤酒（Tivoli Beer）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦尔斯之家
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 126
+    line_end: 126
+    quote: 瓦尔斯之家（La Casa Valls）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿列霍·卡彭蒂尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 阿列霍·卡彭蒂尔（Alejo Catpentier）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海洋日报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: 《海洋日报》（El Diario de la Marina）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 傻瓜
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: “傻瓜”（El Bobo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代电影院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 148
+    line_end: 148
+    quote: 现代电影院（Cine Moderno）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 福斯托剧院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 148
+    line_end: 148
+    quote: 福斯托剧院（Teatro Fausto）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鲁特加蒂塔剧院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 148
+    line_end: 148
+    quote: 鲁特加蒂塔剧院（Teatro Lutgardita）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科洛姆斯工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 科洛姆斯工作室（Studio Chromos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瑞戈拉
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 瑞戈拉（Reguera）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 里瓦达拉-阿隆索
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 里瓦达拉-阿隆索（Rivadulla-Alonso）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃拉迪奥·里瓦达拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 埃拉迪奥·里瓦达拉（Eladio
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 人猿泰山与神秘宝藏
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 昨日之路
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 《昨日之路》（Caminos de Ayer）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 豪尔赫·尼格列夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 豪尔赫·尼格列夫（Jorge Negrete）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博格斯特
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 《博格斯特》（Beau Geste）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加里·库珀
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 加里·库珀（Gary Cooper）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·惠尔曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 威廉·惠尔曼（William Wellman）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家旅游公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 162
+    line_end: 162
+    quote: 国家旅游公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 全国旅游推介委员会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 全国旅游推介委员会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 广场酒店
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 广场（the Plaza）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佛罗里达饭店
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 佛罗里达（La Florida）饭店
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博迪桂塔·德尔梅迪奥
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 博迪桂塔·德尔梅迪奥（La Bodeguita del Medio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓜希罗
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 古巴农民（guajiro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡马奎
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: &id007
+    geographic_entity: true
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 卡马奎（Camaguey）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 施巴斯坦·莱尔多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: 施巴斯坦·莱尔多（Sebastian Lerdo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 波费里奥时代
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 170
+    line_end: 170
+    quote: “波费里奥时代”（Porfiriato）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科学家集团
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 172
+    line_end: 172
+    quote: “科学家”（científicos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥国家铁路
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 172
+    line_end: 172
+    quote: 墨西哥国家铁路
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿兹特克宫
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 阿兹特克宫（Aztec Palace）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莫里西奥·特诺里奥·特里洛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 180
+    line_end: 180
+    quote: 莫里西奥·特诺里奥·特里洛（Mauricio Tenorio Trillo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·马德罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 182
+    line_end: 182
+    quote: 弗朗西斯科·马德罗（Francisco Madero）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 潘科·维拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 182
+    line_end: 182
+    quote: 潘科·维拉（Pancho Villa）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔瓦罗·奥布里贡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 188
+    line_end: 188
+    quote: 阿尔瓦罗·奥布里贡（Álvaro Obregón）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 普卢塔库·伊莱亚斯·卡莱斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 188
+    line_end: 188
+    quote: 普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elías Calles）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔斯·瓦斯康塞洛斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: 乔斯·瓦斯康塞洛斯（José Vasconcelos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 露天学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: 露天学校（Open Air Schools）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 人民之家学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: 人民之家（La Casa del Pueblo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 迭戈·里弗拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 迭戈·里弗拉（Diego Rivera）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔斯·奥罗兹科
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 乔斯·奥罗兹科（José Orozco）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戴维·阿尔法罗·锡奎罗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 戴维·阿尔法罗·锡奎罗斯（David Alfaro Siquieros）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 公共教育秘书处
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 新公共教育秘书处（Secretariat of Public Education）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 宇宙种族
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 《宇宙种族》（La Raza Cósmica）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊比利亚美洲
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 伊比利亚美洲（Ibero-American）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 村社
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 194
+    line_end: 194
+    quote: “村社”（ejidos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉蒙·贝塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 196
+    line_end: 196
+    quote: 拉蒙·贝塔（Ramón Beteta）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥石油公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 墨西哥石油公司（Petróleos Mexicanos, PEMEX）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼努埃尔·艾维拉·卡马乔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 曼努埃尔·艾维拉·卡马乔（Manuel Ávila Camacho）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·贝兹利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 204
+    line_end: 204
+    quote: 威廉·贝兹利（William Beezley）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佩塔斯
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 204
+    line_end: 204
+    quote: “佩塔斯”（petates）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 利物浦港
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 206
+    line_end: 206
+    quote: “利物浦港”（El Puerto de Liverpool）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 铁宫
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 206
+    line_end: 206
+    quote: “铁宫”（El Palacio de Hierro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贸易中心
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 206
+    line_end: 206
+    quote: “贸易中心”（El Centro Mercantil）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊比利亚美洲展览
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 伊比利亚美洲展览（Iberoamerican Exhibition）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼努埃尔·阿马比斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 曼努埃尔·阿马比斯（Manuel Amáblis，1883—？）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥铁路职工建设联盟
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 墨西哥铁路职工建设联盟
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 警局与消防局
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 警局与消防局
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·卡索中央电话
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 安东尼奥·卡索中央电话
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥银行
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 墨西哥银行（Banco de Mexico）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科洛涅阿斯
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: “科洛涅阿斯”（colonias）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 单把犁
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 单把犁
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 别克
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 别克
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿纳瓦克
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 阿纳瓦克（Anáhuac）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家航空制造工厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 国家航空制造工厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 古斯塔沃·萨利纳斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 古斯塔沃·萨利纳斯（Gustavo Salinas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡安·吉列尔莫·维拉萨纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 胡安·吉列尔莫·维拉萨纳
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·桑塔里尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 弗朗西斯科·桑塔里尼（Francisco Santarini, 1883—1954）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿纳瓦克螺旋桨
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 阿纳瓦克螺旋桨（Anáhuac propeller）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿扎塔尔引擎
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 222
+    line_end: 222
+    quote: “阿扎塔尔”（Azatl
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 世界画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 《世界画报》（El Mundo Ilustrado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣卡洛斯学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 251
+    line_end: 251
+    quote: 圣卡洛斯学院（Academia San Carlos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·海德维斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 251
+    line_end: 251
+    quote: 安东尼奥·海德维斯（Antonio Gedovius
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·布里比斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 251
+    line_end: 251
+    quote: 安东尼奥·布里比斯卡（Antonio Bribiesca
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 女士之友
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 《女士之友》（De las Damas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔弗雷多·弗洛雷斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 阿尔弗雷多·弗洛雷斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 画报周刊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 《画报周刊》（Seminario Ilustrado
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 时代画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 《时代画报》（El Tiempo Ilustrado
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 环球报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 《环球报》（El Universal）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 公正报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 《公正报》（El Imparcial）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·雷耶斯·斯夫多蓝
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿胡维佐特之子
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 《阿胡维佐特之子》（El Hijo de El Ahuizote）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰斯·鲁塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 杰斯·鲁塔（Jesús Urueta）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 缤纷
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 《缤纷》（Multicolor）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 插画周刊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 《插画周刊》（La Ilustración Semanal）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 《墨西哥画报》（La Ilustración Mexicana）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艺术评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 《艺术评论》（Revista de Arte）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃内斯托·加西亚·卡布拉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣地亚哥·德·拉·维加
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 圣地亚哥·德·拉·维加（Santiago De la Vega, 1885—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿特纳多罗·佩雷斯·索托
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 阿特纳多罗·佩雷斯·索托
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克莱门特·马尔阿连德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 克莱门特·马尔阿连德（Clemente Islas Allende, 1892—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔弗雷多·萨斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 阿尔弗雷多·萨斯（Alfredo Zalce, 1908—2003）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 精品杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《精品杂志》（Revista de Revistas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 笑声
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《笑声》（Le Rire）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 生活在巴黎
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《生活在巴黎》（La Vie Parisien）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 无聊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《无聊》（Frivolidades）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蜿蜒
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《蜿蜒》（Zig-Zag）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 福夫鲁夫
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《福夫鲁夫》（Fufurifu）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 木偶
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 《木偶》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安德烈斯·奥迪弗雷德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 278
+    line_end: 278
+    quote: 安德烈斯·奥迪弗雷德（Andrés Audiffred, 1895—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡安·亚瑟艾克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 278
+    line_end: 278
+    quote: 胡安·亚瑟艾克（Juan Arthenack, 1891—1940）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 征服者阿德莱多
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 《征服者阿德莱多》（Adelaido el Conquistador）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 土耳其人
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 《土耳其人》（El Turco）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米格尔·科瓦鲁比亚斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 282
+    line_end: 282
+    quote: 米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 长枪党
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 282
+    line_end: 282
+    quote: 《长枪党》（La Falange）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 波利克罗米亚斯
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 282
+    line_end: 282
+    quote: 《波利克 罗米亚斯》（Policromias）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴厘岛
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 282
+    line_end: 282
+    quote: 《巴厘岛》（Island of Bali）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡洛斯·迪奥尼西奥·尼夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 三色
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 《三色》（Tricolor）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 画报杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 《画报杂志》（Revista Ilustrada）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新时代
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 《新时代》（Nueva Era）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 《画报》（El Ilustrado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 环球画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 《环球画报》（EL Universal Ilustrado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加布里埃尔·费尔南德斯·莱德斯马
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔奇·达哈特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 乔奇·达哈特（Jorge Duhart
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费尔南多·博拉尼奥斯·卡科
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 费尔南多·博拉尼奥斯·卡科
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 地图：旅游评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 《地图：旅游评论》（El Mapa:Revista de Turismo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗托图形
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 《罗托图形》（Rotográfico）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗托图像
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 《罗托图像》（Rotofoto）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·佩吉·李厄勾
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 何塞·佩吉·李厄勾（José Pagés Llergo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 今日
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 《今日》（Hoy）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊恩·布恩·托诺
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 伊恩·布恩·托诺（El Buen Tono）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托卢卡啤酒公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 托卢卡啤 酒公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 夸乌特莫克·蒙特祖玛酿酒厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 夸乌特莫克·蒙特祖玛酿酒厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥顶尖艺术公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 墨西哥顶尖艺术公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥阿努费朵拉公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 墨西哥阿努费朵拉公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥广告总公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 墨西哥广告总公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: B&G戈舍尔公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: B&G戈舍尔公司（B. & G. Goetschel）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿曼多·萨斯多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 阿曼多·萨斯多（Armando Salcedo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯托·蒙特内格罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赫尔曼·海德维斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 赫尔曼·海德维斯（German Gedovius, 1867—1937）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔贝托·加尔达诺
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·德·扎雅思
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡列塔·奥尔蒂斯·盖坦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 胡列塔·奥尔蒂斯·盖坦（Julieta Ortiz Gaitán）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奇瓦瓦矿工银行
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 奇瓦瓦矿工银行（Banco Minero de Chihuahua）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 普罗菲索药店
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 普罗菲索药店（La Drogueria de la Profesa）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马克西姆斯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 马克西姆斯（Maxim's）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马克斯·拉莫斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 马克斯·拉莫斯（Máximo Ramos
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 怡东公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 怡东公司（Excelsior Publicidad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: LBA出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: LBA出版社（LBA Publicistas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 麦克工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 麦克工作室（Mike Studio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼努埃尔·阿古斯丁·洛佩斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 曼努埃尔·阿古斯丁·洛佩斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布赫尔兄弟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 布赫尔兄弟（Bücher Brothers）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡塔尔·塔丹
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 卡塔尔·塔丹（Casa Tardan）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戈麦斯·利纳雷斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 戈麦斯·利纳雷斯（Gómes Linares
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯特森帽业
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 斯特森帽业（Stetson Hat）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 棕榈油皂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 棕榈油皂（Palmolive Soap）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西屋
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 西屋牌（Westinghouse）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 飞歌
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 飞歌牌（Philco）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胜利牌留声机
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 胜利牌留声机（Victor Phonograph）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 中国普埃布拉人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: “中国的普埃布拉人”（chinas poblanas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克罗姆
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: “克罗姆”（chromo
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥精神
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: “墨西哥精神”（Mexicanidad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 教学目标
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 312
+    line_end: 312
+    quote: “教学目标”（Enseñanza Objectiva）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉丁平版印刷
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 312
+    line_end: 312
+    quote: “拉丁平版印刷”（Litografia Latina）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥庆典
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 312
+    line_end: 312
+    quote: “墨西哥庆典”（Galas de México）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 火山传说
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 314
+    line_end: 314
+    quote: 《火山传说》（La leyenda de los volcanes）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鹰牌
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 314
+    line_end: 314
+    quote: 鹰牌(El Aguila)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊斯塔西瓦特尔火山
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 314
+    line_end: 314
+    quote: 伊斯塔西瓦特尔火山（Iztacíhuatl）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰斯·埃尔格拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 314
+    line_end: 314
+    quote: 杰斯·埃尔格拉（Jesús de la Helguera, 1910—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·戈麦斯R.
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 316
+    line_end: 316
+    quote: 安东尼奥·戈麦斯R.
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华多·卡塔诺
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 316
+    line_end: 316
+    quote: 爱德华多·卡塔诺（Eduardo Catano
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰米·萨达尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 316
+    line_end: 316
+    quote: 杰米·萨达尼（Jaime Sadurni, 1915—1988）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿曼多·德雷克斯勒
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 316
+    line_end: 316
+    quote: 阿曼多·德雷克斯勒（Armando Drechsler
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 坎蒂纳弗拉斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 坎蒂纳弗拉斯（Cantinflas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多洛雷斯·戴尔·里奥
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 多洛雷斯·戴尔·里奥（Dolores del Rio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦加斯广告
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 324
+    line_end: 324
+    quote: 瓦加斯广告（Vargas Publicidad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡安·安东尼奥·瓦加斯·奥坎波
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 324
+    line_end: 324
+    quote: 胡安·安东尼奥·瓦加斯·奥坎波
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱奥波多·门多萨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 324
+    line_end: 324
+    quote: 莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赫里伯托·安德拉德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 324
+    line_end: 324
+    quote: 赫里伯托·安德拉德
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦加斯·布里奥内斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 324
+    line_end: 324
+    quote: 胡安·安东尼奥·瓦加斯·布里奥内斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿斯·乌纳
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 333
+    line_end: 333
+    quote: 阿斯·乌纳（Ars-Una）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·阿里亚斯·伯纳尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 安东尼奥·阿里亚斯·伯纳尔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔安尼奥
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 乔安尼奥（Juanino, 1900—1989）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·里弗罗·吉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 弗朗西斯科·里弗罗·吉尔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃内斯托·瓜斯普
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞普·斯布特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 斯布特［José（Josep）Spert, 1906—1950］
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赫拉曼诺思·珀如阿
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 339
+    line_end: 339
+    quote: 赫拉曼诺思·珀如阿（Hermanos Porrùa）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安德鲁·博塔斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 339
+    line_end: 339
+    quote: 安德鲁·博塔斯（Andrés Botas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博塔斯编辑
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 339
+    line_end: 339
+    quote: 博塔斯编辑（Editorial Botas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿方索·雷耶斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 阿方索·雷耶斯（Alfonso Reyes）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马丁·路易斯·古斯曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 马丁·路易斯·古斯曼（Martín Luis Guzmán）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安尔·弗朗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 安尔·弗朗斯（Anatole France）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·玛丽亚·德·埃卡德·凯罗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 何塞·玛丽亚·德·埃卡德·凯罗斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 编辑文化
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 编辑文化（Editorial Cultura）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡里奥·托里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 胡里奥·托里（Julio Torri）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·洛拉和查韦斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 拉斐尔·洛拉和查韦斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿古斯丁·洛拉和查韦斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 阿古斯丁·洛拉和查韦斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼努埃尔·图森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 曼努埃尔·图森（Manuel Toussaint）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰拉尔多·马利洛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 杰拉尔多·马利洛（Gerardo Murillo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·迪亚斯·德·莱昂
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 弗朗西斯科·迪亚斯·德·莱昂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 书籍艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 书籍艺术学院（Escuela de Artes del Libro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉恩·查洛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 吉恩·查洛（Jean Charlot）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 小银铃
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 《小银铃：一本儿童书》（Campanitas de plata
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 《瓦哈卡》
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 《瓦哈卡》（Oaxaca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 世界印刷
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 世界印刷（Imprenta Mundial）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 文化基金会经济学刊
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 文化基金会经济学刊（Fondo de Cultura Económica）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Estridentistas
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: Estridentistas
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼努埃尔·梅普尔斯·阿瑟斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 曼努埃尔·梅普尔斯·阿瑟斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 肯·谷家
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 肯·谷家［Kyn Taniya
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚飞
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 《亚飞》（Avion）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 城市
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 《城市：五章回布尔什维克超级诗歌》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 无线电
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 《无线电》（Radio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Ediciones Estridentistas
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: Ediciones Estridentistas
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 照明者
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: 《照明者：国际先锋评论》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 地平线
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: 《地平线》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 熔炉：批评评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: '《熔炉：批评评论》（Crisol: Revista de Critica）'
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱奥波多·门迪兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: 莱奥波多·门迪兹（Leopoldo Mendez）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费曼·雷维塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: 费曼·雷维塔（Fermin Revueltas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉蒙·阿尔瓦·德·拉·加农
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 351
+    line_end: 351
+    quote: 拉蒙·阿尔瓦·德·拉·加农
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 日尔曼·利斯特·阿苏比德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 362
+    line_end: 362
+    quote: 日尔曼·利斯特·阿苏比德
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Estridentista 运动
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 362
+    line_end: 362
+    quote: 《Estridentista 运动》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 公共教育部
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 368
+    line_end: 368
+    quote: 公共教育部（Secretaría de Educación Pública, SEP）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦莱里奥·普列托
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 368
+    line_end: 368
+    quote: 瓦莱里奥·普列托（Valerio Prieto, 1882—1932）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊利亚特
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 368
+    line_end: 368
+    quote: 《伊利亚特》（Iliad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加布里埃拉·米斯特拉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 373
+    line_end: 373
+    quote: 加布里埃拉·米斯特拉尔（Gabriela Mistral）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 女性读物
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 373
+    line_end: 373
+    quote: 《女性读物》（Lecturas para Mujeres）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 教师杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 375
+    line_end: 375
+    quote: 《教师：国家文化评论》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 儿童经典读物
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 《儿童经典读物》（Lecturas clásicas para niños）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国立美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 国立美术学院（Escuela Nacional de Bellas Artes）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 造型艺术部
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 造型艺术部（Departamento de Artes Plásticas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 造型杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 388
+    line_end: 388
+    quote: 《造型》（Forma）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 三十三十集团
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 390
+    line_end: 390
+    quote: “30-30集团”
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 书的艺术
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 390
+    line_end: 390
+    quote: “书的艺术”（Artes del Libro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 美术宫
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 394
+    line_end: 394
+    quote: 美术宫（Palace of Fine Arts）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 革命艺术家和作家联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 396
+    line_end: 396
+    quote: 革命的艺术家和作家（League of Revolutionary Artists and Writers
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥书籍艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 墨西哥书籍艺术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊西多罗·奥坎普
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 伊西多罗·奥坎普（Isidoro Ocampo, 1910—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乡村教师
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 407
+    line_end: 407
+    quote: 《乡村教师》（El Maestro Rural）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥艺术与生活
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 407
+    line_end: 407
+    quote: 《墨西哥艺术与生活》（Mexican Art and Life）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新闻与宣传自治部
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 409
+    line_end: 409
+    quote: 新闻与宣传自治部
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥邮票及证券印刷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 411
+    line_end: 411
+    quote: 墨西哥邮票及证券印刷厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·彭斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 411
+    line_end: 411
+    quote: 弗朗西斯科·彭斯（Francisco Eppens, 1913—1990）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨西哥共产党
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 墨西哥共产党（The Communist Party of Mexico）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工人总工会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 工人总工会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 技工画家及雕塑家联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 技工、画家及雕塑家联盟
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 开山刀
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 《开山刀》（El Machete）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 前线对前线
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 《前线对前线》（Frente a Frente）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡洛斯·里瓦·帕拉西奥
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 卡洛斯·里瓦·帕拉西奥（Carlos Riva Palacio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 人民图形工作坊
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 大众图形工作室（Taller de Gráfica Popular
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 路易斯·阿雷纳尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 路易斯·阿雷纳尔（Luis Arenal
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保罗·希金斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 保罗·O.希金斯（Pablo O'Higgins, 1904—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔贝托·贝尔川
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 阿尔贝托·贝尔川（Alberto Beltrán, 1923—2002）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安杰尔·布雷科
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 安杰尔·布雷科（Angel Bracho, 1911—2005）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·杜萨门迪斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 弗朗西斯科·杜萨门迪斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗朗西斯科·莫拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 弗朗西斯科·莫拉（Francisco Mora, 1922—2002）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔斯·查韦斯·莫拉多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 439
+    line_end: 439
+    quote: 乔斯·查韦斯·莫拉多（José Chavez Morado, 1909—2002）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 反对战争犹豫不决的卡拉维拉斯
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 441
+    line_end: 441
+    quote: 《反对战争犹豫不决的卡拉维拉斯》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国立汽车厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 449
+    line_end: 449
+    quote: 国立汽车厂（Fábrica Nacional de Motores）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 南里奥格兰德州
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 449
+    line_end: 449
+    quote: 南里奥格兰德州（Rio Grande do Sul）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗艺术与贸易学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 453
+    line_end: 453
+    quote: 圣保罗艺术与贸易学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大众教学传播协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 453
+    line_end: 453
+    quote: 大众教学传播协会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉莫斯·德·阿泽维多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 453
+    line_end: 453
+    quote: 弗朗西斯科·德·宝拉·拉莫斯·德·阿泽维多
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多米提安·罗西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 455
+    line_end: 455
+    quote: 多米提安·罗西（Domiziano Rossi, 1865—1920）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗市剧院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 455
+    line_end: 455
+    quote: 圣保罗市剧院（Sao Paulo Municipal Theater）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗银行
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 455
+    line_end: 455
+    quote: 圣保罗银行（Banco de Sao Paulo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 特奥多·罗布拉加
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 特奥多·罗布拉加（Teodoro Braga, 1872—1935）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马努尔·帕斯塔纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 马努尔·帕斯塔纳（Manocel Pastana, 1888—？）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马拉加拉文化
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 马拉加拉文化（Marajoara culture）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保罗·赫肯霍夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 保罗·赫肯霍夫（Paulo Herkenhoff）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家美术沙龙
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 国家美术沙龙（National Salon of Fine Arts）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 圣保罗美术学院（Escola Paulista de Belas Artes）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳布与赫斯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 463
+    line_end: 463
+    quote: 劳布与赫斯（Laub&Hirth）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·格拉茨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 465
+    line_end: 465
+    quote: 约翰·格拉茨（John Graz, 1891—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 日内瓦美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 465
+    line_end: 465
+    quote: 日内瓦美术学院（École de Beaux Arts in Geneva）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 慕尼黑美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 465
+    line_end: 465
+    quote: 慕尼黑美术学院（School of Fine Arts in Munich）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 丽贾娜·戈米德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 467
+    line_end: 467
+    quote: 丽贾娜·戈米德（Regina Gomide, 1897—1973）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡西奥·门波伊
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 卡西奥·门波伊（Cassio M'Boi，1903—？）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格雷戈里·沃彻维奇克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 格雷戈里·沃彻维奇克
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代主义房屋
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: “现代主义房屋”（Casa Modernista）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 玛丽亚·塞西莉亚·洛希沃·多斯·桑托斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 473
+    line_end: 473
+    quote: 玛丽亚·塞西莉亚·洛希沃·多斯·桑托斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保利斯塔医学协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 473
+    line_end: 473
+    quote: 保利斯塔医学协会（Paulista Association of Medicine）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉萨尔·塞加尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 拉萨尔·塞加尔（Lasar Segall, 1891—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德累斯顿分离派
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 德累斯顿分离派（Dresden Secession）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 麦肯齐工程学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 麦肯齐工程学校（Mackenzie Engineering School）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利克·明林
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 亨利克·明林（Henrique Mindlin, 1911—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗拉维奥·德卡瓦略
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 弗拉维奥·德卡瓦略
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曲面家具公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 479
+    line_end: 479
+    quote: 曲面家具公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 床具专利工业
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 479
+    line_end: 479
+    quote: 床具专利工业（Indústria Cama Patente）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塞尔索·马丁内斯·卡雷拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 479
+    line_end: 479
+    quote: 塞尔索·马丁内斯·卡雷拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 邮寄名单公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 489
+    line_end: 489
+    quote: 邮寄名单公司（Addressograph-Multigraph）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格拉西公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: 格拉西公司（Companhia Grassi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 金刚
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: “金刚”（King Kong）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: 圣保罗铁路公司（Sao Paulo Railway Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 通用运输公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: 通用运输公司（General Transport Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莫吉亚铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: 莫吉亚铁路公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米卡多
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: 米卡多(Mikado)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: M.巴布克公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: M.巴布克公司（M. Buarque and Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃尔塔雷东达
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 506
+    line_end: 506
+    quote: 沃尔塔雷东达（Volta Redonda）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家汽车厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 506
+    line_end: 506
+    quote: 国家汽车厂（National Motor Factory）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 军事技术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 506
+    line_end: 506
+    quote: 军事技术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·盖德斯·穆尼斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 506
+    line_end: 506
+    quote: 安东尼奥·盖德斯·穆尼斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家航空航天公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 国家航空航天公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: M-7
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: M-7
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 派珀卡铂
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 派珀卡铂（Piper Cub）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊皮让加航空公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 伊皮让加航空公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达利·威廉姆斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 达利·威廉姆斯（Daryle Williams）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 金门国际博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 金门国际博览会（Golden Gate International Exhibition）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 明天的世界
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: “明天的世界”（World of Tomorrow）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴西建筑展
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 巴西建筑展（Brazil Builds
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 泽·卡里奥卡
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 泽·卡里奥卡（Zé Carioca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡门·米兰达
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 卡门·米兰达（Carmen Miranda）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 致候吾友
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 《致候吾友》（Saludos Amigos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯托·拉科姆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 524
+    line_end: 524
+    quote: 罗伯托·拉科姆（Roberto Lacombe
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代艺术周
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 530
+    line_end: 530
+    quote: 现代艺术周引入巴西
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃米利亚诺·迪·卡瓦尔坎蒂
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 532
+    line_end: 532
+    quote: 埃米利亚诺·迪·卡瓦尔坎蒂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥斯瓦尔德·德·安德拉德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 奥斯瓦尔德·德·安德拉德
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴西木
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 《巴西木》（Pau-Brasil）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 食人族宣言
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 《食人族宣言》（Manifesto Antropófago）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马里奥·德·安德拉德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 马里奥·德·安德拉德
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿妮塔·马尔法蒂
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 阿妮塔·马尔法蒂（Anita Malfatti, 1889—1964）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔马拉·杜·阿马拉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 塔马拉·杜·阿马拉尔（Tarsila do Amaral, 1886—1973）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保罗·梅诺蒂·皮克西亚
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: 保罗·梅诺蒂·皮克西亚
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴尔迪
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 536
+    line_end: 536
+    quote: P.M.巴尔迪（P.M.Bardi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 号角
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 536
+    line_end: 536
+    quote: 《号角》（Klaxon）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 紫色世界和其他世界
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: 《紫色世界和其他世界》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保利斯塔排版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: 保利斯塔排版公司（Typografia Paulista）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 食人族评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: 《食人族评论》（Revista de Antropofagia）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗日报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: 《圣保罗日报》（Diário de Sao Paulo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴西性
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: “Brasilidade”
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利克·格罗贝尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 亨利克·格罗贝尔（Henrique Gröbel）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·那不勒斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 何塞·那不勒斯（José Napoli）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卫兹弗罗格公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 卫兹弗罗格公司（Weiszflog and Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 移民
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 《移民》（O Imigrante）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 毛里西奥·布哈兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 毛里西奥·布哈兹
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杜普拉特公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 杜普拉特公司（Duprat and Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代排版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 现代排版公司（Typografia Moderna）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 理想排版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 理想排版公司（Typografia Ideal）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃尔文·波凯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 埃尔文·波凯（Elvino Pocai）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 我们
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 《我们》（Nos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉列尔梅·达尔梅达
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 吉列尔梅·达尔梅达（Guilherme d'Almeida）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威尔·布拉德利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 威尔·布拉德利（Will Bradley）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佛罗伦萨悲剧
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 《佛罗伦萨悲剧》（A Florentine Tragedy）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙泰罗·洛巴托
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 559
+    line_end: 559
+    quote: 何塞·本尼迪克特·蒙泰罗·洛巴托
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 白色真菌
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 559
+    line_end: 559
+    quote: 《白色真菌》（Urupês）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·瓦斯·罗德里格斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 559
+    line_end: 559
+    quote: 何塞·瓦斯·罗德里格斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴西杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 559
+    line_end: 559
+    quote: 《巴西杂志》（Revista do Brasil）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 朱韦纳尔·普拉多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 561
+    line_end: 561
+    quote: 朱韦纳尔·普拉多
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·佩姆·维埃拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 安东尼奥·佩姆·维埃拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米克·卡里奇利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 米克·卡里奇利（Mick Carnicelli, 1893—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝尔蒙特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 贝尔蒙特（Belmonte）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家出版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 国家出版公司（Companhia Editora Nacional）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙泰罗·洛巴托出版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 蒙泰罗·洛巴托出版公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·奥林匹亚
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 何塞·奥林匹亚（José Olympio）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·奥林匹亚出版书屋
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 何塞·奥林匹亚出版书屋
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·圣·罗沙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 托马斯·圣·罗沙（Tomás Santa Rosa, 1909—1956）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿里尔出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 阿里尔出版社（Ariel Editora）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 豪尔赫·阿马多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 豪尔赫·阿马多（Jorge Amado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 可可
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 《可可》（Cacáu）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 何塞·林斯·杜·瑞勾
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 何塞·林斯·杜·瑞勾
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 雷切尔·德·奎罗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 雷切尔·德·奎罗斯（Rachel de Queiroz）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格雷斯利安诺·拉莫斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 格雷斯利安诺·拉莫斯（Graciliano Ramos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贫瘠的生活
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 《贫瘠的生活》（Vidas Secas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳尔·波普
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 劳尔·波普（Raul Bopp）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼奥·德·阿尔坎塔拉·马查多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 安东尼奥·德·阿尔坎塔拉·马查多
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 百代婴儿
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 《百代婴儿》（Pathé-Baby）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 百代兄弟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 百代兄弟（Pathé Frères）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 环球书店
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 环球书店（Livraria do Globo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 环球评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 《环球评论》（Revista do Globo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 索特罗·科姆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 索特罗·科姆（Sotero Cosme, 1905—1978）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃里克·维瑞斯莫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 573
+    line_end: 573
+    quote: 埃里克·维瑞斯莫（Érico Veríssimo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 恩斯特·泽恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 恩斯特·泽恩(Ernst Zeuner)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱比锡学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 莱比锡图形艺术与书籍设计学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 木偶小说
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 577
+    line_end: 577
+    quote: 《木偶》（Fantoches）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 若昂·法赫伦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 579
+    line_end: 579
+    quote: 若昂·法赫伦（João Fahrion, 1898—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃德加·科泽
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 579
+    line_end: 579
+    quote: 埃德加·科泽（Edgar Koetz, 1913—1969）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 纳尔逊·博伊拉·费德里西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 579
+    line_end: 579
+    quote: 纳尔逊·博伊拉·费德里西
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 槌子
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: 《槌子》（O Malho）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒂科蒂科
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: O Tico-Tico
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Fon-Fon
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: Fon-Fon！
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鬼脸
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: 《鬼脸》（A Careta）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.卡洛斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: J.卡洛斯（J.Carlos,1884—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 至所有
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 《至所有》（Para Todos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡利斯托·科代罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 卡利斯托·科代罗（Calixto Cordeiro, 1877—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳尔·帕拉尼奥斯·佩德内拉斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 劳尔·帕拉尼奥斯·佩德内拉斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉斐尔·丹尼斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 拉斐尔·丹尼斯（Rafael Denis）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 毛毛雨
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 591
+    line_end: 591
+    quote: 《毛毛雨》（A Garoa）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 苹果
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 《苹果》（A Maçã）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 温贝托·德·坎波斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 温贝托·德·坎波斯（Humberto de Campos, 1886—1934）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼利亚·梅洛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 曼利亚·梅洛（Manlius Mello
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安德烈斯·格瓦拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 602
+    line_end: 602
+    quote: 安德烈斯·格瓦拉（Andrés Guevara, 1904—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 批评
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 602
+    line_end: 602
+    quote: 《批评》（Critica）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 里约片
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 602
+    line_end: 602
+    quote: 《里约片》（Folha Carioca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 十字架
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 《十字架》（O Cruzeiro）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利克·卡瓦列罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 亨利克·卡瓦列罗（Henrique Cavalleiro, 1892—1975）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥斯瓦尔多·特谢拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 奥斯瓦尔多·特谢拉（Osvaldo Teixeira, 1905—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊斯梅尔·内里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 伊斯梅 尔·内里（Ismael Neri, 1900—1934）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥若兹奥·贝伦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 奥若兹奥·贝伦（Orózio Belém, 1903—1985）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉尔伯托·加埃塔诺·法布雷加特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 吉尔伯托·加埃塔诺·法布雷加特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蝉
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 《蝉》（A Cigarra）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 尼奥米亚·莫朗·莫拉西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 尼奥米亚·莫朗·莫拉西
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 希尔德·韦伯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 604
+    line_end: 604
+    quote: 希尔德·韦伯（Hilde Weber
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 第欧根尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 613
+    line_end: 613
+    quote: 第欧根尼·德·坎波斯·艾尔斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣保罗杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 615
+    line_end: 615
+    quote: 《圣保罗》（S. Paulo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 翁贝托·德拉·拉塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 619
+    line_end: 619
+    quote: 翁贝托·德拉·拉塔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 法利奇巧克力
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 621
+    line_end: 621
+    quote: 法利奇巧克力（Falchi Chocolates）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔图兹诺
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 623
+    line_end: 623
+    quote: 塔图兹诺（Tatuzinho）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 甘蔗酒
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 623
+    line_end: 623
+    quote: 甘蔗酒（cachaça）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哥伦布印刷公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 哥伦布印刷公司（Estamparía Colombo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 雷蒙多·奥托尼·德·卡斯特罗·玛雅
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 雷蒙多·奥托尼·德·卡斯特罗·玛雅
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡里奥卡
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 卡里奥卡（Carioca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 苏萨克鲁兹香烟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 苏萨克鲁兹香烟公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达利拉
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 达利拉（Dalila）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 菲亚特力士
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 菲亚特力士（Fiat Lux）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杜晨
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 杜晨（Duchen）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 明南科拉
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 明南科拉（Minancora）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 牛奶女孩
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 牛奶女孩（Leite Moça）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊克莱切卡
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 伊克莱切卡（Eclética）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代广告公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 现代（Moderna）公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佩提纳提广告代理公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 佩提纳提广告代理公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿曼多·德阿尔梅达
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 阿曼多·德阿尔梅达（Armando D'Almeida）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 标准宣传公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 标准宣传公司（Standard Propaganda）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格扎·冯·帕特卡默
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 格扎·冯·帕特卡默男爵
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 宣传季公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 宣传季公司（Empresa de Propaganda Epoca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 电车广告公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 636
+    line_end: 636
+    quote: 电车广告公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 恩里克·明加洛夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 636
+    line_end: 636
+    quote: 恩里克·明加洛夫斯基
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿雷·法贡德斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 636
+    line_end: 636
+    quote: 阿雷·法贡德斯（Ary Fagundes
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰拉尔·奥瑟夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 636
+    line_end: 636
+    quote: 杰拉尔·奥瑟夫（Geraldo Orthof
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西奥·吉加斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 638
+    line_end: 638
+    quote: 西奥·吉加斯（Theo Gygas
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 富尔维奥·朋纳兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 638
+    line_end: 638
+    quote: 富尔维奥·朋纳兹（Fulvio Pennacchi, 1905—1992）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 皮埃尼奥·萨尔加多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 皮埃尼奥·萨尔加多（Plínio Salgado）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 原教旨主义
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 原教旨主义（Integralismo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新闻宣传部
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 642
+    line_end: 642
+    quote: 新闻宣传部（Departamento de Imprensa e Propaganda）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 洛里瓦尔·方兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 洛里瓦尔·方兹（Lourival Fontes, 1899—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡罗奥卡中心
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 卡罗奥卡中心（Centro Carioca）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 怡东报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 《怡东》（Excelsior）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科斯摩斯
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 585
+    line_end: 585
+    quote: 《科斯摩斯》（Kosmos）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新国家展览
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 514
+    line_end: 514
+    quote: 新国家展览（Exposição do Estado Novo）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿根廷的阿古斯丁·佩德罗·胡斯托将军
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 阿根廷的阿古斯丁·佩德罗·胡斯托将军
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 经济史学家科林·刘易斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 经济史学家科林·刘易斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 商业历史学家达德利·费尔普斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 22
+    line_end: 22
+    quote: 商业历史学家达德利·费尔普斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 他引用了奥的斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: 他引用了奥的斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国家收银机
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 国家收银机
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国际收割机
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 国际收割机
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 机设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 机设计
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纽约现代艺术博物馆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 30
+    line_end: 30
+    quote: 纽约现代艺术博物馆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马里内蒂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 马里内蒂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 布莱士·申德拉斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 布莱士·申德拉斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 勒·柯布西耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 勒·柯布西耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 前包豪斯总监汉斯·麦耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 前包豪斯总监汉斯·麦耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而且约瑟夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 而且约瑟夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安妮·阿尔伯斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 36
+    line_end: 36
+    quote: 安妮·阿尔伯斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 声电影公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 声电影公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 胜利留声机
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 胜利留声机
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安德伍德牌打字机
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 安德伍德牌打字机
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 手包括芙罗格拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 手包括芙罗格拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 世界末日
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 50
+    line_end: 50
+    quote: 世界末日
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·萨亚斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 58
+    line_end: 58
+    quote: ·萨亚斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 美国黑帮头子梅耶·兰斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 美国黑帮头子梅耶·兰斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贸易预科学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 64
+    line_end: 64
+    quote: 贸易预科学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贸易学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 64
+    line_end: 64
+    quote: 贸易学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 胡伯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 68
+    line_end: 68
+    quote: 胡伯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 装饰艺术风格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 装饰艺术风格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 社交
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 社交
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 建筑师
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 建筑师
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艺术与装饰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 70
+    line_end: 70
+    quote: 艺术与装饰
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 企业办公大楼百加得大厦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 企业办公大楼百加得大厦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 布里奥索公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 布里奥索公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 索耐特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 76
+    line_end: 76
+    quote: 索耐特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国立美术学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 国立美术学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 室内设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 室内设计
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 室内装饰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 室内装饰
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 前往美国追随约瑟夫·阿尔伯斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 80
+    line_end: 80
+    quote: 前往美国追随约瑟夫·阿尔伯斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一位流亡到北卡罗来纳州黑山学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 80
+    line_end: 80
+    quote: 一位流亡到北卡罗来纳州黑山学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾耶尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 艾耶尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 埃里克森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 埃里克森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃特·汤普森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 沃特·汤普森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 波希米亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 波希米亚
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 海报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 海报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 波西米亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 波西米亚
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 伦敦新闻画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 伦敦新闻画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨丘利奥
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 墨丘利奥
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 兄弟奥斯卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 兄弟奥斯卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图像
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 图像
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 美国贝蒂女孩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: 美国贝蒂女孩
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.01）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: （图29.01）
+  note: 图号引用，非知识对象。
+- name: 时尚芭莎
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 98
+    line_end: 98
+    quote: 时尚芭莎
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图29.01
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 图 29.01
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 维姆黄金利维收藏
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 维姆黄金利维收藏
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 大卫·阿尔梅达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 大卫·阿尔梅达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纽约客
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 纽约客
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 佩-佩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 佩-佩
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 讨论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 讨论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 古巴黑人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 113
+    line_end: 113
+    quote: 古巴黑人
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 雕塑家协会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 雕塑家协会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 零售集团
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 零售集团
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔斯·曼努埃尔·阿科斯塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 乔斯·曼努埃尔·阿科斯塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 美国软饮料品牌橘子汁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 美国软饮料品牌橘子汁
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 科利尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 科利尔
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 名利场
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 名利场
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 读者文摘
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 读者文摘
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 生活杂志
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 生活杂志
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.02）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: （图29.02）
+  note: 图号引用，非知识对象。
+- name: （图29.03）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: （图29.03）
+  note: 图号引用，非知识对象。
+- name: 像蒂沃利啤酒
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 119
+    line_end: 119
+    quote: 像蒂沃利啤酒
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.04）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 119
+    line_end: 119
+    quote: （图29.04）
+  note: 图号引用，非知识对象。
+- name: 图29.02
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 124
+    line_end: 124
+    quote: 图 29.02
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 维姬黄金利维收藏
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 124
+    line_end: 124
+    quote: 维姬黄金利维收藏
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图形宣传
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 126
+    line_end: 126
+    quote: 图形宣传
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 宣传局
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 126
+    line_end: 126
+    quote: 宣传局
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 中包括小说家兼音乐学者阿列霍·卡彭蒂尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 中包括小说家兼音乐学者阿列霍·卡彭蒂尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 新艺术
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图29.03
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 136
+    line_end: 136
+    quote: 图 29.03
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 生活
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 136
+    line_end: 136
+    quote: 生活
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图29.04
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 143
+    line_end: 143
+    quote: 图 29.04
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 豪华剧院包括现代电影院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 148
+    line_end: 148
+    quote: 豪华剧院包括现代电影院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴里奥斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 巴里奥斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿隆索
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 阿隆索
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 瓦加斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 瓦加斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 演员豪尔赫·尼格列夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 演员豪尔赫·尼格列夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 于加里·库珀
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 于加里·库珀
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 广场
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 广场
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 林肯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 林肯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 佛罗里达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 佛罗里达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 来自古巴中部卡马奎
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 来自古巴中部卡马奎
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 某个古巴农民
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 某个古巴农民
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 波费里奥·迪亚斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: 波费里奥·迪亚斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 年推翻了对手施巴斯坦·莱尔多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: 年推翻了对手施巴斯坦·莱尔多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 科学家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 172
+    line_end: 172
+    quote: 科学家
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 机械馆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 机械馆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 立法院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 180
+    line_end: 180
+    quote: 立法院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 领袖弗朗西斯科·马德罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 182
+    line_end: 182
+    quote: 领袖弗朗西斯科·马德罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 埃米利亚诺·萨帕塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 182
+    line_end: 182
+    quote: 埃米利亚诺·萨帕塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马德罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 184
+    line_end: 184
+    quote: 马德罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 给下一任新总统普卢塔库·伊莱亚斯·卡莱斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 188
+    line_end: 188
+    quote: 给下一任新总统普卢塔库·伊莱亚斯·卡莱斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 政治人物乔斯·瓦斯康塞洛斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: 政治人物乔斯·瓦斯康塞洛斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 人民之家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: 人民之家
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新公共教育秘书处
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 192
+    line_end: 192
+    quote: 新公共教育秘书处
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 土地改革一直等到拉扎罗·卡德纳斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 194
+    line_end: 194
+    quote: 土地改革一直等到拉扎罗·卡德纳斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一名要员拉蒙·贝塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 196
+    line_end: 196
+    quote: 一名要员拉蒙·贝塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 集体农庄
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 198
+    line_end: 198
+    quote: 集体农庄
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约瑟夫·斯大林
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 198
+    line_end: 198
+    quote: 约瑟夫·斯大林
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 政敌莱昂·托洛茨基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 198
+    line_end: 198
+    quote: 政敌莱昂·托洛茨基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包豪斯前任校长汉斯·麦耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 198
+    line_end: 198
+    quote: 包豪斯前任校长汉斯·麦耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西班牙塞利维亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 西班牙塞利维亚
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 基于某个纳瓦特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 基于某个纳瓦特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 消防局
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 消防局
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 电话局
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 电话局
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 1937年前
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 1937年前
+  note: 相对年代表述，非命名对象。
+- name: 卡兰萨总统授权成立国家航空制造工厂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 卡兰萨总统授权成立国家航空制造工厂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 领导古斯塔沃·萨利纳斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 领导古斯塔沃·萨利纳斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 世界画报周刊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 世界画报周刊
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.05）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: （图29.05）
+  note: 图号引用，非知识对象。
+- name: 图29.05
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 248
+    line_end: 248
+    quote: 图29.05
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 两份报纸均由拉斐尔·雷耶斯·斯夫多蓝
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 两份报纸均由拉斐尔·雷耶斯·斯夫多蓝
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔斯·瓜达卢佩·波萨达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 乔斯·瓜达卢佩·波萨达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新闻记者兼学者杰斯·鲁塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 新闻记者兼学者杰斯·鲁塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 现代评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 现代评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 世纪之末
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 259
+    line_end: 259
+    quote: 世纪之末
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.06）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 259
+    line_end: 259
+    quote: （图29.06）
+  note: 图号引用，非知识对象。
+- name: 中包括诺瓦利斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 中包括诺瓦利斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 波德莱尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 波德莱尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 爱伦·坡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 爱伦·坡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 鲁本·达里奥
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 鲁本·达里奥
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 首席艺术家奥博利·比亚兹莱
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 首席艺术家奥博利·比亚兹莱
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 黄皮书
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 黄皮书
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图29.06
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 267
+    line_end: 267
+    quote: 图 29.06
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 波利克 罗米亚斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 282
+    line_end: 282
+    quote: 波利克 罗米亚斯
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 怡东
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 怡东
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 记者何塞·佩吉·李厄勾
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 记者何塞·佩吉·李厄勾
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: USSR
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: USSR
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 超级图像杂志
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 290
+    line_end: 290
+    quote: 超级图像杂志
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 里克·萨洛蒙
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 290
+    line_end: 290
+    quote: 里克·萨洛蒙
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿曼诺克斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 290
+    line_end: 290
+    quote: 阿曼诺克斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 覆盖胡阿斯缇卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 290
+    line_end: 290
+    quote: 覆盖胡阿斯缇卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 烟草公司伊恩·布恩·托诺
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 烟草公司伊恩·布恩·托诺
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 酒公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 酒公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 些广告公司包括墨西哥顶尖艺术公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 些广告公司包括墨西哥顶尖艺术公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 戈舍尔公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 戈舍尔公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·弗洛雷斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: ·弗洛雷斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 就受雇于印刷商阿曼多·萨斯多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 就受雇于印刷商阿曼多·萨斯多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿尔贝托·弗洛雷斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 阿尔贝托·弗洛雷斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 广告公司还包括怡东公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 广告公司还包括怡东公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 出版社
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 出版社
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 凯武
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 凯武
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 男士服装公司布赫尔兄弟
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 男士服装公司布赫尔兄弟
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 得想起德国海报艺术家路德维希·霍尔韦因
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 得想起德国海报艺术家路德维希·霍尔韦因
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 男士帽子零售商卡塔尔·塔丹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 男士帽子零售商卡塔尔·塔丹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉尔特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 吉尔特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 查尔斯·格斯马尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 查尔斯·格斯马尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 詹姆斯·德克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 詹姆斯·德克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 箭领人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 箭领人
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 墨西哥骑手
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 墨西哥骑手
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 普埃布拉人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 普埃布拉人
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西屋牌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 西屋牌
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 飞歌牌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 飞歌牌
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 箭领牌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 箭领牌
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一个源自伊斯塔西瓦特尔火山
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 314
+    line_end: 314
+    quote: 一个源自伊斯塔西瓦特尔火山
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔奇·内格雷特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 乔奇·内格雷特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 洛雷斯·戴尔·里奥
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 洛雷斯·戴尔·里奥
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.07）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: （图29.07）
+  note: 图号引用，非知识对象。
+- name: 图29.07
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 330
+    line_end: 330
+    quote: 图 29.07
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 这是细节
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 330
+    line_end: 330
+    quote: 这是细节
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 雷诺曾受约翰·哈特菲尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 335
+    line_end: 335
+    quote: 雷诺曾受约翰·哈特菲尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 由赫拉曼诺思·珀如阿
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 339
+    line_end: 339
+    quote: 由赫拉曼诺思·珀如阿
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 散文家阿方索·雷耶斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 散文家阿方索·雷耶斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 外籍作家还包括安尔·弗朗斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 外籍作家还包括安尔·弗朗斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 保罗·维莱因
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 保罗·维莱因
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 主义作家何塞·玛丽亚·德·埃卡德·凯罗斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 341
+    line_end: 341
+    quote: 主义作家何塞·玛丽亚·德·埃卡德·凯罗斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 查韦斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 查韦斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家曼努埃尔·图森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 历史学家曼努埃尔·图森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·马利洛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: ·马利洛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 笔名阿托博士出版
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 笔名阿托博士出版
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 通过法国艺术家吉恩·查洛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 通过法国艺术家吉恩·查洛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿瑟维思
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 阿瑟维思
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 他还为成立于后革命时期
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 他还为成立于后革命时期
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 另一个出版公司世界印刷
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 另一个出版公司世界印刷
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 小银铃：一本儿童书
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 小银铃：一本儿童书
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 瓦哈卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 343
+    line_end: 343
+    quote: 瓦哈卡
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 路易斯·金塔尼利亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 路易斯·金塔尼利亚
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 城市：五章回布尔什维克超级诗歌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 345
+    line_end: 345
+    quote: 城市：五章回布尔什维克超级诗歌
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: ·门迪兹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: ·门迪兹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 照明者：国际先锋评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: 照明者：国际先锋评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图 29.08）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 347
+    line_end: 347
+    quote: （图 29.08）
+  note: 图号引用，非知识对象。
+- name: 亚历山大·罗琴科
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 351
+    line_end: 351
+    quote: 亚历山大·罗琴科
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图29.08
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 358
+    line_end: 358
+    quote: 图 29.08
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 得到韦拉克鲁斯州州长
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 360
+    line_end: 360
+    quote: 得到韦拉克鲁斯州州长
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 流行平面工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 362
+    line_end: 362
+    quote: 流行平面工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马努蒂尔乌斯·奥尔德斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 368
+    line_end: 368
+    quote: 马努蒂尔乌斯·奥尔德斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 凯尔姆斯科特出版社
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 368
+    line_end: 368
+    quote: 凯尔姆斯科特出版社
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 智利诗人兼教育家加布里埃拉·米斯特拉尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 373
+    line_end: 373
+    quote: 智利诗人兼教育家加布里埃拉·米斯特拉尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 迭戈·里维拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 375
+    line_end: 375
+    quote: 迭戈·里维拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 教师：国家文化评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 375
+    line_end: 375
+    quote: 教师：国家文化评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.09）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 375
+    line_end: 375
+    quote: （图29.09）
+  note: 图号引用，非知识对象。
+- name: （图29.10）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: （图29.10）
+  note: 图号引用，非知识对象。
+- name: 图29.10
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 383
+    line_end: 383
+    quote: 图 29.10
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 法国艺术家让·夏洛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 386
+    line_end: 386
+    quote: 法国艺术家让·夏洛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 造型
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 388
+    line_end: 388
+    quote: 造型
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 390
+    line_end: 390
+    quote: 艺术
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新版式主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 392
+    line_end: 392
+    quote: 新版式主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 李兹斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 392
+    line_end: 392
+    quote: 李兹斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 罗琴科到奇措德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 392
+    line_end: 392
+    quote: 罗琴科到奇措德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纳吉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 392
+    line_end: 392
+    quote: 纳吉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.11）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 392
+    line_end: 392
+    quote: （图29.11）
+  note: 图号引用，非知识对象。
+- name: 资助成立墨西哥书籍艺术学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 资助成立墨西哥书籍艺术学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 工人教育部
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 工人教育部
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图29.11
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 404
+    line_end: 404
+    quote: 图 29.11
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 建设中的苏联
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 407
+    line_end: 407
+    quote: 建设中的苏联
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.12）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 411
+    line_end: 411
+    quote: （图29.12）
+  note: 图号引用，非知识对象。
+- name: 图29.12
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 417
+    line_end: 417
+    quote: 图 29.12
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 包括泽维尔·格雷罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 包括泽维尔·格雷罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 戴维·锡奎罗斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 戴维·锡奎罗斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔斯·克莱芒特·奥罗兹科
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 乔斯·克莱芒特·奥罗兹科
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 曼努埃尔·马尼拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 曼努埃尔·马尼拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 瓜达卢·佩波萨达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 瓜达卢·佩波萨达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 其中一些是插画形式的讽刺寇里多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 其中一些是插画形式的讽刺寇里多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 彩色
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: 彩色
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.13）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 422
+    line_end: 422
+    quote: （图29.13）
+  note: 图号引用，非知识对象。
+- name: 图29.13
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 428
+    line_end: 428
+    quote: 图29.13
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 普卢塔库·卡莱斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 普卢塔库·卡莱斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 大众前线
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 大众前线
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 骷髅
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 骷髅
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新任国家革命党
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 新任国家革命党
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 主席卡洛斯·里瓦·帕拉西奥
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 主席卡洛斯·里瓦·帕拉西奥
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 1938年前
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 437
+    line_end: 437
+    quote: 1938年前
+  note: 相对年代表述，非命名对象。
+- name: 多彩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 441
+    line_end: 441
+    quote: 多彩
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 巴西最南部州南里奥格兰德州
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 449
+    line_end: 449
+    quote: 巴西最南部州南里奥格兰德州
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国家体制
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 449
+    line_end: 449
+    quote: 国家体制
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贸易学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 453
+    line_end: 453
+    quote: 贸易学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贝伦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 贝伦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 显地受到该地区前哥伦比亚时代马拉加拉文化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 显地受到该地区前哥伦比亚时代马拉加拉文化
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 学者保罗·赫肯霍夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 457
+    line_end: 457
+    quote: 学者保罗·赫肯霍夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 韦奇伍德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 459
+    line_end: 459
+    quote: 韦奇伍德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 463
+    line_end: 463
+    quote: 赫斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 路德维希·霍尔温
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 465
+    line_end: 465
+    quote: 路德维希·霍尔温
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包括俄罗斯移民建筑师格雷戈里·沃彻维奇克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 包括俄罗斯移民建筑师格雷戈里·沃彻维奇克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 斯·桑托斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 473
+    line_end: 473
+    quote: 斯·桑托斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 执教于麦肯齐工程学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 执教于麦肯齐工程学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 海伍德·韦克菲尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 477
+    line_end: 477
+    quote: 海伍德·韦克菲尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 另一家家具公司床具专利工业
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 479
+    line_end: 479
+    quote: 另一家家具公司床具专利工业
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 南里奥格兰德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 483
+    line_end: 483
+    quote: 南里奥格兰德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 尽管直到新国家体制
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 485
+    line_end: 485
+    quote: 尽管直到新国家体制
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 胶木
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 489
+    line_end: 489
+    quote: 胶木
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 子公司通用运输公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: 子公司通用运输公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图29.14
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 497
+    line_end: 497
+    quote: 图29.14
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 该公司生产了一种名为米卡多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: 该公司生产了一种名为米卡多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴布克公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: 巴布克公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.14）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 500
+    line_end: 500
+    quote: （图29.14）
+  note: 图号引用，非知识对象。
+- name: 法国航空学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 法国航空学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 类似于派珀卡铂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 类似于派珀卡铂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 初级
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 初级
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 中级
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 中级
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 布鲁塞尔世博会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 514
+    line_end: 514
+    quote: 布鲁塞尔世博会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家达利·威廉姆斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 历史学家达利·威廉姆斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 旧金山金门国际博览会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 旧金山金门国际博览会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 世界
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 世界
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纽约世界博览会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 纽约世界博览会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 葡萄牙世界博览会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 葡萄牙世界博览会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 者安东尼奥·德奥利维拉·萨拉查
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 者安东尼奥·德奥利维拉·萨拉查
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新殖民地风格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 518
+    line_end: 518
+    quote: 新殖民地风格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 美国式
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 518
+    line_end: 518
+    quote: 美国式
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 现代艺术博物馆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 现代艺术博物馆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 富兰克林·罗斯福
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 富兰克林·罗斯福
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 华特·迪士尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 华特·迪士尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 动画角色巴西鹦鹉泽·卡里奥卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 动画角色巴西鹦鹉泽·卡里奥卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 灵感来自巴西漫画家卡洛斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 灵感来自巴西漫画家卡洛斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西辣妹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 巴西辣妹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 歌手卡门·米兰达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 522
+    line_end: 522
+    quote: 歌手卡门·米兰达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国际展览会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 530
+    line_end: 530
+    quote: 国际展览会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 术周组织者之一埃米利亚诺·迪·卡瓦尔坎蒂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 532
+    line_end: 532
+    quote: 术周组织者之一埃米利亚诺·迪·卡瓦尔坎蒂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: Macunaíma
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 534
+    line_end: 534
+    quote: Macunaíma
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图29.15
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 544
+    line_end: 544
+    quote: 图 29.15
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 塔玛拉·杜·阿马拉尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 547
+    line_end: 547
+    quote: 塔玛拉·杜·阿马拉尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 他公司还包括杜普拉特公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 他公司还包括杜普拉特公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 少女
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 551
+    line_end: 551
+    quote: 少女
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计师威尔·布拉德利
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 设计师威尔·布拉德利
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 埃米利亚诺·德·卡瓦尔坎蒂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 埃米利亚诺·德·卡瓦尔坎蒂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 雷丁监狱之歌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 雷丁监狱之歌
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 中包括安东尼奥·佩姆·维埃拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 中包括安东尼奥·佩姆·维埃拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 他将与朱韦纳尔·普拉多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 563
+    line_end: 563
+    quote: 他将与朱韦纳尔·普拉多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 第一家出版公司蒙泰罗·洛巴托出版公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 第一家出版公司蒙泰罗·洛巴托出版公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包括何塞·奥林匹亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 包括何塞·奥林匹亚
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 1930年前
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 565
+    line_end: 565
+    quote: 1930年前
+  note: 相对年代表述，非命名对象。
+- name: 其中两本是豪尔赫·阿马多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 其中两本是豪尔赫·阿马多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 诗人劳尔·波普
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 诗人劳尔·波普
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 批评家兼散文家吉列尔梅·德·阿尔梅达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 批评家兼散文家吉列尔梅·德·阿尔梅达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 以及安东尼奥·德·阿尔坎塔拉·马查多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 以及安东尼奥·德·阿尔坎塔拉·马查多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 标题取自百代兄弟
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 569
+    line_end: 569
+    quote: 标题取自百代兄弟
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 于南里奥格兰德州省
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 于南里奥格兰德州省
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿雷格里港
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 阿雷格里港
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 小说家埃里克·维瑞斯莫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 573
+    line_end: 573
+    quote: 小说家埃里克·维瑞斯莫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 书籍设计学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 书籍设计学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 简·奇措德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 简·奇措德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 教师瓦特·蒂曼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 教师瓦特·蒂曼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 意大利漫画家昂格洛·阿戈斯蒂尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 583
+    line_end: 583
+    quote: 意大利漫画家昂格洛·阿戈斯蒂尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 亨利克·弗洛伊斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 583
+    line_end: 583
+    quote: 亨利克·弗洛伊斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 画报评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 583
+    line_end: 583
+    quote: 画报评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 何塞·卡洛斯·德·布里托·厄·寸哈
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 587
+    line_end: 587
+    quote: 何塞·卡洛斯·德·布里托·厄·寸哈
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 利斯托
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 利斯托
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 根据艺术史学家拉斐尔·丹尼斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 根据艺术史学家拉斐尔·丹尼斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西插图
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: 巴西插图
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图 29.16）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 589
+    line_end: 589
+    quote: （图 29.16）
+  note: 图号引用，非知识对象。
+- name: 图29.16
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 597
+    line_end: 597
+    quote: 图 29.16
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 笔名伊万
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 笔名伊万
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图29.17）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 602
+    line_end: 602
+    quote: （图29.17）
+  note: 图号引用，非知识对象。
+- name: 图29.17
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 610
+    line_end: 610
+    quote: 图 29.17
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 画家兼设计师第欧根尼·德·坎波斯·艾尔斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 613
+    line_end: 613
+    quote: 画家兼设计师第欧根尼·德·坎波斯·艾尔斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 作第欧根尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 613
+    line_end: 613
+    quote: 作第欧根尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 圣保罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 615
+    line_end: 615
+    quote: 圣保罗
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图29.18）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 623
+    line_end: 623
+    quote: （图29.18）
+  note: 图号引用，非知识对象。
+- name: 图29.18
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 629
+    line_end: 629
+    quote: 图 29.18
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 小埃德森·罗塔尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 629
+    line_end: 629
+    quote: 小埃德森·罗塔尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·奥托尼·德·卡斯特罗·玛雅
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: ·奥托尼·德·卡斯特罗·玛雅
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 莎乐美
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 莎乐美
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 玛丽
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 玛丽
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥德特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 奥德特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 塞尔玛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 塞尔玛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 戴安娜
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 戴安娜
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约兰达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 约兰达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 现代
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 现代
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·德阿尔梅达
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: ·德阿尔梅达
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃尔特·汤普森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 沃尔特·汤普森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 艾尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 作家皮埃尼奥·萨尔加多
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 作家皮埃尼奥·萨尔加多
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 基奇纳爵士
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 基奇纳爵士
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 山姆大叔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 山姆大叔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西需要你
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 巴西需要你
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 詹姆斯·蒙哥马利·弗拉格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 詹姆斯·蒙哥马利·弗拉格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卡桑德尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 卡桑德尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约瑟夫·宾德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 约瑟夫·宾德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 爱德华·麦克奈特·考弗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 爱德华·麦克奈特·考弗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西城市规划大会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 巴西城市规划大会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西国会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 巴西国会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 劳埃德·休斯特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 劳埃德·休斯特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 威尔逊·苏兹甘
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 威尔逊·苏兹甘
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 桑福德·莫斯克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 桑福德·莫斯克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 剑桥拉美史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 剑桥拉美史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 拉丁美洲的工业化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 拉丁美洲的工业化
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 圣保罗的工业化，1880—1945
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 圣保罗的工业化，1880—1945
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 巴西产业：起源与发展
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 巴西产业：起源与发展
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨西哥的工业革命
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 墨西哥的工业革命
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 巴西的现代家具
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 巴西的现代家具
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 索·丹尼斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 索·丹尼斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奇科·赫蒙·德·梅洛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 奇科·赫蒙·德·梅洛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 维奇·古德·列维
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 维奇·古德·列维
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 史蒂芬·赫勒
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 史蒂芬·赫勒
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 朱丽叶·奥尔蒂斯·盖坦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 朱丽叶·奥尔蒂斯·盖坦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 夸乌特莫克·梅迪纳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 夸乌特莫克·梅迪纳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卢兹·德·卡门·维尔希斯·艾斯奎尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 卢兹·德·卡门·维尔希斯·艾斯奎尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔瓦尼·特罗科尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 乔瓦尼·特罗科尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 流行图形研讨会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 流行图形研讨会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴西设计之前的设计，1870年至1960年平面设计史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 巴西设计之前的设计，1870年至1960年平面设计史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计史介绍
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 设计史介绍
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 巴西平面设计年代表
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 巴西平面设计年代表
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 古巴风格：来自设计黄金时代的图形
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 古巴风格：来自设计黄金时代的图形
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 欲望的形象：墨西哥插画出版的艺术与广告（1894—1939）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 欲望的形象：墨西哥插画出版的艺术与广告（1894—1939）
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计之前的设计：平面设计在墨西哥，1920—1960
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 设计之前的设计：平面设计在墨西哥，1920—1960
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨西哥平面设计史，1910—2010
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 墨西哥平面设计史，1910—2010
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨西哥平面设计百年，1900—2000
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id003
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 墨西哥平面设计百年，1900—2000
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。

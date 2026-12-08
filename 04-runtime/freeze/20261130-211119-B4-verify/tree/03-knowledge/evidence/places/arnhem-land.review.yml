@@ -1,0 +1,46 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: arnhem-land
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-arnhem-land-001
+  claim_ids:
+  - clm-arnhem-land-01
+  stance: supports
+  support_review: 译名与括注一对一，无歧义。
+- evidence_id: evd-arnhem-land-002
+  claim_ids:
+  - clm-arnhem-land-02
+  stance: supports
+  support_review: 「澳大利亚北部」字面给出国别，无需推断。
+- evidence_id: evd-arnhem-land-003
+  claim_ids:
+  - clm-arnhem-land-03
+  stance: supports
+  support_review: 「北部」是方位，原文未给领地名，故只记 spatial_scope。
+- evidence_id: evd-arnhem-land-004
+  claim_ids:
+  - clm-arnhem-land-04
+  stance: supports
+  support_review: 「岩石艺术尤其丰富」同时给出类型与丰度判断，两部分都出自原文，不属外加。
+- evidence_id: evd-arnhem-land-005
+  claim_ids:
+  - clm-arnhem-land-05
+  stance: supports
+  support_review: 数量与门类同出一句。「数百处遗迹」是遗址点数，「上千幅图画」是图像数，单位不同，本行只照录，不作换算也不相加。
+- evidence_id: evd-arnhem-land-006
+  claim_ids:
+  - clm-arnhem-land-06
+  stance: supports
+  support_review: 「原住民艺术家们」是群体指称，原文未给任何族属名或人名，故只记到 associated_persons 的群体层面，不成人物卡。
+- evidence_id: evd-arnhem-land-007
+  claim_ids:
+  - clm-arnhem-land-07
+  stance: supports
+  support_review: 「尤其丰富」是相对判断，基准是同段此前列举的印度与欧莱里，原文未给任何数量比较，故不作排名。
+- evidence_id: evd-arnhem-land-008
+  claim_ids:
+  - clm-arnhem-land-08
+  stance: supports
+  support_review: 「不夸张地说」是原文自带的修辞标记，作者在声明此句为修辞而非测量。本行记录该表述的性质，防止后续把数量当统计值引用。

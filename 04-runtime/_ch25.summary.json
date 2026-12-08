@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch25-central-eastern-europe\\ch25-central-eastern-europe.md",
+  "lines": 1134,
+  "sections": 52,
+  "paragraphs": 377,
+  "candidates": 533,
+  "by_kind": {
+    "paren_gloss": 299,
+    "title_quote": 172,
+    "figure_ref": 28,
+    "figure_caption": 27,
+    "credit": 7
+  },
+  "damage": 64,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 62,
+    "R3_orphan_head": 1
+  }
+}

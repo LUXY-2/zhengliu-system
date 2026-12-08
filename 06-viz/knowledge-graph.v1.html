@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识图谱 · 设计史第 1 章</title>
+<style>
+:root{
+  --bg:#f6f8fb; --panel:#ffffff; --ink:#1e2a3a; --ink2:#4a5a6e; --ink3:#8494a8;
+  --line:#dde5ef; --line2:#e8eef6;
+  --hub:#1d4f8c; --hub-hi:#2a6bb8;
+  --formal:#9aacbf; --pending:#dda23a; --belong:#e6ecf4;
+  --ok:#1f9254; --warn:#c07a12;
+  --sel:#1d6fd6;
+  --shadow:0 1px 2px rgba(16,32,56,.05),0 8px 24px rgba(16,32,56,.06);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg); color:var(--ink); display:flex; flex-direction:column;
+  font:13px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+  -webkit-font-smoothing:antialiased; overflow:hidden;
+}
+/* ── 顶栏 ── */
+header{padding:16px 22px 12px;background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+h1{margin:0;font-size:18px;font-weight:650;letter-spacing:.2px;display:flex;align-items:baseline;gap:10px}
+h1 small{font-weight:400;font-size:11.5px;color:var(--ink3);letter-spacing:0}
+.stats{margin:5px 0 0;font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:600}
+.stats i{font-style:normal;color:var(--ink3);margin:0 7px}
+/* ── 工具条 ── */
+.tools{padding:11px 22px;background:var(--panel);border-bottom:1px solid var(--line);display:flex;
+  align-items:center;gap:14px;flex-wrap:wrap;flex:none}
+.search{position:relative;flex:1 1 260px;max-width:340px}
+.search input{width:100%;height:32px;padding:0 30px 0 31px;border:1px solid #d5dfeb;border-radius:7px;
+  background:#fbfcfe;font:inherit;font-size:12.5px;color:var(--ink);outline:none;transition:.15s}
+.search input:focus{border-color:#9dc2ef;background:#fff;box-shadow:0 0 0 3px rgba(45,120,220,.1)}
+.search svg{position:absolute;left:10px;top:9px;width:14px;height:14px;stroke:#9aabbd;fill:none;stroke-width:1.8}
+.search .clear{position:absolute;right:8px;top:7px;width:18px;height:18px;border:0;background:#e8eef6;
+  border-radius:50%;color:#7b8ca0;cursor:pointer;font-size:12px;line-height:1;display:none;padding:0}
+.search .clear:hover{background:#dbe5f0;color:#43566d}
+.toggles{display:flex;gap:2px;flex-wrap:wrap}
+.tg{display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 8px;border-radius:6px;
+  font-size:12px;color:var(--ink2);cursor:pointer;user-select:none;border:1px solid transparent;transition:.12s}
+.tg:hover{background:#f2f6fb}
+.tg input{appearance:none;width:13px;height:13px;margin:0;border:1.4px solid #b9c6d6;border-radius:3px;
+  background:#fff;cursor:pointer;position:relative;flex:none}
+.tg input:checked{background:var(--hub);border-color:var(--hub)}
+.tg input:checked::after{content:"";position:absolute;left:3.4px;top:.6px;width:5px;height:8.5px;
+  border:solid #fff;border-width:0 1.8px 1.8px 0;transform:rotate(42deg)}
+.tg .sw{width:15px;height:0;border-top-width:2px;border-top-style:solid;flex:none}
+.btn{height:32px;padding:0 14px;border:1px solid #d5dfeb;background:#fff;border-radius:7px;font:inherit;
+  font-size:12px;color:var(--ink2);cursor:pointer;transition:.12s;white-space:nowrap}
+.btn:hover{border-color:#b9cde4;color:var(--ink);background:#fbfdff}
+.btn:active{transform:translateY(.5px)}
+.count{margin-left:auto;font-size:11.5px;color:var(--ink3);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* ── 图例 ── */
+.legend{padding:8px 22px;background:#fff;border-bottom:1px solid var(--line2);display:flex;
+  align-items:center;gap:18px;flex-wrap:wrap;font-size:11.5px;color:var(--ink3);flex:none}
+.legend i{display:inline-flex;align-items:center;gap:6px;font-style:normal;color:var(--ink2)}
+.legend svg{flex:none}
+.legend .tip{color:var(--ink3);margin-left:auto;font-size:11px}
+.legend .vline{width:1px;height:12px;background:var(--line)}
+.tlegend{display:flex;gap:11px;flex-wrap:wrap}
+.tlegend i{gap:5px;font-size:11.5px;color:var(--ink2)}
+.tdot{width:8px;height:8px;border-radius:2px;flex:none}
+/* ── 主区 ── */
+main{flex:1;display:flex;min-height:0}
+#stage{flex:1;position:relative;min-width:0;background:
+  radial-gradient(circle at 1px 1px,#dfe7f1 1px,transparent 0) 0 0/24px 24px,var(--bg);
+  cursor:grab;overflow:hidden}
+#stage.panning{cursor:grabbing}
+svg#canvas{display:block;width:100%;height:100%;touch-action:none;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+.node{cursor:pointer}
+.node text{pointer-events:none;user-select:none}
+.lbl{paint-order:stroke;stroke:#f6f8fb;stroke-width:3px;stroke-linejoin:round}
+.hub rect{transition:filter .15s}
+.hub:hover rect{filter:brightness(1.12)}
+.dim{opacity:.16}
+.fade{opacity:.1}
+.hit circle,.hit rect{stroke:#1d6fd6!important;stroke-width:2.2!important}
+.zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;gap:6px;z-index:5}
+.zoom button{width:30px;height:30px;border:1px solid var(--line);background:#fff;border-radius:7px;
+  cursor:pointer;color:var(--ink2);font-size:15px;line-height:1;box-shadow:var(--shadow);padding:0}
+.zoom button:hover{color:var(--hub);border-color:#b9cde4}
+#empty{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:var(--ink3);
+  font-size:12.5px;display:none;text-align:center;line-height:1.8}
+/* ── 右侧详情 ── */
+#side{width:326px;flex:none;background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;
+  padding:18px 20px 40px}
+#side::-webkit-scrollbar{width:8px}
+#side::-webkit-scrollbar-thumb{background:#dbe4ef;border-radius:4px}
+.side-h{font-size:15px;font-weight:650;margin:0 0 8px;line-height:1.4}
+.side-sub{font-size:11.5px;color:var(--ink3);margin:-4px 0 14px}
+.side-p{font-size:12.5px;color:var(--ink2);line-height:1.85;margin:0 0 10px}
+.side-p b{color:var(--ink)}
+.side-p code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;background:#f1f5fa;
+  padding:1px 4px;border-radius:3px;color:#48607a}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.bdg{font-size:11px;padding:2px 8px;border-radius:20px;background:#eef3fa;color:#3d5a7a;white-space:nowrap}
+.bdg.ok{background:#e7f6ec;color:#1a7a46}
+.bdg.warn{background:#fdf2e0;color:#a4650c}
+.bdg.type{background:#eaf0fb;color:#2b5fa5}
+.quote{margin:12px 0 16px;padding:10px 12px;background:#f7fafd;border-left:2px solid #cfdcec;
+  border-radius:0 6px 6px 0;font-size:12.5px;color:#37485d;line-height:1.8}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line2);
+  border:1px solid var(--line2);border-radius:8px;overflow:hidden;margin:0 0 16px}
+.metrics div{background:#fff;padding:9px 10px}
+.metrics b{display:block;font-size:17px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.2}
+.metrics span{font-size:10.5px;color:var(--ink3)}
+.kv{margin:0 0 6px;font-size:12px;display:flex;gap:8px}
+.kv dt{color:var(--ink3);flex:none;width:56px}
+.kv dd{margin:0;color:var(--ink2);word-break:break-all}
+.sect{margin:18px 0 8px;font-size:11px;font-weight:600;color:var(--ink3);letter-spacing:.8px;
+  text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.sect::after{content:"";flex:1;height:1px;background:var(--line2)}
+.rel{display:block;width:100%;text-align:left;border:1px solid var(--line2);background:#fff;
+  border-radius:7px;padding:7px 9px;margin-bottom:6px;cursor:pointer;font:inherit;transition:.12s}
+.rel:hover{border-color:#bfd4ec;background:#fbfdff}
+.rel .t{font-size:12px;color:var(--ink);display:flex;align-items:center;gap:6px}
+.rel .m{font-size:10.5px;color:var(--ink3);margin-top:2px}
+.rel .p{color:#2b5fa5;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px}
+.dot{width:6px;height:6px;border-radius:50%;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:11.5px;padding:3px 9px;background:#f2f6fb;border-radius:20px;color:#41586f;
+  cursor:pointer;border:1px solid transparent}
+.chip:hover{background:#e6eff9;border-color:#c6dbf0;color:#1d4f8c}
+.path{margin-top:8px;display:flex;gap:6px;align-items:center}
+.path code{flex:1;font-size:10.5px;color:#5b6f86;background:#f4f7fb;padding:5px 7px;border-radius:5px;
+  font-family:ui-monospace,Menlo,Consolas,monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.path button{font-size:10.5px;padding:4px 8px;border:1px solid var(--line);background:#fff;border-radius:5px;
+  cursor:pointer;color:var(--ink2);white-space:nowrap}
+.path button:hover{border-color:#b9cde4;color:var(--hub)}
+/* ── 底部孤卡 ── */
+#orphans{flex:none;background:var(--panel);border-top:1px solid var(--line);padding:10px 22px 12px;
+  max-height:134px;overflow-y:auto}
+#orphans .hd{font-size:11.5px;color:var(--ink2);font-weight:600;margin-bottom:7px;display:flex;gap:8px;align-items:baseline}
+#orphans .hd em{font-style:normal;font-weight:400;color:var(--ink3);font-size:11px}
+@media(max-width:900px){
+  #side{position:absolute;right:0;top:0;bottom:0;width:290px;box-shadow:-8px 0 24px rgba(16,32,56,.08)}
+  main{position:relative}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>知识图谱 · 设计史第 1 章<small id="h-gen"></small></h1>
+  <p class="stats" id="h-stats"></p>
+</header>
+
+<div class="tools">
+  <div class="search">
+    <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+    <input id="q" placeholder="搜索知识元、原文名称或标签" autocomplete="off">
+    <button class="clear" id="q-clr" title="清空">×</button>
+  </div>
+  <div class="toggles">
+    <label class="tg"><input type="checkbox" id="c-formal" checked><span class="sw" style="border-color:#9aacbf"></span>正式关系</label>
+    <label class="tg"><input type="checkbox" id="c-pending" checked><span class="sw" style="border-color:#dda23a;border-top-style:dashed"></span>待定关系</label>
+    <label class="tg"><input type="checkbox" id="c-belong" checked><span class="sw" style="border-color:#c9d6e6;border-top-style:dashed"></span>类型归属</label>
+    <label class="tg"><input type="checkbox" id="c-back"><span class="sw" style="border-color:#1f9254;border-top-style:dotted"></span>仅已证实</label>
+  </div>
+  <button class="btn" id="reset">重置视图</button>
+  <span class="count" id="c-count"></span>
+</div>
+
+<div class="legend">
+  <i><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="#8fa3ba" stroke-width="1.6"/></svg>正式关系</i>
+  <i><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="#dda23a" stroke-width="1.6" stroke-dasharray="4 3"/></svg>待定关系</i>
+  <i><svg width="26" height="8"><line x1="1" y1="4" x2="25" y2="4" stroke="#c3d2e4" stroke-width="1.2" stroke-dasharray="2 3"/></svg>类型归属（编目）</i>
+  <i><svg width="12" height="12"><circle cx="6" cy="6" r="4" fill="#fff" stroke="#c07a12" stroke-width="1.5"/></svg>未证实</i>
+  <span class="vline"></span>
+  <span id="type-legend" class="tlegend"></span>
+  <span class="tip">拖动节点可重排 · 滚轮缩放 · 拖空白处平移 · 点击查看依据</span>
+</div>
+
+<main>
+  <div id="stage">
+    <svg id="canvas"></svg>
+    <div id="empty">没有匹配的知识元<br>按「重置视图」回到全图</div>
+    <div class="zoom">
+      <button id="z-in" title="放大">+</button>
+      <button id="z-out" title="缩小">−</button>
+      <button id="z-fit" title="适应窗口">⤢</button>
+    </div>
+  </div>
+  <aside id="side"></aside>
+</main>
+
+<section id="orphans">
+  <div class="hd"><span id="o-title">未接入任何关系的知识元</span><em id="o-note"></em></div>
+  <div class="chips" id="o-chips"></div>
+</section>
+
+<script>const DATA = {"meta":{"generated":"2026-12-02","source":"设计史 第1章 史前时代（中译本）","nodes":110,"types":8,"edges":8,"formal":7,"pending":1,"unverified":8,"orphans":95,"claims":510,"evid":359},"types":[{"id":"term","zh":"术语","color":"#7a5af8","n":31,"ids":["biface","bronze-inscription","civilization","composite-tool","cretan-script","cuneiform","demotic","design","great-seal","hieratic","hieroglyphs","history","linear-a","linear-b","mesolithic","neolithic","oracle-bone-script","out-of-africa","palaeolithic","papyrus","phoenician-alphabet","potters-fast-wheel","potters-wheel","prehistoric","prehistory","proto-bantu","small-seal","stone-age","syrian-purple","three-age-system","writing-system"]},{"id":"place","zh":"地点","color":"#2f7fd1","n":28,"ids":["altamira","anatolia","arnhem-land","auditorium-cave","aurignac","china","crete","egypt","el-castillo","english-lake-district","font-de-gaume","hunan","indus-valley","langdale-pike","lascaux","melka-kunture","mohenjo-daro","nile-valley","olary","olduvai-gorge","pech-merle","phoenicia","sahara","saint-acheul","scandinavia","sumer","tassili-n-ajjer","vallon-pont-d-arc"]},{"id":"person","zh":"人物","color":"#d98324","n":16,"ids":["ahiram","cheops","christian-jurgensen-thomsen","christopher-stringer","croesus","cyrus-the-great","daniel-wilson","hetopheres","king-minos","lewis-mumford","louis-leakey","marek-kohn","milford-wolpoff","sarah-allan","steven-mithen","tutankhamun"]},{"id":"publication","zh":"著作","color":"#17968a","n":13,"ids":["art-history","book-of-the-dead","chinese-arts-and-crafts","did-they-or-didnt-they-invent-it","erlitou-and-formation-of-chinese-civilization","furniture-a-concise-history","history-of-the-world","kaogongji","scandinavia-in-bronze-age","technology-in-the-ancient-world","the-transformations-of-man","the-visual-arts-a-history","world-history-a-new-perspective"]},{"id":"work","zh":"作品","color":"#3f8f45","n":13,"ids":["ahiram-sarcophagus","athenian-trireme","bronze-square-ding","clay-bull-cart","harvester-vase","holmgaard-bow","indus-seal","kamares-ware","lascaux-cave-paintings","lydian-gold-coin","sumerian-cylinder-seal","tutankhamun-folding-chair","ubaid-bowl"]},{"id":"procedure","zh":"工序","color":"#c2477b","n":7,"ids":["cord-marked-decoration","glassblowing","ground-and-polished-stone-tools","levallois-technique","painted-pottery-two-steps","piece-mold-casting","wheel-throwing"]},{"id":"event","zh":"event","color":"#5f6b7a","n":1,"ids":["battle-of-kadesh"]},{"id":"institution","zh":"机构","color":"#5f6b7a","n":1,"ids":["national-museum-of-denmark"]}],"nodes":[{"id":"battle-of-kadesh","t":"event","name":"卡迭石之战","en":"Battle of Kadesh","sub":"","status":"source_backed","tags":[],"loc":"L89-L89，美索不达米亚","file":"03-knowledge/units/events/battle-of-kadesh.md","claims":5,"evid":1,"clm":"卡迭石之战发生于公元前1274年"},{"id":"national-museum-of-denmark","t":"institution","name":"丹麦国家博物馆","en":"National Museum of Denmark","sub":"","status":"source_backed","tags":["博物馆","丹麦","三时代系统"],"loc":"L81，「最早的工具」节","file":"03-knowledge/units/institutions/national-museum-of-denmark.md","claims":7,"evid":3,"clm":"中文名直书为丹麦国家博物馆"},{"id":"ahiram","t":"person","name":"阿希雷姆","en":"Ahiram","sub":"","status":"source_backed","tags":[],"loc":"L119-L124，腓尼基","file":"03-knowledge/units/persons/ahiram.md","claims":4,"evid":2,"clm":"阿希雷姆的石棺为石灰岩制，刻有腓尼基铭文，年代为公元前10世纪"},{"id":"cheops","t":"person","name":"基奥普斯","en":"Cheops","sub":"","status":"source_backed","tags":[],"loc":"L146-L146，埃及","file":"03-knowledge/units/persons/cheops.md","claims":4,"evid":1,"clm":"基奥普斯是金字塔的建造者"},{"id":"christian-jurgensen-thomsen","t":"person","name":"克里斯蒂安·斯泰恩森·托姆森","en":"Christian Jürgensen Thomsen","sub":"","status":"source_backed","tags":["考古学","三时代系统","丹麦"],"loc":"L81，「最早的工具」节","file":"03-knowledge/units/persons/christian-jurgensen-thomsen.md","claims":4,"evid":3,"clm":"该人名为克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年，通行 Christian Jürgensen Thomsen）"},{"id":"christopher-stringer","t":"person","name":"克里斯托弗·斯特林格","en":"Christopher Stringer","sub":"","status":"source_backed","tags":["人类学","走出非洲","理论提出者"],"loc":"L30，「石器时代的迁徙」节","file":"03-knowledge/units/persons/christopher-stringer.md","claims":2,"evid":2,"clm":"该人名为克里斯托弗·斯特林格（Christopher Stringer）"},{"id":"croesus","t":"person","name":"克利萨斯王","en":"Croesus","sub":"","status":"source_backed","tags":[],"loc":"L63-L63，美索不达米亚","file":"03-knowledge/units/persons/croesus.md","claims":5,"evid":2,"clm":"克利萨斯王在公元前560到546年间统治吕底亚"},{"id":"cyrus-the-great","t":"person","name":"居鲁士大帝","en":"Cyrus the Great","sub":"","status":"source_backed","tags":[],"loc":"L91-L91，美索不达米亚","file":"03-knowledge/units/persons/cyrus-the-great.md","claims":3,"evid":1,"clm":"居鲁士大帝于公元前539年发动战争，波斯人征服了巴比伦"},{"id":"daniel-wilson","t":"person","name":"丹尼尔·威尔逊","en":"Daniel Wilson","sub":"","status":"source_backed","tags":["考古学","三时代系统","苏格兰"],"loc":"L81，「最早的工具」节","file":"03-knowledge/units/persons/daniel-wilson.md","claims":4,"evid":3,"clm":"该人名为丹尼尔·威尔逊（Daniel Wilson, 1816—1892）"},{"id":"hetopheres","t":"person","name":"赫特弗瑞丝","en":"Hetepheres","sub":"","status":"source_backed","tags":[],"loc":"L146-L146，埃及","file":"03-knowledge/units/persons/hetopheres.md","claims":4,"evid":1,"clm":"赫特弗瑞丝是金字塔建造者法老基奥普斯的母亲"},{"id":"king-minos","t":"person","name":"弥诺斯王","en":"King Minos","sub":"","status":"source_backed","tags":[],"loc":"L169-L169，爱琴海文明","file":"03-knowledge/units/persons/king-minos.md","claims":3,"evid":1,"clm":"克里特文明得名于弥诺斯王"},{"id":"lewis-mumford","t":"person","name":"刘易斯·芒福德","en":"Lewis Mumford","sub":"","status":"source_backed","tags":["文明","文化","理论家"],"loc":"L16，「简介」节","file":"03-knowledge/units/persons/lewis-mumford.md","claims":2,"evid":2,"clm":"该人名为刘易斯·芒福德（原文无英文括注）"},{"id":"louis-leakey","t":"person","name":"路易斯·利基","en":"Louis Leakey","sub":"","status":"source_backed","tags":["考古学家","坦桑尼亚","奥杜韦"],"loc":"L38，「最早的工具」节","file":"03-knowledge/units/persons/louis-leakey.md","claims":4,"evid":4,"clm":"该考古学家的原名作 Louis Leakey，中译路易斯·利基"},{"id":"marek-kohn","t":"person","name":"马雷克·科恩","en":"Marek Kohn","sub":"","status":"source_backed","tags":["考古学","手斧象征性假说"],"loc":"L46，「最早的工具」节","file":"03-knowledge/units/persons/marek-kohn.md","claims":2,"evid":2,"clm":"该人名为马雷克·科恩（Marek Kohn）"},{"id":"milford-wolpoff","t":"person","name":"米尔福德·沃尔波夫","en":"Milford Wolpoff","sub":"","status":"source_backed","tags":["人类学","多地区进化","理论提出者"],"loc":"L30，「石器时代的迁徙」节","file":"03-knowledge/units/persons/milford-wolpoff.md","claims":2,"evid":2,"clm":"该人名为米尔福德·沃尔波夫（Milford Wolpoff）"},{"id":"sarah-allan","t":"person","name":"莎拉·艾兰","en":"Sarah Allan","sub":"","status":"source_backed","tags":[],"loc":"L220-L224，中国","file":"03-knowledge/units/persons/sarah-allan.md","claims":6,"evid":3,"clm":"莎拉·艾兰对夏朝的存在有很大争议"},{"id":"steven-mithen","t":"person","name":"史蒂芬·米森","en":"Steven Mithen","sub":"","status":"source_backed","tags":["考古学","手斧象征性假说"],"loc":"L46，「最早的工具」节","file":"03-knowledge/units/persons/steven-mithen.md","claims":2,"evid":2,"clm":"该人名为史蒂芬·米森（Steven Mithen）"},{"id":"tutankhamun","t":"person","name":"图坦卡蒙","en":"Tutankhamen","sub":"","status":"source_backed","tags":[],"loc":"L148-L148，埃及","file":"03-knowledge/units/persons/tutankhamun.md","claims":4,"evid":2,"clm":"图坦卡蒙统治新王朝，在位期为公元前1333到1323年"},{"id":"altamira","t":"place","name":"阿尔塔米拉","en":"Altamira","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画","西班牙"],"loc":"L116，六处并列句中的第五项；与卡斯蒂约共用「西班牙北部」限定","file":"03-knowledge/units/places/altamira.md","claims":6,"evid":6,"clm":"中文称阿尔塔米拉，原文括注 Altamira"},{"id":"anatolia","t":"place","name":"安纳托利亚","en":"Anatolia","sub":"","status":"source_backed","tags":[],"loc":"L61-L89，美索不达米亚／其他早期文化","file":"03-knowledge/units/places/anatolia.md","claims":2,"evid":2,"clm":"公元前7世纪安纳托利亚西部的吕底亚人制造出标准重量的硬币"},{"id":"arnhem-land","t":"place","name":"阿纳姆地","en":"Arnhem Land","sub":"岩石艺术富集区","status":"source_backed","tags":["史前","岩石艺术","原住民","澳大利亚"],"loc":"L114，本段末句；数量表述带「不夸张地说」这一修辞标记","file":"03-knowledge/units/places/arnhem-land.md","claims":8,"evid":8,"clm":"中文称阿纳姆地，原文括注 Arnhem Land"},{"id":"auditorium-cave","t":"place","name":"中央邦礼堂洞穴","en":"Auditorium Cave","sub":"岩石艺术地点（石刻）","status":"source_backed","tags":["史前","岩石艺术","石刻","印度"],"loc":"L114，本段唯一带数量级年代主张的一处；括注把洞名与邦名连写","file":"03-knowledge/units/places/auditorium-cave.md","claims":7,"evid":7,"clm":"中文称中央邦礼堂洞穴；原文括注作 Auditorium Cave state of Madhya Pradesh，洞名与邦名连写，译名据此合成"},{"id":"aurignac","t":"place","name":"奥瑞纳克","en":"Aurignac","sub":"","status":"source_backed","tags":["史前","奥瑞纳","命名地","法国"],"loc":"L77，「最早的工具」节","file":"03-knowledge/units/places/aurignac.md","claims":4,"evid":3,"clm":"该地名为奥瑞纳克（原文无英文括注）"},{"id":"china","t":"place","name":"中国","en":"China","sub":"","status":"source_backed","tags":[],"loc":"L214-L220，中国","file":"03-knowledge/units/places/china.md","claims":2,"evid":2,"clm":"中国第一个朝代是公元前2070至1600年的夏朝"},{"id":"crete","t":"place","name":"克里特岛","en":"Crete","sub":"","status":"source_backed","tags":[],"loc":"L169-L171，爱琴海文明","file":"03-knowledge/units/places/crete.md","claims":3,"evid":2,"clm":"克里特文明存在于公元前3000至1400年"},{"id":"egypt","t":"place","name":"埃及","en":"Egypt","sub":"","status":"source_backed","tags":[],"loc":"L128-L128，埃及","file":"03-knowledge/units/places/egypt.md","claims":3,"evid":2,"clm":"埃及文明发源于北非尼罗河流域"},{"id":"el-castillo","t":"place","name":"卡斯蒂约","en":"El Castillo","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画","西班牙"],"loc":"L116，六处并列句中的末项；与阿尔塔米拉共用「西班牙北部」限定","file":"03-knowledge/units/places/el-castillo.md","claims":6,"evid":6,"clm":"中文称卡斯蒂约，原文括注 El Castillo"},{"id":"english-lake-district","t":"place","name":"英国湖区","en":"English Lake District","sub":"","status":"source_backed","tags":["史前","绿岩原料地","英国"],"loc":"L98，「最早的工具」节","file":"03-knowledge/units/places/english-lake-district.md","claims":5,"evid":4,"clm":"该地名为英国湖区（原文无英文括注）"},{"id":"font-de-gaume","t":"place","name":"哥姆洞穴","en":"Font-de-Gaume","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画","译名问题"],"loc":"L116，六处并列句中的第三项","file":"03-knowledge/units/places/font-de-gaume.md","claims":4,"evid":4,"clm":"原文作哥姆洞穴，括注 Font-de-Gaume；中文名与括注不对应，属译名残片，照录不改"},{"id":"hunan","t":"place","name":"湖南省","en":"Hunan","sub":"","status":"source_backed","tags":["史前","陶器出土地","中国"],"loc":"L110，「最早的工具」节","file":"03-knowledge/units/places/hunan.md","claims":3,"evid":3,"clm":"该地名为湖南省（原文无英文括注）"},{"id":"indus-valley","t":"place","name":"印度河流域","en":"Indus Valley","sub":"","status":"source_backed","tags":[],"loc":"L181-L181，印度河流域文明","file":"03-knowledge/units/places/indus-valley.md","claims":3,"evid":1,"clm":"印度河流域位于今巴基斯坦东部和印度东北部"},{"id":"langdale-pike","t":"place","name":"兰代尔派克","en":"Langdale Pike","sub":"","status":"source_backed","tags":["史前","斧头工场","英国"],"loc":"L89，图1.04 说明","file":"03-knowledge/units/places/langdale-pike.md","claims":3,"evid":3,"clm":"该地名为兰代尔派克（Langdale Pike）"},{"id":"lascaux","t":"place","name":"拉斯科","en":"Lascaux","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画","法国"],"loc":"L116，六处并列句中的第四项","file":"03-knowledge/units/places/lascaux.md","claims":6,"evid":6,"clm":"中文称拉斯科，原文括注 Lascaux"},{"id":"melka-kunture","t":"place","name":"玛卡龚杜雷","en":"Melka Kunture","sub":"","status":"source_backed","tags":["史前","奥杜韦","出土地","埃塞俄比亚"],"loc":"L56，图1.01 说明","file":"03-knowledge/units/places/melka-kunture.md","claims":4,"evid":3,"clm":"该地名为玛卡龚杜雷（Melka Kunrure，通行 Melka Kunture）"},{"id":"mohenjo-daro","t":"place","name":"摩亨佐达罗","en":"Mohenjo-Daro","sub":"","status":"source_backed","tags":[],"loc":"L183-L183，印度河流域文明","file":"03-knowledge/units/places/mohenjo-daro.md","claims":2,"evid":2,"clm":"摩亨佐达罗布局基于街道路网，确定了公共建筑、设施、住宅与市场的位置"},{"id":"nile-valley","t":"place","name":"尼罗河流域","en":"Nile Valley","sub":"","status":"source_backed","tags":[],"loc":"L128-L128，埃及","file":"03-knowledge/units/places/nile-valley.md","claims":2,"evid":1,"clm":"埃及文明发源于北非尼罗河流域"},{"id":"olary","t":"place","name":"欧莱里","en":"Olary","sub":"岩石艺术地点（石刻）","status":"source_backed","tags":["史前","岩石艺术","石刻","澳大利亚"],"loc":"L114，「更多早期岩石艺术的例子」一句","file":"03-knowledge/units/places/olary.md","claims":7,"evid":7,"clm":"中文称欧莱里，原文括注 Olary"},{"id":"olduvai-gorge","t":"place","name":"奥杜韦峡谷","en":"Olduvai Gorge","sub":"遗址","status":"source_backed","tags":["史前","坦桑尼亚","考古遗址","奥杜韦"],"loc":"L38，「最早的工具」节","file":"03-knowledge/units/places/olduvai-gorge.md","claims":7,"evid":7,"clm":"原文称该遗址为奥杜韦峡谷"},{"id":"pech-merle","t":"place","name":"佩什摩尔","en":"Pech Merle","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画"],"loc":"L116，六处并列句中的第二项","file":"03-knowledge/units/places/pech-merle.md","claims":5,"evid":5,"clm":"中文称佩什摩尔，原文括注 Pech Merle"},{"id":"phoenicia","t":"place","name":"腓尼基","en":"Phoenicia","sub":"","status":"source_backed","tags":[],"loc":"L95-L95，腓尼基","file":"03-knowledge/units/places/phoenicia.md","claims":3,"evid":2,"clm":"腓尼基占领的地区即今黎巴嫩及叙利亚和以色列部分"},{"id":"sahara","t":"place","name":"撒哈拉沙漠","en":"未核对（原文未给外文名）","sub":"岩画集中地","status":"source_backed","tags":["史前","岩画","北非","畜牧"],"loc":"L126 后半可读部分；前半句译文损坏，未采用","file":"03-knowledge/units/places/sahara.md","claims":8,"evid":7,"clm":"中文称撒哈拉沙漠"},{"id":"saint-acheul","t":"place","name":"圣阿舍利","en":"Saint-Acheul","sub":"","status":"source_backed","tags":["史前","阿舍利","命名地","法国"],"loc":"L42，「最早的工具」节","file":"03-knowledge/units/places/saint-acheul.md","claims":4,"evid":4,"clm":"该地名为圣阿舍利（原文无英文括注）"},{"id":"scandinavia","t":"place","name":"斯堪的纳维亚","en":"Scandinavia","sub":"","status":"source_backed","tags":[],"loc":"L282-L282，其他早期文化","file":"03-knowledge/units/places/scandinavia.md","claims":2,"evid":1,"clm":"斯堪的纳维亚既无铜也无锡，必须依靠进口获得金属"},{"id":"sumer","t":"place","name":"苏美尔","en":"Sumer","sub":"","status":"source_backed","tags":[],"loc":"L13-L31，美索不达米亚","file":"03-knowledge/units/places/sumer.md","claims":3,"evid":2,"clm":"苏美尔由大约12个城邦组成"},{"id":"tassili-n-ajjer","t":"place","name":"阿杰尔高原","en":"未核对（原文未给本名）","sub":"岩画地点","status":"source_backed","tags":["史前","岩画","撒哈拉","畜牧"],"loc":"L126 后半，以「特别是」从撒哈拉整体中单列","file":"03-knowledge/units/places/tassili-n-ajjer.md","claims":6,"evid":6,"clm":"中文称阿杰尔高原；原文未给本名，通行外文名属编目补全，不填入字段"},{"id":"vallon-pont-d-arc","t":"place","name":"瓦隆蓬达尔克","en":"Vallon-Pont-d'Arc","sub":"岩画地点","status":"source_backed","tags":["史前","旧石器晚期","洞穴岩画","法国"],"loc":"L116，洞穴和岩石绘画节；六处并列句中的焦点主语","file":"03-knowledge/units/places/vallon-pont-d-arc.md","claims":8,"evid":8,"clm":"中文称瓦隆蓬达尔克，原文括注英文 Vallon-Pont-d'Arc"},{"id":"cord-marked-decoration","t":"procedure","name":"绳纹装饰","en":"","sub":"","status":"source_backed","tags":["陶器装饰","表面处理"],"loc":"L110，「最早的工具」节","file":"03-knowledge/units/procedures/cord-marked-decoration.md","claims":1,"evid":1,"clm":"该工序为用绳子按压在陶器上形成装饰图案"},{"id":"glassblowing","t":"procedure","name":"吹制玻璃技术","en":"glassblowing","sub":"","status":"unverified","tags":[],"loc":"L95-L95，腓尼基","file":"03-knowledge/units/procedures/glassblowing.md","claims":4,"evid":1,"clm":"一些学者认为腓尼基人在公元前50年左右发明了吹制玻璃技术"},{"id":"ground-and-polished-stone-tools","t":"procedure","name":"磨制抛光石器","en":"","sub":"","status":"source_backed","tags":["新石器时代","石器工艺","磨制"],"loc":"L98，「最早的工具」节","file":"03-knowledge/units/procedures/ground-and-polished-stone-tools.md","claims":3,"evid":3,"clm":"该工序为对玄武岩、绿岩等不适合做片刀的石头进行打磨和抛光"},{"id":"levallois-technique","t":"procedure","name":"勒瓦卢瓦技术","en":"Levallois technique","sub":"","status":"source_backed","tags":["石器工艺","旧石器中期","莫斯特"],"loc":"L75，「最早的工具」节","file":"03-knowledge/units/procedures/levallois-technique.md","claims":11,"evid":6,"clm":"中文名勒瓦卢瓦技术"},{"id":"painted-pottery-two-steps","t":"procedure","name":"彩陶双工序","en":"painted pottery two-step process","sub":"","status":"unverified","tags":[],"loc":"L15-L25，美索不达米亚","file":"03-knowledge/units/procedures/painted-pottery-two-steps.md","claims":4,"evid":2,"clm":"彩陶需要制陶和上釉两道工序"},{"id":"piece-mold-casting","t":"procedure","name":"范铸法","en":"piece-mold casting","sub":"","status":"unverified","tags":[],"loc":"L224-L224，中国","file":"03-knowledge/units/procedures/piece-mold-casting.md","claims":5,"evid":3,"clm":"范铸法从制模开始，母模阴干后按压软黏土形成陶范，再剥表皮、浇铜"},{"id":"wheel-throwing","t":"procedure","name":"陶轮成型","en":"wheel throwing","sub":"","status":"unverified","tags":[],"loc":"L27-L27，美索不达米亚","file":"03-knowledge/units/procedures/wheel-throwing.md","claims":4,"evid":1,"clm":"泥条盘筑陶泥制壶时用手或脚慢慢转动陶轮"},{"id":"art-history","t":"publication","name":"艺术史","en":"Art History","sub":"","status":"source_backed","tags":["参考文献","艺术史","斯托克斯塔德"],"loc":"L130，文献综述节；书目见 L145","file":"03-knowledge/units/publications/art-history.md","claims":5,"evid":3,"clm":"该书名作《艺术史》（Art History）"},{"id":"book-of-the-dead","t":"publication","name":"死亡之书","en":"Book of the Dead","sub":"","status":"source_backed","tags":[],"loc":"L138-L138，埃及","file":"03-knowledge/units/publications/book-of-the-dead.md","claims":5,"evid":2,"clm":"死亡之书是放置在陵墓中帮助死者来世渡过难关的咒语"},{"id":"chinese-arts-and-crafts","t":"publication","name":"中国传统工艺：历史、技艺与形式","en":"Chinese Arts & Crafts: History, Techniques and Forms","sub":"","status":"source_backed","tags":[],"loc":"L290-L310，文献综述","file":"03-knowledge/units/publications/chinese-arts-and-crafts.md","claims":5,"evid":2,"clm":"本书提供关于中国早期手工艺和科技的宝贵信息"},{"id":"did-they-or-didnt-they-invent-it","t":"publication","name":"他们是否发明了它？撒哈拉以南的非洲地区的铁","en":"Did They or Didn't They Invent It? Iron in Sub-Saharan Africa","sub":"","status":"source_backed","tags":[],"loc":"L290-L348，文献综述","file":"03-knowledge/units/publications/did-they-or-didnt-they-invent-it.md","claims":5,"evid":2,"clm":"本文展示关于非洲冶铁起源的各种争论"},{"id":"erlitou-and-formation-of-chinese-civilization","t":"publication","name":"二里头和中国文明的形成：新的范例","en":"Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm","sub":"","status":"source_backed","tags":[],"loc":"L290-L342，文献综述","file":"03-knowledge/units/publications/erlitou-and-formation-of-chinese-civilization.md","claims":5,"evid":2,"clm":"本文帮助作者理清中国历史的多种理论"},{"id":"furniture-a-concise-history","t":"publication","name":"家具简史","en":"Furniture: A Concise History","sub":"","status":"source_backed","tags":[],"loc":"L290-L316，文献综述","file":"03-knowledge/units/publications/furniture-a-concise-history.md","claims":5,"evid":2,"clm":"本书提供关于埃及家具的信息"},{"id":"history-of-the-world","t":"publication","name":"世界历史","en":"History of the World","sub":"","status":"source_backed","tags":["参考文献","世界史","罗伯茨"],"loc":"L130，文献综述节；书目见 L143","file":"03-knowledge/units/publications/history-of-the-world.md","claims":5,"evid":3,"clm":"该书名作《世界历史》（Historyof the World，原文缺空格）"},{"id":"kaogongji","t":"publication","name":"考工记","en":"Kaogongji","sub":"","status":"source_backed","tags":[],"loc":"L248-L248，中国","file":"03-knowledge/units/publications/kaogongji.md","claims":4,"evid":2,"clm":"考工记是中国手工业史上最早的书籍"},{"id":"scandinavia-in-bronze-age","t":"publication","name":"青铜时代的斯堪的纳维亚：青铜使用的发展","en":"Scandinavia in the Bronze Age: Development of Bronze Use","sub":"","status":"source_backed","tags":[],"loc":"L290-L366，文献综述","file":"03-knowledge/units/publications/scandinavia-in-bronze-age.md","claims":5,"evid":2,"clm":"本文为研究早期北欧青铜时代提供有用信息"},{"id":"technology-in-the-ancient-world","t":"publication","name":"古代世界的科技","en":"Technology in the Ancient World","sub":"","status":"source_backed","tags":[],"loc":"L290-L298，文献综述","file":"03-knowledge/units/publications/technology-in-the-ancient-world.md","claims":5,"evid":2,"clm":"本书为本章提供有用信息，但重点放在之后的时期"},{"id":"the-transformations-of-man","t":"publication","name":"人类进化过程","en":"The Transformations of Man","sub":"","status":"source_backed","tags":["芒福德","文明","文化"],"loc":"L16，「简介」节","file":"03-knowledge/units/publications/the-transformations-of-man.md","claims":7,"evid":6,"clm":"英文题名 The Transformations of Man，中文译名《人类进化过程》"},{"id":"the-visual-arts-a-history","t":"publication","name":"视觉艺术：历史（第四版）","en":"The Visual Arts: A History","sub":"","status":"source_backed","tags":["参考文献","艺术史","昂纳","弗莱明"],"loc":"L130，文献综述节；书目见 L133–L135","file":"03-knowledge/units/publications/the-visual-arts-a-history.md","claims":6,"evid":3,"clm":"该书名作《视觉艺术：历史（第四版）》（The Visual Arts: A History, 4th ed.）"},{"id":"world-history-a-new-perspective","t":"publication","name":"世界历史：新观点","en":"World History: A New Perspective","sub":"","status":"source_backed","tags":["参考文献","世界史","庞廷"],"loc":"L130，文献综述节；书目见 L139","file":"03-knowledge/units/publications/world-history-a-new-perspective.md","claims":5,"evid":3,"clm":"该书名作《世界历史：新观点》（World History: A New Perspective）"},{"id":"biface","t":"term","name":"两面器","en":"Biface","sub":"","status":"source_backed","tags":["石器","形制","阿舍利","术语"],"loc":"L44，两端对称处理与得名由来","file":"03-knowledge/units/terms/biface.md","claims":5,"evid":4,"clm":"中文称两面器"},{"id":"bronze-inscription","t":"term","name":"金文","en":"bronze inscription","sub":"","status":"source_backed","tags":[],"loc":"L252-L252，中国","file":"03-knowledge/units/terms/bronze-inscription.md","claims":3,"evid":1,"clm":"金文是雕镌在鼎等青铜器上的文字"},{"id":"civilization","t":"term","name":"文明","en":"civilization","sub":"","status":"source_backed","tags":["文明","概念","歧义"],"loc":"L16，「简介」节","file":"03-knowledge/units/terms/civilization.md","claims":5,"evid":5,"clm":"该词在原文中作「文明」"},{"id":"composite-tool","t":"term","name":"复合式工具","en":"composite tool","sub":"","status":"source_backed","tags":["工具分类","史前技术","装配"],"loc":"L79，「最早的工具」节","file":"03-knowledge/units/terms/composite-tool.md","claims":10,"evid":11,"clm":"复合式工具指由两种不同材料结合而成的工具"},{"id":"cretan-script","t":"term","name":"克里特线形文字","en":"Cretan script","sub":"","status":"source_backed","tags":[],"loc":"L177-L177，爱琴海文明","file":"03-knowledge/units/terms/cretan-script.md","claims":3,"evid":1,"clm":"克里特线形文字是爱琴海文明的文字系统，至今尚未破译"},{"id":"cuneiform","t":"term","name":"楔形文字","en":"cuneiform","sub":"","status":"unverified","tags":["文字系统","苏美尔","楔形文字"],"loc":"L39；L41，「美索不达米亚」节","file":"03-knowledge/units/terms/cuneiform.md","claims":5,"evid":5,"clm":"该术语在原文中作「楔形文字」（cuneiform）"},{"id":"demotic","t":"term","name":"世俗体","en":"demotic","sub":"","status":"source_backed","tags":[],"loc":"L136-L136，埃及","file":"03-knowledge/units/terms/demotic.md","claims":4,"evid":2,"clm":"世俗体是希腊人对埃及后期书写形式的称呼"},{"id":"design","t":"term","name":"设计","en":"design","sub":"","status":"source_backed","tags":["设计史","史前","工具制造"],"loc":"L10，「简介」节","file":"03-knowledge/units/terms/design.md","claims":3,"evid":4,"clm":"该词在原文中作「设计」（design）"},{"id":"great-seal","t":"term","name":"大篆","en":"great seal script","sub":"","status":"source_backed","tags":[],"loc":"L254-L254，中国","file":"03-knowledge/units/terms/great-seal.md","claims":6,"evid":2,"clm":"大篆是周代主要书写文字，亦称篆文或大印章体文字"},{"id":"hieratic","t":"term","name":"祭祀体","en":"hieratic","sub":"","status":"source_backed","tags":[],"loc":"L136-L136，埃及","file":"03-knowledge/units/terms/hieratic.md","claims":3,"evid":1,"clm":"祭祀体是记录员在卷轴上使用的流线型象形文字"},{"id":"hieroglyphs","t":"term","name":"象形文字","en":"hieroglyphs","sub":"","status":"source_backed","tags":[],"loc":"L134-L134，埃及","file":"03-knowledge/units/terms/hieroglyphs.md","claims":4,"evid":2,"clm":"象形文字是埃及人的文字系统，希腊语名由神圣与雕刻两词构成"},{"id":"history","t":"term","name":"历史","en":"history","sub":"","status":"source_backed","tags":["历史","概念","定义之争"],"loc":"L14，「简介」节","file":"03-knowledge/units/terms/history.md","claims":3,"evid":4,"clm":"该词在原文中作「历史」（history）"},{"id":"linear-a","t":"term","name":"线形文字A","en":"Linear A","sub":"","status":"source_backed","tags":[],"loc":"L177-L177，爱琴海文明","file":"03-knowledge/units/terms/linear-a.md","claims":3,"evid":1,"clm":"线形文字A是约公元前1700至1550年使用的连续音节文字"},{"id":"linear-b","t":"term","name":"线形文字B","en":"Linear B","sub":"","status":"source_backed","tags":[],"loc":"L177-L177，爱琴海文明","file":"03-knowledge/units/terms/linear-b.md","claims":4,"evid":2,"clm":"线形文字B约在公元前1450年出现，是线形文字A的后继版本"},{"id":"mesolithic","t":"term","name":"中石器时代","en":"Mesolithic","sub":"","status":"source_backed","tags":["分期","考古学","三时代系统","石器"],"loc":"L83，起止年代、三分结构与年代限定","file":"03-knowledge/units/terms/mesolithic.md","claims":4,"evid":3,"clm":"中文称中石器时代"},{"id":"neolithic","t":"term","name":"新石器时代","en":"Neolithic","sub":"","status":"source_backed","tags":["分期","考古学","三时代系统","定居","农业"],"loc":"L96，定义句、特征、意义与「第一个定居社会」的限定","file":"03-knowledge/units/terms/neolithic.md","claims":13,"evid":12,"clm":"中文称新石器时代"},{"id":"oracle-bone-script","t":"term","name":"甲骨文","en":"oracle bone script","sub":"","status":"source_backed","tags":[],"loc":"L252-L252，中国","file":"03-knowledge/units/terms/oracle-bone-script.md","claims":5,"evid":2,"clm":"甲骨文是刻在兽骨龟甲上的商代占卜文字，起源于约公元前1200年"},{"id":"out-of-africa","t":"term","name":"走出非洲","en":"Out of Africa","sub":"","status":"source_backed","tags":["人类起源","迁徙","古人类学","理论"],"loc":"L30，理论内容、提出者、对抗理论与 DNA 研究结论","file":"03-knowledge/units/terms/out-of-africa.md","claims":9,"evid":7,"clm":"原文以括注形式给出该理论的英文名 Out of Africa"},{"id":"palaeolithic","t":"term","name":"旧石器时代","en":"Palaeolithic","sub":"","status":"source_backed","tags":["分期","考古学","三时代系统","石器"],"loc":"L83，起止年代、再分三段、三分结构与年代限定","file":"03-knowledge/units/terms/palaeolithic.md","claims":7,"evid":5,"clm":"中文称旧石器时代"},{"id":"papyrus","t":"term","name":"纸莎草纸","en":"papyrus","sub":"","status":"unverified","tags":["书写材料","埃及","纸莎草"],"loc":"L136，「埃及」节","file":"03-knowledge/units/terms/papyrus.md","claims":3,"evid":3,"clm":"该术语在原文中作「纸莎草纸」（papyrus）"},{"id":"phoenician-alphabet","t":"term","name":"腓尼基字母","en":"Phoenician alphabet","sub":"","status":"unverified","tags":["文字系统","字母","腓尼基"],"loc":"L124，「腓尼基」节","file":"03-knowledge/units/terms/phoenician-alphabet.md","claims":3,"evid":3,"clm":"腓尼基人在北闪米特字母基础上发明了被认为是首个字母文字系统的音标字母系统"},{"id":"potters-fast-wheel","t":"term","name":"制陶快轮","en":"fast potter's wheel","sub":"","status":"source_backed","tags":[],"loc":"L35-L35，美索不达米亚","file":"03-knowledge/units/terms/potters-fast-wheel.md","claims":5,"evid":2,"clm":"制陶快轮是应用变速轮原理的制陶轮"},{"id":"potters-wheel","t":"term","name":"陶轮","en":"potter's wheel","sub":"","status":"unverified","tags":["制陶","机械装置","奥贝德"],"loc":"L27，「美索不达米亚」节","file":"03-knowledge/units/terms/potters-wheel.md","claims":3,"evid":3,"clm":"制陶时用手或脚慢慢转动的轮盘，奥贝德人可能是最早使用者"},{"id":"prehistoric","t":"term","name":"史前","en":"prehistoric","sub":"","status":"source_backed","tags":["史前","概念史"],"loc":"L14，「简介」节","file":"03-knowledge/units/terms/prehistoric.md","claims":3,"evid":3,"clm":"该词在原文中作「史前」（prehistoric）"},{"id":"prehistory","t":"term","name":"史前史","en":"prehistory","sub":"","status":"source_backed","tags":["史前","分期"],"loc":"L14；L16","file":"03-knowledge/units/terms/prehistory.md","claims":4,"evid":4,"clm":"该词在原文中作「史前史」（prehistory）"},{"id":"proto-bantu","t":"term","name":"原始班图语","en":"proto-Bantu","sub":"","status":"source_backed","tags":[],"loc":"L276-L276，其他早期文化","file":"03-knowledge/units/terms/proto-bantu.md","claims":4,"evid":1,"clm":"原始班图语是尼日利亚和喀麦隆地区人群所说的语言"},{"id":"small-seal","t":"term","name":"小篆","en":"small seal script","sub":"","status":"source_backed","tags":[],"loc":"L266-L266，中国汉字","file":"03-knowledge/units/terms/small-seal.md","claims":5,"evid":1,"clm":"小篆是公元前2世纪秦始皇统一文字后采用的字体"},{"id":"stone-age","t":"term","name":"石器时代","en":"Stone Age","sub":"","status":"source_backed","tags":["分期","考古学","三时代系统","石器"],"loc":"L81，三时代之一与总结者","file":"03-knowledge/units/terms/stone-age.md","claims":11,"evid":7,"clm":"中文称石器时代"},{"id":"syrian-purple","t":"term","name":"叙利亚紫","en":"Syrian purple","sub":"","status":"source_backed","tags":[],"loc":"L95-L95，腓尼基","file":"03-knowledge/units/terms/syrian-purple.md","claims":2,"evid":1,"clm":"叙利亚紫是从海螺中提取的独有染料"},{"id":"three-age-system","t":"term","name":"三时代系统","en":"three-age system","sub":"","status":"source_backed","tags":["分期体系","考古学","丹麦"],"loc":"L81；补充见 L83、L16","file":"03-knowledge/units/terms/three-age-system.md","claims":16,"evid":12,"clm":"中文称三时代系统，原文 L81 在述及威尔逊时直出该名"},{"id":"writing-system","t":"term","name":"书写系统","en":"writing system","sub":"","status":"source_backed","tags":["书写系统","文字","图像"],"loc":"L24，「语言的发端」节","file":"03-knowledge/units/terms/writing-system.md","claims":2,"evid":3,"clm":"书写系统把意义分解为独立元素，再灵活组织成涵盖更广的表达形式，这是单独图片所不能实现的"},{"id":"ahiram-sarcophagus","t":"work","name":"阿希雷姆石棺","en":"Ahiram sarcophagus","sub":"","status":"source_backed","tags":[],"loc":"L119-L119，腓尼基","file":"03-knowledge/units/works/ahiram-sarcophagus.md","claims":4,"evid":1,"clm":"石棺年代为公元前10世纪，材质为石灰岩"},{"id":"athenian-trireme","t":"work","name":"雅典三排桨座战船","en":"Athenian trireme","sub":"","status":"source_backed","tags":[],"loc":"L98-L98，腓尼基","file":"03-knowledge/units/works/athenian-trireme.md","claims":3,"evid":1,"clm":"该浅浮雕年代为公元前400年"},{"id":"bronze-square-ding","t":"work","name":"青铜方鼎","en":"bronze square ding","sub":"","status":"source_backed","tags":[],"loc":"L230-L238，中国","file":"03-knowledge/units/works/bronze-square-ding.md","claims":3,"evid":2,"clm":"方鼎为方腹四足，鼎口处有两耳"},{"id":"clay-bull-cart","t":"work","name":"黏土牛车模型","en":"clay bull cart model","sub":"","status":"source_backed","tags":[],"loc":"L198-L206，印度河流域文明","file":"03-knowledge/units/works/clay-bull-cart.md","claims":3,"evid":2,"clm":"小型赤褐色雕像证明印度河流域人民发明了木轮和由公牛拉动的木轮车"},{"id":"harvester-vase","t":"work","name":"丰收者陶罐","en":"the Harvester Vase","sub":"","status":"source_backed","tags":[],"loc":"L171-L171，爱琴海文明","file":"03-knowledge/units/works/harvester-vase.md","claims":4,"evid":2,"clm":"丰收者陶罐约公元前1500年由滑石制成"},{"id":"holmgaard-bow","t":"work","name":"候姆皋弓","en":"Holmgaard bow","sub":"复合式抛射武器","status":"source_backed","tags":["史前","石器时代","复合工具","丹麦"],"loc":"L79，「最早的工具」节","file":"03-knowledge/units/works/holmgaard-bow.md","claims":10,"evid":12,"clm":"该弓原名作 Holmgaard bow，中译为候姆皋弓"},{"id":"indus-seal","t":"work","name":"印度河流域印模","en":"Indus seal","sub":"","status":"source_backed","tags":[],"loc":"L185-L191，印度河流域文明","file":"03-knowledge/units/works/indus-seal.md","claims":4,"evid":2,"clm":"印模图案最常见的是一头类似公牛的动物站在一个可能是祭坛的物体前"},{"id":"kamares-ware","t":"work","name":"卡马瑞斯陶罐","en":"Kamares Ware","sub":"","status":"source_backed","tags":[],"loc":"L171-L171，爱琴海文明","file":"03-knowledge/units/works/kamares-ware.md","claims":3,"evid":2,"clm":"早在公元前2000年，这种陶器形制样例就展现出用色丰富、抽象大胆的设计形式"},{"id":"lascaux-cave-paintings","t":"work","name":"拉斯科洞窟壁画","en":"Lascaux cave paintings","sub":"洞窟壁画","status":"source_backed","tags":["史前","旧石器晚期","洞穴壁画"],"loc":"L116；L118；L120 与 L126 为同一句的断裂两半","file":"03-knowledge/units/works/lascaux-cave-paintings.md","claims":8,"evid":9,"clm":"拉斯科洞窟壁画发现于法国西南部的拉斯科（Lascaux）"},{"id":"lydian-gold-coin","t":"work","name":"吕底亚金币","en":"Lydian gold coin","sub":"","status":"source_backed","tags":[],"loc":"L63-L82，美索不达米亚","file":"03-knowledge/units/works/lydian-gold-coin.md","claims":4,"evid":2,"clm":"金币描绘一头牛和一头狮子面对面的情景"},{"id":"sumerian-cylinder-seal","t":"work","name":"苏美尔圆柱印章","en":"Sumerian cylinder seal","sub":"","status":"source_backed","tags":[],"loc":"L59-L71，美索不达米亚","file":"03-knowledge/units/works/sumerian-cylinder-seal.md","claims":4,"evid":2,"clm":"印章刻印着人类与动物斗争的类似场景"},{"id":"tutankhamun-folding-chair","t":"work","name":"图坦卡蒙墓折叠椅","en":"folding chair from Tutankhamun's tomb","sub":"","status":"source_backed","tags":[],"loc":"L150-L162，埃及","file":"03-knowledge/units/works/tutankhamun-folding-chair.md","claims":4,"evid":2,"clm":"折椅由两个交叉相扣的带弧形支撑面的木质框架组合而成"},{"id":"ubaid-bowl","t":"work","name":"奥贝德碗","en":"Ubaid bowl","sub":"","status":"source_backed","tags":[],"loc":"L21-L21，美索不达米亚","file":"03-knowledge/units/works/ubaid-bowl.md","claims":4,"evid":1,"clm":"奥贝德碗出自叙利亚 Tell Abr，年代为公元前4500年"}],"links":[{"s":"christian-jurgensen-thomsen","t":"three-age-system","p":"proposes","v":"supported","basis":"L81「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另两个时代是青铜时代和铁器时代」","fp":true},{"s":"christopher-stringer","t":"out-of-africa","p":"proposes","v":"supported","basis":"L30「克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论得到了最广泛的支持」","fp":true},{"s":"daniel-wilson","t":"three-age-system","p":"applies","v":"supported","basis":"L81「在苏格兰，考古学家丹尼尔·威尔逊（Daniel Wilson, 1816—1892年）以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著」","fp":true},{"s":"erlitou-and-formation-of-chinese-civilization","t":"sarah-allan","p":"authored_by","v":"supported","basis":"L290「莎拉·艾伦（Sarah Allan）的文章《二里头和中国文明的形成：新的范例》」；L342 书目栏 Allan, Sarah","fp":true},{"s":"holmgaard-bow","t":"composite-tool","p":"exemplifies","v":"supported","basis":"L79「现存最古老完好的弓是来自丹麦的候姆皋弓」；同段「矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的」","fp":true},{"s":"lascaux-cave-paintings","t":"lascaux","p":"located_in","v":"supported","basis":"L116「这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）……地区发现的首批岩画」；同段 L118 谈这些图画的题材与诠释","fp":true},{"s":"louis-leakey","t":"olduvai-gorge","p":"discovered_at","v":"supported","basis":"L38「得名于坦桑尼亚的奥杜韦峡谷，路易斯·利基 20 世纪 30 年代在此发现第一批此类工具」","fp":true},{"s":"tassili-n-ajjer","t":"sahara","p":"part_of","v":"pending","basis":"L126「欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子」","fp":true}],"orphans":["battle-of-kadesh","national-museum-of-denmark","ahiram","cheops","croesus","cyrus-the-great","hetopheres","king-minos","lewis-mumford","marek-kohn","milford-wolpoff","steven-mithen","tutankhamun","altamira","anatolia","arnhem-land","auditorium-cave","aurignac","china","crete","egypt","el-castillo","english-lake-district","font-de-gaume","hunan","indus-valley","langdale-pike","melka-kunture","mohenjo-daro","nile-valley","olary","pech-merle","phoenicia","saint-acheul","scandinavia","sumer","vallon-pont-d-arc","cord-marked-decoration","glassblowing","ground-and-polished-stone-tools","levallois-technique","painted-pottery-two-steps","piece-mold-casting","wheel-throwing","art-history","book-of-the-dead","chinese-arts-and-crafts","did-they-or-didnt-they-invent-it","furniture-a-concise-history","history-of-the-world","kaogongji","scandinavia-in-bronze-age","technology-in-the-ancient-world","the-transformations-of-man","the-visual-arts-a-history","world-history-a-new-perspective","biface","bronze-inscription","civilization","cretan-script","cuneiform","demotic","design","great-seal","hieratic","hieroglyphs","history","linear-a","linear-b","mesolithic","neolithic","oracle-bone-script","palaeolithic","papyrus","phoenician-alphabet","potters-fast-wheel","potters-wheel","prehistoric","prehistory","proto-bantu","small-seal","stone-age","syrian-purple","writing-system","ahiram-sarcophagus","athenian-trireme","bronze-square-ding","clay-bull-cart","harvester-vase","indus-seal","kamares-ware","lydian-gold-coin","sumerian-cylinder-seal","tutankhamun-folding-chair","ubaid-bowl"]};</script>
+<script>
+(function(){
+"use strict";
+const NS="http://www.w3.org/2000/svg";
+const M=DATA.meta;
+const TYPE=Object.fromEntries(DATA.types.map(t=>[t.id,t]));
+const CARD=Object.fromEntries(DATA.nodes.map(n=>[n.id,n]));
+
+/* ── 顶栏数字 ── */
+document.getElementById("h-gen").textContent="v1 · "+M.generated;
+document.getElementById("h-stats").innerHTML=
+  `<b>${M.nodes}</b> 个知识元 <i>·</i> <b>${M.types}</b> 个类型 <i>·</i> `+
+  `<b>${M.edges}</b> 条关系（正式 ${M.formal} / 待定 ${M.pending}）<i>·</i> `+
+  `<b>${M.claims}</b> 条陈述 / <b>${M.evid}</b> 条证据 <i>·</i> `+
+  `<b>${M.unverified}</b> 张未证实 <i>·</i> <b>${M.orphans}</b> 张孤岛`;
+document.getElementById("type-legend").innerHTML=
+  DATA.types.map(t=>`<i><span class="tdot" style="background:${t.color}"></span>${t.zh} ${t.n}</i>`).join("");
+
+/* ── 底部孤卡 ── */
+const oWrap=document.getElementById("o-chips");
+document.getElementById("o-title").textContent=`未接入任何关系的知识元（${DATA.orphans.length}）`;
+document.getElementById("o-note").textContent="有卡、有证据表，但本章原文没有给出可建边的断言 —— 孤岛是事实，不是缺陷";
+DATA.orphans.forEach(id=>{
+  const c=CARD[id]; const b=document.createElement("span");
+  b.className="chip"; b.textContent=c.name; b.title=c.en||id;
+  b.onclick=()=>focusNode(id,true);
+  oWrap.appendChild(b);
+});
+
+/* ── 画布 ── */
+const stage=document.getElementById("stage"), svg=document.getElementById("canvas");
+const gRoot=document.createElementNS(NS,"g"); svg.appendChild(gRoot);
+const gBelong=document.createElementNS(NS,"g"), gEdge=document.createElementNS(NS,"g"),
+      gNode=document.createElementNS(NS,"g"), gHub=document.createElementNS(NS,"g");
+gRoot.append(gBelong,gEdge,gNode,gHub);
+
+const defs=document.createElementNS(NS,"defs");
+defs.innerHTML=
+ `<marker id="ar-f" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+    <path d="M0,1 L9,5 L0,9 z" fill="#8fa3ba"/></marker>
+  <marker id="ar-p" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+    <path d="M0,1 L9,5 L0,9 z" fill="#dda23a"/></marker>`;
+svg.appendChild(defs);
+
+let W=1200,H=700,k=1,tx=0,ty=0;
+const nodes=[],hubs=[],links=[],belongs=[];
+const idx={};
+
+/* hub 节点：类型簇的锚，固定不动 */
+DATA.types.forEach((t,i)=>{
+  const h={id:"hub:"+t.id,type:t.id,name:t.zh,color:t.color,n:t.n,x:0,y:0,fixed:true,isHub:true,ids:t.ids};
+  hubs.push(h); idx[h.id]=h;
+});
+/* 卡节点 */
+DATA.nodes.forEach(n=>{
+  const nd={...n,x:0,y:0,vx:0,vy:0,deg:0,isHub:false,type:n.t};
+  nodes.push(nd); idx[n.id]=nd;
+});
+/* 边 */
+DATA.links.forEach(l=>{
+  const s=idx[l.s], t=idx[l.t];
+  if(!s||!t) return;
+  const e={...l,s,t};
+  links.push(e); s.deg++; t.deg++;
+});
+/* 归属边 */
+DATA.types.forEach(t=>{
+  const h=idx["hub:"+t.id];
+  t.ids.forEach(id=>{ const n=idx[id]; if(n) belongs.push({s:n,t:h,type:t.id}); });
+});
+
+/* 邻居表 */
+const nb={}; [...nodes,...hubs].forEach(n=>nb[n.id]=new Set());
+links.forEach(e=>{nb[e.s.id].add(e.t.id);nb[e.t.id].add(e.s.id);});
+
+function size(){
+  const r=stage.getBoundingClientRect();
+  W=Math.max(320,r.width); H=Math.max(240,r.height);
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.setAttribute("width",W); svg.setAttribute("height",H);
+}
+
+/* hub 位置：两行，列宽按 sqrt(簇规模) 加权 —— 大簇拿宽，小簇不浪费 */
+function placeHubs(){
+  const sorted=[...hubs].sort((a,b)=>b.n-a.n);
+  const half=Math.ceil(sorted.length/2);
+  const rows=[sorted.slice(0,half), sorted.slice(half)].filter(r=>r.length);
+  const ys=rows.length>1?[0.235,0.725]:[0.30];
+  rows.forEach((row,ri)=>{
+    const w=row.map(h=>Math.sqrt(h.n)+0.9);
+    const sum=w.reduce((a,b)=>a+b,0);
+    let acc=0;
+    row.forEach((h,i)=>{
+      const frac=w[i]/sum;
+      h.x=W*(acc+frac/2);
+      h.y=H*ys[ri];
+      h.colW=W*frac;
+      h.ax=h.x; h.ay=h.y;
+      acc+=frac;
+    });
+  });
+}
+
+/* 簇内槽位：按真实标签宽度逐行装排，行满即换行，每行居中 —— 标签不再互相压 */
+function slotsFor(h){
+  const maxW=Math.max(150, (h.colW||220)-26);
+  const rows=[]; let cur=[], curW=0;
+  h.ids.forEach(id=>{
+    const n=idx[id]; if(!n) return;
+    const w=(n.tw||n.name.length*10.4)+16;
+    if(cur.length && curW+w>maxW){ rows.push({ids:cur,w:curW}); cur=[]; curW=0; }
+    cur.push(id); curW+=w;
+  });
+  if(cur.length) rows.push({ids:cur,w:curW});
+
+  const out=[];
+  rows.forEach((row,r)=>{
+    let x=-row.w/2;
+    row.ids.forEach(id=>{
+      const n=idx[id];
+      const w=(n.tw||n.name.length*10.4)+16;
+      out.push({id, dx:x+w/2-8, dy:38+r*38, above:false});
+      x+=w;
+    });
+  });
+  return out;
+}
+function assignSlots(){
+  hubs.forEach(h=>{
+    slotsFor(h).forEach(s=>{
+      const n=idx[s.id]; if(!n) return;
+      n.sx=h.x+s.dx; n.sy=h.y+s.dy; n.above=s.above;
+    });
+  });
+}
+
+/* 力导向：节点吸向自己的槽位，弱斥力防叠，关系边轻微拉近 */
+function step(alpha){
+  const N=nodes.length;
+  for(let i=0;i<N;i++){
+    const a=nodes[i];
+    for(let j=i+1;j<N;j++){
+      const b=nodes[j];
+      let dx=a.x-b.x, dy=a.y-b.y; let d2=dx*dx+dy*dy;
+      if(d2<1){ dx=(Math.random()-.5); dy=(Math.random()-.5); d2=1; }
+      if(d2>32400) continue;                       // 180px 之外不计
+      const d=Math.sqrt(d2), f=Math.min(900/d2,1.1)*alpha;
+      dx/=d; dy/=d;
+      a.vx+=dx*f; a.vy+=dy*f; b.vx-=dx*f; b.vy-=dy*f;
+    }
+  }
+  // 槽位弹簧：整个布局的骨架
+  nodes.forEach(n=>{
+    if(n.released) return;
+    n.vx+=(n.sx-n.x)*0.075*alpha;
+    n.vy+=(n.sy-n.y)*0.075*alpha;
+  });
+  // 关系边：让真正相关的卡靠近一点，但不破坏簇结构
+  links.forEach(e=>{
+    let dx=e.t.x-e.s.x, dy=e.t.y-e.s.y; const d=Math.hypot(dx,dy)||1;
+    if(d<150) return;
+    const f=(d-150)*0.006*alpha;
+    dx/=d; dy/=d;
+    e.s.vx+=dx*f; e.s.vy+=dy*f; e.t.vx-=dx*f; e.t.vy-=dy*f;
+  });
+  nodes.forEach(n=>{
+    n.vx*=0.72; n.vy*=0.72;
+    const sp=Math.hypot(n.vx,n.vy);
+    if(sp>30){ n.vx=n.vx/sp*30; n.vy=n.vy/sp*30; }
+    if(!n.drag){ n.x+=n.vx; n.y+=n.vy; }
+    n.x=Math.max(40,Math.min(W-40,n.x));
+    n.y=Math.max(46,Math.min(H-28,n.y));
+  });
+}
+
+/* ── 建 DOM ── */
+const elOf={};   // id -> {g, circle, text}
+function build(){
+  gBelong.innerHTML="";gEdge.innerHTML="";gNode.innerHTML="";gHub.innerHTML="";
+  belongs.forEach(b=>{
+    const ln=document.createElementNS(NS,"line");
+    ln.setAttribute("stroke","#dbe4ef"); ln.setAttribute("stroke-width","1");
+    ln.setAttribute("stroke-dasharray","2 3");
+    ln.dataset.type=b.type;
+    b.el=ln; gBelong.appendChild(ln);
+  });
+  links.forEach(e=>{
+    const p=document.createElementNS(NS,"path");
+    const formal=e.v==="supported";
+    p.setAttribute("fill","none");
+    p.setAttribute("stroke",formal?"#93a7bd":"#dda23a");
+    p.setAttribute("stroke-width",formal?1.5:1.4);
+    if(!formal) p.setAttribute("stroke-dasharray","5 3.5");
+    p.setAttribute("marker-end",formal?"url(#ar-f)":"url(#ar-p)");
+    p.setAttribute("stroke-linecap","round");
+    e.el=p; gEdge.appendChild(p);
+  });
+  nodes.forEach(n=>{
+    const g=document.createElementNS(NS,"g");
+    g.setAttribute("class","node");
+    const r=5.2+Math.min(3.4,Math.sqrt(Math.max(n.claims,0))*0.55);
+    const c=document.createElementNS(NS,"circle");
+    const col=(TYPE[n.type]||{}).color||"#5f6b7a";
+    c.setAttribute("r",r.toFixed(1));
+    if(n.status==="unverified"){
+      c.setAttribute("fill","#fff"); c.setAttribute("stroke","#c07a12");
+      c.setAttribute("stroke-width","1.6"); c.setAttribute("stroke-dasharray","2 1.6");
+    }else{
+      c.setAttribute("fill",col); c.setAttribute("stroke","#fff"); c.setAttribute("stroke-width","1.2");
+    }
+    const t=document.createElementNS(NS,"text");
+    t.setAttribute("class","lbl");
+    t.setAttribute("text-anchor","middle");
+    t.setAttribute("y",n.above? -(r+6) : (r+11));
+    t.setAttribute("font-size","10.4"); t.setAttribute("fill","#41586f");
+    t.textContent=n.name;
+    g.append(c,t); gNode.appendChild(g);
+    elOf[n.id]={g,c,t,r};
+    g.addEventListener("pointerdown",ev=>startNodeDrag(ev,n));
+    g.addEventListener("mouseenter",ev=>hover(n,ev));
+    g.addEventListener("mouseleave",()=>hover(null));
+  });
+  hubs.forEach(h=>{
+    const g=document.createElementNS(NS,"g");
+    g.setAttribute("class","node hub");
+    const w=Math.max(56,h.name.length*15+26), hh=27;
+    const rect=document.createElementNS(NS,"rect");
+    rect.setAttribute("x",-w/2); rect.setAttribute("y",-hh/2);
+    rect.setAttribute("width",w); rect.setAttribute("height",hh);
+    rect.setAttribute("rx",6); rect.setAttribute("fill",h.color||"#1d4f8c");
+    const t=document.createElementNS(NS,"text");
+    t.setAttribute("text-anchor","middle"); t.setAttribute("dy","4.2");
+    t.setAttribute("font-size","12.4"); t.setAttribute("fill","#fff");
+    t.setAttribute("font-weight","500");
+    t.textContent=h.name;
+    g.append(rect,t); gHub.appendChild(g);
+    elOf[h.id]={g,t,r:hh/2,w,h:hh};
+    g.addEventListener("pointerdown",ev=>startNodeDrag(ev,h));
+    g.addEventListener("mouseenter",ev=>hover(h,ev));
+    g.addEventListener("mouseleave",()=>hover(null));
+  });
+  measure();
+  applyFilter();
+}
+
+/* 量标签实际宽度：排版按真宽算，不按字数猜（中英文混排差很多） */
+function measure(){
+  nodes.forEach(n=>{
+    const t=elOf[n.id]&&elOf[n.id].t;
+    if(!t) return;
+    try{ const b=t.getBBox(); n.tw=b.width||n.name.length*10.4; }
+    catch(e){ n.tw=n.name.length*10.4; }
+  });
+}
+
+/* ── 渲染 ── */
+function render(){
+  gRoot.setAttribute("transform",`translate(${tx},${ty}) scale(${k})`);
+  belongs.forEach(b=>{
+    if(b.hidden){ b.el.style.display="none"; return; }
+    b.el.style.display="";
+    b.el.setAttribute("x1",b.s.x); b.el.setAttribute("y1",b.s.y);
+    b.el.setAttribute("x2",b.t.x); b.el.setAttribute("y2",b.t.y);
+  });
+  links.forEach(e=>{
+    if(e.hidden){ e.el.style.display="none"; return; }
+    e.el.style.display="";
+    const dx=e.t.x-e.s.x, dy=e.t.y-e.s.y, d=Math.hypot(dx,dy)||1;
+    const r2=(elOf[e.t.id]||{}).r||7;
+    const x2=e.t.x-dx/d*(r2+4), y2=e.t.y-dy/d*(r2+4);
+    // 跨簇长线轻弧、统一同向弯，避免直穿中间簇的标签又互相交叉
+    const bend=Math.min(34, d*0.07)*(dx>=0?1:-1);
+    const cx=(e.s.x+x2)/2 - dy/d*bend, cy=(e.s.y+y2)/2 + dx/d*bend;
+    e.el.setAttribute("d",`M${e.s.x.toFixed(1)},${e.s.y.toFixed(1)} Q${cx.toFixed(1)},${cy.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}`);
+  });
+  nodes.forEach(n=>{ elOf[n.id].g.setAttribute("transform",`translate(${n.x},${n.y})`); });
+  hubs.forEach(h=>{ elOf[h.id].g.setAttribute("transform",`translate(${h.x},${h.y})`); });
+}
+
+let alpha=1,running=false;
+function loop(){
+  if(alpha>0.004){ step(alpha); alpha*=0.982; render(); requestAnimationFrame(loop); }
+  else { running=false; render(); }
+}
+function kick(a){ alpha=Math.max(alpha,a||0.55); if(!running){ running=true; requestAnimationFrame(loop); } }
+
+/* ── 交互：缩放平移 ── */
+let panning=false,px=0,py=0,moved=false;
+svg.addEventListener("pointerdown",ev=>{
+  if(ev.target.closest(".node")) return;
+  panning=true; moved=false; px=ev.clientX; py=ev.clientY;
+  stage.classList.add("panning"); svg.setPointerCapture(ev.pointerId);
+});
+svg.addEventListener("pointermove",ev=>{
+  if(!panning) return;
+  const dx=ev.clientX-px, dy=ev.clientY-py;
+  if(Math.abs(dx)+Math.abs(dy)>3) moved=true;
+  tx+=dx; ty+=dy; px=ev.clientX; py=ev.clientY; render();
+});
+svg.addEventListener("pointerup",ev=>{
+  if(panning && !moved) select(null);
+  panning=false; stage.classList.remove("panning");
+  try{svg.releasePointerCapture(ev.pointerId);}catch(_){}
+});
+svg.addEventListener("wheel",ev=>{
+  ev.preventDefault();
+  const r=svg.getBoundingClientRect();
+  const mx=ev.clientX-r.left, my=ev.clientY-r.top;
+  zoomAt(mx,my,Math.exp(-ev.deltaY*0.0016));
+},{passive:false});
+function zoomAt(mx,my,s){
+  const nk=Math.max(0.35,Math.min(3.2,k*s));
+  tx=mx-(mx-tx)*(nk/k); ty=my-(my-ty)*(nk/k); k=nk; render();
+}
+document.getElementById("z-in").onclick=()=>zoomAt(W/2,H/2,1.25);
+document.getElementById("z-out").onclick=()=>zoomAt(W/2,H/2,0.8);
+document.getElementById("z-fit").onclick=fit;
+function fit(){
+  if(!nodes.length) return;
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  [...nodes,...hubs].forEach(n=>{x0=Math.min(x0,n.x);y0=Math.min(y0,n.y);x1=Math.max(x1,n.x);y1=Math.max(y1,n.y);});
+  const pad=70;
+  const sx=W/(x1-x0+pad*2), sy=H/(y1-y0+pad*2);
+  k=Math.max(0.4,Math.min(1.6,Math.min(sx,sy)));
+  tx=W/2-(x0+x1)/2*k; ty=H/2-(y0+y1)/2*k;
+  render();
+}
+
+/* 拖节点 */
+let dragN=null,dragStart=null;
+function startNodeDrag(ev,n){
+  ev.stopPropagation(); ev.preventDefault();
+  dragN=n; n.drag=true; dragStart={x:ev.clientX,y:ev.clientY,moved:false};
+  svg.setPointerCapture(ev.pointerId);
+  const move=e=>{
+    if(!dragN) return;
+    if(Math.abs(e.clientX-dragStart.x)+Math.abs(e.clientY-dragStart.y)>3) dragStart.moved=true;
+    const dx=(e.clientX-lastX)/k, dy=(e.clientY-lastY)/k;
+    dragN.x+=dx; dragN.y+=dy;
+    if(dragN.isHub) nodes.filter(n=>n.type===dragN.type).forEach(n=>{ n.sx+=dx; n.sy+=dy; });
+    lastX=e.clientX; lastY=e.clientY; render(); kick(0.5);
+  };
+  let lastX=ev.clientX,lastY=ev.clientY;
+  const up=e=>{
+    svg.removeEventListener("pointermove",move);
+    svg.removeEventListener("pointerup",up);
+    if(dragN && !dragN.isHub){ dragN.drag=false; dragN.released=true; }   // 手放过就钉住，不再回弹
+    if(!dragStart.moved) select(n);
+    dragN=null;
+    try{svg.releasePointerCapture(e.pointerId);}catch(_){}
+  };
+  svg.addEventListener("pointermove",move);
+  svg.addEventListener("pointerup",up);
+}
+
+/* ── 高亮 / 选中 ── */
+let selected=null;
+function hover(n,ev){
+  if(selected) return;
+  paintHL(n?n.id:null);
+}
+function paintHL(id){
+  const keep=id?nb[id]:null;
+  nodes.forEach(x=>{
+    const e=elOf[x.id];
+    e.g.style.opacity = (!keep||keep.has(x.id)||x.id===id)?1:0.5;
+    e.t.setAttribute("font-weight",(keep&&keep.has(x.id))?"600":"400");
+    e.t.setAttribute("fill",(keep&&keep.has(x.id))?"#1e2a3a":"#41586f");
+  });
+  hubs.forEach(x=>{
+    const e=elOf[x.id];
+    e.g.style.opacity = (!keep||keep.has(x.id)||x.id===id)?1:0.55;
+  });
+  links.forEach(e=>{
+    if(e.hidden) return;
+    const on=id&&(e.s.id===id||e.t.id===id);
+    e.el.setAttribute("stroke",on?"#2b7fd4":(e.v==="supported"?"#93a7bd":"#dda23a"));
+    e.el.setAttribute("stroke-width",on?2.4:(e.v==="supported"?1.5:1.4));
+    e.el.style.opacity = id?(on?1:0.14):1;
+  });
+  belongs.forEach(b=>{
+    if(b.hidden) return;
+    const on=id&&(b.s.id===id||b.t.id===id);
+    b.el.setAttribute("stroke",on?"#9dc2ef":"#dbe4ef");
+    b.el.setAttribute("stroke-width",on?1.6:1);
+    b.el.style.opacity = id?(on?1:0.12):1;
+  });
+}
+
+/* ── 右侧详情 ── */
+const side=document.getElementById("side");
+const VNAME={supported:"正式关系",pending:"待定",rejected:"已驳回",unreviewed:"未判读"};
+function select(n){
+  selected=n;
+  paintHL(n?n.id:null);
+  if(!n) return homePanel();
+  n.isHub?hubPanel(n):cardPanel(n);
+}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+function homePanel(){
+  side.innerHTML=`
+    <h3 class="side-h">选择一个节点</h3>
+    <p class="side-p">画布按<b>知识元类型</b>聚成 ${M.types} 个簇，蓝色胶囊是簇锚，圆点是知识元。点击任一节点查看它的原文定位、证据规模与全部关系。</p>
+    <div class="sect">读图须知</div>
+    <p class="side-p"><b>类型归属只用于导航</b>，它由 <code>type</code> 字段生成、未过证据核对，所以画成浅色虚点线，<b>不代表原文断言</b>。</p>
+    <p class="side-p"><b>实线才是关系</b>，且每条都过了关系门禁（<code>_relation_reviews.jsonl</code>）；虚线是判读为 <code>pending</code> 的边，原文证据不足，翻案条件写在对应卡片里。</p>
+    <p class="side-p">全库 <b>${M.nodes}</b> 张卡只有 <b>${M.edges}</b> 条边：${M.orphans} 张卡在本章原文里没有任何可建边的断言。它们列在页面底部，没有藏起来。</p>
+    <div class="sect">证据口径</div>
+    <div class="metrics">
+      <div><b>${M.claims}</b><span>陈述</span></div>
+      <div><b>${M.evid}</b><span>证据行</span></div>
+      <div><b>${M.unverified}</b><span>未证实卡</span></div>
+    </div>
+    <p class="side-p">陈述=逐条可回查的断言；证据行=原文中被引用的句子。两者都按 <code>claim_id</code>／<code>evidence_id</code> 存在 <code>03-knowledge/evidence/</code> 下。</p>`;
+}
+function cardPanel(n){
+  const T=TYPE[n.type]||{zh:n.type,color:"#5f6b7a"};
+  const outs=links.filter(e=>e.s.id===n.id), ins=links.filter(e=>e.t.id===n.id);
+  const st=n.status==="source_backed"
+     ?`<span class="bdg ok">已证实 · source_backed</span>`
+     :`<span class="bdg warn">未证实 · unverified</span>`;
+  const rels=[...outs.map(e=>({e,dir:"out"})),...ins.map(e=>({e,dir:"in"}))];
+  side.innerHTML=`
+    <h3 class="side-h">${esc(n.name)}</h3>
+    <p class="side-sub">${esc(n.en||n.id)}${n.sub?" · "+esc(n.sub):""}</p>
+    <div class="badges">
+      <span class="bdg type" style="background:${T.color}14;color:${T.color}">${esc(T.zh)}</span>
+      ${st}
+      ${n.claims===0?`<span class="bdg">无证据表</span>`:""}
+    </div>
+    ${n.clm?`<div class="quote">${esc(n.clm)}</div>`:""}
+    <div class="metrics">
+      <div><b>${n.claims}</b><span>陈述</span></div>
+      <div><b>${n.evid}</b><span>证据行</span></div>
+      <div><b>${rels.length}</b><span>关系</span></div>
+    </div>
+    ${n.loc?`<dl class="kv"><dt>原文定位</dt><dd>${esc(n.loc)}</dd></dl>`:""}
+    <dl class="kv"><dt>标识</dt><dd style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px">${esc(n.id)}</dd></dl>
+    ${n.tags.length?`<div class="sect">标签</div><div class="chips">${n.tags.map(t=>`<span class="chip" data-tag="${esc(t)}">${esc(t)}</span>`).join("")}</div>`:""}
+    <div class="sect">关系（${rels.length}）</div>
+    ${rels.length?rels.map(({e,dir})=>{
+      const other=dir==="out"?e.t:e.s;
+      const color=e.v==="supported"?"#1f9254":"#c07a12";
+      const label=VNAME[e.v]||e.v;
+      return `<button class="rel" data-go="${esc(other.id)}">
+        <div class="t"><span class="dot" style="background:${color}"></span>
+          ${dir==="out"?"→":"←"} ${esc(other.name)}
+          <span class="bdg" style="margin-left:auto;font-size:10px;padding:1px 6px;background:${color}12;color:${color}">${label}</span>
+        </div>
+        <div class="m"><span class="p">${esc(e.p)}</span></div>
+      </button>`}).join("")
+     :`<p class="side-p" style="color:#8494a8">本章原文没有给出可与其它知识元相连的断言。不建边不是漏做——缺对象或证据不足的边都记在批次记录里。</p>`}
+    ${rels.length?`<div class="sect">原文依据</div>`+rels.map(({e,dir})=>{
+      if(!e.basis) return "";
+      return `<p class="side-p" style="font-size:11.5px;color:#5b6f86;background:#f7fafd;padding:8px 10px;border-radius:6px">${esc(e.basis)}</p>`;
+    }).join(""):""}
+    <div class="sect">文件</div>
+    <div class="path"><code title="${esc(n.file)}">${esc(n.file)}</code><button data-copy="${esc(n.file)}">复制</button></div>`;
+  bindPanel();
+}
+function hubPanel(h){
+  const ids=h.ids||[];
+  side.innerHTML=`
+    <h3 class="side-h">${esc(h.name)}</h3>
+    <p class="side-sub">类型簇 · 目录 ${esc(h.type)}</p>
+    <div class="quote">这一簇是<b>编目结构</b>，不是原文断言。原文没有「某某属于地点类」这样的句子，归属来自每张卡的 \`type\` 字段。</div>
+    <div class="metrics">
+      <div><b>${ids.length}</b><span>知识元</span></div>
+      <div><b>${ids.filter(i=>CARD[i].status==="source_backed").length}</b><span>已证实</span></div>
+      <div><b>${ids.filter(i=>links.some(e=>e.s.id===i||e.t.id===i)).length}</b><span>有边</span></div>
+    </div>
+    <div class="sect">成员（${ids.length}）</div>
+    <div class="chips">${ids.map(i=>`<span class="chip" data-go="${esc(i)}">${esc(CARD[i].name)}</span>`).join("")}</div>`;
+  bindPanel();
+}
+function bindPanel(){
+  side.querySelectorAll("[data-go]").forEach(el=>{
+    el.onclick=()=>focusNode(el.dataset.go,true);
+  });
+  side.querySelectorAll("[data-tag]").forEach(el=>{
+    el.onclick=()=>{document.getElementById("q").value=el.dataset.tag;doSearch();};
+  });
+  side.querySelectorAll("[data-copy]").forEach(el=>{
+    el.onclick=()=>{
+      const t=el.dataset.copy;
+      (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject())
+        .then(()=>{el.textContent="已复制";setTimeout(()=>el.textContent="复制",1200);})
+        .catch(()=>{el.textContent="手动选取";});
+    };
+  });
+}
+function focusNode(id,center){
+  const n=idx[id]; if(!n) return;
+  select(n);
+  if(center){
+    tx=W/2-n.x*k; ty=H/2-n.y*k;
+    render();
+  }
+}
+
+/* ── 过滤 ── */
+const cb={formal:document.getElementById("c-formal"),pending:document.getElementById("c-pending"),
+          belong:document.getElementById("c-belong"),back:document.getElementById("c-back")};
+Object.values(cb).forEach(c=>c.onchange=applyFilter);
+function applyFilter(){
+  const hideUnv=cb.back.checked;
+  nodes.forEach(n=>{
+    const hide=hideUnv&&n.status!=="source_backed";
+    elOf[n.id].g.style.display=hide?"none":"";
+    n.hidden=hide;
+  });
+  links.forEach(e=>{
+    const bad=(hideUnv&&(e.s.hidden||e.t.hidden))
+      ||(e.v==="supported"&&!cb.formal.checked)
+      ||(e.v!=="supported"&&!cb.pending.checked);
+    e.hidden=!!bad;
+  });
+  belongs.forEach(b=>{ b.hidden = !cb.belong.checked || !!b.s.hidden; });
+  // 簇成员全被滤掉时，胶囊也不该孤零零挂在那儿
+  hubs.forEach(h=>{
+    const alive=h.ids.some(id=>idx[id] && !idx[id].hidden);
+    elOf[h.id].g.style.display=alive?"":"none";
+    h.hidden=!alive;
+  });
+  links.forEach(e=>{ if(e.s.hidden||e.t.hidden) e.hidden=true; });
+  paintHL(selected?selected.id:null);
+  render();
+  updateCount();
+  kick(0.3);
+}
+function updateCount(){
+  const vis=nodes.filter(n=>!n.hidden).length;
+  document.getElementById("c-count").textContent=`显示 ${vis} / ${M.nodes} 个知识元`;
+  document.getElementById("empty").style.display=vis?"none":"block";
+}
+
+/* ── 搜索 ── */
+const q=document.getElementById("q"), qc=document.getElementById("q-clr");
+q.addEventListener("input",doSearch);
+q.addEventListener("keydown",e=>{ if(e.key==="Enter"){ const f=document.querySelector(".hit"); if(f) f.dispatchEvent(new PointerEvent("pointerdown",{bubbles:true})); }});
+qc.onclick=()=>{q.value="";doSearch();q.focus();};
+function doSearch(){
+  const s=q.value.trim().toLowerCase();
+  qc.style.display=s?"block":"none";
+  let hits=0;
+  nodes.forEach(n=>{
+    const e=elOf[n.id];
+    const hay=(n.name+" "+(n.en||"")+" "+n.id+" "+(n.tags||[]).join(" ")).toLowerCase();
+    const ok=!s||hay.includes(s);
+    e.g.classList.toggle("hit",!!s&&ok);
+    e.g.classList.remove("fade");
+    e.g.style.opacity = ok?"":"0.12";        // 内联优先于 paintHL，必须直接写
+    e.t.setAttribute("font-weight",(s&&ok)?"600":"400");
+    if(s&&ok) hits++;
+  });
+  hubs.forEach(h=>{ elOf[h.id].g.style.opacity=s?"0.35":""; });
+  document.getElementById("c-count").textContent=s?`命中 ${hits} 个知识元`:`显示 ${nodes.filter(n=>!n.hidden).length} / ${M.nodes} 个知识元`;
+}
+
+/* ── 重置 ── */
+document.getElementById("reset").onclick=()=>{
+  q.value=""; qc.style.display="none";
+  cb.formal.checked=true; cb.pending.checked=true; cb.belong.checked=true; cb.back.checked=false;
+  nodes.forEach(n=>{elOf[n.id].g.classList.remove("hit","fade");});
+  selected=null; homePanel(); applyFilter(); relayout(); fit();
+};
+
+/* ── 布局重算（resize / 重置） ── */
+function relayout(){
+  size(); placeHubs(); assignSlots();
+  nodes.forEach((n,i)=>{
+    const j=(i*37%17)/17-0.5;                       // 确定性抖动，避免像素级对齐
+    n.x=n.sx+j*7; n.y=n.sy+j*5; n.vx=0; n.vy=0; n.released=false;
+  });
+  render(); kick(1);
+}
+
+/* ── 启动 ── */
+function boot(){
+  size();
+  build();                 // 建 DOM 并量标签宽度
+  placeHubs();             // 定列宽（依赖 W/H）
+  assignSlots();           // 按标签真宽装排
+  nodes.forEach((n,i)=>{
+    const j=(i*37%17)/17-0.5;
+    n.x=n.sx+j*6; n.y=n.sy+j*4; n.vx=0; n.vy=0;
+  });
+  render();
+  homePanel();
+  updateCount();
+  // 同步跑到稳态：不依赖 rAF 次数，首屏一次成型，也便于无头截图复现
+  for(let s=0;s<240;s++) step(1);
+  render();
+  fit();
+  const qs=new URLSearchParams(location.search);
+  if(qs.get("q")){ q.value=qs.get("q"); doSearch(); }           // ?q=岩画 直接看命中
+  const qid=qs.get("id");                                       // ?id=lascaux 直接定位
+  if(qid && idx[qid]) focusNode(qid,true);
+  alpha=0.2; kick(0.2);
+}
+window.onerror=function(msg,src,ln){
+  document.getElementById("empty").style.display="block";
+  document.getElementById("empty").textContent="脚本错误："+msg+" @"+ln;
+};
+let rt=null;
+new ResizeObserver(()=>{ clearTimeout(rt); rt=setTimeout(()=>{ const oldK=k; size(); placeHubs(); render(); kick(0.7); },160); }).observe(stage);
+boot();
+})();
+</script>
+</body>
+</html>

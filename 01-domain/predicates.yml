@@ -1,0 +1,236 @@
+# 受控谓词表 v0.1 —— L7 的唯一权威
+# 依据：手册 §7.1「未列入的谓词不得使用；domain/range 是强制表；related_to、associated_with 一律禁止」
+#
+# 重要限定：手册的 44 谓词表（01-rules/predicates.yml）未随手册提供，本文件**不是**那 44 条的抄本，
+# 而是按本章实际出现的边裁出来的 6 条启用子集，代码为本系统自拟。
+# 与手册对齐（改名／合并／废弃）属 P4，待你裁决；对齐前不得在本文件之外新增谓词。
+#
+# 结构约定：
+#   code        正向谓词代码
+#   zh          中文读法
+#   domain      主语允许的类型（多个用逗号分隔，顺序即优先级）
+#   range       宾语允许的类型
+#   inverse     反向谓词代码（双向都写时用）；none 表示不要求反向
+#   symmetric   对称谓词：双向写同一个代码
+#   note        适用条件
+
+meta:
+  predicate_version: "0.3"
+  updated: "2026-12-03"
+  scope: "设计史第1–12章实际用到的边；未出现的语义暂不开谓词"
+  banned: ["related_to", "associated_with"]
+  banned_reason: "手册 §7.1 明令禁止泛关联：谓词必须说清是哪一种关系"
+  pending: "P4 与手册 44 谓词对齐"
+  changes_v02: |
+    12 条（6 对）。v0.2 新开 2 对：
+      proposes / proposed_by —— B6 七个理论提出者此前一条边都建不了，因为没有「谁提出」的谓词。
+        开这一对的依据是 L30「斯特林格的『走出非洲』理论」与 L81「托姆森于 19 世纪初系统总结的三个时代」，
+        两处都是显式归属，不是同段并置。
+      part_of / has_part —— place→place 的地理包含。v0.1 时 located_in 故意不含 place，
+        理由是「法国西南部」「西班牙北部」不是对象；但撒哈拉沙漠与阿杰尔高原两张卡都是对象，
+        该限制在这条边上不成立。新开谓词而不是放宽 located_in，是为了不让「作品附着」与「地属于地」混成一个。
+    另放宽 applied_in 的 range 到 [institution, person]：施动者可以是个人（威尔逊），
+    原表只写 institution，导致 person 侧的反向写不出来。
+  changes_v03: |
+    16 条（8 对）。v0.3 依 2026-12-02 用户裁决启用两条候选谓词，触发条件是第二章入库：
+      authored_by / author_of —— publication → person 的著者关系。第一章只有《人类的转变》一例，
+        第二章参考文献给出至少 7 部著作 + 作者（Hodges、Honour/Fleming、Jian/Guo、Lucie-Smith、
+        Ponting、Stokstad、Allan、Alpern 等），第二例成立。不能借 proposes（提出观点≠著书）。
+      uses_procedure / procedure_used_by —— term/时期 → procedure 的工序采用关系。
+        第一章 L98「新石器时代对玄武岩绿岩打磨抛光」是第一例；第二章二里头「利用商朝最先应用的
+        范铸法」（L224）是第二例，方向同为时期采用工序。反向 procedure_used_by 同时定下，
+        避免两卡各写一遍。
+
+
+predicates:
+  exemplifies:
+    zh: 例示
+    direction: forward
+    domain: [work, procedure]
+    range: [term]
+    inverse: exemplified_by
+    symmetric: false
+    note: "以单件或单道工序作为某个类型概念的实例。原文须明确把前者当作后者的例子，仅同段出现不算。"
+    first_seen: "holmgaard-bow → composite-tool（L79）"
+
+  exemplified_by:
+    zh: 被例示
+    direction: inverse
+    domain: [term]
+    range: [work, procedure]
+    inverse: exemplifies
+    symmetric: false
+    note: "exemplifies 的反向，只用于对方卡上写回边。"
+
+  applies:
+    zh: 施用
+    direction: forward
+    domain: [institution, person]
+    range: [term, procedure]
+    inverse: applied_in
+    symmetric: false
+    note: "主体把某套分类／工序实际用于自己的实践，不是「知道」「提及」。"
+    first_seen: "national-museum-of-denmark → three-age-system（L81）"
+
+  applied_in:
+    zh: 被施用于
+    direction: inverse
+    domain: [term, procedure]
+    range: [institution, person]
+    inverse: applies
+    symmetric: false
+    note: "applies 的反向，只用于体系／工序一侧的卡。range 含 person，因为施动者可以是个人（威尔逊施用三时代系统），不一定是机构。"
+
+  discovered_at:
+    zh: 发现于
+    direction: forward
+    domain: [person]
+    range: [place]
+    inverse: discovery_site_of
+    symmetric: false
+    note: "须是实物或遗址的发现，不含「出生于此」「工作于此」。原文须给出动作（发现／发掘）而不只是同段并置。"
+    first_seen: "louis-leakey → olduvai-gorge（L38）"
+
+  discovery_site_of:
+    zh: 是……的发现地
+    direction: inverse
+    domain: [place]
+    range: [person]
+    inverse: discovered_at
+    symmetric: false
+    note: "discovered_at 的反向，只用于地点一侧的卡。"
+
+  located_in:
+    zh: 位于
+    direction: forward
+    domain: [work]
+    range: [place]
+    inverse: contains
+    symmetric: false
+    note: |
+      附着于某地、不可与其载体分离的作品坐落于该地点之内。两端都必须是本图谱的
+      知识元（有卡的对象）。
+
+      domain **故意不含 place**：本章确有「洞穴位于法国西南部／西班牙北部」这类地理
+      归属，但「法国西南部」「西班牙北部」在 ledger 里不是对象、没有卡，写了 range
+      也没有可指的终点。这类归属一律写进 place 卡的 country / administrative_context
+      字段，不建边。等哪天国别成为对象，再放开 place→place。
+    first_seen: "lascaux-cave-paintings → lascaux（L116）"
+
+  contains:
+    zh: 包含
+    direction: inverse
+    domain: [place]
+    range: [work]
+    inverse: located_in
+    symmetric: false
+    note: "located_in 的反向，只用于地点一侧的卡。与 part_of 不是一回事：本谓词指空间承载，不指构成部件。"
+
+  proposes:
+    zh: 提出
+    direction: forward
+    domain: [person]
+    range: [term]
+    inverse: proposed_by
+    symmetric: false
+    note: |
+      人提出某个理论、体系或分期方案。判据比「同段并置」严一档：
+      原文须把该理论系于此人 —— 属格（「X 的理论」）、动词（「总结」「提出」「发表」）、
+      或明确的归属句。只是「某人也研究过这个」不算。
+    first_seen: "christopher-stringer → out-of-africa（L30）"
+
+  proposed_by:
+    zh: 由……提出
+    direction: inverse
+    domain: [term]
+    range: [person]
+    inverse: proposes
+    symmetric: false
+    note: "proposes 的反向，只用于理论／体系一侧的卡。"
+
+  part_of:
+    zh: 部分属于
+    direction: forward
+    domain: [place]
+    range: [place]
+    inverse: has_part
+    symmetric: false
+    note: |
+      一个地点落在另一个地点的范围之内。**只管地理包含**，不管器物部件 ——
+      「箭镞属于细石器」「石斧头 + 木柄组成斧」那类部件关系属 artifact_type 缺口对象，
+      缺口转正后另议，别拿本谓词硬套（domain 只有 place，套不上）。
+
+      与 located_in 的分工：located_in 是「作品附着于某地」（work→place，不可分离的载体关系），
+      本谓词是「地属于地」（部分与整体）。两者不可互换。
+
+      判据同样分档：显式（原文写「位于／在……内」）与语用（如「撒哈拉沙漠特别是阿杰尔高原」，
+      「特别是」预设前者在后者之内）。语用判据只到 pending，不判 supported。
+    first_seen: "tassili-n-ajjer → sahara（L126，pending）"
+
+  has_part:
+    zh: 含有一部分
+    direction: inverse
+    domain: [place]
+    range: [place]
+    inverse: part_of
+    symmetric: false
+    note: "part_of 的反向，只用于整体一侧的卡。"
+
+  authored_by:
+    zh: 著者为
+    direction: forward
+    domain: [publication]
+    range: [person]
+    inverse: author_of
+    symmetric: false
+    note: |
+      著作与著者的书目关系。原文须给出书名与作者（参考文献栏或文献综述），
+      或明确的归属句。不能借 proposes —— proposes 是「提出观点／理论」，著书不是提出观点。
+      本章作者有单人有两人合著（Hodges、Honour/Fleming、Jian/Guo 等），合著者各自建一条边，
+      不因合著而合并人物。
+    first_seen: "the-transformations-of-man → lewis-mumford（第1章 L16）"
+
+  author_of:
+    zh: 著有的著作
+    direction: inverse
+    domain: [person]
+    range: [publication]
+    inverse: authored_by
+    symmetric: false
+    note: "authored_by 的反向，只用于著者一侧的卡。"
+
+  uses_procedure:
+    zh: 采用工序
+    direction: forward
+    domain: [term]
+    range: [procedure]
+    inverse: procedure_used_by
+    symmetric: false
+    note: |
+      时期／文化与其采用的工序之间的关系，与 applies（人／机构施用体系或工序）不是一回事。
+      原文须把工序系于该时期／文化（「利用」「应用」「开始……」），仅同段出现不算。
+      domain 限 term：第二章的「二里头文化」「商朝」在 ledger 均作 term；若将来成为
+      archaeological_culture 类型，须重议 domain，不得直接放宽。
+    first_seen: "neolithic → ground-and-polished-stone-tools（第1章 L98）"
+
+  procedure_used_by:
+    zh: 被……采用
+    direction: inverse
+    domain: [procedure]
+    range: [term]
+    inverse: uses_procedure
+    symmetric: false
+    note: "uses_procedure 的反向，只用于工序一侧的卡。"
+
+# 候选谓词：有语义需求但没有真实边，先登记不使用。
+candidates:
+  - code: precedes
+    zh: 早于
+    why: "Mode 1–5 与前后的分期序列存在时序，但分期对象多为缺口或 term，方向判据未定"
+  - code: installed_in
+    zh: 陈列于
+    why: |
+      「在丹麦国家博物馆模仿了托姆森的古器排列方式」——机构在此是场所不是施用者。
+      但场所关系属于 term → institution，与 applies 常被混用（applies 判读已因方向误置判过一次 pending）。
+      本章只有这一例，先登记；等出现第二例再开，避免为一条边造谓词。
+  # 2026-12-02 起两条已启用，移入 predicates 段（见 changes_v03）。保留此注释以记迁移，不删。

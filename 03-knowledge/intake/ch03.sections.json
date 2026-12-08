@@ -1,0 +1,93 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 3
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 简介",
+    "start": 4,
+    "end": 21
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "· 希腊手工艺品及发明",
+    "start": 22,
+    "end": 76
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "· 希腊文字",
+    "start": 77,
+    "end": 90
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "· 罗马工艺品及工程建造",
+    "start": 91,
+    "end": 111
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "· 罗马标识、海报及字体",
+    "start": 112,
+    "end": 151
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "· 欧洲铁器时代及大迁徙时期",
+    "start": 152,
+    "end": 163
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "·拜占庭",
+    "start": 164,
+    "end": 173
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 174,
+    "end": 175
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "文献综述",
+    "start": 176,
+    "end": 179
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "著作",
+    "start": 180,
+    "end": 245
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "著作章节",
+    "start": 246,
+    "end": 249
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "论文",
+    "start": 250,
+    "end": 252
+  }
+]

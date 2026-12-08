@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: deskey-vollmer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-deskey-vollmer-001
+  claim_ids: [clm-deskey-vollmer-01, clm-deskey-vollmer-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

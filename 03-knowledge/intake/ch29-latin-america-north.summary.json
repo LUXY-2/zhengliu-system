@@ -1,0 +1,18 @@
+{
+  "chapter": "02-sources\\ch29-latin-america-north\\ch29-latin-america-north.md",
+  "lines": 1396,
+  "sections": 41,
+  "paragraphs": 389,
+  "candidates": 615,
+  "by_kind": {
+    "paren_gloss": 441,
+    "title_quote": 137,
+    "figure_ref": 17,
+    "figure_caption": 17,
+    "date_ago": 3
+  },
+  "damage": 74,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 74
+  }
+}

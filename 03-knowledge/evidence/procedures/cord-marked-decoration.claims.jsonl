@@ -1,0 +1,1 @@
+{"claim_id": "clm-cord-marked-decoration-01", "ku_id": "cord-marked-decoration", "field": "process_steps", "claim_scope": "basic_fact", "claim_text": "该工序为用绳子按压在陶器上形成装饰图案", "evidence_ids": ["evd-cord-marked-decoration-001"], "outcome": "supported", "confidence_note": "直接给出", "reviewer": "agent（未经人工复核）", "reviewed_at": "2026-11-30", "fingerprint": "b130c43cb243"}

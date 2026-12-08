@@ -1,0 +1,331 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 6
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "141 · 简介",
+    "start": 7,
+    "end": 14
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·荷兰",
+    "start": 15,
+    "end": 37
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "阿姆斯特丹学派",
+    "start": 38,
+    "end": 72
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "海牙学派",
+    "start": 73,
+    "end": 86
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "风格派",
+    "start": 87,
+    "end": 119
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "荷兰功能主义",
+    "start": 120,
+    "end": 163
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "飞利浦公司和福克公司",
+    "start": 164,
+    "end": 181
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "平面设计",
+    "start": 182,
+    "end": 201
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "字体和书籍设计",
+    "start": 202,
+    "end": 209
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "LETTERGIETERIJ HAARLEM",
+    "start": 210,
+    "end": 211
+  },
+  {
+    "index": 11,
+    "level": 1,
+    "title": "LUTETIA ROMEIN",
+    "start": 212,
+    "end": 248
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "广告和海报设计",
+    "start": 249,
+    "end": 270
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "“新版面”及其荷兰信徒",
+    "start": 271,
+    "end": 327
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "荷兰邮局（PTT）",
+    "start": 328,
+    "end": 341
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "其他荷兰现代主义者",
+    "start": 342,
+    "end": 359
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "· 比利时",
+    "start": 360,
+    "end": 361
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "亨利·凡·德·威尔德",
+    "start": 362,
+    "end": 375
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "7 艺术",
+    "start": 376,
+    "end": 383
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "20 世纪 30 年代的设计与展览",
+    "start": 384,
+    "end": 400
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "平面设计",
+    "start": 401,
+    "end": 406
+  },
+  {
+    "index": 21,
+    "level": 1,
+    "title": "G G H L N E E M E N E O T E G I N EN 21",
+    "start": 407,
+    "end": 441
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "·瑞士",
+    "start": 442,
+    "end": 483
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "从商业艺术到平面设计",
+    "start": 484,
+    "end": 522
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "欧洲先锋派和“新版面”运动",
+    "start": 523,
+    "end": 627
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "其他平面设计取向",
+    "start": 628,
+    "end": 670
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "·西班牙",
+    "start": 671,
+    "end": 678
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "传统主义和现代主义",
+    "start": 679,
+    "end": 727
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "商业艺术、排版和编辑设计",
+    "start": 728,
+    "end": 767
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "西班牙内战",
+    "start": 768,
+    "end": 803
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "·希腊",
+    "start": 804,
+    "end": 815
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "工业化的冲动",
+    "start": 816,
+    "end": 845
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "广告和商业艺术",
+    "start": 846,
+    "end": 879
+  },
+  {
+    "index": 33,
+    "level": 1,
+    "title": "Η ΠΑΝΑΓΙΑ ΜΑΖΙΤΟΥ",
+    "start": 880,
+    "end": 885
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 886,
+    "end": 887
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "文献综述",
+    "start": 888,
+    "end": 905
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "著作",
+    "start": 906,
+    "end": 907
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "综合",
+    "start": 908,
+    "end": 935
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "荷兰",
+    "start": 936,
+    "end": 1049
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "比利时",
+    "start": 1050,
+    "end": 1069
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "瑞士",
+    "start": 1070,
+    "end": 1142
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "西班牙",
+    "start": 1143,
+    "end": 1157
+  },
+  {
+    "index": 42,
+    "level": 2,
+    "title": "希腊",
+    "start": 1158,
+    "end": 1163
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "著作章节",
+    "start": 1164,
+    "end": 1199
+  },
+  {
+    "index": 44,
+    "level": 2,
+    "title": "论文",
+    "start": 1200,
+    "end": 1209
+  },
+  {
+    "index": 45,
+    "level": 2,
+    "title": "博硕士论文",
+    "start": 1210,
+    "end": 1213
+  },
+  {
+    "index": 46,
+    "level": 2,
+    "title": "网络资料",
+    "start": 1214,
+    "end": 1220
+  }
+]

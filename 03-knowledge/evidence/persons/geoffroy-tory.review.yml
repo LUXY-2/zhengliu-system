@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: geoffroy-tory
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-geoffroy-tory-001
+  claim_ids: [clm-geoffroy-tory-01, clm-geoffroy-tory-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

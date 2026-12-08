@@ -1,0 +1,492 @@
+[
+  {
+    "line": 12,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "种便宜的替代品。杜邦实验室发明的其他合成"
+  },
+  {
+    "line": 80,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "01）。这些家具既有单独的，也有一些组合"
+  },
+  {
+    "line": 107,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "”号的轮廓的斜角镀铬黄铜水瓶广为人知（图"
+  },
+  {
+    "line": 213,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "织品的颜色代表了员工的部门，而且桌子也有"
+  },
+  {
+    "line": 267,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "设计的另一款印花织物叫作“美国气息”，与"
+  },
+  {
+    "line": 320,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的基础上设计，与贝尔公司1927年的“法"
+  },
+  {
+    "line": 357,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "位制造商客户伊士曼·柯达（Eastman"
+  },
+  {
+    "line": 369,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "卒不详）和埃格蒙特·阿伦斯（Egmont"
+  },
+  {
+    "line": 442,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "乔里·斯图尔特·乔伊娜（Marjorie"
+  },
+  {
+    "line": 481,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "尽管如此，到了20世纪30年代，福特公司"
+  },
+  {
+    "line": 483,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "汽车那个非常庞大的部门而言，所起到的作用"
+  },
+  {
+    "line": 524,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "它没有通用汽车在汽车销售领域那么强大的影"
+  },
+  {
+    "line": 540,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "经是勒·巴伦·克罗斯尔（Le Baron"
+  },
+  {
+    "line": 573,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "家唐纳德·J. 布什（Donald J."
+  },
+  {
+    "line": 577,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "国最大的铁路客车制造商普尔曼汽车制造公司"
+  },
+  {
+    "line": 590,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "伯灵顿和风”只比它的前辈晚不到2个月（图"
+  },
+  {
+    "line": 634,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "共同设计。“百老汇特快列车”的动力是来自"
+  },
+  {
+    "line": 650,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "”和“阿皮奇”，它为速度和舒适性制定了新"
+  },
+  {
+    "line": 699,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "歇根布卢姆菲尔德山(Bloomfield"
+  },
+  {
+    "line": 705,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "生，她的丈夫罗伯特·斯旺森（Robert"
+  },
+  {
+    "line": 768,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "未来100年的城市生活。德雷夫斯根据他的"
+  },
+  {
+    "line": 785,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "柯布西耶1922年的“当代城市”的概念，"
+  },
+  {
+    "line": 787,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "chair—spatial again;"
+  },
+  {
+    "line": 791,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "y and unchallenging."
+  },
+  {
+    "line": 794,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e and own shipping.\""
+  },
+  {
+    "line": 813,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "实验方法用于广告，激发消费者购买广告促销"
+  },
+  {
+    "line": 877,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "节目中可以听到。最随处可见的动物标志是卢"
+  },
+  {
+    "line": 890,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "位。形象商标与消费品联系密切，但更多的抽"
+  },
+  {
+    "line": 947,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Friede）、维金出版社（Viking"
+  },
+  {
+    "line": 953,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "个例外，这要归功于1926年为诺普设计了"
+  },
+  {
+    "line": 984,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "27），它将黑粗线脚和细笔画结合起来，并"
+  },
+  {
+    "line": 1000,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " 9 0\n. , - : : ; ! ?"
+  },
+  {
+    "line": 1006,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "\n24 Point: BA\nEXPORT"
+  },
+  {
+    "line": 1009,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ROMANTIC\nRED ROSES"
+  },
+  {
+    "line": 1015,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "HISTORICAL\nNEW HOMES"
+  },
+  {
+    "line": 1019,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " ORCHIDS\nMODELS HOME"
+  },
+  {
+    "line": 1023,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "LAKES\nEMPIRE FOUNDER"
+  },
+  {
+    "line": 1027,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "\nEXHIBIT INTERESTING"
+  },
+  {
+    "line": 1140,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Argon Verlag, 1988."
+  },
+  {
+    "line": 1176,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ess, New York, 2002."
+  },
+  {
+    "line": 1194,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ver, 1977 (c. 1932)."
+  },
+  {
+    "line": 1218,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ographic Arts, 1949."
+  },
+  {
+    "line": 1224,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "te Publishing, 2006."
+  },
+  {
+    "line": 1248,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ribner's Sons, 1946."
+  },
+  {
+    "line": 1280,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Macmillan, 1929."
+  },
+  {
+    "line": 1346,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Museum of Art, 1984."
+  },
+  {
+    "line": 1378,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "N. Abrams, New York."
+  },
+  {
+    "line": 1396,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Macmillan of Canada."
+  },
+  {
+    "line": 1439,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ttlesey House, 1936."
+  },
+  {
+    "line": 1513,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": E.P. Dutton, 1987."
+  },
+  {
+    "line": 1550,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ür Gestaltung, 1986."
+  },
+  {
+    "line": 1556,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Studio Vista, 1967."
+  },
+  {
+    "line": 1580,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "992 (Design Heroes)."
+  },
+  {
+    "line": 1598,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ation of Arts, 2000."
+  },
+  {
+    "line": 1653,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": Basic Books, 1994."
+  },
+  {
+    "line": 1695,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rse, 1987 (c. 1937)."
+  },
+  {
+    "line": 1745,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "06 (Critical Lives)."
+  },
+  {
+    "line": 1751,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rge Braziller, 1962."
+  },
+  {
+    "line": 1757,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "an Publishers, 1927."
+  },
+  {
+    "line": 1787,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rd, New York et al.:"
+  },
+  {
+    "line": 1805,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ents of Modern Art)."
+  },
+  {
+    "line": 1887,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e Caxton Club, 1985."
+  },
+  {
+    "line": 1923,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nich: Prestel, 1990."
+  },
+  {
+    "line": 1996,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e and Company, 1940."
+  },
+  {
+    "line": 2014,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": McGraw Hill, 1940."
+  },
+  {
+    "line": 2038,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ".d. IAUS Catalog 16."
+  },
+  {
+    "line": 2044,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "no. 1 (Spring 1984)."
+  },
+  {
+    "line": 2054,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "y Art Gallery, 2004."
+  },
+  {
+    "line": 2070,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1991."
+  },
+  {
+    "line": 1098,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 179 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ramon-gonzalez-valencia
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ramon-gonzalez-valencia-001
+  claim_ids: [clm-ramon-gonzalez-valencia-01, clm-ramon-gonzalez-valencia-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

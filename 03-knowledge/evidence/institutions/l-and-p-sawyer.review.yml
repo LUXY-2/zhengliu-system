@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: l-and-p-sawyer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-l-and-p-sawyer-001
+  claim_ids: [clm-l-and-p-sawyer-01, clm-l-and-p-sawyer-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

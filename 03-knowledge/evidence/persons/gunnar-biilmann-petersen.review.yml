@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: gunnar-biilmann-petersen
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-gunnar-biilmann-petersen-001
+  claim_ids: [clm-gunnar-biilmann-petersen-01, clm-gunnar-biilmann-petersen-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

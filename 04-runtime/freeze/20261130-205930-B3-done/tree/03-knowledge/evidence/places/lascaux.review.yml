@@ -1,0 +1,36 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: lascaux
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-lascaux-001
+  claim_ids:
+  - clm-lascaux-01
+  stance: supports
+  support_review: L116 括号内给出 Lascaux，中文「拉斯科」为音译，一一对应。
+- evidence_id: evd-lascaux-002
+  claim_ids:
+  - clm-lascaux-02
+  stance: partially_supports
+  support_review: 原文只说它是「地区发现的首批岩画」的并列项；「岩画地点」是本系统的类型判定，原文未称其为洞穴。
+- evidence_id: evd-lascaux-003
+  claim_ids:
+  - clm-lascaux-03
+  stance: partially_supports
+  support_review: 原文把「首批岩画」归于该地，但未为任何单件作品命名；把它与已建的洞窟壁画卡挂接，依据是该卡本身也以 L116 为源，属两卡对齐而非原文点名。
+- evidence_id: evd-lascaux-004
+  claim_ids:
+  - clm-lascaux-04
+  stance: supports
+  support_review: 「它们」为复数指称，覆盖本处；主体是图画。
+- evidence_id: evd-lascaux-005
+  claim_ids:
+  - clm-lascaux-05
+  stance: supports
+  support_review: 年代区间为原文所给，非拉斯科单窟测年。
+- evidence_id: evd-lascaux-006
+  claim_ids:
+  - clm-lascaux-06
+  stance: supports
+  support_review: 「远早于新石器时代定居文化的开始」为原文原句。

@@ -1,0 +1,234 @@
+# 管道覆盖台账 v0.1
+# 用途：把《知识蒸馏系统搭建手册》§3.2 九层 / §8.3 九步，逐条落到「有没有可核的物证」。
+# 只记有没有，不评好坏。判不了的写进 pending_decisions，不假装检查。
+#
+# 判定原则：
+#   1. 每一 item 必须能用文件/目录/卡片字段/谓词计数机械判出，否则不进本表。
+#   2. 「有替代物但不满足契约」记 missing + fallback，不记 ok。半成品比缺失更危险，
+#      因为它会让下游误以为这层已经能用了。
+#   3. 本表不判证据是否充分、关系是否成立、结构是否合理 —— 那是 L4/L5/L7/L8 的语义判读。
+#
+# 当前基线：2026-11-30，设计史第1章（79 判定 / 9 卡）。
+
+meta:
+  coverage_version: "0.1"
+  updated: "2026-11-30"
+  handbook: "D:/知识库/知识蒸馏系统搭建手册(1).md"
+  handbook_layers: "§3.2 ①–⑨"
+  handbook_steps: "§8.3 1–9"
+
+# check.kind 取值：
+#   file     文件存在
+#   dir      目录存在
+#   glob     按 pattern 计数，达到 min 即算有
+#   script   脚本存在
+#   cards    对 03-knowledge/units/**/*.md 做字段探针（probe 名见 scripts/pipeline_check.py）
+layers:
+  - id: L1
+    name: 来源层
+    handbook: "§3.2 ①  §8.3-1"
+    owns: "登记来源、记独立性组、原件只读"
+    items:
+      - id: L1.1
+        name: 来源登记表
+        proves: "每份来源有 work_id 与 independence_group，供 L4 的 evidence.independence_group 派生"
+        check: {kind: file, path: "02-sources/registry.yml"}
+        fallback: "02-sources/_catalog.md 是给人读的目录，机器取不到独立性组"
+      - id: L1.2
+        name: 原件校验值
+        proves: "副本与原件同源，可回溯"
+        check: {kind: file_contains, path: "02-sources/_catalog.md", needle: "SHA256"}
+        fallback: "校验值写在 _catalog.md 表格里，不成独立文件，无法逐源机读"
+
+  - id: L2
+    name: 转写层
+    handbook: "§3.2 ②  §8.3-2"
+    owns: "转写覆盖 + 收尾疑点，产出可定位可信文本"
+    items:
+      - id: L2.1
+        name: 断裂检测
+        proves: "跨页截断、标题错位、段首孤字被机械报出"
+        check: {kind: script, path: "scripts/intake.py"}
+      - id: L2.2
+        name: 覆盖核对（full.md 对 content_list）
+        proves: "导出的 md 是否漏段，须有 MinerU content_list 逐块比对"
+        check: {kind: glob, pattern: "02-sources/**/*content_list*.json", min: 1}
+        fallback: "只有 .md 与 .pdf，无 content_list；覆盖比对无从做起，只能查断裂（L2.1）"
+
+  - id: L3
+    name: 提炼层
+    handbook: "§3.2 ③  §8.3-3"
+    owns: "消歧 → 角色 → 类型 → 准入 → 建卡；四队列落账"
+    items:
+      - id: L3.1
+        name: 语义判定表
+        proves: "逐对象 role/verdict/逐字引文"
+        check: {kind: file, path: "03-knowledge/intake/ch01.verdicts.yml"}
+      - id: L3.2
+        name: 单元卡
+        proves: "admit 队列落成卡"
+        check: {kind: glob, pattern: "03-knowledge/units/*/*.md", min: 1}
+      - id: L3.3
+        name: 分类账
+        proves: "admit/pending/reject 逐对象可查，不只存在判定表里；且账本可由磁盘重算，不靠手维护"
+        check: {kind: cards, probe: ledger_in_sync}
+        note: "03-knowledge/ledger.yml 由 scripts/ledger.py 生成；判定表仍是事实源，账本是它的可对账视图。"
+      - id: L3.4
+        name: mention 表
+        proves: "reject 不删除，进池可复活（P8）"
+        check: {kind: glob, pattern: "04-processing/**/mention*", min: 1}
+
+  - id: L4
+    name: 证据层
+    handbook: "§3.2 ④  §8.3-4"
+    owns: "9 列证据表、claim_scope、original_quote 逐字、independence_group"
+    items:
+      - id: L4.1
+        name: 证据目录
+        proves: "证据与卡分离，按类型分目录"
+        check: {kind: dir, path: "03-knowledge/evidence"}
+      - id: L4.2
+        name: 9 列证据表
+        proves: "evidence_id / ku_id / field / source_id / source_span / original_quote / claim_scope / independence_group / accessed_date"
+        check: {kind: glob, pattern: "03-knowledge/evidence/*/*.md", min: 1}
+      - id: L4.3
+        name: 字段级证据覆盖
+        proves: "卡里每个有值的专有字段都有证据行接住（引文住在证据表，不在卡里）"
+        check: {kind: cards, probe: field_evidence_coverage}
+        note: "当前只有 holmgaard-bow 一张做到全覆盖；其余 8 张有值无据，故派生状态全部 unverified。"
+      - id: L4.4
+        name: 来源 doc_id 可对齐
+        proves: "sources[].doc_id 存在，evidence.source_id 才能精确等于它"
+        check: {kind: cards, probe: sources_doc_id}
+
+  - id: L5
+    name: 判读层
+    handbook: "§3.2 ⑤  §8.3-5"
+    owns: "证据行级 / 陈述句级 / 组合级三层判读"
+    items:
+      - id: L5.1
+        name: 证据行判读
+        proves: "evidence_id → claim_ids / stance / support_review"
+        check: {kind: glob, pattern: "03-knowledge/evidence/*/*.review.yml", min: 1}
+        note: "按卡拆分，一卡一份；全局单文件会让并行建卡互相覆盖。"
+      - id: L5.2
+        name: 陈述句判读
+        proves: "claim_id → outcome（supported/partial/unsupported/unverifiable）"
+        check: {kind: glob, pattern: "03-knowledge/evidence/*/*.claims.jsonl", min: 1}
+      - id: L5.3
+        name: 组合支持
+        proves: "多段/多源合证及各自角色"
+        check: {kind: glob, pattern: "03-knowledge/evidence/*/*.bundles.yml", min: 1}
+
+  - id: L6
+    name: 状态层
+    handbook: "§3.2 ⑥  §8.3-6"
+    owns: "逐陈述 → 字段 → 整卡取最低；状态是派生的，不手填（P5）"
+    items:
+      - id: L6.1
+        name: 状态派生器
+        proves: "evidence_status / confidence 由证据算出并回写"
+        check: {kind: script, path: "scripts/status.py"}
+      - id: L6.2
+        name: 卡片状态来源
+        proves: "卡上 evidence_status 是派生结果，不是人写的一句话"
+        check: {kind: cards, probe: status_source}
+        note: "探针查两件事：派生器在不在、卡上有没有派生标记。现 9 张卡的状态都是手写的，属违反 P5。"
+
+  - id: L7
+    name: 关系层
+    handbook: "§3.2 ⑦  §8.3-7"
+    owns: "受控谓词 + domain/range + 双向写 + 门禁放行 + 去重成边"
+    items:
+      - id: L7.1
+        name: 受控谓词表
+        proves: "44 谓词及 domain/range，未列入者不得使用"
+        check: {kind: file, path: "01-domain/predicates.yml"}
+      - id: L7.2
+        name: 关系门禁
+        proves: "正式边经 _relation_reviews.jsonl 显式判读放行"
+        check: {kind: file, path: "03-knowledge/evidence/_relation_reviews.jsonl"}
+      - id: L7.3
+        name: 关系谓词合法
+        proves: "卡内 relation_type 全部落在谓词表内"
+        check: {kind: cards, probe: relation_predicates}
+      - id: L7.4
+        name: 关系导出
+        proves: "去重后的边集可被下游读"
+        check: {kind: file, path: "03-knowledge/relations.json"}
+      - id: L7.5
+        name: 图谱
+        proves: "关系可视，边可点回卡"
+        check: {kind: file, path: "03-knowledge/graph.json"}
+
+  - id: L8
+    name: 结构层
+    handbook: "§3.2 ⑧  §8.3-9"
+    owns: "KU → Topic → Theme → Dimension → Domain，纯语义涌现"
+    items:
+      - id: L8.1
+        name: 结构目录
+        proves: "topic/theme/dimension/domain 四层可存放、可休眠"
+        check: {kind: dir, path: "03-knowledge/structure"}
+      - id: L8.2
+        name: 发现门槛（≥20 KU）
+        proves: "攒够 20 个新 KU 才触发一次增量发现"
+        check: {kind: glob, pattern: "03-knowledge/units/*/*.md", min: 20}
+      - id: L8.3
+        name: Topic 落成
+        proves: "至少一个可说清研究问题的 Topic（≥2 KU）"
+        check: {kind: glob, pattern: "03-knowledge/structure/topics/*.md", min: 1}
+
+  - id: L9
+    name: 呈现层
+    handbook: "§3.2 ⑨  §8.3-7"
+    owns: "索引、图谱页、结构索引，全部派生不手改"
+    items:
+      - id: L9.1
+        name: 知识元索引
+        proves: "units/_index.json 与卡一致"
+        check: {kind: file, path: "03-knowledge/units/_index.json"}
+      - id: L9.2
+        name: 索引重建器
+        proves: "索引可重算，不靠手维护"
+        check: {kind: script, path: "scripts/index.py"}
+      - id: L9.3
+        name: 图谱页
+        proves: "graph.html 打开即见关系"
+        check: {kind: file, path: "03-knowledge/graph.html"}
+
+  - id: G
+    name: 门禁
+    handbook: "§10 放行顺序"
+    owns: "机械检查与语义审阅分开，不能用退出码替代判断"
+    items:
+      - id: G.1
+        name: 统一只读检查
+        proves: "一键报出卡片/证据/索引/图谱的全部不一致"
+        check: {kind: script, path: "scripts/check_pipeline.py"}
+        fallback: "现由 check_card.py + run_tests.py + boundary_audit.py --check 分头承担"
+      - id: G.2
+        name: 语义审阅覆盖
+        proves: "逐陈述有审阅结论，正文改过则旧判读失效"
+        check: {kind: script, path: "scripts/semantic_review.py"}
+      - id: G.3
+        name: 引文反查
+        proves: "判定表每条引文逐字命中原文"
+        check: {kind: script, path: "scripts/verdicts.py"}
+      - id: G.4
+        name: 卡片体检
+        proves: "必填、受控值、来源计数、候选类型建卡"
+        check: {kind: script, path: "scripts/check_card.py"}
+
+# 本表判不了、但必须由人决定的事。不列进 items，避免假装已经检查过。
+pending_decisions:
+  - id: P1
+    zh: 是否为本章补 content_list，或放弃 L2.2 覆盖核对
+  - id: P2
+    zh: 9 列证据照搬手册，还是按 8 类裁剪（如去掉 bibliographic_fact 级）
+  - id: P3
+    zh: claim_id 生成规则（内容指纹 / 序号 / 两者）
+  - id: P4
+    zh: 44 谓词全量引入，还是先只开本章需要的子集
+  - id: P5
+    zh: L6.1 上线前，卡上 evidence_status 是否允许保持现填值（现为无据自称）

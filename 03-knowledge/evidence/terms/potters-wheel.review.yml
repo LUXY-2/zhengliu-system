@@ -1,0 +1,18 @@
+meta:
+  ku_id: potters-wheel
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-potters-wheel-001
+  claim_ids: [clm-potters-wheel-01]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。
+- evidence_id: evd-potters-wheel-002
+  claim_ids: [clm-potters-wheel-02]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。
+- evidence_id: evd-potters-wheel-003
+  claim_ids: [clm-potters-wheel-03]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。

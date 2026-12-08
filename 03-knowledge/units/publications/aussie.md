@@ -1,0 +1,77 @@
+---
+title: "澳洲人"
+name_en: "Aussie"
+type: publication
+sources:
+  - citation: "设计史 第31章 英联邦国家：加拿大、澳大利亚和新西兰（中译本，MinerU 导出）"
+    location: "L526，第31章 英联邦国家：加拿大、澳大利亚和新西兰 (1900—1939)"
+    doc_id: ch31-commonwealth
+    chapter_id: ch31
+    source_file: 02-sources/ch31-commonwealth/ch31-commonwealth.md
+    line_start: 526
+    line_end: 526
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+
+# 澳洲人
+
+## 定义
+
+本章在L526以澳洲人为证据对象陈述：其他早于《史密斯周报》，或与其同时期的出版物包括1911年至1913年间曾短暂发行的周刊幽默杂志《喜剧澳大利亚人》（Comic Australian）；《澳洲人》（Aussie）（1918—1919），该杂志最初是一本专为澳大利亚士兵提供的漫画杂志，1920年为了迎合更为复杂的男性和女性读者而转变为《每…（L526）。
+
+## 原文陈述
+
+- 澳洲人（L526）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| publication_type | 未核对 | 原文未给 |
+| title_original | 澳洲人 | evd-aussie-001 |
+| author | 未核对 | 原文未给 |
+| editor | 未核对 | 原文未给 |
+| publisher | 未核对 | 原文未给 |
+| publication_place | 未核对 | 原文未给 |
+| publication_year | 未核对 | 原文未给 |
+| edition | 未核对 | 原文未给 |
+| language | 未核对 | 原文未给 |
+| volume_issue | 未核对 | 原文未给 |
+| pages | 未核对 | 原文未给 |
+| doi | 未核对 | 原文未给 |
+| isbn | 未核对 | 原文未给 |
+| worldcat | 未核对 | 原文未给 |
+| archive_url | 未核对 | 原文未给 |
+| contents | 未核对 | 原文未给 |
+| core_arguments | 未核对 | 原文未给 |
+| methodology | 未核对 | 原文未给 |
+| key_concepts_introduced | 未核对 | 原文未给 |
+| impact | 未核对 | 原文未给 |
+| citation_count | 未核对 | 原文未给 |
+| related_ku | 未核对 | 原文未给 |
+| chicago_citation | 未核对 | 原文未给 |
+| apa_citation | 未核对 | 原文未给 |
+| bibliographic_boundary | 未核对 | 原文未给 |
+| chapter_contributor | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L526。`consensus: tentative`。

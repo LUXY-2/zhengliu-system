@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: gerrit-jensen
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-gerrit-jensen-001
+  claim_ids: [clm-gerrit-jensen-01, clm-gerrit-jensen-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

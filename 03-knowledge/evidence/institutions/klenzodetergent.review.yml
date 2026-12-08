@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: klenzodetergent
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-klenzodetergent-001
+  claim_ids: [clm-klenzodetergent-01, clm-klenzodetergent-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

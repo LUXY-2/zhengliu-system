@@ -1,0 +1,14 @@
+meta:
+  ku_id: writing-system
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-writing-system-01
+  evidence_ids: [evd-writing-system-001, evd-writing-system-002]
+  roles:
+    evd-writing-system-001: 第一步：把意义分解为独立元素
+    evd-writing-system-002: 第二步：把元素灵活组织成涵盖更广的形式
+  independence: same_group
+  group_ids: [book_design-history-zh]
+  verdict: supported
+  note: 两条均出自 L24 同一句，同组；合证只还原「分解—重组」的完整功能，不提高独立印证度。

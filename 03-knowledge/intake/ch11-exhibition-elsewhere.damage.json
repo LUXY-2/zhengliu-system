@@ -1,0 +1,170 @@
+[
+  {
+    "line": 18,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "计项目，包括建造更好建筑、宽阔街道和广场"
+  },
+  {
+    "line": 50,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "初期阶段领导着该公司，非常注重质量。约在"
+  },
+  {
+    "line": 72,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "上绘画并产生了以前从没见过的效果。谢雷特"
+  },
+  {
+    "line": 92,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "象并不全都是现实主义的。他的人物形体逐渐"
+  },
+  {
+    "line": 176,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "。男性从事重体力工作如切割、弯曲以及一些"
+  },
+  {
+    "line": 250,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "机车产品已经自给自足，它们的产品质量跟欧"
+  },
+  {
+    "line": 276,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "杂志最初被称作《新世界图画》（Nuova"
+  },
+  {
+    "line": 302,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "斯堪的纳维亚以机器制造为基础的家具大约从"
+  },
+  {
+    "line": 308,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ne à écrire danoise."
+  },
+  {
+    "line": 336,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "更好的交换机技术，从而使该公司能够提供更"
+  },
+  {
+    "line": 349,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "AND DOUBLE CIRCUITS,"
+  },
+  {
+    "line": 351,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Testing Instruments,"
+  },
+  {
+    "line": 355,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "RMAN FREE OF CHARGE."
+  },
+  {
+    "line": 376,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "建造的船舶变得强大起来。到19世纪开始时"
+  },
+  {
+    "line": 398,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "τῆς ἄκρας Θεραπείας."
+  },
+  {
+    "line": 400,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ὲ μέλει νὰ ἐρευνήσω."
+  },
+  {
+    "line": 402,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "γενῶ τζαγγάρης.] ΔΓ,"
+  },
+  {
+    "line": 404,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ὸ νὰ γενῶ τζαγγάρις."
+  },
+  {
+    "line": 406,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ος χάριν, οἱ Άττικσὶ"
+  },
+  {
+    "line": 462,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1990."
+  },
+  {
+    "line": 486,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "CNRS Editions, 2000."
+  },
+  {
+    "line": 528,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sil Blackwell, 1991."
+  },
+  {
+    "line": 544,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sed March 15, 2012)."
+  },
+  {
+    "line": 420,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 26 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

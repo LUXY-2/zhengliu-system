@@ -1,0 +1,90 @@
+{
+  "generated": "2026-11-30",
+  "reports": [
+    {
+      "source": "ch01-prehistory",
+      "md": "02-sources/ch01-prehistory/ch01-prehistory.md",
+      "pdf": "02-sources/ch01-prehistory/ch01-prehistory.pdf",
+      "md_sha256": "6b63d6de1e1ff59462f4250eeb5ffcad514d8185339342b8e5f8e391b67dcb40",
+      "pdf_sha256": "a97d16ef69ac48edd2270c317134e70bbf410933be664ee4dc70ac98aefddd41",
+      "pdf_pages": 10,
+      "furniture_removed": [
+        "032",
+        "033",
+        "034",
+        "035",
+        "036",
+        "037",
+        "038",
+        "039",
+        "040",
+        "世界设计史1",
+        "第1章史前时代"
+      ],
+      "pdf_chars": 8227,
+      "md_chars": 8091,
+      "coverage": 0.9331,
+      "missing": [
+        {
+          "page": 2,
+          "chars": 67,
+          "text": "们今天可能会说设计已经渗透现代生活的每一个方面一样考虑到史前人类从事的活动比现代少得多我们也同样可以说设计渗透了史前人类生活的各个方面",
+          "md_context_before": "了大规模生产的技术就像我"
+        },
+        {
+          "page": 3,
+          "chars": 62,
+          "text": "还有学者将类文字protowriting即缺乏语法成分的象形文字代表含义的图标与结合了类文字和表示语法成分的视觉标志的书写系",
+          "md_context_before": "是单独的图片所不能实现的"
+        }
+      ],
+      "missing_chars": 129,
+      "moved": [
+        {
+          "page": 5,
+          "chars": 205,
+          "text": "图101玛卡龚杜雷MelkaKunture出土的奥杜韦文化砍斫器埃塞俄比亚版权信息DidierDescouensWikimediaCommons图102阿舍利手斧公元前500000至公元前300000年间版权信息DidierDescouensWikimediaCommonsZ103奥瑞纳Mode4工具公元前37000至公元前28000年间版权信息DidierDescouensWikimediaCommons",
+          "md_context_before": "乎超越了使用需求的高度技"
+        },
+        {
+          "page": 7,
+          "chars": 73,
+          "text": "延续了数千年的时间各个地区的社会和科技特点各不相同另外可以说各个地区并不是在同一时间脱离石器时代一些地方落后于其他地区几千年才开始使用金属制造工具",
+          "md_context_before": "chemeForeman"
+        },
+        {
+          "page": 8,
+          "chars": 58,
+          "text": "图105陶制炊具早期绳文文化时期约公元前5000年版权信息TheTrusteesoftheBritishMuseum",
+          "md_context_before": "头块里这种镰刀使用时需要"
+        },
+        {
+          "page": 9,
+          "chars": 64,
+          "text": "参考文献文献综述现有各种不同的体系记录了史前时代的变化此中需要大量的研究来创建一种有序的叙述以便证实石器时代青铜时代和铁器时代的",
+          "md_context_before": "号的过渡也体现了这种价值"
+        }
+      ],
+      "moved_chars": 400,
+      "extra": [
+        {
+          "chars": 205,
+          "text": "版权信息DidierDescouensWikimediaCommons图101玛卡龚杜雷MelkaKunrure出土的奥杜韦文化砍斫器埃塞俄比亚版权信息DidierDescouensWikimediaCommons图102阿舍利手斧公元前500000至公元前300000年间图103奥瑞纳Mode4工具公元前37000至公元前28000年间版权信息DidierDescouensWikimediaCommons"
+        },
+        {
+          "chars": 73,
+          "text": "延续了数千年的时间各个地区的社会和科技特点各不相同另外可以说各个地区并不是在同一时间脱离石器时代一些地方落后于其他地区几千年才开始使用金属制造工具"
+        },
+        {
+          "chars": 58,
+          "text": "图105陶制炊具早期绳文文化时期约公元前5000年版权信息TheTrusteesoftheBritishMuseum"
+        },
+        {
+          "chars": 64,
+          "text": "参考文献文献综述现有各种不同的体系记录了史前时代的变化此中需要大量的研究来创建一种有序的叙述以便证实石器时代青铜时代和铁器时代的"
+        }
+      ],
+      "extra_chars": 400
+    }
+  ]
+}

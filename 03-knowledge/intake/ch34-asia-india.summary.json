@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch34-asia-india\\ch34-asia-india.md",
+  "lines": 708,
+  "sections": 21,
+  "paragraphs": 178,
+  "candidates": 214,
+  "by_kind": {
+    "paren_gloss": 133,
+    "figure_caption": 9,
+    "credit": 5,
+    "figure_ref": 9,
+    "title_quote": 57,
+    "date_ago": 1
+  },
+  "damage": 24,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 23
+  }
+}

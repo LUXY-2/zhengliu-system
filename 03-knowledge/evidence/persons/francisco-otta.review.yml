@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: francisco-otta
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-francisco-otta-001
+  claim_ids: [clm-francisco-otta-01, clm-francisco-otta-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: gundestrup-cauldron
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-gundestrup-cauldron-001
+  claim_ids: [clm-gundestrup-cauldron-01, clm-gundestrup-cauldron-02, clm-gundestrup-cauldron-03, clm-gundestrup-cauldron-04, clm-gundestrup-cauldron-05, clm-gundestrup-cauldron-06, clm-gundestrup-cauldron-07]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

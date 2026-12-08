@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: trade-industry-classical-greece
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-trade-industry-classical-greece-001
+  claim_ids: [clm-trade-industry-classical-greece-02, clm-trade-industry-classical-greece-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-trade-industry-classical-greece-002
+  claim_ids: [clm-trade-industry-classical-greece-01, clm-trade-industry-classical-greece-03, clm-trade-industry-classical-greece-04, clm-trade-industry-classical-greece-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

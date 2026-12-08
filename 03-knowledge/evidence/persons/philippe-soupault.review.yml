@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: philippe-soupault
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-philippe-soupault-001
+  claim_ids: [clm-philippe-soupault-01, clm-philippe-soupault-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

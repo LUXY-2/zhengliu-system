@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: great-seal
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-great-seal-001
+  claim_ids: [clm-great-seal-01, clm-great-seal-02, clm-great-seal-05, clm-great-seal-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-great-seal-002
+  claim_ids: [clm-great-seal-01, clm-great-seal-03, clm-great-seal-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

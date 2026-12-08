@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch19-first-world-war\\ch19-first-world-war.md",
+  "lines": 169,
+  "sections": 10,
+  "paragraphs": 43,
+  "candidates": 56,
+  "by_kind": {
+    "paren_gloss": 28,
+    "title_quote": 11,
+    "figure_ref": 6,
+    "figure_caption": 5,
+    "credit": 6
+  },
+  "damage": 5,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 4
+  }
+}

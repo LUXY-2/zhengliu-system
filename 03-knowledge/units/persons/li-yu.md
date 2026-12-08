@@ -1,0 +1,71 @@
+---
+title: "李渔"
+name_en: "原文未给英文名"
+type: person
+sources:
+  - citation: "设计史 第7章 文化的交汇 (1200—1750)（中译本，MinerU 导出）"
+    location: "L460，第7章 文化的交汇 (1200—1750)"
+    doc_id: ch07-cultural-encounters
+    chapter_id: ch07
+    source_file: 02-sources/ch07-cultural-encounters/ch07-cultural-encounters.md
+    line_start: 460
+    line_end: 460
+created: 2026-12-03
+updated: 2026-12-04
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-03
+review_due: 2027-06-03
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+# 李渔
+
+## 定义
+
+1611 至 1680 年的文人，最能代表明清时期文人对室内装饰与家具的态度（L460）。
+
+## 原文陈述
+
+- 李渔（L460）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| name_original | 李渔 | evd-li-yu-001 |
+| aliases | 未核对 | 原文未给 |
+| birth_death | 未核对 | 原文未给 |
+| birthplace | 未核对 | 原文未给 |
+| deathplace | 未核对 | 原文未给 |
+| nationality | 未核对 | 原文未给 |
+| occupation | 未核对 | 原文未给 |
+| period | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| education | 未核对 | 原文未给 |
+| associated_institutions | 未核对 | 原文未给 |
+| contribution_scope | 未核对 | 原文未给 |
+| major_contributions | 未核对 | 原文未给 |
+| representative_works | 未核对 | 原文未给 |
+| key_publications | 未核对 | 原文未给 |
+| education_and_associations | 未核对 | 原文未给 |
+| awards | 未核对 | 原文未给 |
+| influenced_by | 未核对 | 原文未给 |
+| influences | 未核对 | 原文未给 |
+| family | 未核对 | 原文未给 |
+| research_boundary | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L460。`consensus: tentative`。

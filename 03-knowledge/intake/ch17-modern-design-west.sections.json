@@ -1,0 +1,317 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 4
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "·简介",
+    "start": 5,
+    "end": 18
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "· 汽车与飞机",
+    "start": 19,
+    "end": 20
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "欧洲汽车的起源",
+    "start": 21,
+    "end": 83
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "早期美国汽车",
+    "start": 84,
+    "end": 105
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "亨利·福特与美式大规模生产",
+    "start": 106,
+    "end": 124
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "汽车设计的其他改进",
+    "start": 125,
+    "end": 130
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "飞机的发明",
+    "start": 131,
+    "end": 146
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "·德国",
+    "start": 147,
+    "end": 148
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "德意志制造联盟及其影响",
+    "start": 149,
+    "end": 249
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "商业艺术",
+    "start": 250,
+    "end": 325
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "Dredolino et Dinko",
+    "start": 326,
+    "end": 343
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "·法国",
+    "start": 344,
+    "end": 345
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "装饰与纯艺术之间的相互作用",
+    "start": 346,
+    "end": 382
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "·英国",
+    "start": 383,
+    "end": 384
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "适用性",
+    "start": 385,
+    "end": 419
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "伦敦地铁、海报和排版",
+    "start": 420,
+    "end": 423
+  },
+  {
+    "index": 17,
+    "level": 1,
+    "title": "SKEGNESS",
+    "start": 424,
+    "end": 444
+  },
+  {
+    "index": 18,
+    "level": 1,
+    "title": "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijk lmnopqrstuvwxyz £1234567890 &,,;:\"\"\"?!-*()",
+    "start": 445,
+    "end": 455
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "·意大利",
+    "start": 456,
+    "end": 457
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "工业的发展",
+    "start": 458,
+    "end": 503
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "海报与排版",
+    "start": 504,
+    "end": 507
+  },
+  {
+    "index": 22,
+    "level": 1,
+    "title": "MASSIMO D'AZEGLIO DINAMOMETRI SICUREZZA ROMANI",
+    "start": 508,
+    "end": 520
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "· 批量生产与工艺品",
+    "start": 521,
+    "end": 524
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "斯堪的纳维亚",
+    "start": 525,
+    "end": 540
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "荷兰",
+    "start": 541,
+    "end": 544
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "·俄罗斯",
+    "start": 545,
+    "end": 550
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "·美国",
+    "start": 551,
+    "end": 552
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "科学的管理",
+    "start": 553,
+    "end": 623
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "审美标准的缺乏",
+    "start": 624,
+    "end": 635
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "广告、商业艺术以及印刷",
+    "start": 636,
+    "end": 649
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "插图",
+    "start": 650,
+    "end": 655
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "排版与印刷",
+    "start": 656,
+    "end": 700
+  },
+  {
+    "index": 33,
+    "level": 1,
+    "title": "Pallet",
+    "start": 701,
+    "end": 741
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 742,
+    "end": 743
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "文献综述",
+    "start": 744,
+    "end": 765
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "著作",
+    "start": 766,
+    "end": 767
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "综合",
+    "start": 768,
+    "end": 841
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "德国",
+    "start": 842,
+    "end": 937
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "法国",
+    "start": 938,
+    "end": 969
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "英国",
+    "start": 970,
+    "end": 1035
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "意大利",
+    "start": 1036,
+    "end": 1069
+  },
+  {
+    "index": 42,
+    "level": 2,
+    "title": "俄国",
+    "start": 1070,
+    "end": 1073
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "美国",
+    "start": 1074,
+    "end": 1193
+  },
+  {
+    "index": 44,
+    "level": 2,
+    "title": "论文",
+    "start": 1194,
+    "end": 1211
+  }
+]

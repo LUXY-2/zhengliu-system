@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: calixto-cordeiro
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-calixto-cordeiro-001
+  claim_ids: [clm-calixto-cordeiro-01, clm-calixto-cordeiro-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

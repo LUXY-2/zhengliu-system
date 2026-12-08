@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: spear-bearer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-spear-bearer-001
+  claim_ids: [clm-spear-bearer-01, clm-spear-bearer-02, clm-spear-bearer-03, clm-spear-bearer-04, clm-spear-bearer-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

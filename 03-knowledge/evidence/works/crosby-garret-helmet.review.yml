@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: crosby-garret-helmet
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-crosby-garret-helmet-001
+  claim_ids: [clm-crosby-garret-helmet-01, clm-crosby-garret-helmet-02, clm-crosby-garret-helmet-03, clm-crosby-garret-helmet-04, clm-crosby-garret-helmet-05, clm-crosby-garret-helmet-06, clm-crosby-garret-helmet-07]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

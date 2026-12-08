@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch08-industrial-revolution\\ch08-industrial-revolution.md",
+  "lines": 984,
+  "sections": 78,
+  "paragraphs": 266,
+  "candidates": 273,
+  "by_kind": {
+    "paren_gloss": 146,
+    "figure_caption": 24,
+    "credit": 20,
+    "title_quote": 59,
+    "figure_ref": 22,
+    "date_ago": 2
+  },
+  "damage": 83,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 82,
+    "R2_struct_heading_midway": 1
+  }
+}

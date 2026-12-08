@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: fall-of-rome
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-fall-of-rome-001
+  claim_ids: [clm-fall-of-rome-01, clm-fall-of-rome-02, clm-fall-of-rome-03, clm-fall-of-rome-04, clm-fall-of-rome-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

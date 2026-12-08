@@ -1,0 +1,18 @@
+# 组合支持：只属于本卡。
+meta:
+  ku_id: neolithic
+  level: bundle_level
+  note: 本卡只有一条陈述需要合证，即 definition——定义句在 L96，年代在 L83，两者分开在不同段，缺一条定义就不完整。其余陈述均为单条证据支撑，不写组合。
+bundles:
+- claim_id: clm-neolithic-02
+  evidence_ids:
+  - evd-neolithic-001
+  - evd-neolithic-002
+  roles:
+    evd-neolithic-001: 定义主体：从游牧狩猎采集到定居社群的转换时期
+    evd-neolithic-002: 年代限定：公元前 7000 年至公元前 2300 年
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: 两条同书同章、相隔十三行；合证只补全「定义 + 年代」，不提高独立印证度，整卡封顶 source_backed。

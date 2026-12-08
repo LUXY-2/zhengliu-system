@@ -1,0 +1,9 @@
+# 证据表：约瑟夫·罗斯（joseph-ross）
+
+- ku_id：`joseph-ross`（`persons/joseph-ross.md`）
+- 来源：`ch14-canada-australia-nz`（独立组 `book_design-history-zh`）
+- 契约：`01-domain/evidence-schema.yml`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-joseph-ross-001 | joseph-ross | name_original | ch14-canada-australia-nz | L226 | 约瑟夫·罗斯（Joseph Ross | entity_identity_only | book_design-history-zh | — |

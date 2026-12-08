@@ -1,0 +1,41 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: auditorium-cave
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-auditorium-cave-001
+  claim_ids:
+  - clm-auditorium-cave-01
+  stance: supports
+  support_review: 中文名与英文括注同现。括注「Auditorium Cave state of Madhya Pradesh」把洞名与邦名连写，中文译名「中央邦礼堂洞穴」正是据此合成，故本行只作同一性认定，不对地名的规范性作判断。
+- evidence_id: evd-auditorium-cave-002
+  claim_ids:
+  - clm-auditorium-cave-02
+  stance: supports
+  support_review: 原文述语是「最古老的岩石文化是……的石刻」，把该地作为石刻的承载处提出，未描述地貌（洞体、岩性、是否为岩厦）。故 place_type 只能写「岩石文化（石刻）所在地」，不得写成「洞穴遗址」。
+- evidence_id: evd-auditorium-cave-003
+  claim_ids:
+  - clm-auditorium-cave-03
+  stance: supports
+  support_review: 括注含 state of Madhya Pradesh，邦名有字面依据。这是本卡唯一有原文依据的行政层级，国别不在其中。
+- evidence_id: evd-auditorium-cave-004
+  claim_ids:
+  - clm-auditorium-cave-04
+  stance: supports
+  support_review: 主语是「这些石刻」，动作是「认为」，归属是「许多学者」。三项限定缺一不可，故记 source_claim；删掉任何一个都会变成原文没说过的话。
+- evidence_id: evd-auditorium-cave-005
+  claim_ids:
+  - clm-auditorium-cave-05
+  stance: supports
+  support_review: 同句后半。「并推断」表明这是推测而非测年结果，「随着……精确化」是未达成的条件，不是已实现的事实。
+- evidence_id: evd-auditorium-cave-006
+  claim_ids:
+  - clm-auditorium-cave-06
+  stance: supports
+  support_review: 「最古老」是学者群体的主张。同段后文紧接着说首个史前岩石艺术的时代与位置仍有争议，故此处只能记主张，不能记定论。
+- evidence_id: evd-auditorium-cave-007
+  claim_ids:
+  - clm-auditorium-cave-07
+  stance: supports
+  support_review: 这句是本段的自述性限定，直接决定 004–006 的证据强度上限。记 data_context 而非 historical_context，因为它说的是这批数据的处境，不是该地的历史。

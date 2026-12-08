@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: fin-de-siglo
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-fin-de-siglo-001
+  claim_ids: [clm-fin-de-siglo-01, clm-fin-de-siglo-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

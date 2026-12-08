@@ -1,0 +1,26 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: font-de-gaume
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-font-de-gaume-001
+  claim_ids:
+  - clm-font-de-gaume-01
+  stance: supports
+  support_review: L116 给出「哥姆洞穴（Font-de-Gaume）」，但中文名与括注不对应，属译名残片；按纪律照录，不改写。
+- evidence_id: evd-font-de-gaume-002
+  claim_ids:
+  - clm-font-de-gaume-02
+  stance: partially_supports
+  support_review: 「岩画地点」来自并列句；「洞穴」来自译名用字而非原文的地貌判定，两部分依据不同，故判部分支持。
+- evidence_id: evd-font-de-gaume-003
+  claim_ids:
+  - clm-font-de-gaume-03
+  stance: supports
+  support_review: 「它们」为复数指称，覆盖本处。
+- evidence_id: evd-font-de-gaume-004
+  claim_ids:
+  - clm-font-de-gaume-04
+  stance: supports
+  support_review: 「远早于新石器时代定居文化的开始」为原文原句。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: gabriel-fernandez-ledesma
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-gabriel-fernandez-ledesma-001
+  claim_ids: [clm-gabriel-fernandez-ledesma-01, clm-gabriel-fernandez-ledesma-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

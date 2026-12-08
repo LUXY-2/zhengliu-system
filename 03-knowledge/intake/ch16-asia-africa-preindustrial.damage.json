@@ -1,0 +1,121 @@
+[
+  {
+    "line": 10,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "bawm）所言，“帝国主义”这一术语之所"
+  },
+  {
+    "line": 26,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的侵占。尽管印度在1857年发生的兵变给"
+  },
+  {
+    "line": 45,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "约翰·福布斯·罗耶尔在1858年去世，印"
+  },
+  {
+    "line": 51,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s at Amroli in 1860."
+  },
+  {
+    "line": 96,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（J.B.Keith，生卒年不详），印度"
+  },
+  {
+    "line": 133,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，克斯纳什·米斯特里（Kashinash"
+  },
+  {
+    "line": 144,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的毕业生，现为学校教授。1878年，巴各"
+  },
+  {
+    "line": 164,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的梅林牌婴儿食品、两个奶瓶，在沙坤塔拉妈"
+  },
+  {
+    "line": 222,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "当地居民不能读懂英文，但他们能够感受到它"
+  },
+  {
+    "line": 227,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "' SOAP IS THE BEST.\""
+  },
+  {
+    "line": 229,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "aph in London, 1984."
+  },
+  {
+    "line": 253,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "布料多次浸润到大桶的染料中，每一次的浸润"
+  },
+  {
+    "line": 280,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ALONG-KORN.1853.1868"
+  },
+  {
+    "line": 282,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "mille royale de Siam"
+  },
+  {
+    "line": 365,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "York: Methuen, 1983."
+  },
+  {
+    "line": 393,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Monsters: History of"
+  },
+  {
+    "line": 289,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 30 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

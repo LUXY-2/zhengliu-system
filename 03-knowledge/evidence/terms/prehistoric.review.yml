@@ -1,0 +1,18 @@
+meta:
+  ku_id: prehistoric
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-prehistoric-001
+  claim_ids: [clm-prehistoric-01]
+  stance: supports
+  support_review: 原文括注给出英文 prehistoric，证译名对应。
+- evidence_id: evd-prehistoric-002
+  claim_ids: [clm-prehistoric-02]
+  stance: supports
+  support_review: 「曾经是与原始的概念相关」给出该词的历史义，属概念史而非定义。
+- evidence_id: evd-prehistoric-003
+  claim_ids: [clm-prehistoric-03]
+  stance: supports
+  support_review: 「学者们发现…比先前认为的强大许多」是原文对旧看法的修正，非具名批评。

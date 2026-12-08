@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hegeso-chair-relief
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hegeso-chair-relief-001
+  claim_ids: [clm-hegeso-chair-relief-01, clm-hegeso-chair-relief-02, clm-hegeso-chair-relief-03, clm-hegeso-chair-relief-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

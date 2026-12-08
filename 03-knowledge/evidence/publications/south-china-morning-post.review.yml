@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: south-china-morning-post
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-south-china-morning-post-001
+  claim_ids: [clm-south-china-morning-post-01, clm-south-china-morning-post-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

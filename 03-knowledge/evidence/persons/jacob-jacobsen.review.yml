@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: jacob-jacobsen
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-jacob-jacobsen-001
+  claim_ids: [clm-jacob-jacobsen-01, clm-jacob-jacobsen-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

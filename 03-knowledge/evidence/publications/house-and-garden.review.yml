@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: house-and-garden
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-house-and-garden-001
+  claim_ids: [clm-house-and-garden-01, clm-house-and-garden-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

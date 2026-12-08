@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: benedictine-order
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-benedictine-order-001
+  claim_ids: [clm-benedictine-order-01, clm-benedictine-order-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

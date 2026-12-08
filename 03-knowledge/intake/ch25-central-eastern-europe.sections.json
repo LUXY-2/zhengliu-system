@@ -1,0 +1,373 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 4
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "·简介",
+    "start": 5,
+    "end": 14
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·捷克斯洛伐克",
+    "start": 15,
+    "end": 16
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "应用艺术的发展",
+    "start": 17,
+    "end": 54
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "卡雷尔·泰格和德夫采勒",
+    "start": 55,
+    "end": 70
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "功能主义",
+    "start": 71,
+    "end": 138
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "捷克汽车",
+    "start": 139,
+    "end": 153
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "· 平面设计",
+    "start": 154,
+    "end": 155
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "独立前的平面艺术",
+    "start": 156,
+    "end": 178
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "218 商业艺术和版面设计",
+    "start": 179,
+    "end": 196
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "先锋平面设计：从德夫采勒到超现实主义",
+    "start": 197,
+    "end": 230
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "功能主义平面设计",
+    "start": 231,
+    "end": 283
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "·波兰",
+    "start": 284,
+    "end": 289
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "独立前，民族主义和艺术与工艺品的影响",
+    "start": 290,
+    "end": 311
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "克拉科夫学校和对民族风格持续追求",
+    "start": 312,
+    "end": 335
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "前卫的功能主义设计",
+    "start": 336,
+    "end": 364
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "被忽视的工业设计专业",
+    "start": 365,
+    "end": 372
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "平面设计",
+    "start": 373,
+    "end": 374
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "商业艺术和印刷术",
+    "start": 375,
+    "end": 487
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "·奥地利",
+    "start": 488,
+    "end": 495
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "在维也纳建立社会主义文化",
+    "start": 496,
+    "end": 503
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "242 奥托·纽拉特的数据图像化",
+    "start": 504,
+    "end": 526
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "面向中产阶级的设计",
+    "start": 527,
+    "end": 550
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "奥地利制造联盟",
+    "start": 551,
+    "end": 564
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "商业艺术",
+    "start": 565,
+    "end": 583
+  },
+  {
+    "index": 25,
+    "level": 1,
+    "title": "Mein1 Kaffee",
+    "start": 584,
+    "end": 597
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "·匈牙利",
+    "start": 598,
+    "end": 601
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "艺术和工业在奥匈帝国（双君主制）",
+    "start": 602,
+    "end": 611
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "独立前的平面艺术",
+    "start": 612,
+    "end": 617
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "在世界大战期间的应用艺术",
+    "start": 618,
+    "end": 635
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "工业设计部门",
+    "start": 636,
+    "end": 647
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "平面设计：先锋和商业",
+    "start": 648,
+    "end": 679
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "·南斯拉夫",
+    "start": 680,
+    "end": 685
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "1919年之前的商业和应用艺术",
+    "start": 686,
+    "end": 706
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "手工艺和设计的传统和现代主义",
+    "start": 707,
+    "end": 728
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "先锋艺术及其出版物",
+    "start": 729,
+    "end": 753
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "· 罗马尼亚",
+    "start": 754,
+    "end": 755
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "前卫艺术",
+    "start": 756,
+    "end": 782
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "· 爱沙尼亚和拉脱维亚",
+    "start": 783,
+    "end": 804
+  },
+  {
+    "index": 39,
+    "level": 1,
+    "title": "K<|content_end|>",
+    "start": 805,
+    "end": 818
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 819,
+    "end": 820
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "文献综述",
+    "start": 821,
+    "end": 834
+  },
+  {
+    "index": 42,
+    "level": 2,
+    "title": "著作",
+    "start": 835,
+    "end": 836
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "综合",
+    "start": 837,
+    "end": 874
+  },
+  {
+    "index": 44,
+    "level": 2,
+    "title": "捷克斯洛伐克",
+    "start": 875,
+    "end": 1033
+  },
+  {
+    "index": 45,
+    "level": 2,
+    "title": "波兰",
+    "start": 1034,
+    "end": 1056
+  },
+  {
+    "index": 46,
+    "level": 2,
+    "title": "奥地利",
+    "start": 1057,
+    "end": 1070
+  },
+  {
+    "index": 47,
+    "level": 2,
+    "title": "匈牙利",
+    "start": 1071,
+    "end": 1085
+  },
+  {
+    "index": 48,
+    "level": 2,
+    "title": "南斯拉夫",
+    "start": 1086,
+    "end": 1089
+  },
+  {
+    "index": 49,
+    "level": 2,
+    "title": "罗马尼亚",
+    "start": 1090,
+    "end": 1093
+  },
+  {
+    "index": 50,
+    "level": 2,
+    "title": "爱沙尼亚",
+    "start": 1094,
+    "end": 1099
+  },
+  {
+    "index": 51,
+    "level": 2,
+    "title": "著作章节",
+    "start": 1100,
+    "end": 1109
+  },
+  {
+    "index": 52,
+    "level": 2,
+    "title": "论文",
+    "start": 1110,
+    "end": 1134
+  }
+]

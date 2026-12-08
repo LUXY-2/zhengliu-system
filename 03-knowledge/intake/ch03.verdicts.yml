@@ -1,0 +1,1502 @@
+# 设计史 第3章 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 每条必须有 evidence（行号 + 逐字引文）；引文由 scripts/verdicts.py --check-quotes 反查原文。
+# 特征只写 true 的项；未写＝false。
+# role: subject / actor / context / source_document / mention_only / subject_matter / apparatus
+# verdict: admit / pending / reject
+#
+# 本表由 scripts/build_ch03_verdicts.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第3章 古典时期和早期拜占庭
+  source_file: C:/Users/luxy1/Desktop/MinerU_markdown_第3章_古典时期和早期拜占庭_2128415618221846528.md
+  source_lines: 252
+  judged: '2026-12-03'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: 行号以 252 行原件为准（文件末无换行符，wc -l 报 251）。图注与版权行计入行号。
+entries:
+- name: 哈尔斯塔特文化
+  expect: gap:archaeological_culture
+  role: subject
+  verdict: pending
+  features:
+    archaeological_assemblage: true
+  evidence:
+  - line_start: 154
+    line_end: 154
+    quote: 哈尔斯塔特文化中青铜、铁及金制品以青铜容器、头盔、盾牌及马饰为特点
+  note: 有命名遗址、年代与器物组合，8 类无位。归 gap.archaeological_culture。
+- name: 拉坦诺文化
+  expect: gap:archaeological_culture
+  role: subject
+  verdict: pending
+  features:
+    archaeological_assemblage: true
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服
+  note: 有年代、地域分布与金属器组合。归 gap。
+- name: 欧洲铁器时代
+  expect: gap:archaeological_culture
+  role: subject
+  verdict: pending
+  features:
+    archaeological_assemblage: true
+  evidence:
+  - line_start: 154
+    line_end: 154
+    quote: 他们把欧洲铁器时代划分为前罗马时期和罗马时期
+  note: 分期＋器物组合（前罗马／罗马两期），归 gap。
+- name: 罗马铁器时代
+  expect: gap:archaeological_culture
+  role: subject
+  verdict: pending
+  features:
+    archaeological_assemblage: true
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰
+  note: 有地域、时段与器物风格，归 gap。
+- name: 日耳曼铁器时代
+  expect: gap:archaeological_culture
+  role: subject
+  verdict: pending
+  features:
+    archaeological_assemblage: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期
+  note: 有承继时序与族群，归 gap。
+- name: 双耳瓶
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 双耳瓶是一个带有凸起把手的大体量圆形贮存容器
+  note: 有器类定义，非单件。
+- name: 大酒壶
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口
+  note: 有器类定义。
+- name: 基里克斯
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 基里克斯（kylix）是一种颈短面宽的水杯
+  note: 有器类定义；图3.01 是单件实例，另建卡。
+- name: 克里斯莫斯椅
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 43
+    line_end: 43
+    quote: 比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅
+  note: 椅类形制，非单件。
+- name: X型折叠椅
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: X型折叠椅同埃及早期的椅子具有相似之处
+  note: 器类，第2章另有单件折叠椅卡。
+- name: 克尔利斯椅
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 101
+    line_end: 101
+    quote: 如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计
+  note: 有职官关联与形制。
+- name: 直轮水磨
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 93
+    line_end: 93
+    quote: 直轮水磨开始在罗马帝国被广泛应用
+  note: 机器器类，有年代与用途。
+- name: 螺旋压榨机
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来
+  note: 装置器类，另记压榨工序。
+- name: 风轮
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 能够带动机械部件运转的风轮（风力驱动设备的雏形）
+  note: 装置器类。
+- name: 投石器
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 这些设备包括能显著提高弓的投掷能力的投石器
+  note: 攻城器类。
+- name: 龟盾攻城车
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 以轮子驱动攻击要塞城墙的龟盾攻城车
+  note: 攻城器类，有结构描述。
+- name: 攻城槌
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 即一种通过绳索悬挂在木框上的大型木桩
+  note: 攻城器类，有构造。
+- name: 床弩炮
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 包括一种射击远程目标的投射工具床弩炮（ballista）
+  note: 投射器类。
+- name: 轻弩炮
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 一类由马车驱动的可移动火炮，轻弩炮（carroballista）
+  note: 投射器类。
+- name: 蝎式弩
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 蝎式弩（scorpio），是一种小型类似弹弓的武器
+  note: 投射器类，可单人操作。
+- name: 基础机械装置（齿轮、螺丝、杠杆）
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 他们制造了如齿轮、螺丝及杠杆等基础机械装置
+  note: 三种机械器类合记，原文同句列举。
+- name: 阿基米德机械模型（杠杆秤、滑轮组、蜗杆）
+  expect: gap:artifact_type
+  role: subject
+  verdict: pending
+  features:
+    artifact_class: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型
+  note: 三种模型合记，原文同句。
+- name: banausoi
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 希腊人把他们称为“banausoi”（意，手工匠人），或者以一项技能为生的体力劳动者
+  note: 希腊对手工艺人的统称，有释义与阶层指向。
+- name: 器物制造者
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）
+  note: 原文明确定义为共享社会身份。
+- name: 音标字母
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 79
+    line_end: 79
+    quote: 希腊文化依赖于音标字母，它包括同代表音节或单词结合起来的音标
+  note: 有构成定义。
+- name: 安色尔字体
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 81
+    line_end: 81
+    quote: 被称为安色尔字体（uncials）的圆形文字
+  note: 有字形特征与年代。
+- name: 罗马法律体系
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 16
+    line_end: 16
+    quote: 罗马法律体系是市场经济发展的主要组成部分，因为它为罗马帝国国内经济活动提供了统一且清晰的框架
+  note: 作为制度概念有功能定义。
+- name: 罗马字母
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 124
+    line_end: 124
+    quote: 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来
+  - line_start: 148
+    line_end: 148
+    quote: 在中世纪时又添加了三个字母，而这26个字母构成了现今的罗马字母表
+  note: 有来源、演变与别名，另取 L148 补演变。
+- name: 方形大写字体
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 方形大写字体（capitalis quadrata）及简写大写字体
+  note: 两种简略字体的定义句，各自的用途见同段。
+- name: 简写大写字体
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 简写大写字体（capitalis rustica，图3.07）
+  note: 有字形名称与图版。
+- name: 王室碑文
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 150
+    line_end: 150
+    quote: 在公元1世纪到公元3世纪期间，王室碑文在整个罗马帝国兴起
+  note: 有年代与公开声明功能的陈述。
+- name: 罗马标识
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 114
+    line_end: 114
+    quote: 但商人开始把这些图形当作象征性标志用来传达商店、酒馆抑或整个商贸系统的特点
+  note: 有符号系统定义与功能。
+- name: 罗马海报 libelli
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 被称为 libelli 的罗马海报用于宣传在售地产、公布潜逃债务人及招领失物
+  note: 有名称、载体与三类用途。
+- name: 造字师
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 122
+    line_end: 122
+    quote: 负责文字排布的人员被称为“造字师”（ordinator）
+  note: 有职业定义与分工。
+- name: 星月标志
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: 但拜占庭选择将星星和新月作为标志。该市徽拥有很长的历史，可追溯至苏美尔时期
+  note: 有图形、归属与历史。
+- name: 欧洲民族大迁徙时期
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 这一时期持久的战事从罗马衰落起绵延到大约公元800年
+  note: 有起止时间与参与者。
+- name: 中世纪
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 中世纪时期对历史学家来说是从罗马衰落开始持续至公元1000年左右
+  note: 有分期定义。
+- name: 执矛人
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）
+  note: 有设计者、比例特征。
+- name: 阿玛西斯基里克斯杯
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 34
+    line_end: 34
+    quote: 希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景
+  - line_start: 34
+    line_end: 34
+    quote: 作者为画家阿玛西斯（Amasis）
+  note: 图3.01 单件，另取图注作者与年代。
+- name: 赫格索石碑克里斯莫斯椅浮雕
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年
+  note: 图3.02 单件浮雕，有年代。
+- name: 克罗斯比·加勒特头盔
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 95
+    line_end: 95
+    quote: 克罗斯比·加勒特头盔（Crosby Garret Helmet）是这些装备中的最佳典范
+  note: 青铜阅兵头盔，有面甲与象征。
+- name: 波特兰花瓶
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 103
+    line_end: 103
+    quote: 公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子
+  note: 有年代、材料与图像。
+- name: 汽转球
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 汽转球，最初由希罗（亚历山大）设计，1 世纪
+  - line_start: 59
+    line_end: 59
+    quote: 后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管
+  note: 图3.03 单件，另取 L59 构造。
+- name: 古讷斯楚普大锅
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛
+  note: 有材料、出土地与浮雕面板。
+- name: 维吉尔梵蒂冈抄本简写大写字体
+  expect: type:work
+  role: subject
+  verdict: admit
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 维吉尔梵蒂冈抄本上的简写大写字体，约 400 年
+  note: 图3.07 写本实例，有年代。
+- name: 柏拉图
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 8
+    line_end: 8
+    quote: 柏拉图在其哲学论著《理想国》中提及体力劳动者时说，正如手工劳作压垮了他们的身体，呆板的生活同时摧毁了他们的思想
+  note: 有明确观点归属。
+- name: 波留克列特斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）
+  note: 有作品归属与设计特征。
+- name: 普鲁塔克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 18
+    line_end: 18
+    quote: 罗马年代史编撰者普鲁塔克（Plutarch）曾写道，一个有天分的年轻人不会渴望成为一个伟大的艺术家
+  note: 有身份与观点归属。
+- name: 埃克塞基亚斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 埃克塞基亚斯（Exekias）既是陶艺家也是画家
+  note: 有双重职业身份。
+- name: 菲隆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家
+  - line_start: 170
+    line_end: 170
+    quote: 编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）
+  note: 有年代、身份与著作，另取 L170。
+- name: 特西比乌斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵
+  note: 有著述与器械发明。
+- name: 阿基米德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知
+  note: 有年代、身份与机械模型。
+- name: 希罗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者
+  note: 有年代、身份与论著。
+- name: 亚当·卢卡斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 93
+    line_end: 93
+    quote: 正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用
+  note: 原文引用其技术史判断。
+- name: 拜占斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 166
+    line_end: 166
+    quote: 他们以希腊国王“拜占斯”（Byzas）之名为其命名
+  note: 有命名归属。
+- name: 康斯坦丁大帝
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 166
+    line_end: 166
+    quote: 康斯坦丁于330年在这里重建皇宫
+  note: 有年代与行为。
+- name: 希腊
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 6
+    line_end: 6
+    quote: 大约在公元前8世纪到公元5世纪这段时间内，希腊和罗马经历了兴盛和衰亡
+  - line_start: 12
+    line_end: 12
+    quote: 或许是希腊人最早认识到在理解社会运转的过程中有必要对艺术和科技进行阐释
+  note: 全章论述对象，另取 L12 发明观。
+- name: 罗马
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 到公元前6世纪，首都罗马已经成为活跃的贸易和运输中心
+  note: 有城市职能与扩张史。
+- name: 帕特农神庙
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 这种关注也体现在对帕特农神庙的设计上（彩图5）
+  - line_start: 10
+    line_end: 10
+    quote: 例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）
+  note: 建筑按 place，另取 L10。
+- name: 赫库兰尼姆
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识
+  note: 有出土标识。
+- name: 庞贝
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 在庞贝废墟中的房屋和商店墙壁上也发现了类似公告
+  - line_start: 116
+    line_end: 116
+    quote: 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识
+  note: 有出土公告，另取 L116。
+- name: 哈尔斯塔特遗址
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 154
+    line_end: 154
+    quote: 尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中，这里的铁剑和匕首是死者的陪葬品
+  note: 有出土器物。
+- name: 拜占庭
+  expect: type:place
+  role: subject
+  verdict: admit
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 166
+    line_end: 166
+    quote: 公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市
+  note: 有建城、更名与地理。
+- name: 罗马金属模具铸造
+  expect: type:procedure
+  role: subject
+  verdict: admit
+  features:
+    repeatable_operation: true
+  evidence:
+  - line_start: 99
+    line_end: 99
+    quote: 金属工匠的其中一项工作内容便是塑模，然后再制出模具。铸造后的金属器件还需经过车床反转及切割
+  note: 有输入、步骤与产出。
+- name: 罗马玻璃切削
+  expect: type:procedure
+  role: subject
+  verdict: admit
+  features:
+    repeatable_operation: true
+  evidence:
+  - line_start: 103
+    line_end: 103
+    quote: 罗马人还精通玻璃切削，将玻璃表层制成浮雕图形
+  note: 有操作与产出，波特兰花瓶为例。
+- name: 螺旋压榨工艺
+  expect: type:procedure
+  role: subject
+  verdict: admit
+  features:
+    repeatable_operation: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒
+  note: 有输入（橄榄／葡萄）、装置与产出。
+- name: 维苏威火山爆发
+  expect: type:event
+  role: subject
+  verdict: admit
+  features:
+    one_time_occurrence: true
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉
+  note: 有年代、地点与后果。
+- name: 罗马陷落
+  expect: type:event
+  role: subject
+  verdict: admit
+  features:
+    one_time_occurrence: true
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 直至公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝
+  note: 有年代与参与者。
+- name: 广告通史
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 亨利·桑普森（Henry Sampson）《广告通史》（A History of Advertising from Earliest Times）一书，这本书于19世纪出版并于1974年再次印刷
+  - line_start: 242
+    line_end: 242
+    quote: 'Sampson, Henry. A History of Advertising from Earliest Times. London: Chatto and Windus, 1874'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 机器、力量及古代经济
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 安德鲁·威尔森（Andrew Wilson）《罗马研究期刊92(2002)》（Journal of Roman Studies）中关于罗马战争装备的文章“机器、力量及古代经济”
+  - line_start: 252
+    line_end: 252
+    quote: Wilson, Andrew, “Machines, Power and the Ancient Economy,” Journal of Roman Studies 92 (2002).
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 希腊古典时期贸易和工业
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in Classical Greece and Alison Burford）
+  - line_start: 214
+    line_end: 214
+    quote: 'Hopper, R. J. Trade and Industry in Classical Greece. London: Thames and Hudson, 1979.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 希腊和罗马社会中的手工艺人
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 埃立森·伯福德（Alison Burford）的《希腊和罗马社会中的手工艺人》（Craftsmen in Greek and Roman Society）
+  - line_start: 190
+    line_end: 190
+    quote: 'Burford, Alison. Craftsmen in Greek and Roman Society. Ithaca, NY: Cornell University Press, 1972.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 工程社会史
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: W.H.G.阿米蒂奇（W.H.G. Armytage）的《工程社会史》（A Social History of Engineering）
+  - line_start: 184
+    line_end: 184
+    quote: 'Armytage, W. H. G. A Social History of Engineering. Cambridge, MA: MIT Press, 1961.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 人类及制造者：科技及工程史
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 'R.J.福布斯（R.J. Forbes）的《人类及制造者：科技及工程史》（Man the Maker: A History of Technology and Engineering）'
+  - line_start: 196
+    line_end: 196
+    quote: 'Forbes, R. J. Man the Maker: A History of Technology and Engineering.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 科技：世界史
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: '丹尼尔·黑德里克（Daniel Headrick）的《科技：世界史》（Technology: A World History）'
+  - line_start: 202
+    line_end: 202
+    quote: 'Headrick, Daniel R. Technology: A World History.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 科技与西方文明
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 梅尔文·克兰兹伯格（Melvin Kranzberg）和卡罗尔·W.珀塞尔（Carroll W. Pursell Jr.）的《科技与西方文明》卷一
+  - line_start: 220
+    line_end: 220
+    quote: Kranzberg, Melvin and Carroll W. Pursell Jr., eds. Technology and Western Civilization, Vol. 1.
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 世界文明中的科技和精巧的迷宫
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 阿诺德·佩西（Arnold Pacey）的《世界文明中的科技和精巧的迷宫：科技发展过程中的观念和理想主义》
+  - line_start: 238
+    line_end: 238
+    quote: 'Pacey, Arnold. Technology in World Civilization. Cambridge, MA: MIT Press, 1990.'
+  note: 文献综述段给出用途，书目栏给出作者／题名／出版者／年份，书目身份齐全。
+- name: 理想国
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 8
+    line_end: 8
+    quote: 柏拉图在其哲学论著《理想国》中提及体力劳动者时说
+  note: 只有作者与题名，无出版项，不满足 bibliographic_identity。
+- name: 气体力学
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 他的论著包括《气体力学》（Pneumatics）
+  note: 只有作者与题名，书目身份不足。
+- name: 折光仪
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 《折光仪》（Dioptra）
+  note: 同上。
+- name: 弹弩
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 《弹弩》（Belopoica）
+  note: 同上。
+- name: 力学
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 《力学》（Mechanics）
+  note: 同上。
+- name: 力学纲要
+  expect: type:publication
+  role: subject
+  verdict: pending
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 170
+    line_end: 170
+    quote: 编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）
+  note: 有作者、题名与内容概述，无出版项。
+- name: 伯里克利
+  expect: type:person
+  role: context
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 当希腊文化在雅典伯里克利（Pericles）的统治下繁荣发展之时
+  note: 只作时代背景。
+- name: 菲狄亚斯
+  expect: type:person
+  role: context
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 18
+    line_end: 18
+    quote: 尤其当他们看过雕塑家菲狄亚斯（Phidias）
+  note: 仅列举。
+- name: 罗慕路斯·奥古斯都
+  expect: type:person
+  role: context
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝
+  note: 事件中的被废者，无独立陈述。
+- name: 欧弗洛尼奥斯
+  expect: type:person
+  role: mention_only
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家
+  note: 仅署名举例。
+- name: 阿玛西斯
+  expect: type:person
+  role: mention_only
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 34
+    line_end: 34
+    quote: 作者为画家阿玛西斯（Amasis）
+  note: 仅图注署名，作品另建卡。
+- name: 赫格索
+  expect: type:person
+  role: mention_only
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕
+  note: 仅图注人名。
+- name: 伊特鲁亚人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产
+  note: 族群，8 类无位，不建卡。
+- name: 凯尔特人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群
+  note: 族群，归 gap 文化的外延。
+- name: 高卢人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群
+  note: 同上。
+- name: 西哥特人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）
+  note: 迁徙族群列举。
+- name: 东哥特人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）
+  note: 同上。
+- name: 汪达尔人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）
+  note: 同上。
+- name: 法兰克人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）
+  note: 同上。
+- name: 盎格鲁-撒克逊人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns）
+  note: 同上。
+- name: 匈奴人
+  expect: type:person
+  role: actor
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: 盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争
+  note: 同上。
+- name: 阿里斯托芬与亚里士多德
+  expect: type:person
+  role: mention_only
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: 阿里斯托芬、亚里士多德等作家也会参考悬挂在店铺上方公共标示牌上的图像
+  note: 仅作读者例证。
+- name: 奥林匹亚
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 18
+    line_end: 18
+    quote: 或奥林匹亚的波留克列特斯（Polykleitos）
+  note: 仅作雕像收藏地提及。
+- name: 锡拉库扎
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 95
+    line_end: 95
+    quote: 他们在锡拉库扎（Syracuse）、雷焦（Reggio）及其他城市建造了大规模装甲工厂
+  note: 仅作工厂所在地列举。
+- name: 雷焦
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 95
+    line_end: 95
+    quote: 他们在锡拉库扎（Syracuse）、雷焦（Reggio）及其他城市建造了大规模装甲工厂
+  note: 同上。
+- name: 希默兰半岛
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 156
+    line_end: 156
+    quote: 这件银制器皿出土于丹麦希默兰半岛（Himmerland）
+  note: 仅作出土地提及。
+- name: 维苏威火山
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 公元 79 年维苏威火山（Mt. Vesuvius）爆发
+  note: 火山本体仅作事件地点，事件另建卡。
+- name: 三排桨座战船
+  expect: type:work
+  role: mention_only
+  verdict: reject
+  features:
+    made_artifact: true
+  evidence:
+  - line_start: 75
+    line_end: 75
+    quote: 尤其是三排桨座战船(trireme)
+  note: 第2章已有 athenian-trireme 卡，跨章去重。
+- name: 吹制玻璃技术
+  expect: type:procedure
+  role: mention_only
+  verdict: reject
+  features:
+    repeatable_operation: true
+  evidence:
+  - line_start: 103
+    line_end: 103
+    quote: 玻璃吹制技术的发明彻底改变了这一过程
+  note: 第2章已有 glassblowing 卡，跨章去重。
+- name: 古代世界的科技
+  expect: type:publication
+  role: source_document
+  verdict: reject
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 178
+    line_end: 178
+    quote: 亨利·霍奇思（Henry Hodges）的《古代世界的科技》（Technology in the Ancient World）
+  note: 第2章已有 technology-in-the-ancient-world 卡。
+- name: 艺术史
+  expect: type:publication
+  role: apparatus
+  verdict: reject
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 244
+    line_end: 244
+    quote: 'Stokstad, Marilyn. Art History. New York:'
+  note: 第2章已有 art-history 卡，且这里书目不全。
+- name: 阿亚克斯与赫拉克勒斯
+  expect: type:person
+  role: subject_matter
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 41
+    line_end: 41
+    quote: 例如阿亚克斯（Ajax）或赫拉克勒斯（Hercules）的功绩
+  note: 作品题材，非研究对象。
+- name: 美娜德与萨提尔
+  expect: type:person
+  role: subject_matter
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 101
+    line_end: 101
+    quote: 动物头部或者美娜德与萨提尔（maenads and satyrs）的半身像
+  note: 家具装饰题材。
+- name: 酒神巴克斯
+  expect: type:person
+  role: subject_matter
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 酒神巴克斯（Bacchus）踩葡萄的场景
+  note: 标识题材。
+- name: 丘比特
+  expect: type:person
+  role: subject_matter
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 描绘了带着一双鞋的丘比特
+  note: 标识题材。
+- name: 萨珊王朝
+  expect: type:person
+  role: context
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: 波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上
+  note: 仅作星月符号的早期使用者，polity 候选未启用。
+- name: 罗马帝国
+  expect: type:place
+  role: context
+  verdict: reject
+  features:
+    geographic_entity: true
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: 到公元2世纪，罗马帝国从近东的幼发拉底河扩展至非洲北部
+  note: 政治实体，type-registry 的 polity 仍是候选，不建卡。
+- name: W.H.G.阿米蒂奇
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 184
+    line_end: 184
+    quote: Armytage, W. H. G.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 埃立森·伯福德
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 190
+    line_end: 190
+    quote: Burford, Alison.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: R.J.福布斯
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 196
+    line_end: 196
+    quote: Forbes, R. J.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 丹尼尔·黑德里克
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 202
+    line_end: 202
+    quote: Headrick, Daniel R.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 亨利·霍奇
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: Hodges, Henry.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: R.J.霍伯
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: Hopper, R. J.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 梅尔文·克兰兹伯格
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: Kranzberg, Melvin
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: J.G.兰德尔
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 226
+    line_end: 226
+    quote: Landels, J. G.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 让-菲利普·莱维
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 232
+    line_end: 232
+    quote: Lévy, Jean-Philippe.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: A.海亚特·梅约
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 236
+    line_end: 236
+    quote: Mayor, A. Hyatt.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 阿诺德·佩西
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 238
+    line_end: 238
+    quote: Pacey, Arnold.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 亨利·桑普森
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 242
+    line_end: 242
+    quote: Sampson, Henry.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 玛丽莲·斯托克斯塔德
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 244
+    line_end: 244
+    quote: Stokstad, Marilyn.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 克里斯汀·米切尔·哈夫洛克
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 248
+    line_end: 248
+    quote: Havelock, Christine Mitchell.
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。
+- name: 安德鲁·威尔森
+  expect: type:person
+  role: apparatus
+  verdict: reject
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 252
+    line_end: 252
+    quote: Wilson, Andrew
+  note: 参考文献栏作者，与著作卡以 authored_by 连接，不单独建卡。

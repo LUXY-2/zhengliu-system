@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: william-davidson
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-william-davidson-001
+  claim_ids: [clm-william-davidson-01, clm-william-davidson-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

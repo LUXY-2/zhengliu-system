@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: vergil-vatican-rustica
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-vergil-vatican-rustica-001
+  claim_ids: [clm-vergil-vatican-rustica-01, clm-vergil-vatican-rustica-02, clm-vergil-vatican-rustica-03, clm-vergil-vatican-rustica-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,19 @@
+meta:
+  ku_id: lewis-mumford
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-lewis-mumford-001
+  claim_ids: [clm-lewis-mumford-01]
+  stance: supports
+  support_review: 原文只给中文名「刘易斯·芒福德」，未给英文括注。
+- evidence_id: evd-lewis-mumford-002
+  claim_ids: [clm-lewis-mumford-02]
+  stance: supports
+  support_review: 「将文化定义为与组织化生活方式的分离」是其在《人类进化过程》中的定义，属来源陈述。
+- evidence_id: evd-lewis-mumford-003
+  claim_ids:
+  - clm-lewis-mumford-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

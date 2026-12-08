@@ -1,0 +1,199 @@
+{
+  "generated": "2026-12-08",
+  "count": 8,
+  "by_verdict": {
+    "supported": 7,
+    "pending": 1,
+    "rejected": 0,
+    "unreviewed": 0
+  },
+  "missing_reverse": [],
+  "duplicate_reviews": [],
+  "edges": [
+    {
+      "edge_id": "christian-jurgensen-thomsen--proposes--three-age-system",
+      "subject": "christian-jurgensen-thomsen",
+      "predicate": "proposes",
+      "object": "three-age-system",
+      "sides": [
+        {
+          "ku": "christian-jurgensen-thomsen",
+          "predicate": "proposes"
+        },
+        {
+          "ku": "three-age-system",
+          "predicate": "proposed_by"
+        }
+      ],
+      "note": "托姆森于 19 世纪初系统总结石器、青铜、铁器三个时代",
+      "fingerprint": "4a62e2c5e336",
+      "back_note": "托姆森于 19 世纪初系统总结的三个时代：石器、青铜、铁器",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L81「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另两个时代是青铜时代和铁器时代」"
+    },
+    {
+      "edge_id": "christopher-stringer--proposes--out-of-africa",
+      "subject": "christopher-stringer",
+      "predicate": "proposes",
+      "object": "out-of-africa",
+      "sides": [
+        {
+          "ku": "christopher-stringer",
+          "predicate": "proposes"
+        },
+        {
+          "ku": "out-of-africa",
+          "predicate": "proposed_by"
+        }
+      ],
+      "note": "斯特林格的「走出非洲」理论，原文以属格与「得到最广泛的支持」系于其人",
+      "fingerprint": "277f90d6dce6",
+      "back_note": "「走出非洲」理论由斯特林格提出，原文以属格系于其人",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L30「克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论得到了最广泛的支持」"
+    },
+    {
+      "edge_id": "daniel-wilson--applies--three-age-system",
+      "subject": "daniel-wilson",
+      "predicate": "applies",
+      "object": "three-age-system",
+      "sides": [
+        {
+          "ku": "daniel-wilson",
+          "predicate": "applies"
+        },
+        {
+          "ku": "three-age-system",
+          "predicate": "applied_in"
+        }
+      ],
+      "note": "威尔逊以三时代系统为依据，在丹麦国家博物馆模仿托姆森的古器排列方式",
+      "fingerprint": "562885e7fa30",
+      "back_note": "威尔逊以此为依据，在丹麦国家博物馆模仿托姆森的古器排列方式",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L81「在苏格兰，考古学家丹尼尔·威尔逊（Daniel Wilson, 1816—1892年）以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著」"
+    },
+    {
+      "edge_id": "erlitou-and-formation-of-chinese-civilization--authored_by--sarah-allan",
+      "subject": "erlitou-and-formation-of-chinese-civilization",
+      "predicate": "authored_by",
+      "object": "sarah-allan",
+      "sides": [
+        {
+          "ku": "sarah-allan",
+          "predicate": "author_of"
+        },
+        {
+          "ku": "erlitou-and-formation-of-chinese-civilization",
+          "predicate": "authored_by"
+        }
+      ],
+      "back_note": "莎拉·艾兰著有《二里头和中国文明的形成：新的范例》",
+      "note": "本文作者为莎拉·艾兰",
+      "fingerprint": "558fda5fd9cb",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L290「莎拉·艾伦（Sarah Allan）的文章《二里头和中国文明的形成：新的范例》」；L342 书目栏 Allan, Sarah"
+    },
+    {
+      "edge_id": "holmgaard-bow--exemplifies--composite-tool",
+      "subject": "holmgaard-bow",
+      "predicate": "exemplifies",
+      "object": "composite-tool",
+      "sides": [
+        {
+          "ku": "composite-tool",
+          "predicate": "exemplified_by"
+        },
+        {
+          "ku": "holmgaard-bow",
+          "predicate": "exemplifies"
+        }
+      ],
+      "back_note": "原文以候姆皋弓说明复合式工具：木条与弦两种材料结合",
+      "note": "原文以弓为例说明复合式工具：弓身与弦两种材料结合",
+      "fingerprint": "85b0ac57164b",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L79「现存最古老完好的弓是来自丹麦的候姆皋弓」；同段「矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的」"
+    },
+    {
+      "edge_id": "lascaux-cave-paintings--located_in--lascaux",
+      "subject": "lascaux-cave-paintings",
+      "predicate": "located_in",
+      "object": "lascaux",
+      "sides": [
+        {
+          "ku": "lascaux",
+          "predicate": "contains"
+        },
+        {
+          "ku": "lascaux-cave-paintings",
+          "predicate": "located_in"
+        }
+      ],
+      "back_note": "该地点承载拉斯科洞窟壁画；壁画附着于洞壁，不可与其载体分离，故地点包含作品。两卡分建，不合并。",
+      "note": "画面附着于拉斯科洞窟洞壁，不可与载体分离；地点侧写 contains。",
+      "fingerprint": "52c31b59cd26",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L116「这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）……地区发现的首批岩画」；同段 L118 谈这些图画的题材与诠释"
+    },
+    {
+      "edge_id": "louis-leakey--discovered_at--olduvai-gorge",
+      "subject": "louis-leakey",
+      "predicate": "discovered_at",
+      "object": "olduvai-gorge",
+      "sides": [
+        {
+          "ku": "louis-leakey",
+          "predicate": "discovered_at"
+        },
+        {
+          "ku": "olduvai-gorge",
+          "predicate": "discovery_site_of"
+        }
+      ],
+      "note": "20 世纪 30 年代在奥杜韦峡谷发现第一批奥杜韦类型工具",
+      "fingerprint": "551b05a791f1",
+      "back_note": "利基在 20 世纪 30 年代于此发现第一批奥杜韦类型工具",
+      "verdict": "supported",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L38「得名于坦桑尼亚的奥杜韦峡谷，路易斯·利基 20 世纪 30 年代在此发现第一批此类工具」"
+    },
+    {
+      "edge_id": "tassili-n-ajjer--part_of--sahara",
+      "subject": "tassili-n-ajjer",
+      "predicate": "part_of",
+      "object": "sahara",
+      "sides": [
+        {
+          "ku": "sahara",
+          "predicate": "has_part"
+        },
+        {
+          "ku": "tassili-n-ajjer",
+          "predicate": "part_of"
+        }
+      ],
+      "back_note": "撒哈拉沙漠含阿杰尔高原，原文以「特别是阿杰尔高原」标出这一突出部分",
+      "note": "原文以「撒哈拉沙漠特别是阿杰尔高原」并举，阿杰尔高原为撒哈拉范围内的突出者",
+      "fingerprint": "8256d2462e13",
+      "verdict": "pending",
+      "reviewed": true,
+      "fingerprint_ok": true,
+      "basis": "L126「欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子」",
+      "reason": "翻案条件二选一：① 后续章节出现显式包含表述；② 人工复核接受「特别是」这一语用判据。不接受时该边保持 pending，图谱上以虚线显示，不计入正式边。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+meta:
+  ku_id: aurignac
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-aurignac-001
+  claim_ids: [clm-aurignac-01, clm-aurignac-04]
+  stance: supports
+  support_review: 原文给出中文名「奥瑞纳克」，未给英文括注；同一串同时给出地点性质「村庄」，故兼证 place_type。
+- evidence_id: evd-aurignac-002
+  claim_ids: [clm-aurignac-02]
+  stance: supports
+  support_review: 「法国南部」直接给出国别。
+- evidence_id: evd-aurignac-003
+  claim_ids: [clm-aurignac-03]
+  stance: supports
+  support_review: 「奥瑞纳期的命名源于…」给出命名关系。

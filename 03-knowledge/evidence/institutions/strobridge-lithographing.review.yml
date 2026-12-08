@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: strobridge-lithographing
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-strobridge-lithographing-001
+  claim_ids: [clm-strobridge-lithographing-01, clm-strobridge-lithographing-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

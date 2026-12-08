@@ -1,0 +1,15 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: deutsch-typeface
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-deutsch-typeface-001
+  claim_ids: [clm-deutsch-typeface-01, clm-deutsch-typeface-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-deutsch-typeface-002
+  claim_ids:
+  - clm-deutsch-typeface-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

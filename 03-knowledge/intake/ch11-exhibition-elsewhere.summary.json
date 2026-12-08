@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch11-exhibition-elsewhere\\ch11-exhibition-elsewhere.md",
+  "lines": 544,
+  "sections": 28,
+  "paragraphs": 174,
+  "candidates": 304,
+  "by_kind": {
+    "paren_gloss": 199,
+    "title_quote": 59,
+    "figure_caption": 16,
+    "credit": 13,
+    "figure_ref": 16,
+    "date_ago": 1
+  },
+  "damage": 24,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 23,
+    "R2_struct_heading_midway": 1
+  }
+}

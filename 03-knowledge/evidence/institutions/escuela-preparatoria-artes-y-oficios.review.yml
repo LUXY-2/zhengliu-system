@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: escuela-preparatoria-artes-y-oficios
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-escuela-preparatoria-artes-y-oficios-001
+  claim_ids: [clm-escuela-preparatoria-artes-y-oficios-01, clm-escuela-preparatoria-artes-y-oficios-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

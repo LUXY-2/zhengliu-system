@@ -1,0 +1,18 @@
+meta:
+  ku_id: christian-jurgensen-thomsen
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-christian-jurgensen-thomsen-001
+  claim_ids: [clm-christian-jurgensen-thomsen-01, clm-christian-jurgensen-thomsen-04]
+  stance: supports
+  support_review: 原文括注作 Jurgensen Thomsen（漏 Christian），通行 Christian Jürgensen Thomsen，照录不改；同一串括注还给出 1788—1865 年，故兼证 birth_death。
+- evidence_id: evd-christian-jurgensen-thomsen-002
+  claim_ids: [clm-christian-jurgensen-thomsen-02]
+  stance: supports
+  support_review: 「丹麦考古学家」直接给出职业。
+- evidence_id: evd-christian-jurgensen-thomsen-003
+  claim_ids: [clm-christian-jurgensen-thomsen-03]
+  stance: supports
+  support_review: 「于19世纪初系统总结」给出其贡献（三时代之一，体系本身另建卡）。

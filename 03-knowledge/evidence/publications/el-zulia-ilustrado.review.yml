@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: el-zulia-ilustrado
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-el-zulia-ilustrado-001
+  claim_ids: [clm-el-zulia-ilustrado-01, clm-el-zulia-ilustrado-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

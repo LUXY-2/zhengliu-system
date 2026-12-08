@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: royal-rovers
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-royal-rovers-001
+  claim_ids: [clm-royal-rovers-01, clm-royal-rovers-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

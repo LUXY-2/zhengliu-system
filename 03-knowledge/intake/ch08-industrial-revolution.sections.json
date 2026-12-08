@@ -1,0 +1,555 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 2
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 起源于英国",
+    "start": 3,
+    "end": 138
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "排版、印刷与广告",
+    "start": 139,
+    "end": 152
+  },
+  {
+    "index": 3,
+    "level": 1,
+    "title": "A SPECIMEN",
+    "start": 153,
+    "end": 154
+  },
+  {
+    "index": 4,
+    "level": 1,
+    "title": "By W. CASLON, Letter-Founder, in Ironmonger-Row, Old-Street, LONDON.",
+    "start": 155,
+    "end": 164
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "French Casser. Quofque tandem abutere, Catilina, pati-",
+    "start": 165,
+    "end": 170
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "Two Lines Great Prison.",
+    "start": 171,
+    "end": 176
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "Two Lines English",
+    "start": 177,
+    "end": 180
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "DOUBLE PICA ROMAN.",
+    "start": 181,
+    "end": 184
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "GREAT PRIMER ROMAN.",
+    "start": 185,
+    "end": 188
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "ENGLISH ROMAN.",
+    "start": 189,
+    "end": 192
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "Ріса Коман.",
+    "start": 193,
+    "end": 196
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "SMALL PICA ROMAN, No.1.",
+    "start": 197,
+    "end": 206
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "Emaa Pica Roman, No. 1",
+    "start": 207,
+    "end": 210
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "Long Chairman Roway No1.",
+    "start": 211,
+    "end": 221
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "Luo Faimer Nvua. Nv a.",
+    "start": 222,
+    "end": 225
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "Bacchis Bonay.",
+    "start": 226,
+    "end": 229
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "Nepond Bana.",
+    "start": 230,
+    "end": 233
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "Port Station",
+    "start": 234,
+    "end": 245
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "[Unreadable]",
+    "start": 246,
+    "end": 247
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "Double Pica Italick.",
+    "start": 248,
+    "end": 251
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "Great Primer Italick.",
+    "start": 252,
+    "end": 255
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "English Italick.",
+    "start": 256,
+    "end": 259
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "Pura Indut.",
+    "start": 260,
+    "end": 272
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "(###) Put Inbld. No 1,",
+    "start": 273,
+    "end": 276
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "Small Plus Italy, No. 2.",
+    "start": 277,
+    "end": 280
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "Leg Prime Idid. No 1.",
+    "start": 281,
+    "end": 284
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "Long Primer Stellich. No 2.",
+    "start": 285,
+    "end": 288
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "Bryar",
+    "start": 289,
+    "end": 292
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "Fepes: Iddel.",
+    "start": 293,
+    "end": 296
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "Long Private Sector.",
+    "start": 297,
+    "end": 298
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "Pica Sexor.",
+    "start": 299,
+    "end": 305
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "Pica Black.",
+    "start": 306,
+    "end": 309
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "Dana Black",
+    "start": 310,
+    "end": 313
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "Pia Godash.",
+    "start": 314,
+    "end": 319
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "Fiat Copyick.",
+    "start": 320,
+    "end": 323
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "Pia Arsenin.",
+    "start": 324,
+    "end": 327
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "English Syriack.",
+    "start": 328,
+    "end": 333
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "Pica Sampa-2014.",
+    "start": 334,
+    "end": 337
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "English Antibl.",
+    "start": 338,
+    "end": 341
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "[Unreadable]",
+    "start": 342,
+    "end": 345
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "Heave with a Point.",
+    "start": 346,
+    "end": 349
+  },
+  {
+    "index": 42,
+    "level": 2,
+    "title": "Brevir Helene.",
+    "start": 350,
+    "end": 368
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "English Greek.",
+    "start": 369,
+    "end": 372
+  },
+  {
+    "index": 44,
+    "level": 2,
+    "title": "Pics Creek.",
+    "start": 373,
+    "end": 376
+  },
+  {
+    "index": 45,
+    "level": 2,
+    "title": "Long Primer Creek.",
+    "start": 377,
+    "end": 383
+  },
+  {
+    "index": 46,
+    "level": 2,
+    "title": "Device Creek.",
+    "start": 384,
+    "end": 390
+  },
+  {
+    "index": 47,
+    "level": 2,
+    "title": "262. First Broadside Specimen issued by William Caslon, 1734 (reduced)",
+    "start": 391,
+    "end": 456
+  },
+  {
+    "index": 48,
+    "level": 1,
+    "title": "THE LOTTERY DRAWS Numidian time £123456789",
+    "start": 457,
+    "end": 465
+  },
+  {
+    "index": 49,
+    "level": 1,
+    "title": "THEATRE OF ASTRONOMY,",
+    "start": 466,
+    "end": 474
+  },
+  {
+    "index": 50,
+    "level": 1,
+    "title": "MR. LLOYD",
+    "start": 475,
+    "end": 487
+  },
+  {
+    "index": 51,
+    "level": 2,
+    "title": "2nd. GRAND SCENE.",
+    "start": 488,
+    "end": 494
+  },
+  {
+    "index": 52,
+    "level": 2,
+    "title": "4th. GRAND SCENE.",
+    "start": 495,
+    "end": 507
+  },
+  {
+    "index": 53,
+    "level": 2,
+    "title": "ALL THE SPLENDID SCENERY,",
+    "start": 508,
+    "end": 527
+  },
+  {
+    "index": 54,
+    "level": 2,
+    "title": "威廉·普莱费尔的统计图表",
+    "start": 528,
+    "end": 542
+  },
+  {
+    "index": 55,
+    "level": 2,
+    "title": "印刷技术",
+    "start": 543,
+    "end": 560
+  },
+  {
+    "index": 56,
+    "level": 2,
+    "title": "·欧洲大陆",
+    "start": 561,
+    "end": 562
+  },
+  {
+    "index": 57,
+    "level": 2,
+    "title": "法国",
+    "start": 563,
+    "end": 599
+  },
+  {
+    "index": 58,
+    "level": 2,
+    "title": "排版与书籍设计",
+    "start": 600,
+    "end": 638
+  },
+  {
+    "index": 59,
+    "level": 2,
+    "title": "德国与奥地利",
+    "start": 639,
+    "end": 642
+  },
+  {
+    "index": 60,
+    "level": 2,
+    "title": "家具",
+    "start": 643,
+    "end": 648
+  },
+  {
+    "index": 61,
+    "level": 2,
+    "title": "排版",
+    "start": 649,
+    "end": 652
+  },
+  {
+    "index": 62,
+    "level": 2,
+    "title": "·意大利",
+    "start": 653,
+    "end": 654
+  },
+  {
+    "index": 63,
+    "level": 2,
+    "title": "排版",
+    "start": 655,
+    "end": 667
+  },
+  {
+    "index": 64,
+    "level": 2,
+    "title": "·俄罗斯",
+    "start": 668,
+    "end": 688
+  },
+  {
+    "index": 65,
+    "level": 2,
+    "title": "排版、印刷与出版",
+    "start": 689,
+    "end": 696
+  },
+  {
+    "index": 66,
+    "level": 2,
+    "title": "·北美殖民地和美国",
+    "start": 697,
+    "end": 772
+  },
+  {
+    "index": 67,
+    "level": 2,
+    "title": "传单、海报与木制活字",
+    "start": 773,
+    "end": 778
+  },
+  {
+    "index": 68,
+    "level": 1,
+    "title": "Ho for Kansas!",
+    "start": 779,
+    "end": 805
+  },
+  {
+    "index": 69,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 806,
+    "end": 807
+  },
+  {
+    "index": 70,
+    "level": 2,
+    "title": "文献综述",
+    "start": 808,
+    "end": 815
+  },
+  {
+    "index": 71,
+    "level": 2,
+    "title": "著作",
+    "start": 816,
+    "end": 817
+  },
+  {
+    "index": 72,
+    "level": 2,
+    "title": "综合",
+    "start": 818,
+    "end": 922
+  },
+  {
+    "index": 73,
+    "level": 2,
+    "title": "英国",
+    "start": 923,
+    "end": 943
+  },
+  {
+    "index": 74,
+    "level": 2,
+    "title": "德国和奥地利",
+    "start": 944,
+    "end": 947
+  },
+  {
+    "index": 75,
+    "level": 2,
+    "title": "俄国",
+    "start": 948,
+    "end": 963
+  },
+  {
+    "index": 76,
+    "level": 2,
+    "title": "美国",
+    "start": 964,
+    "end": 973
+  },
+  {
+    "index": 77,
+    "level": 2,
+    "title": "论文",
+    "start": 974,
+    "end": 981
+  },
+  {
+    "index": 78,
+    "level": 2,
+    "title": "网络资料",
+    "start": 982,
+    "end": 984
+  }
+]

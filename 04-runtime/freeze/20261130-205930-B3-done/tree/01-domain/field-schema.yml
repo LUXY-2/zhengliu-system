@@ -1,0 +1,454 @@
+# 字段契约 v0.1 —— 唯一权威
+# 基准：D:/知识库/知识元分析(2)/INFO-KU/知识元内容与字段详细说明.md（8 类）
+# 本文件只做三件事：列字段、标层级、记出处。字段名沿用原文，说明文字为本系统重述，未逐字复制。
+#
+# 层级只有三种，不得自行提高：
+#   required     原文明确写「必需／都不能缺少」→ 缺则建卡不成立
+#   conditional  原文写「有则写／未查则说明」→ 缺失不报错，但必须在卡内说明为何缺
+#   legacy       原文列为旧字段对照 → 迁移时保留，新卡可不写
+# 原文没有逐类规定「必填项」，因此本表不给类型专有字段设 required。
+# 依据：§2 明确「这不等于把全库的 400 个顶层字段塞入每个文件」，§10 明确「不能把未通过格式自动翻译为删除内容」。
+
+meta:
+  schema_version: "0.1"
+  updated: "2026-11-30"
+  basis_doc: "D:/知识库/知识元分析(2)/INFO-KU/知识元内容与字段详细说明.md"
+  sections:
+    public_required: "§4.1"
+    public_conditional: "§4.2"
+    legacy: "§4.3"
+    nested: "§5.1–§5.4"
+    type_specific: "§6.1–§6.8"
+  unknown_policy: "未查清写「未核对」，不适用写「不适用」并给理由，禁止用编造值凑完整（§2.3、§10）"
+
+# ── 一、八类公共必填（12 项，§4.1）────────────────────────────
+public_required:
+  - key: title
+    zh: 主标题
+    rule: 中文主名；同名对象保留消歧信息
+  - key: name_en
+    zh: 英文名
+    rule: 有依据才写；描述性翻译须注明，不从文件名猜
+  - key: type
+    zh: 类型
+    rule: 必须命中 type-registry 的 core 类型之一
+  - key: sources
+    zh: 来源绑定
+    rule: 每项有可引用身份与定位；条数须与 source_count 一致
+  - key: created
+    zh: 创建日期
+    rule: 修订时不得重置
+  - key: updated
+    zh: 最近实质修订日期
+    rule: 与验证日期不是同一概念
+  - key: confidence
+    zh: 判断把握
+    rule: low / medium / high；不由篇幅或来源数派生
+  - key: consensus
+    zh: 接收状态
+    rule: tentative / confirmed / disputed；模型写完不等于人工确认
+  - key: source_count
+    zh: 去重来源数
+    rule: 不是独立证据数；须与 sources 一致
+  - key: last_verified
+    zh: 最近核对日期
+    rule: 正文须说明该次核对范围
+  - key: review_due
+    zh: 计划复核日期
+    rule: 到期前内容不因此正确
+  - key: version
+    zh: 记录版本
+    rule: 独立示范稿从 1 起，不改变底本版本
+
+# ── 二、公共条件字段与推荐字段（§4.2，全部为 conditional）─────
+public_conditional:
+  - key: sub_type
+    zh: 类型内细分
+    rule: 必须与对象本身相符；受控值只在 type-registry 列出时校验
+  - key: tags
+    zh: 检索标签
+    rule: 标签共现不是正式关系
+  - key: disambiguation
+    zh: 同名消歧
+    rule: 记录同名、同题、异版的区别
+  - key: doc_id
+    zh: 历史来源入口
+    rule: 多来源以 sources 逐项绑定为准，不得误挂他书
+  - key: name_original
+    zh: 原名
+  - key: language_original
+    zh: 原名语言
+    rule: 通常用语言代码
+  - key: script_original
+    zh: 原文书写系统
+  - key: name_latinized
+    zh: 拉丁转写
+    rule: 注明采用拼写
+  - key: name_ascii
+    zh: ASCII 变体
+    rule: 确有检索或系统需要才用
+  - key: name_zh
+    zh: 中文规范名
+    rule: 已确认译名不得随意降级
+  - key: aliases
+    zh: 真实异名
+    rule: 相邻概念与范围不同的名称不得合并
+  - key: authority_sources
+    zh: 规范控制来源
+    rule: 给来源与标识，不只写「权威」
+  - key: translation_status
+    zh: 译名状态
+    rule: confirmed / provisional / disputed / machine_suggested
+  - key: translation_note
+    zh: 译名依据
+  - key: evidence_status
+    zh: 证据状况
+    rule: unverified / source_backed / partially_verified / externally_verified / model_supported
+  - key: verification_level
+    zh: 验证入口
+    rule: L1–L7；consensus 非 tentative 时必有；不是正确率评分
+  - key: verification_methods
+    zh: 实际用过的方法
+    rule: 网页阅读、书中核对、馆藏核对不得混写
+  - key: primary_domain
+    zh: 主要研究领域
+  - key: secondary_domains
+    zh: 其他关联领域
+  - key: primary_dimension
+    zh: 主分析维度
+  - key: secondary_dimensions
+    zh: 其他维度
+  - key: primary_theme
+    zh: 稳定主题代码
+    rule: 与 topic 研究问题区分
+  - key: secondary_themes
+    zh: 其他主题
+  - key: role_in_theme
+    zh: 主题内材料角色
+  - key: topic_memberships
+    zh: 多对多议题归属
+    rule: 每项说明为什么属于该问题
+  - key: hierarchy_scope_note
+    zh: 层级支撑说明
+    rule: 写研究内容，不写批次流水账
+  - key: relations
+    zh: 正式关系
+    rule: 逐项判类型、方向、端点、证据
+  - key: weak_associations
+    zh: 弱联系
+    rule: 不自动转正
+  - key: related
+    zh: 旧导航字段
+    rule: 不得当正式关系事实源
+  - key: conflicts
+    zh: 旧争议字段
+    rule: 现行争议记工作包，保留可追溯入口
+
+# ── 三、名称相关旧字段（§4.3，legacy）────────────────────────
+legacy:
+  - {key: name_original_language, zh: 原名语言旧名, rule: 与 language_original 对照保留}
+  - {key: name_confidence, zh: 名称把握, rule: 与整条置信度分开}
+  - {key: name_review_note, zh: 名称确认依据}
+  - {key: title_translation_status, zh: 题名译名状态}
+  - {key: title_translation_confidence, zh: 题名译名把握}
+  - {key: title_translation_note, zh: 题名译名依据}
+  - {key: term_original, zh: 术语原文}
+  - {key: term_original_language, zh: 术语原文语言}
+  - {key: term_zh, zh: 术语中文名}
+  - {key: term_zh_variants, zh: 术语中文变体}
+  - {key: academic_translation_status, zh: 学术译名状态}
+  - {key: avoid_translations, zh: 应避免的误译}
+  - {key: preferred_translation_note, zh: 首选译名理由}
+
+# ── 四、嵌套字段（§5，conditional）──────────────────────────
+nested:
+  sources:
+    path: "sources[]"
+    subfields:
+      - {key: citation, zh: 可引用书目信息, rule: "作者／编者、标题、出版项"}
+      - {key: location, zh: 定位, rule: "章节、页码、图号、段落或网页分节"}
+      - {key: url, zh: 页面地址, rule: "有链接不等于当次已成功访问"}
+      - {key: evidence_ref.doc_id, zh: 来源标识, rule: "无摄入目录的外部页面不编造"}
+      - {key: evidence_ref.source_file, zh: 原文文件, rule: "须真实存在"}
+      - {key: evidence_ref.chapter_id, zh: 章节标识}
+      - {key: evidence_ref.chunk_id, zh: 切块标识, rule: "有真实切块记录才填"}
+      - {key: evidence_ref.line_start, zh: 起始行}
+      - {key: evidence_ref.line_end, zh: 结束行, rule: "不沿用已漂移的行号"}
+      - {key: evidence_ref.source_file_status, zh: 原文状态, rule: "如 needs_precise_source_file"}
+    independence_rule: "同一书不同章节可分别定位，但不是两部独立来源（§5.1）"
+  relations:
+    path: "relations[]"
+    subfields:
+      - {key: relation_type, zh: 受控谓词, rule: "须符合端点类别与方向"}
+      - {key: target, zh: 目标文件, rule: "须真实存在"}
+      - {key: target_type, zh: 目标类型}
+      - {key: note, zh: 关系含义, rule: "自然语言解释具体含义"}
+      - {key: evidence, zh: 支持内容, rule: "不是重复关系名"}
+      - {key: evidence_ref, zh: 证据定位}
+      - {key: claim_id, zh: 断言标识, rule: "无对应 claim 不得虚构"}
+      - {key: confidence, zh: 本条把握, rule: "不机械继承整条分数"}
+      - {key: relation_source, zh: 产生方式, rule: "explicit / inferred_by_model / inferred_by_rule / migrated_from_related"}
+      - {key: review_status, zh: 关系状态, rule: "evidence_backed_relation / needs_evidence / weak_inference / conflict"}
+      - {key: bidirectional_required, zh: 是否需逆向投影}
+      - {key: inverse_relation_type, zh: 逆向谓词, rule: "按词表，不临时造词"}
+  weak_associations:
+    path: "weak_associations[]"
+    subfields:
+      - {key: target, zh: 对象}
+      - {key: reason, zh: 研究价值}
+      - {key: confidence, zh: 把握}
+      - {key: evidence_gap, zh: 缺口, rule: "与正式关系相比缺什么"}
+  topic_memberships:
+    path: "topic_memberships[]"
+    subfields:
+      - {key: topic, zh: 议题路径, rule: "须真实存在"}
+      - {key: role, zh: 角色, rule: "key_person / key_institution / geographical_context / representative_work / source_publication / term_anchor / procedure / evidence_event / historical_context / boundary_case 等"}
+      - {key: primary, zh: 是否主要归属, rule: "不表示唯一归属"}
+      - {key: scope_note, zh: 材料贡献说明}
+    rule: "层级归属不等于事实关系（§5.3）"
+  verification:
+    path: "验证状态／验证历史"
+    subfields:
+      - {key: status, zh: 当前状态}
+      - {key: date, zh: 核对日期}
+      - {key: method, zh: 方法与平台}
+      - {key: target, zh: 核对对象}
+      - {key: scope, zh: 证据范围}
+      - {key: sources_checked, zh: 具体来源}
+      - {key: findings, zh: 发现的差异}
+      - {key: unresolved, zh: 未解决事项}
+    levels:
+      L1: "Wikipedia REST API：身份命中不能验证全部贡献"
+      L2: "Wikidata API：属性与全文证据不同"
+      L3: "浏览器与开放网页核验：须说明读到哪一页哪一部分"
+      L4: "搜索入口：摘要不等于原文核读"
+      L5: "Scholar／CrossRef：书目命中不等于论证核对"
+      L6: "图书／档案站点：须区分目录、影像、全文"
+      L7: "模型内部知识兜底：不等于外部验证"
+
+# ── 五、八类专有内容字段（§6.1–§6.8）────────────────────────
+# 一律 conditional：原文只规定「该类型所有适用的内容维度」要覆盖，未逐项设必填。
+types:
+  person:
+    section: "§6.1"
+    core: "生平、职责、贡献与接收史；不用一次署名代替整个人"
+    fields:
+      - {key: name_original, zh: 原文全名及语言变体}
+      - {key: aliases, zh: 同对象异名}
+      - {key: birth_death, zh: 生卒日期与历法精度}
+      - {key: birthplace, zh: 出生地，分历史与今地名}
+      - {key: deathplace, zh: 去世地}
+      - {key: nationality, zh: 国籍／政治归属／文化背景分述}
+      - {key: occupation, zh: 职业与研究身份}
+      - {key: period, zh: 所处时期，不替代生卒}
+      - {key: domain, zh: 专业领域，与层级 code 区分}
+      - {key: education, zh: 求学与学位层次}
+      - {key: associated_institutions, zh: 关联机构及关系}
+      - {key: contribution_scope, zh: 本人贡献边界}
+      - {key: major_contributions, zh: 分项贡献}
+      - {key: representative_works, zh: 代表作}
+      - {key: key_publications, zh: 著作书目}
+      - {key: education_and_associations, zh: 师承与合作，不默认博士指导}
+      - {key: awards, zh: 奖项与授予方}
+      - {key: influenced_by, zh: 受到的影响}
+      - {key: influences, zh: 后续影响与接收史}
+      - {key: family, zh: 家庭信息}
+      - {key: research_boundary, zh: 对象边界}
+
+  institution:
+    section: "§6.2"
+    core: "组织身份、存续、职能、收藏或生产活动；馆藏年代不是成立年代"
+    fields:
+      - {key: official_name, zh: 正式名称及语言}
+      - {key: name_zh, zh: 中文名与变体}
+      - {key: institution_type, zh: 实际组织性质}
+      - {key: parent_institution, zh: 上级机构}
+      - {key: location, zh: 所在或发生地}
+      - {key: active_period, zh: 存续／开放期}
+      - {key: founding_year, zh: 成立年，与开放年分开}
+      - {key: functions, zh: 实际职责}
+      - {key: collections, zh: 馆藏领域}
+      - {key: representative_holdings, zh: 具体馆藏对象}
+      - {key: catalogue_identifiers, zh: 馆藏号}
+      - {key: publishing_roles, zh: 出版职责}
+      - {key: access_conditions, zh: 访问条件}
+      - {key: digital_access, zh: 数字资源与范围}
+      - {key: associated_persons, zh: 相关人物及理由}
+      - {key: associated_works, zh: 相关作品及关系}
+      - {key: preservation_role, zh: 保存／编目／修复作用}
+      - {key: geographic_boundary, zh: 身份与地址之别}
+      - {key: academic_significance, zh: 对具体问题的价值}
+
+  place:
+    section: "§6.3"
+    core: "空间身份、年代范围、行政背景与地域联系"
+    fields:
+      - {key: modern_name, zh: 现用地名与范围}
+      - {key: historical_names, zh: 历史称谓及年代}
+      - {key: place_type, zh: 城市／区域／遗址}
+      - {key: country, zh: 适用年代国家归属}
+      - {key: coordinates, zh: 坐标，区域不强行单点}
+      - {key: spatial_scope, zh: 本条地理范围与定义来源}
+      - {key: administrative_context, zh: 行政或统计分类及时期}
+      - {key: subregions, zh: 子区域及划分依据}
+      - {key: historical_context, zh: 历史环境}
+      - {key: period_active, zh: 旧字段，须说明是否仅指研究重点期}
+      - {key: related_events, zh: 相关事件及理由}
+      - {key: associated_persons, zh: 相关人物}
+      - {key: associated_works, zh: 相关作品}
+      - {key: data_context, zh: 数据／普查口径}
+      - {key: map_boundary, zh: 图示覆盖范围}
+      - {key: academic_significance, zh: 研究价值}
+
+  work:
+    section: "§6.4"
+    core: "创作者、日期、材料、形制、视觉编码、表现内容与理解方式"
+    fields:
+      - {key: title_original, zh: 原题名及变体}
+      - {key: aliases, zh: 异名}
+      - {key: creator, zh: 创作／设计／绘制分列}
+      - {key: commissioner, zh: 委托／批准／资助}
+      - {key: date, zh: 日期及事件性质}
+      - {key: year, zh: 年份概要}
+      - {key: material_medium, zh: 材料与媒介}
+      - {key: dimensions, zh: 尺寸与单位}
+      - {key: mass, zh: 物质量}
+      - {key: format, zh: 形制与载体}
+      - {key: collection, zh: 收藏身份}
+      - {key: current_location, zh: 当前保存状态}
+      - {key: image_assets, zh: 图像资产与版本}
+      - {key: visual_features, zh: 构成、图例、符号、布局}
+      - {key: encoding, zh: 信息到视觉变量的映射}
+      - {key: depicted_subject, zh: 直接表现内容}
+      - {key: intended_audience, zh: 预期读者}
+      - {key: cultural_context, zh: 创作与传播条件}
+      - {key: design_analysis, zh: 构图与阅读机制分析}
+      - {key: academic_significance, zh: 研究价值}
+      - {key: critiques, zh: 具名批评}
+      - {key: instance_boundary, zh: 单件／系列／版本边界}
+
+  publication:
+    section: "§6.5"
+    core: "书目身份与内容；不以 ISBN 代替内容"
+    fields:
+      - {key: publication_type, zh: 单书／系列／论文／报告}
+      - {key: title_original, zh: 原题名}
+      - {key: author, zh: 作者或机构责任者}
+      - {key: editor, zh: 编者职责}
+      - {key: publisher, zh: 出版机构}
+      - {key: publication_place, zh: 出版地}
+      - {key: publication_year, zh: 出版年与版次差异}
+      - {key: edition, zh: 版次与层级身份}
+      - {key: language, zh: 出版语言}
+      - {key: volume_issue, zh: 卷期著录}
+      - {key: pages, zh: 页码／图版数}
+      - {key: doi, zh: 数字对象标识}
+      - {key: isbn, zh: 版本 ISBN}
+      - {key: worldcat, zh: OCLC 记录}
+      - {key: archive_url, zh: 馆藏或数字档案链接}
+      - {key: contents, zh: 内容结构}
+      - {key: core_arguments, zh: 作者明确论点}
+      - {key: methodology, zh: 编制或研究方法}
+      - {key: key_concepts_introduced, zh: 概念贡献}
+      - {key: impact, zh: 接收与影响}
+      - {key: citation_count, zh: 引用数，须注明平台与日期}
+      - {key: related_ku, zh: 涉及知识元}
+      - {key: chicago_citation, zh: Chicago 引用串}
+      - {key: apa_citation, zh: APA 引用串}
+      - {key: bibliographic_boundary, zh: 系列／卷册／版年边界}
+      - {key: chapter_contributor, zh: 章节作者贡献}
+
+  term:
+    section: "§6.6"
+    core: "定义、必要特征、使用范围、沿革、近邻与实例"
+    fields:
+      - {key: term_original, zh: 原文术语}
+      - {key: term_original_language, zh: 原文语言}
+      - {key: term_zh, zh: 中文术语及适用范围}
+      - {key: academic_translation_status, zh: 学术译名状态}
+      - {key: definition, zh: 定义与必要特征}
+      - {key: scope_note, zh: 适用与排除范围}
+      - {key: domain, zh: 专业领域}
+      - {key: characteristics, zh: 常见特征}
+      - {key: proposed_by, zh: 提出者}
+      - {key: proposed_period, zh: 形成时期}
+      - {key: broader_terms, zh: 上位概念}
+      - {key: narrower_terms, zh: 下位概念}
+      - {key: related_terms, zh: 邻近概念}
+      - {key: distinctions, zh: 易混概念区别}
+      - {key: examples, zh: 有来源实例}
+      - {key: applications, zh: 使用场景}
+      - {key: theoretical_lineage, zh: 概念谱系与待证链}
+      - {key: critiques, zh: 具名批评}
+      - {key: historical_context, zh: 历史语境}
+      - {key: reading_method, zh: 阅读提示}
+      - {key: source_interpretation, zh: 来源作者解释及归属}
+
+  procedure:
+    section: "§6.7"
+    core: "怎样做、为何有效、得到什么、条件与限制；核心是 operating_mechanism"
+    fields:
+      - {key: action_name, zh: 动作对象与目标}
+      - {key: name_en, zh: 英文名}
+      - {key: term_zh, zh: 中文术语}
+      - {key: period_developed, zh: 发展／成熟／流行期}
+      - {key: developed_by, zh: 实践者，证据充分才认定唯一发明者}
+      - {key: inputs, zh: 所需材料与前提}
+      - {key: materials_used, zh: 材料工具及年代}
+      - {key: process_steps, zh: 有序步骤}
+      - {key: step_attribution, zh: 历史规定与整理分解之别}
+      - {key: outputs, zh: 产出}
+      - {key: operating_mechanism, zh: 输入如何产生结果}
+      - {key: constraints, zh: 条件与局限}
+      - {key: quality_checks, zh: 与方法相关的检查}
+      - {key: roles, zh: 参与角色分工}
+      - {key: example_works, zh: 应用实例}
+      - {key: predecessor_procedures, zh: 前身工艺}
+      - {key: successor_procedures, zh: 后续工艺}
+      - {key: historical_context, zh: 历史语境}
+      - {key: significance, zh: 带来的能力与作用}
+
+  event:
+    section: "§6.8"
+    core: "何时、何地、由谁、因何、经过什么、产生什么；因果强度须清楚"
+    fields:
+      - {key: event_original, zh: 原事件名}
+      - {key: date_range, zh: 起止与阶段精度}
+      - {key: location, zh: 发生地}
+      - {key: participants, zh: 参与者与角色}
+      - {key: participant_roles, zh: 各方做了什么}
+      - {key: cause, zh: 起因，解释不等于因果}
+      - {key: process, zh: 阶段过程}
+      - {key: key_dates, zh: 关键节点}
+      - {key: inputs, zh: 前提}
+      - {key: associated_works, zh: 相关作品}
+      - {key: associated_publications, zh: 相关文献}
+      - {key: outputs, zh: 产出}
+      - {key: result, zh: 结果与评价}
+      - {key: outcome_boundary, zh: 与其他事件的边界}
+      - {key: source_basis, zh: 各环节的证据基础}
+      - {key: causation_boundary, zh: 因果与叙事之别}
+      - {key: academic_significance, zh: 研究价值}
+
+# ── 六、设计学适配（推断，未经来源验证）──────────────────────
+# 以下全部是本人的适配判断，不是原文档内容。第三章拿到设计史章节后须逐条复核。
+design_adaptation:
+  status: "未经真实卡片验证"
+  missing_fields:
+    - field: designer_role_split
+      zh: 设计职责拆分
+      reason: "设计对象常由多人分工（创意／制图／工艺／生产），work.creator 只说「分列」，未给受控角色"
+      proposal: "先在 creator 内用自由文本写明分工，不新建字段"
+    - field: production_batch
+      zh: 量产批次与规格
+      reason: "工业设计对象的核心是批量可复制性，work 现有字段只有 dimensions / mass / format"
+      proposal: "用 instance_boundary + format 承载，观察 3 例后决定是否立字段"
+    - field: client_brief
+      zh: 委托要求或设计任务书
+      reason: "设计史解释常依赖任务书，event 与 work 都无对应字段"
+      proposal: "记入 work.commissioner 或单建 event 卡"
+    - field: reception_evidence
+      zh: 使用与接收证据
+      reason: "work.intended_audience 只管预期，设计史需实际使用反馈"
+      proposal: "暂用 work.academic_significance 承接，待实例检验"
+  subtype_policy: "能作 sub_type 的不晋升 type；本系统不给任何类型设受控子类，除 institution 沿用外部已核实清单"

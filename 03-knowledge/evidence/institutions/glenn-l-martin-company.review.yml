@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: glenn-l-martin-company
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-glenn-l-martin-company-001
+  claim_ids: [clm-glenn-l-martin-company-01, clm-glenn-l-martin-company-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

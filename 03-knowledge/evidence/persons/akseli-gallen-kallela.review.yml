@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: akseli-gallen-kallela
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-akseli-gallen-kallela-001
+  claim_ids: [clm-akseli-gallen-kallela-01, clm-akseli-gallen-kallela-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

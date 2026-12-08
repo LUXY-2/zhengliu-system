@@ -1,0 +1,22 @@
+meta:
+  ku_id: english-lake-district
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-english-lake-district-001
+  claim_ids: [clm-english-lake-district-01]
+  stance: supports
+  support_review: 原文直接给出中文名「英国湖区」，未给英文括注。
+- evidence_id: evd-english-lake-district-002
+  claim_ids: [clm-english-lake-district-02]
+  stance: supports
+  support_review: 「英国」直接给出国别。
+- evidence_id: evd-english-lake-district-003
+  claim_ids: [clm-english-lake-district-03]
+  stance: supports
+  support_review: 「绿岩为兰代尔斧子制造提供原材料」给出原料地身份。
+- evidence_id: evd-english-lake-district-004
+  claim_ids: [clm-english-lake-district-04, clm-english-lake-district-05]
+  stance: supports
+  support_review: 「提取硬石生产抛光斧头和扁斧」补充原料地功能，与 003 合证；同一串兼证 place_type，但「诸多地区之一」限定其为并列项，不是唯一原料地。

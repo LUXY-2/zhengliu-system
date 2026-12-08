@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: good-taste-bad-taste
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-good-taste-bad-taste-001
+  claim_ids: [clm-good-taste-bad-taste-01, clm-good-taste-bad-taste-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

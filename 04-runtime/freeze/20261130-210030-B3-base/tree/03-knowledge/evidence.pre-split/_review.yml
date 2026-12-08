@@ -1,0 +1,116 @@
+# 证据行级判读：候姆皋弓
+# 粒度：evidence_id → claim_ids / stance / support_review（手册 §6.5）
+# 规则：本文件只判「这条引文支持哪句话、支持到什么程度」，不判整卡状态（那是 status.py 的事）。
+# stance 受控四值：supports / partially_supports / contradicts / context_only
+
+meta:
+  scope: [holmgaard-bow, lascaux-cave-paintings]
+  reviewed: "2026-11-30"
+  reviewer: "agent（未经人工复核）"
+  contract: "01-domain/evidence-schema.yml"
+
+rows:
+  - evidence_id: evd-holmgaard-bow-001
+    claim_ids: [clm-holmgaard-bow-01]
+    stance: supports
+    support_review: "括注给出英文原名，与中文名同一处出现，足证译名对应关系。"
+
+  - evidence_id: evd-holmgaard-bow-002
+    claim_ids: [clm-holmgaard-bow-02]
+    stance: supports
+    support_review: "原文用「大约」，故卡上写「约公元前 9000 年」，year 记 -9000 并标约数，未擅自精确到日。"
+
+  - evidence_id: evd-holmgaard-bow-003
+    claim_ids: [clm-holmgaard-bow-03]
+    stance: supports
+    support_review: "「现存最古老完好」是原书判断，非本系统核实；故记为 source_claim，不写成 basic_fact。"
+
+  - evidence_id: evd-holmgaard-bow-004
+    claim_ids: [clm-holmgaard-bow-04]
+    stance: supports
+    support_review: "「木条」即木材，原文未给树种；material_medium 只写木材，不补树名。"
+
+  - evidence_id: evd-holmgaard-bow-005
+    claim_ids: [clm-holmgaard-bow-05]
+    stance: supports
+    support_review: "给出「弯曲木条做弦」的构造，支撑 format 的弓身部分。"
+
+  - evidence_id: evd-holmgaard-bow-006
+    claim_ids: [clm-holmgaard-bow-06]
+    stance: supports
+    support_review: "「塑形以便赋予拉伸强度」是原文对工艺目的的说明，支撑 design_analysis 的材料—受力判断。"
+
+  - evidence_id: evd-holmgaard-bow-007
+    claim_ids: [clm-holmgaard-bow-07]
+    stance: supports
+    support_review: "原文以「这就意味着」引出制作者须熟悉结合方式，属原书的解释性主张，记 interpretive_claim。"
+
+  - evidence_id: evd-holmgaard-bow-008
+    claim_ids: [clm-holmgaard-bow-08]
+    stance: supports
+    support_review: "原文冠以「一些学者认为」，是学术意见而非定论，卡上须保留这一限定，不得写成事实。"
+
+  - evidence_id: evd-holmgaard-bow-009
+    claim_ids: [clm-holmgaard-bow-09]
+    stance: supports
+    support_review: "「今天人们仍然遵循」是原书对后世的判断，未给当代制弓者来源，故只记 source_claim。"
+
+  - evidence_id: evd-holmgaard-bow-010
+    claim_ids: [clm-holmgaard-bow-10]
+    stance: supports
+    support_review: "原文以单数指称这一件弓；核对范围为 L79 全段，该段未提同批其他样本。属否定式陈述，不越段推断。"
+
+  - evidence_id: evd-holmgaard-bow-011
+    claim_ids: [clm-holmgaard-bow-05]
+    stance: supports
+    support_review: "补充箭的构造（凹槽—弦—弹射），与 evd-005 同段，合并支撑 format，不构成独立印证。"
+
+  - evidence_id: evd-holmgaard-bow-012
+    claim_ids: [clm-holmgaard-bow-06]
+    stance: supports
+    support_review: "「木材必须有弹性」是 006 的力学前提，两条同段合证同一句，组内不独立。"
+
+  - evidence_id: evd-lascaux-cave-paintings-001
+    claim_ids: [clm-lascaux-cave-paintings-01]
+    stance: supports
+    support_review: "同句给出「法国西南部…拉斯科」的地域与具体地点，足证 current_location 的法国西南部拉斯科；「原地保存」是卡的界定，不由本引文证。"
+
+  - evidence_id: evd-lascaux-cave-paintings-002
+    claim_ids: [clm-lascaux-cave-paintings-02]
+    stance: supports
+    support_review: "原文用「大约」并给区间，卡上保留约数与区间，未擅自精确到单窟测年。"
+
+  - evidence_id: evd-lascaux-cave-paintings-003
+    claim_ids: [clm-lascaux-cave-paintings-03]
+    stance: supports
+    support_review: "「首批岩画」确立其为洞窟岩画并属最早一批，支撑 format 的「洞窟岩画」；「就地附着」是卡的界定，不由本引文证。"
+
+  - evidence_id: evd-lascaux-cave-paintings-004
+    claim_ids: [clm-lascaux-cave-paintings-04]
+    stance: supports
+    support_review: "「描绘鸟、动物和狩猎场景」直接支撑 depicted_subject。"
+
+  - evidence_id: evd-lascaux-cave-paintings-005
+    claim_ids: [clm-lascaux-cave-paintings-05]
+    stance: supports
+    support_review: "「风格化大于现实意义」直接支撑 visual_features；原文用「现实」，卡上写「写实」，判读按原文，差异见交付报告。"
+
+  - evidence_id: evd-lascaux-cave-paintings-006
+    claim_ids: [clm-lascaux-cave-paintings-06]
+    stance: supports
+    support_review: "断裂段前半「并不是写实的绘画，它们是根」，是 torn 句的前半，须与 evd-007 连读。"
+
+  - evidence_id: evd-lascaux-cave-paintings-007
+    claim_ids: [clm-lascaux-cave-paintings-06]
+    stance: supports
+    support_review: "断裂段后半「据富有想象力的形式组合而来」，与 evd-006 合成完整句；同书同章，不构成独立印证。"
+
+  - evidence_id: evd-lascaux-cave-paintings-008
+    claim_ids: [clm-lascaux-cave-paintings-07]
+    stance: supports
+    support_review: "「在洞穴和岩石上描绘」给出媒介是洞壁/岩石绘制；颜料成分原文未给，卡上已注明，不补写。"
+
+  - evidence_id: evd-lascaux-cave-paintings-009
+    claim_ids: [clm-lascaux-cave-paintings-08]
+    stance: supports
+    support_review: "原文以「拉斯科」这一洞窟为单位指称，未拆出单幅画，故 instance_boundary 记未定。"

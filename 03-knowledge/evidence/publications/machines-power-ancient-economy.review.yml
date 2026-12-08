@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: machines-power-ancient-economy
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-machines-power-ancient-economy-001
+  claim_ids: [clm-machines-power-ancient-economy-02, clm-machines-power-ancient-economy-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-machines-power-ancient-economy-002
+  claim_ids: [clm-machines-power-ancient-economy-01, clm-machines-power-ancient-economy-03, clm-machines-power-ancient-economy-04, clm-machines-power-ancient-economy-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

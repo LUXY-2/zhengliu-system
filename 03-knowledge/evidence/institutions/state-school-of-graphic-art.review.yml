@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: state-school-of-graphic-art
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-state-school-of-graphic-art-001
+  claim_ids: [clm-state-school-of-graphic-art-01, clm-state-school-of-graphic-art-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

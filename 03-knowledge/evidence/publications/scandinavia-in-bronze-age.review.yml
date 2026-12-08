@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: scandinavia-in-bronze-age
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-scandinavia-in-bronze-age-001
+  claim_ids: [clm-scandinavia-in-bronze-age-01, clm-scandinavia-in-bronze-age-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-scandinavia-in-bronze-age-002
+  claim_ids: [clm-scandinavia-in-bronze-age-01, clm-scandinavia-in-bronze-age-02, clm-scandinavia-in-bronze-age-03, clm-scandinavia-in-bronze-age-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

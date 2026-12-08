@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: demotic
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-demotic-001
+  claim_ids: [clm-demotic-01, clm-demotic-03, clm-demotic-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-demotic-002
+  claim_ids: [clm-demotic-01, clm-demotic-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

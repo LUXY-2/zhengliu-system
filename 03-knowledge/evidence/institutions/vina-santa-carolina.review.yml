@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: vina-santa-carolina
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-vina-santa-carolina-001
+  claim_ids: [clm-vina-santa-carolina-01, clm-vina-santa-carolina-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

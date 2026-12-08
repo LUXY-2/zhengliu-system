@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: dibujos-indigenas-de-chile
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-dibujos-indigenas-de-chile-001
+  claim_ids: [clm-dibujos-indigenas-de-chile-01, clm-dibujos-indigenas-de-chile-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

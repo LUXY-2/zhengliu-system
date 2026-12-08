@@ -1,0 +1,9 @@
+# 证据表：M/S巴托（ms-batory）
+
+- ku_id：`ms-batory`（`works/ms-batory.md`）
+- 来源：`ch25-central-eastern-europe`（独立组 `book_design-history-zh`）
+- 契约：`01-domain/evidence-schema.yml`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ms-batory-001 | ms-batory | title_original | ch25-central-eastern-europe | L371 | M/S毕苏斯基和M/S巴托（Batory） | entity_identity_only | book_design-history-zh | — |

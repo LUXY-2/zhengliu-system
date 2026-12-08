@@ -1,0 +1,26 @@
+meta:
+  ku_id: civilization
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-civilization-001
+  claim_ids: [clm-civilization-01]
+  stance: supports
+  support_review: 中文名「文明」在原文出现，但原文未给英文括注（civilization 属编目补全，不入字段）。
+- evidence_id: evd-civilization-002
+  claim_ids: [clm-civilization-02]
+  stance: supports
+  support_review: 「一词可能会有歧义」是原文对该词不确定性的明示，支撑 definition 的「未给单一定义」。
+- evidence_id: evd-civilization-003
+  claim_ids: [clm-civilization-03]
+  stance: supports
+  support_review: 「曾被用来描述…城市居民的定居群体」是历史义项，不是当前定义。
+- evidence_id: evd-civilization-004
+  claim_ids: [clm-civilization-04]
+  stance: supports
+  support_review: 八项成就是「历史上该词所指群体」的特征，须带限定语，不可抬成定义。
+- evidence_id: evd-civilization-005
+  claim_ids: [clm-civilization-05]
+  stance: supports
+  support_review: 芒福德把「文化」定义为与组织化生活方式的分离，与文明相对，属他书用法。

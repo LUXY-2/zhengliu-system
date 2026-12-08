@@ -1,0 +1,742 @@
+# 设计史 第1章 语义判定表 v1
+# 这一层是 Agent 的语义判断，不是脚本产物。脚本只能校验它自洽、引文可查。
+# 每条必须有 evidence（行号 + 逐字引文）；引文由 scripts/verdicts.py --check-quotes 反查原文。
+# 特征只写 true 的项；未写＝false（脚本展开时补全）。
+#
+# role:  subject 研究对象 / actor 行动者 / context 背景 / source_document 证据文献
+#        mention_only 仅提及 / subject_matter 作品题材 / apparatus 学术装置（禁止建卡）
+# verdict: admit 建卡 / pending 待决（不建卡） / reject 不建卡
+
+meta:
+  chapter: "第1章 史前时代"
+  source_file: "D:/电脑管家迁移文件/xwechat_files/wxid_vuwsn5z40of322_d08f/msg/file/2026-11/MinerU_markdown_5第1章史前时代_2127337877300948992.md"
+  source_lines: 145
+  judged: "2026-11-30"
+  judge: "agent（未经人工复核）"
+  rules_applied: "01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3"
+
+entries:
+  # ══════════ 缺口：物种 ══════════
+  - name: 能人
+    expect: gap:species
+    role: subject
+    verdict: pending
+    features: {species_or_population: true}
+    evidence:
+      - {line_start: 8, line_end: 8, quote: "生存在260万年到170万年前"}
+    note: "本章开篇的起点。有实质陈述（年代、工具关联），但 8 类无物种位。"
+
+  - name: 智人
+    expect: gap:species
+    role: subject
+    verdict: pending
+    features: {species_or_population: true}
+    evidence:
+      - {line_start: 18, line_end: 18, quote: "人类祖先逐渐进化成智人"}
+    note: "L18、L30、L75、L77 反复出现，是本章的工具制造主体。"
+
+  - name: 穴居人
+    expect: gap:species
+    role: subject
+    verdict: pending
+    features: {species_or_population: true}
+    evidence:
+      - {line_start: 75, line_end: 75, quote: "穴居人是现代人或智人的一个亚种群"}
+    note: "被明确定义为亚种群，person 的「单个自然人」判据直接不成立。"
+
+  - name: 东非直立人
+    expect: gap:species
+    role: subject
+    verdict: pending
+    features: {species_or_population: true}
+    evidence:
+      - {line_start: 38, line_end: 38, quote: "亚种东非直立人、直立猿人"}
+    note: "原文只在并列中被点名，无独立陈述。仍计入缺口例数，但不建议单独建卡。"
+
+  - name: 直立猿人
+    expect: gap:species
+    role: subject
+    verdict: pending
+    features: {species_or_population: true}
+    evidence:
+      - {line_start: 38, line_end: 38, quote: "亚种东非直立人、直立猿人"}
+    note: "同东非直立人，并列点名。"
+
+  # ══════════ 缺口：考古学文化 ══════════
+  - name: 奥杜韦文化
+    expect: gap:archaeological_culture
+    role: subject
+    verdict: pending
+    features: {archaeological_assemblage: true}
+    evidence:
+      - {line_start: 38, line_end: 38, quote: "称为奥杜韦文化（Oldowan）"}
+      - {line_start: 38, line_end: 38, quote: "该文化得名于坦桑尼亚的奥杜韦峡谷"}
+    note: "命名遗址、命名者、器物组合、后续分期（Mode 1）俱全，正是 8 类装不下的那四项。"
+
+  - name: 阿舍利
+    expect: gap:archaeological_culture
+    role: subject
+    verdict: pending
+    features: {archaeological_assemblage: true}
+    evidence:
+      - {line_start: 42, line_end: 42, quote: "名字起源于法国亚眠一个叫圣阿舍利的郊区"}
+    note: "与奥杜韦文化同构：遗址命名 + 年代 + 器物组合（手斧三变体）。"
+
+  - name: 莫斯特
+    expect: gap:archaeological_culture
+    role: subject
+    verdict: pending
+    features: {archaeological_assemblage: true}
+    evidence:
+      - {line_start: 75, line_end: 75, quote: "莫斯特（Mousterian）类型"}
+    note: "Mode 3。以技术工序（勒瓦卢瓦）而非遗址为定义核心，故与「工业」同义。"
+
+  - name: 奥瑞纳
+    expect: gap:archaeological_culture
+    role: subject
+    verdict: pending
+    features: {archaeological_assemblage: true}
+    evidence:
+      - {line_start: 77, line_end: 77, quote: "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"}
+    note: "Mode 4。除石器外还有装饰物（项链、手镯、象牙珠），跨器物类。"
+
+  - name: 绳文
+    expect: gap:archaeological_culture
+    role: subject
+    verdict: pending
+    features: {archaeological_assemblage: true}
+    evidence:
+      - {line_start: 106, line_end: 106, quote: "陶制炊具，早期绳文文化时期，约公元前5000年"}
+    note: "陶器与绳压纹为其标志，仍是时空 + 器物组合的整体。"
+
+  # ══════════ 缺口：器类 ══════════
+  - name: 奥杜韦砍斫器
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 40, line_end: 40, quote: "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片"}
+    note: "器类。与图1.01 的单件砍斫器构成对照：一个是形制，一个是实物。"
+
+  - name: 手斧
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 42, line_end: 42, quote: "以心形、锥形、卵形等形状划分的几种类型的手斧"}
+    note: "三个变体即形制谱系，work 的字段（尺寸／收藏地）无法表达谱系。"
+
+  - name: 细石器
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 79, line_end: 79, quote: "智人还发明了“Mode 5”工具，即一种细石器"}
+    note: "器类，且是复合工具（矛／箭）的部件，本身不单独使用。"
+
+  - name: 扁斧
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 98, line_end: 98, quote: "扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头"}
+    note: "器类，且被明确描述为复合型（石制斧头 + 木柄）。"
+
+  - name: 镰刀
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 100, line_end: 100, quote: "镰刀作为一种用来割草或谷物的弯刀片工具"}
+    note: "器类。原文还给了使用方式差异（拉锯 vs 扫割），属器类字段。"
+
+  - name: 陶罐
+    expect: gap:artifact_type
+    role: subject
+    verdict: pending
+    features: {artifact_class: true}
+    evidence:
+      - {line_start: 110, line_end: 110, quote: "陶罐作为一种满足人类需求的新型器物，在设计上有所突破"}
+    note: "器类。原文强调「功能数千年未变」，这是器类级论断，单件卡无法承载。"
+
+  # ══════════ 术语 ══════════
+  - name: 设计
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 10, line_end: 10, quote: "使用术语“设计”（design）来归纳这项活动"}
+    note: "本章的核心术语问题：把工具制造叫「设计」是否正当。原文给了理由（目的性相似）。"
+
+  - name: 史前
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 14, line_end: 14, quote: "“史前”（prehistoric）曾经是与原始的概念相关"}
+    note: "原文记其与「原始」的旧关联正在松动。"
+
+  - name: 史前史
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 14, line_end: 14, quote: "“史前史”（prehistory）和 “历史”（history）"}
+    note: "与「历史」的边界之争是本章的方法论前提。原文选定了以定居生活为起点。"
+
+  - name: 历史
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 14, line_end: 14, quote: "“史前史”（prehistory）和 “历史”（history）"}
+    note: "原文给了两种定义（宇宙起源起点 / 语言痕迹起点），并声明取后者。"
+
+  - name: 文明
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 16, line_end: 16, quote: "历史上这个词曾被用来描述那些被看作是城市居民的定居群体"}
+    note: "原文明确说有歧义，并给出使用史。属术语卡的典型形态。"
+
+  - name: 文化
+    expect: type:term
+    role: subject
+    verdict: pending
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 16, line_end: 16, quote: "将文化定义为与组织化生活方式的分离"}
+    note: "D5：此处 culture 与 L38「奥杜韦文化」同名异义。建卡前须先写 distinctions，否则必混。"
+
+  - name: 书写系统
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 24, line_end: 24, quote: "用来传达意义的图片为书写系统铺平了道路"}
+    note: "原文给了机制（意义分解为独立元素再组合）与三个独立起源地年代。"
+
+  - name: 三时代系统
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 81, line_end: 81, quote: "于19世纪初系统总结的三个时代之一"}
+    note: "石器／青铜／铁器的分类体系。是体系而非实体。"
+
+  - name: 石器时代
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 83, line_end: 83, quote: "旧石器时代从200万年前一直延伸到公元前10000年"}
+    note: "三段划分的总名。"
+
+  - name: 旧石器时代
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 83, line_end: 83, quote: "旧石器时代从200万年前一直延伸到公元前10000年"}
+    note: "原文给了明确年代区间，可作受控值。"
+
+  - name: 中石器时代
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 83, line_end: 83, quote: "中石器时代是从公元前10000年到公元前7000年"}
+    note: "年代区间明确。"
+
+  - name: 新石器时代
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 83, line_end: 83, quote: "新石器时代为公元前7000年到公元前2300年"}
+    note: "年代区间明确。注意原文明说各地不同步，区间不可当普适值。"
+
+  - name: 走出非洲
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 30, line_end: 30, quote: "克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论"}
+    note: "理论名，与「多地区起源」相对。原文给了 DNA 证据支持。"
+
+  - name: 两面器
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 44, line_end: 44, quote: "因此人们用两面器这个名称来描绘其特征"}
+    note: "由「两端对称处理」这一特征得名的术语。注意它是判据，不是器类。"
+
+  - name: 复合式工具
+    expect: type:term
+    role: subject
+    verdict: admit
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 79, line_end: 79, quote: "因为它们是由两种不同材料结合在一起组成的"}
+    note: "N2：定义跨器类与工序。本章只给判据，暂作术语，不单列类型。"
+
+  - name: 岩石艺术
+    expect: type:term
+    role: subject
+    verdict: pending
+    features: {word_identity: true}
+    evidence:
+      - {line_start: 114, line_end: 114, quote: "关于第一个史前岩石艺术的时代和位置"}
+    note: "歧义未决：作为类别概念是术语，具体洞窟画面又是不可移动作品（D2）。建卡前须定层级。"
+
+  # ══════════ 工序 ══════════
+  - name: 勒瓦卢瓦技术
+    expect: type:procedure
+    role: subject
+    verdict: admit
+    features: {repeatable_operation: true}
+    evidence:
+      - {line_start: 75, line_end: 75, quote: "其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成"}
+      - {line_start: 75, line_end: 75, quote: "该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光"}
+    note: "有输入（石芯）、步骤（通体磨光）、产出（预定形状的石片）。工序判定的标准样本。"
+
+  - name: 磨制抛光石器
+    expect: type:procedure
+    role: subject
+    verdict: admit
+    features: {repeatable_operation: true}
+    evidence:
+      - {line_start: 98, line_end: 98, quote: "工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"}
+    note: "新石器时代的关键工序转变：由打制到磨制。原文未给统一名称，此处用描述性名称。"
+
+  - name: 绳纹装饰
+    expect: type:procedure
+    role: subject
+    verdict: admit
+    features: {repeatable_operation: true}
+    evidence:
+      - {line_start: 110, line_end: 110, quote: "常用装饰为绳子按压所形成的图案"}
+    note: "可重复的表面处理做法。原文并推测其可能仅有装饰功能。"
+
+  # ══════════ 地点 ══════════
+  - name: 奥杜韦峡谷
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 38, line_end: 38, quote: "该文化得名于坦桑尼亚的奥杜韦峡谷"}
+    note: "坦桑尼亚。既是命名遗址，也是第一批此类工具的发现地。"
+
+  - name: 圣阿舍利
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 42, line_end: 42, quote: "名字起源于法国亚眠一个叫圣阿舍利的郊区"}
+    note: "法国亚眠郊区，19 世纪发现工具样品。"
+
+  - name: 奥瑞纳克
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 77, line_end: 77, quote: "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"}
+    note: "法国南部村庄。"
+
+  - name: 玛卡龚杜雷
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 56, line_end: 56, quote: "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器"}
+    note: "埃塞俄比亚遗址，图1.01 出土地。原文拼作 Kunrure，通行 Kunture（见 D4）。"
+
+  - name: 兰代尔派克
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 89, line_end: 89, quote: "兰代尔派克（Langdale Pike）斧头工场产品"}
+    note: "英国湖区，绿岩斧原料产地与工场。图1.04 出处。"
+
+  - name: 英国湖区
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 98, line_end: 98, quote: "在英国湖区，绿岩为兰代尔斧子制造提供原材料"}
+    note: "与兰代尔派克是包含关系，不合并：一个是区域，一个是工场。"
+
+  - name: 中央邦礼堂洞穴
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 114, line_end: 114, quote: "许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻"}
+    note: "印度。原文括注把遗址名与邦名混写（D4）。所称年代 29 万年，属推测。"
+
+  - name: 欧莱里
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 114, line_end: 114, quote: "在澳大利亚南部欧莱里（Olary）地区发现的石刻"}
+    note: "澳大利亚南部。石刻含圆形、轨道形、杯形。"
+
+  - name: 阿纳姆地
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 114, line_end: 114, quote: "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富"}
+    note: "澳大利亚北部。原文称数百处遗迹、上千幅图画。"
+
+  - name: 瓦隆蓬达尔克
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画"}
+    note: "法国西南部。原文把它说成「岩画」，实际是含肖维洞穴的市镇。此处照录，不擅改。"
+
+  - name: 佩什摩尔
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）"}
+    note: "法国。旧石器晚期洞窟壁画。"
+
+  - name: 拉斯科
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）"}
+    note: "法国。与「拉斯科洞窟壁画」是 place 与 work 两张卡（D2）。"
+
+  - name: 哥姆洞穴
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "哥姆洞穴（Font-de-Gaume）"}
+    note: "法国。译名按原文作「哥姆洞穴」，通译丰德高姆（D4）。"
+
+  - name: 阿尔塔米拉
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）"}
+    note: "西班牙北部。"
+
+  - name: 卡斯蒂约
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）"}
+    note: "西班牙北部。El Castillo 洞穴。"
+
+  - name: 撒哈拉沙漠
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 126, line_end: 126, quote: "在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"}
+    note: "北非。原文所举岩画属公元前 2500–1500 年，畜牧场景。"
+
+  - name: 阿杰尔高原
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 126, line_end: 126, quote: "在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"}
+    note: "阿尔及利亚，撒哈拉沙漠内。原文未给外文名，故 name_en 留空。"
+
+  - name: 湖南省
+    expect: type:place
+    role: context
+    verdict: admit
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 110, line_end: 110, quote: "考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片"}
+    note: "中国南部。1.8 万年前陶片出土地，早于此前认知。"
+
+  - name: 美索不达米亚
+    expect: type:place
+    role: context
+    verdict: pending
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 26, line_end: 26, quote: "公元前3200年左右出现在美索不达米亚"}
+    note: "仅在文字起源年代句中作地点。信息量不足一张卡，待补。"
+
+  - name: 丹麦
+    expect: type:place
+    role: context
+    verdict: pending
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 79, line_end: 79, quote: "来自丹麦的候姆皋弓"}
+    note: "仅作候姆皋弓出土地出现。国名作知识元需更具体范围，待定。"
+
+  - name: 苏格兰
+    expect: type:place
+    role: context
+    verdict: pending
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 81, line_end: 81, quote: "在苏格兰，考古学家丹尼尔·威尔逊"}
+    note: "仅作威尔逊活动地出现。"
+
+  - name: 巴勒斯坦
+    expect: type:place
+    role: context
+    verdict: pending
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 100, line_end: 100, quote: "人们在巴勒斯坦附近和约旦境内发现了镰刀的残余"}
+    note: "仅作镰刀出土地出现。原文用「附近」，范围不确定。"
+
+  - name: 约旦
+    expect: type:place
+    role: context
+    verdict: pending
+    features: {geographic_entity: true}
+    evidence:
+      - {line_start: 100, line_end: 100, quote: "人们在巴勒斯坦附近和约旦境内发现了镰刀的残余"}
+    note: "同上。"
+
+  # ══════════ 人物 ══════════
+  - name: 路易斯·利基
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 38, line_end: 38, quote: "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"}
+    note: "有明确断言（20 世纪 30 年代发现第一批奥杜韦工具），Q1 通过。"
+
+  - name: 克里斯托弗·斯特林格
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 30, line_end: 30, quote: "克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论"}
+    note: "理论提出者，Q1 通过。"
+
+  - name: 米尔福德·沃尔波夫
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 30, line_end: 30, quote: "米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论"}
+    note: "提出对抗理论（多地区独立进化），Q1 通过。"
+
+  - name: 马雷克·科恩
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 46, line_end: 46, quote: "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的"}
+    note: "提出手斧象征性与性选择假说，Q1 通过。"
+
+  - name: 史蒂芬·米森
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 46, line_end: 46, quote: "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的"}
+    note: "同上，与科恩共同提出。"
+
+  - name: 克里斯蒂安·斯泰恩森·托姆森
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 81, line_end: 81, quote: "于19世纪初系统总结的三个时代之一"}
+    note: "三时代系统提出者，原文给生卒（1788—1865）。原文拼作 Jurgensen（D4）。"
+
+  - name: 丹尼尔·威尔逊
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 81, line_end: 81, quote: "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据"}
+    note: "1851 年发表专著，向英语大众介绍「史前」一词。有具体断言。"
+
+  - name: 刘易斯·芒福德
+    expect: type:person
+    role: actor
+    verdict: admit
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 16, line_end: 16, quote: "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中"}
+    note: "提出文明／文化之分，被原文采纳为定义来源。Q1 通过。"
+
+  # 以下五人是书目作者，只在文献综述里出现一行书目，无实质陈述 → apparatus，禁止建卡
+  - name: 克莱夫·庞廷
+    expect: type:person
+    role: apparatus
+    verdict: reject
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》"}
+    note: "Q4 失败：书目作者属学术装置。仅记入 mention，不建卡。"
+
+  - name: J. M. 罗伯茨
+    expect: type:person
+    role: apparatus
+    verdict: reject
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "J. M. 罗伯茨（J. M. Roberts）的《世界历史》"}
+    note: "同上。"
+
+  - name: 休·昂纳
+    expect: type:person
+    role: apparatus
+    verdict: reject
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "如胡哈·安那尔（Hugh Honour）和约翰·弗莱明（John Fleming）的《视觉艺术：历史（第四版）》"}
+    note: "同上。原文译名作「胡哈·安那尔」，通译休·昂纳（D4）。"
+
+  - name: 约翰·弗莱明
+    expect: type:person
+    role: apparatus
+    verdict: reject
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "如胡哈·安那尔（Hugh Honour）和约翰·弗莱明（John Fleming）的《视觉艺术：历史（第四版）》"}
+    note: "同上。"
+
+  - name: 玛丽琳·斯托克斯塔德
+    expect: type:person
+    role: apparatus
+    verdict: reject
+    features: {single_natural_person: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "玛丽琳·斯托克斯塔德（Marilyn Stokstad）的《艺术史》（Art History）"}
+    note: "同上。"
+
+  # ══════════ 机构 ══════════
+  - name: 丹麦国家博物馆
+    expect: type:institution
+    role: context
+    verdict: admit
+    features: {collective: true, charter_or_office_based: true}
+    evidence:
+      - {line_start: 81, line_end: 81, quote: "在丹麦国家博物馆模仿了托姆森的古器排列方式"}
+    note: "威尔逊在此按三时代系统重排古器。有实质陈述（1851 年前后的陈列实践）。"
+
+  # ══════════ 作品 ══════════
+  - name: 候姆皋弓
+    expect: type:work
+    role: subject
+    verdict: admit
+    features: {made_artifact: true}
+    evidence:
+      - {line_start: 79, line_end: 79, quote: "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年"}
+    note: "可移动、单件、有年代与出土地。work 的标准样本。movability=movable。"
+
+  - name: 拉斯科洞窟壁画
+    expect: type:work
+    role: subject
+    verdict: admit
+    features: {made_artifact: true}
+    evidence:
+      - {line_start: 116, line_end: 116, quote: "佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）"}
+      - {line_start: 118, line_end: 118, quote: "但基本都是描绘鸟、动物和狩猎场景的"}
+    note: "D1 的验证样本：不可移动作品。movability=fixed。v0.2 的「可移动」判据会把它判成未命中。"
+
+  # ══════════ 出版物 ══════════
+  - name: 人类进化过程
+    expect: type:publication
+    role: source_document
+    verdict: admit
+    features: {text_form: true, bibliographic_identity: true}
+    evidence:
+      - {line_start: 16, line_end: 16, quote: "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中"}
+    note: "芒福德著作。本章引用其文明／文化定义。原文未给出版年。"
+
+  - name: 世界历史：新观点
+    expect: type:publication
+    role: source_document
+    verdict: admit
+    features: {text_form: true, bibliographic_identity: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "《世界历史：新观点》（World History: A New Perspective）"}
+    note: "Ponting 2000，书目信息见 L139。"
+
+  - name: 世界历史
+    expect: type:publication
+    role: source_document
+    verdict: admit
+    features: {text_form: true, bibliographic_identity: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "《世界历史》（Historyof the World）"}
+    note: "Roberts 1993。原文书名漏空格作 Historyof（照录）。"
+
+  - name: 视觉艺术：历史（第四版）
+    expect: type:publication
+    role: source_document
+    verdict: admit
+    features: {text_form: true, bibliographic_identity: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "《视觉艺术：历史（第四版）》（The Visual Arts: A History, 4th ed.）"}
+    note: "Honour & Fleming 1995。"
+
+  - name: 艺术史
+    expect: type:publication
+    role: source_document
+    verdict: admit
+    features: {text_form: true, bibliographic_identity: true}
+    evidence:
+      - {line_start: 130, line_end: 130, quote: "《艺术史》（Art History）"}
+    note: "Stokstad 1995。书名过于通用，建卡须用 disambiguation。"

@@ -1,0 +1,193 @@
+{
+  "generated": "2026-11-30",
+  "nodes": [
+    {
+      "id": "national-museum-of-denmark",
+      "type": "institution",
+      "title": "丹麦国家博物馆",
+      "status": "unverified"
+    },
+    {
+      "id": "louis-leakey",
+      "type": "person",
+      "title": "路易斯·利基",
+      "status": "source_backed"
+    },
+    {
+      "id": "altamira",
+      "type": "place",
+      "title": "阿尔塔米拉",
+      "status": "source_backed"
+    },
+    {
+      "id": "el-castillo",
+      "type": "place",
+      "title": "卡斯蒂约",
+      "status": "source_backed"
+    },
+    {
+      "id": "font-de-gaume",
+      "type": "place",
+      "title": "哥姆洞穴",
+      "status": "source_backed"
+    },
+    {
+      "id": "lascaux",
+      "type": "place",
+      "title": "拉斯科",
+      "status": "source_backed"
+    },
+    {
+      "id": "olduvai-gorge",
+      "type": "place",
+      "title": "奥杜韦峡谷",
+      "status": "unverified"
+    },
+    {
+      "id": "pech-merle",
+      "type": "place",
+      "title": "佩什摩尔",
+      "status": "source_backed"
+    },
+    {
+      "id": "vallon-pont-d-arc",
+      "type": "place",
+      "title": "瓦隆蓬达尔克",
+      "status": "source_backed"
+    },
+    {
+      "id": "levallois-technique",
+      "type": "procedure",
+      "title": "勒瓦卢瓦技术",
+      "status": "unverified"
+    },
+    {
+      "id": "the-transformations-of-man",
+      "type": "publication",
+      "title": "人类进化过程",
+      "status": "unverified"
+    },
+    {
+      "id": "biface",
+      "type": "term",
+      "title": "两面器",
+      "status": "source_backed"
+    },
+    {
+      "id": "civilization",
+      "type": "term",
+      "title": "文明",
+      "status": "source_backed"
+    },
+    {
+      "id": "composite-tool",
+      "type": "term",
+      "title": "复合式工具",
+      "status": "unverified"
+    },
+    {
+      "id": "design",
+      "type": "term",
+      "title": "设计",
+      "status": "source_backed"
+    },
+    {
+      "id": "history",
+      "type": "term",
+      "title": "历史",
+      "status": "source_backed"
+    },
+    {
+      "id": "mesolithic",
+      "type": "term",
+      "title": "中石器时代",
+      "status": "source_backed"
+    },
+    {
+      "id": "neolithic",
+      "type": "term",
+      "title": "新石器时代",
+      "status": "source_backed"
+    },
+    {
+      "id": "out-of-africa",
+      "type": "term",
+      "title": "走出非洲",
+      "status": "source_backed"
+    },
+    {
+      "id": "palaeolithic",
+      "type": "term",
+      "title": "旧石器时代",
+      "status": "source_backed"
+    },
+    {
+      "id": "prehistoric",
+      "type": "term",
+      "title": "史前",
+      "status": "source_backed"
+    },
+    {
+      "id": "prehistory",
+      "type": "term",
+      "title": "史前史",
+      "status": "source_backed"
+    },
+    {
+      "id": "stone-age",
+      "type": "term",
+      "title": "石器时代",
+      "status": "source_backed"
+    },
+    {
+      "id": "three-age-system",
+      "type": "term",
+      "title": "三时代系统",
+      "status": "unverified"
+    },
+    {
+      "id": "writing-system",
+      "type": "term",
+      "title": "书写系统",
+      "status": "source_backed"
+    },
+    {
+      "id": "holmgaard-bow",
+      "type": "work",
+      "title": "候姆皋弓",
+      "status": "source_backed"
+    },
+    {
+      "id": "lascaux-cave-paintings",
+      "type": "work",
+      "title": "拉斯科洞窟壁画",
+      "status": "source_backed"
+    }
+  ],
+  "links": [
+    {
+      "source": "national-museum-of-denmark",
+      "target": "three-age-system",
+      "predicate": "applies",
+      "verdict": "pending"
+    },
+    {
+      "source": "louis-leakey",
+      "target": "olduvai-gorge",
+      "predicate": "discovered_at",
+      "verdict": "supported"
+    },
+    {
+      "source": "lascaux-cave-paintings",
+      "target": "lascaux",
+      "predicate": "located_in",
+      "verdict": "supported"
+    },
+    {
+      "source": "holmgaard-bow",
+      "target": "composite-tool",
+      "predicate": "exemplifies",
+      "verdict": "supported"
+    }
+  ]
+}

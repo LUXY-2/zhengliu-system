@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: nova-scotia-magazine
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-nova-scotia-magazine-001
+  claim_ids: [clm-nova-scotia-magazine-01, clm-nova-scotia-magazine-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

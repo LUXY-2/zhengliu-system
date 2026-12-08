@@ -1,0 +1,91 @@
+# 转写缺口登记（L2.2 的配套台账）
+#
+# 为什么要单独一张表：
+#   覆盖核对（scripts/coverage_audit.py）每次都会算出漏了几个字。
+#   如果门禁只判「报告文件在不在」，漏一百段也照样绿；
+#   如果门禁判「漏段必须为 0」，那这一层永远红，因为原文本身就有跨页缺字，md 修不了。
+#   所以判的是「每一处已知缺口都有登记、有处置决定」，且报告不许比登记多。
+#   出现未登记的新缺口 → L2.2 判缺。这才是门禁。
+
+meta:
+  basis: "04-runtime/transcription-coverage.json（由 coverage_audit.py 生成）"
+  rule: |
+    真漏段（PDF 有、md 里也搜不到）必须逐条登记；错位（md 里有、只是位置不同）不算缺字，
+    但也记下来，免得下一轮重复发现、重复下同一个结论。
+    登记表里的指纹与报告不一致 → 说明原文或 PDF 换过，报告已过期，必须重跑。
+  dispositions:
+    keep: "保留缺口，不回填"
+    supplement: "不回填，另存补遗文件供引用时核对"
+    fixed: "已由来源方重新导出并替换"
+  gate: "python scripts/pipeline_check.py --layer L2"
+
+sources:
+  ch01-prehistory:
+    md: "02-sources/ch01-prehistory/ch01-prehistory.md"
+    pdf: "02-sources/ch01-prehistory/ch01-prehistory.pdf"
+    md_sha256: "6b63d6de1e1ff59462f4250eeb5ffcad514d8185339342b8e5f8e391b67dcb40"
+    pdf_sha256: "a97d16ef69ac48edd2270c317134e70bbf410933be664ee4dc70ac98aefddd41"
+    pdf_pages: 10
+    coverage: 0.9331
+    checked: "2026-11-30"
+
+    # ── 真漏段：PDF 上有，md 里搜不到 ─────────────────────
+    missing:
+      - id: GAP-ch01-01
+        page: 2
+        chars: 67
+        head: "们今天可能会说设计已经渗透现代生活的每一个方面"
+        intake_crossref: "断裂 1（L12 段末「就像我」之后被截断）"
+        disposition: keep
+        why: |
+          「就像我／们今天可能会说…」本是同句，跨页时后半整段留在上一页底部没被导出。
+          不回填的理由：02-sources 只追加；且 L12 已被 B1 的 design / history 两卡引用，
+          回填会改变已过闸门引文的上下文。补不补须先评估对已建卡的影响。
+
+      - id: GAP-ch01-02
+        page: 3
+        chars: 62
+        head: "还有学者将类文字protowriting即缺乏语法成分的象形文字"
+        intake_crossref: "断裂 2（L26 段首「统相区分」缺前半句）"
+        disposition: keep
+        why: |
+          「…还有学者将类文字（proto-writing）…」与 L26 的「统相区分，从而使听众能直观地把握…」
+          是一句的两头。L26 孤字「统相区分」正是从这句的「区分为…」处断开的。
+          这段是本章唯一正面提到 proto-writing 的地方，writing-system 卡的 evidence 未引用它，
+          故不回填不影响既有判读；但若要补 writing-system 的中间态论述，须先处理本缺口。
+
+    # ── 错位：md 里有原文，只是位置被挪了 ───────────────────
+    # 对齐算法只认顺序，会把「同一段文字出现在别处」报成丢失。已逐条回查确认存在。
+    moved:
+      - page: 5
+        chars: 205
+        head: "图101玛卡龚杜雷MelkaKunture出土的奥杜韦文化砍斫器"
+        present_at: "L56 / L64 / L72 / L49（图1.01–1.03 的图版说明，被拆散移到正文各处）"
+        note: "三张图注在 PDF 上是连排的一整块，md 把它们分插到对应正文段之后。"
+
+      - page: 7
+        chars: 73
+        head: "延续了数千年的时间各个地区的社会和科技特点各不相同"
+        present_at: "L83（「然而，应该注意到这些时期在世界各个地方延续了数千年的时间…」）"
+        note: "PDF 上这段被图1.04 的图注拦腰截断，md 把图注移走后，正文接回去了。"
+
+      - page: 8
+        chars: 58
+        head: "图105陶制炊具早期绳文文化时期约公元前5000年"
+        present_at: "L106（图1.05 图版说明）"
+        note: "同上，图注被移到引用它的正文之后。"
+
+      - page: 9
+        chars: 64
+        head: "参考文献文献综述现有各种不同的体系记录了史前时代的变化"
+        present_at: "L126 前半 + L130 段首"
+        note: |
+          ★ 这一条同时更正了一处旧诊断。原登记（batch-plan.yml 的 known_source_errors 第 8 条）
+          写「L126 句子损坏、不予还原」。对 PDF 对完之后，实际情况是**拼接错位，不是句子损坏**：
+          p9 上是完整的两句 ——
+            「…以便证实石器时代、青铜时代和铁器时代的三时代体系，石器时代内部划分为史前人类、
+              人种以及石器时代工具制造的五阶段体系。」
+          第二句（「三时代体系…五阶段体系」）在 md 里被挪到了 L130 段首，
+          第一句的后半（「据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。」）
+          则被错误地接到了「…铁器时代的」后面 —— 而这两句在 PDF 上分别属于壁画段与文献综述段。
+          结论：缺的不是字，是顺序。引文仍不得跨段拼接，但也不必再说「原文损坏」。

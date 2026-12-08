@@ -1,0 +1,56 @@
+entries:
+- evidence:
+  - line_end: 126
+    line_start: 126
+    quote: 柳宗悦最初通过研究韩国传统工艺，发展自己的理论
+  expect: type:person
+  features:
+    single_natural_person: true
+  name: 柳宗悦
+  note: 首批语义判定，其他对象待审。
+  role: subject
+  verdict: admit
+- name: 资生堂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features:
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: 著名的化妆品制造商资生堂充分利用现代化设计和来源于法国时尚广告和插画的艺术广告宣传产品
+  note: 原文语义复核，正文有对象专属陈述。
+- name: 资生堂月刊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id001
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: 1924年，资生堂还创办了室内杂志《资生堂月刊》
+  note: 原文语义复核，正文有对象专属陈述。
+- name: 民俗台湾
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 491
+    line_end: 491
+    quote: 竹制品工艺曾被《民俗台湾》期刊称为最具代表性的民俗文化物品
+  note: 原文语义复核，正文有对象专属陈述。
+- name: 汉城新闻报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 540
+    line_end: 540
+    quote: 《汉城新闻报》以汉字形式呈现，并且以不同大小字体的汉字进行排版，创造了一种视觉层次感
+  note: 原文语义复核，正文有对象专属陈述。

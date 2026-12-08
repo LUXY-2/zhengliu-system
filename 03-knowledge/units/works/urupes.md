@@ -1,0 +1,72 @@
+---
+title: "白色真菌"
+name_en: "Urupês"
+type: work
+sources:
+  - citation: "设计史 第29章 拉丁美洲：古巴、墨西哥和巴西 (1900—1939)（中译本，MinerU 导出）"
+    location: "L559，第29章 拉丁美洲：古巴、墨西哥和巴西 (1900—1939)"
+    doc_id: ch29-latin-america-north
+    chapter_id: ch29
+    source_file: 02-sources/ch29-latin-america-north/ch29-latin-america-north.md
+    line_start: 559
+    line_end: 559
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+# 白色真菌
+
+## 定义
+
+《白色真菌》是蒙泰罗·洛巴托1918年出版的极其成功的故事书，讲述巴西人的室内生活，成为民族主义运动的战斗口号，封面植物插画由瓦斯·罗德里格斯完成（L559）。
+
+## 原文陈述
+
+- 《白色真菌》（Urupês）（L559）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| title_original | 《白色真菌》（Urupês） | evd-urupes-001 |
+| aliases | 未核对 | 原文未给 |
+| creator | 未核对 | 原文未给 |
+| commissioner | 未核对 | 原文未给 |
+| date | 未核对 | 原文未给 |
+| year | 未核对 | 原文未给 |
+| material_medium | 未核对 | 原文未给 |
+| dimensions | 未核对 | 原文未给 |
+| mass | 未核对 | 原文未给 |
+| format | 未核对 | 原文未给 |
+| collection | 未核对 | 原文未给 |
+| current_location | 未核对 | 原文未给 |
+| image_assets | 未核对 | 原文未给 |
+| visual_features | 未核对 | 原文未给 |
+| encoding | 未核对 | 原文未给 |
+| depicted_subject | 未核对 | 原文未给 |
+| intended_audience | 未核对 | 原文未给 |
+| cultural_context | 未核对 | 原文未给 |
+| design_analysis | 未核对 | 原文未给 |
+| academic_significance | 未核对 | 原文未给 |
+| critiques | 未核对 | 原文未给 |
+| instance_boundary | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L559。`consensus: tentative`。

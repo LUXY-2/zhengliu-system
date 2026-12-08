@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: eduardo-alvarez-argentina
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-eduardo-alvarez-argentina-001
+  claim_ids: [clm-eduardo-alvarez-argentina-01, clm-eduardo-alvarez-argentina-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: transcontinental-air-transport
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-transcontinental-air-transport-001
+  claim_ids: [clm-transcontinental-air-transport-01, clm-transcontinental-air-transport-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

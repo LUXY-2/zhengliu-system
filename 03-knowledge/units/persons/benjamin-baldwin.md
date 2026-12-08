@@ -1,0 +1,71 @@
+---
+title: "本杰明·鲍德温"
+name_en: "Benjamin Baldwin"
+type: person
+sources:
+  - citation: "设计史 第28章 美国 (1917—1941)（中译本，MinerU 导出）"
+    location: "L705，第28章 美国 (1917—1941)"
+    doc_id: ch28-usa
+    chapter_id: ch28
+    source_file: 02-sources/ch28-usa/ch28-usa.md
+    line_start: 705
+    line_end: 705
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+# 本杰明·鲍德温
+
+## 定义
+
+鲍德温是克兰布鲁克学生，其家具在1941年MoMA有机设计展展出（L705）。
+
+## 原文陈述
+
+- 本杰明·鲍德温（Benjamin Baldwin, 1913—1993）（L705）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| name_original | 本杰明·鲍德温（Benjamin Baldwin, 1913—1993） | evd-benjamin-baldwin-001 |
+| aliases | 未核对 | 原文未给 |
+| birth_death | 未核对 | 原文未给 |
+| birthplace | 未核对 | 原文未给 |
+| deathplace | 未核对 | 原文未给 |
+| nationality | 未核对 | 原文未给 |
+| occupation | 未核对 | 原文未给 |
+| period | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| education | 未核对 | 原文未给 |
+| associated_institutions | 未核对 | 原文未给 |
+| contribution_scope | 未核对 | 原文未给 |
+| major_contributions | 未核对 | 原文未给 |
+| representative_works | 未核对 | 原文未给 |
+| key_publications | 未核对 | 原文未给 |
+| education_and_associations | 未核对 | 原文未给 |
+| awards | 未核对 | 原文未给 |
+| influenced_by | 未核对 | 原文未给 |
+| influences | 未核对 | 原文未给 |
+| family | 未核对 | 原文未给 |
+| research_boundary | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L705。`consensus: tentative`。

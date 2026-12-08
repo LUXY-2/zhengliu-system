@@ -1,0 +1,127 @@
+# 判定树 v0.3 —— 只描述顺序，不实现判定
+# 基准 8 类：person / institution / place / work / publication / term / procedure / event
+# 脚本 classify.py 逐节点执行本文件；改顺序或加节点只改这里。
+# 每个节点的 feature 必须由 Agent 依据来源陈述填写，脚本不推断语义。
+# 键名用 if_true / if_false —— YAML 1.1 会把裸 yes/no 解析成布尔值。
+#
+# v0.3 的三处改动，均由设计史第 1 章真实语料逼出（见 01-domain/gap-register.yml）：
+#   1. 前置两道 gap 闸门（g1 物种、g2 考古学文化），命中即返回「缺口」，不再硬塞进 8 类。
+#   2. ⑧ 之前加 g3 器类闸门：器类与单件物必须分开。
+#   3. work 的判据去掉「可移动」，改名 made_artifact —— 壁画与摩崖石刻并不可移动。
+
+meta:
+  tree_version: "0.3"
+  basis: "知识元内容与字段详细说明（8 类）+ 手册 4.2 的「知识种类先于对象种类」顺序"
+  hard_rule: "①②③ 先于 ④–⑧：先判是不是词义、做法、一次性发生，再判实体"
+  gap_rule: "命中 gap 闸门即返回缺口码，不落入任何类型。缺口对象一律不得建卡，只能记 gap-register。"
+  change_from_v02: "加 g1/g2/g3 三道 gap 闸门；⑧ 判据由 movable_artifact 改为 made_artifact，不再要求可移动"
+  entry: g1
+
+nodes:
+  # ── gap 闸门：先于类型判定 ──────────────────────────────
+  - id: g1
+    step: "g1"
+    ask: "是一个生物分类群（种／亚种／属），而非单个个体？"
+    feature: species_or_population
+    note: "能人、智人、穴居人。person 要求「可指认到单个自然人」，种群不满足；term 装不下体质与地层字段。见 gap species。"
+    if_true: { gap: species }
+    if_false: g2
+
+  - id: g2
+    step: "g2"
+    ask: "是一个有明确时空范围与器物组合的考古学文化／工业？"
+    feature: archaeological_assemblage
+    note: "奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文。以遗址命名，会被 ⑥ 误判为 place；以词的形式出现，会被 ① 误判为 term。见 gap archaeological_culture。"
+    if_true: { gap: archaeological_culture }
+    if_false: n01
+
+  # ── 知识种类优先 ──────────────────────────────────────
+  - id: n01
+    step: "①"
+    ask: "研究对象的身份就是该词所指的概念本身？"
+    feature: word_identity
+    note: "问的是「这张卡是在给一个词做定义吗」。木口木刻作为工艺不满足；作为术语才满足。"
+    if_true: { type: term }
+    if_false: n02
+
+  - id: n02
+    step: "②"
+    ask: "可重复执行、有输入与产出的做法？"
+    feature: repeatable_operation
+    note: "换人换时间仍能重复；核心知识是输入如何变成产出"
+    if_true: { type: procedure }
+    if_false: n03
+
+  - id: n03
+    step: "③"
+    ask: "一次性、有起止时间的发生？"
+    feature: one_time_occurrence
+    note: "发生过一次，不可重演；展览、竞赛、发布、停产均在此"
+    if_true: { type: event }
+    if_false: n04
+
+  # ── 实体类 ────────────────────────────────────────────
+  - id: n04
+    step: "④"
+    ask: "可指认到单个自然人？"
+    feature: single_natural_person
+    if_true: { type: person }
+    if_false: n05
+
+  - id: n05
+    step: "⑤"
+    ask: "是集体，且成员资格由章程／职务／加入程序决定？"
+    feature: collective
+    require_all: [charter_or_office_based]
+    note: "成员靠血缘／婚姻的不在此列，基准 8 类无 family，见 candidates"
+    if_true: { type: institution }
+    if_false: n06
+
+  - id: n06
+    step: "⑥"
+    ask: "地理实体，可说「在……之内」？"
+    feature: geographic_entity
+    note: "区域、城市、遗址、建筑与室内空间都走此支"
+    if_true: { type: place }
+    if_false: n07
+
+  - id: n07
+    step: "⑦"
+    ask: "文本形态，且已刊行或具书目身份？"
+    feature: text_form
+    require_all: [bibliographic_identity]
+    note: "作者／出版者／年份齐全才算。未刊手稿落空，见 candidates.archive"
+    if_true: { type: publication }
+    if_false: n08
+
+  - id: n08
+    step: "g3"
+    ask: "是一类物的形制规范（器类），而非可指认的单件物？"
+    feature: artifact_class
+    note: "手斧、扁斧、镰刀、细石器、陶罐。work 的字段是单件属性（尺寸、收藏地、instance_boundary），器类要的是变体谱系与分布。见 gap artifact_type。"
+    if_true: { gap: artifact_type }
+    if_false: n09
+
+  - id: n09
+    step: "⑧"
+    ask: "被制作、可单独指认的一件制品？"
+    feature: made_artifact
+    note: "不再要求「可移动」。洞穴壁画、摩崖石刻、建筑装饰不可移动，仍是 work；可移动性由字段 movability 表达，不作判据。"
+    if_true: { type: work }
+    if_false: { type: null, reason: "全树未命中：不属现有 8 类。先查是否漏填特征，再进候选队列或 gap-register，不得强行归类" }
+
+# 特征词典：只作填写说明，不参与计算
+features:
+  species_or_population: "一个生物分类群（种／亚种／属），由多个个体构成，不可指认到某一个人"
+  archaeological_assemblage: "有明确时空范围与器物组合的考古学文化／工业，通常以命名遗址指称"
+  word_identity: "这张卡给的是某个词的定义，而非某件物、某个人、某件事"
+  repeatable_operation: "可重复执行，有输入、步骤、产出"
+  one_time_occurrence: "一次性、有起止时间与参与者"
+  single_natural_person: "可指认到单个自然人"
+  collective: "由一个以上成员构成的整体"
+  charter_or_office_based: "成员资格由章程／职务／加入程序决定"
+  geographic_entity: "可说「在……之内」"
+  text_form: "以文本为存在形态"
+  bibliographic_identity: "有作者或责任者、出版者、年份等书目要素"
+  artifact_class: "一类物的形制规范，包含多个变体，本身不是某一具体物件"
+  made_artifact: "被制作、可单独指认为一件制品（不再要求可移动）"

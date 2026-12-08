@@ -1,0 +1,15 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: will-bradley
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-will-bradley-001
+  claim_ids: [clm-will-bradley-01, clm-will-bradley-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-will-bradley-002
+  claim_ids:
+  - clm-will-bradley-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

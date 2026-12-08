@@ -1,0 +1,68 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: neolithic
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-neolithic-001
+  claim_ids:
+  - clm-neolithic-01
+  - clm-neolithic-02
+  stance: supports
+  support_review: 原文自给的定义句（从游牧狩猎采集到定居社群的转换），是本批唯一非归纳的定义。
+- evidence_id: evd-neolithic-002
+  claim_ids:
+  - clm-neolithic-02
+  stance: supports
+  support_review: 只补年代一端；起止与定义句合并才构成完整定义，故与 001 合证。
+- evidence_id: evd-neolithic-003
+  claim_ids:
+  - clm-neolithic-03
+  stance: supports
+  support_review: 四项特征（耕作、驯养、固定居所）逐字在句中，可直接作特征断言。
+- evidence_id: evd-neolithic-004
+  claim_ids:
+  - clm-neolithic-04
+  stance: supports
+  support_review: 只证「打磨抛光玄武岩绿岩」一条，未说这构成新石器的定义性判据。
+- evidence_id: evd-neolithic-005
+  claim_ids:
+  - clm-neolithic-05
+  stance: supports
+  support_review: 只证末期工具组合的普遍性；原文同时说「没有关于工具制作的单独描述」，该限定已写入卡。
+- evidence_id: evd-neolithic-006
+  claim_ids:
+  - clm-neolithic-06
+  stance: supports
+  support_review: 只证陶器在本时期普遍；未说陶器始于本时期，此处不可外推。
+- evidence_id: evd-neolithic-007
+  claim_ids:
+  - clm-neolithic-07
+  stance: supports
+  support_review: 「重大变革」与「为农业开辟道路」是原文措辞，不是「农业革命」这类后世术语。
+- evidence_id: evd-neolithic-008
+  claim_ids:
+  - clm-neolithic-08
+  stance: supports
+  support_review: 只证「后来城市空间组织的先例」，原文未说本时期已有城市。
+- evidence_id: evd-neolithic-009
+  claim_ids:
+  - clm-neolithic-09
+  - clm-neolithic-13
+  stance: supports
+  support_review: 本卡最重要的一句限定：第一个定居社会不在此时期内。它同时否掉了「新石器=定居社会起点」的常见说法。
+- evidence_id: evd-neolithic-010
+  claim_ids:
+  - clm-neolithic-10
+  stance: supports
+  support_review: 限定句本身；对本时期同样适用，与 009 是两个不同方向的限定。
+- evidence_id: evd-neolithic-011
+  claim_ids:
+  - clm-neolithic-11
+  stance: supports
+  support_review: 三分句把本时期列为第三项；上位关系由此成立。
+- evidence_id: evd-neolithic-012
+  claim_ids:
+  - clm-neolithic-12
+  stance: supports
+  support_review: 只证陶器与两个时期相关；原文未说陶器属本时期独有，故不作特征而作邻近概念。

@@ -1,0 +1,20 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: american-type-founders
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-american-type-founders-001
+  claim_ids: [clm-american-type-founders-01, clm-american-type-founders-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-american-type-founders-002
+  claim_ids:
+  - clm-american-type-founders-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。
+- evidence_id: evd-american-type-founders-003
+  claim_ids:
+  - clm-american-type-founders-04
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

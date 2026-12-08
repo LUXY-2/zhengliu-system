@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: angkor-vat-replica
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-angkor-vat-replica-001
+  claim_ids: [clm-angkor-vat-replica-01, clm-angkor-vat-replica-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

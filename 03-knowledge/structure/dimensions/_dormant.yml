@@ -1,0 +1,35 @@
+# Dimension 层：休眠
+#
+# 分析轴与主题的区别：主题收纳成员，轴不收纳，只声明「用哪把尺子横着比」。
+# 轴要成立，至少得有三个 Topic 共用，且轴上每组有 ≥3 个 KU，否则排出来的
+# 不是比较，是并列。
+layer: dimension
+zh: 分析维度
+current: dormant
+updated: "2026-12-01"
+
+definition: "跨 Topic 的分析轴，轴上能排出可比的位置"
+
+candidates:
+  - id: chronology
+    zh: 时间轴
+    why_not_now: >-
+      旧石器—中石器—新石器看似现成，但 T1（概念簇）与 T5（书目簇）的卡根本不在时间轴上，
+      轴上只有 T3、T4 两组，各排一排而已。等第三个含时间信息的主题出现再议。
+  - id: mobility
+    zh: 可移动性
+    why_not_now: >-
+      这一轴在边界审计里出现过（place 与 work 的正交性只在「可移动」上成立），
+      但它当前是**类型判定的依据**，不是比较的尺子。两处混用会让同一概念承担两种职能。
+
+revival_when:
+  - 三个及以上 Topic 共享同一分析轴
+  - 且该轴上每组至少 3 个 KU
+
+how_to_revive: |
+  1. 在 dimensions/<dimension_id>.md 写清轴的定义、单位、可比值；
+  2. 列出适用的 Topic 与各自轴上的位置；
+  3. 改本文件 current 为 active；
+  4. 把该轴接入门禁（每个适用 Topic 的成员都要能在轴上定位，缺位即红）。
+
+members: []

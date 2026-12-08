@@ -1,0 +1,275 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 5
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "·简介",
+    "start": 6,
+    "end": 43
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·大萧条和新政",
+    "start": 44,
+    "end": 49
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "·设计推广",
+    "start": 50,
+    "end": 67
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "· 现代设计：第一波",
+    "start": 68,
+    "end": 148
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "· 现代艺术博物馆的“现代主义”设计批评",
+    "start": 149,
+    "end": 191
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "· 大批量制造产品的现代设计",
+    "start": 192,
+    "end": 229
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "· 其他应用艺术：家居用品和纺织品",
+    "start": 230,
+    "end": 274
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "· 美国工业设计的起源",
+    "start": 275,
+    "end": 288
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "·工业设计实践",
+    "start": 289,
+    "end": 372
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "· 纽约之外的工业设计",
+    "start": 373,
+    "end": 400
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "· R. 巴克敏斯特·富勒：一个特立独行的设计师",
+    "start": 401,
+    "end": 429
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "· 女性和有色人种设计师",
+    "start": 430,
+    "end": 449
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "·设计职业的成长",
+    "start": 450,
+    "end": 459
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "· 交通工具设计",
+    "start": 460,
+    "end": 461
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "汽车",
+    "start": 462,
+    "end": 568
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "火车",
+    "start": 569,
+    "end": 637
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "飞机",
+    "start": 638,
+    "end": 674
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "其他交通模式",
+    "start": 675,
+    "end": 686
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "· 设计教育",
+    "start": 687,
+    "end": 688
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "设计学校",
+    "start": 689,
+    "end": 728
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "· 世界博览会",
+    "start": 729,
+    "end": 730
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "1933—1934 世纪进程展",
+    "start": 731,
+    "end": 761
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "纽约世博会 1939—1940",
+    "start": 762,
+    "end": 788
+  },
+  {
+    "index": 24,
+    "level": 1,
+    "title": "\"COME TOUR THE FUTURE....",
+    "start": 789,
+    "end": 808
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "·广告、杂志和书籍",
+    "start": 809,
+    "end": 891
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "杂志和报纸",
+    "start": 892,
+    "end": 944
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "书籍",
+    "start": 945,
+    "end": 975
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "· 印刷和平面设计",
+    "start": 976,
+    "end": 977
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "印刷设计",
+    "start": 978,
+    "end": 1001
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "BURN DRAMATIC FINISHING",
+    "start": 1002,
+    "end": 1059
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "平面设计",
+    "start": 1060,
+    "end": 1085
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "· 美国政府项目",
+    "start": 1086,
+    "end": 1095
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 1096,
+    "end": 1097
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "文献综述",
+    "start": 1098,
+    "end": 1135
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "图书",
+    "start": 1136,
+    "end": 2061
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "著作章节",
+    "start": 2062,
+    "end": 2071
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "文章",
+    "start": 2072,
+    "end": 2085
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "论文",
+    "start": 2086,
+    "end": 2090
+  }
+]

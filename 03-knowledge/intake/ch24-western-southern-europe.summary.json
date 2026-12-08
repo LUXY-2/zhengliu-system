@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch24-western-southern-europe\\ch24-western-southern-europe.md",
+  "lines": 1220,
+  "sections": 46,
+  "paragraphs": 380,
+  "candidates": 648,
+  "by_kind": {
+    "paren_gloss": 453,
+    "figure_caption": 31,
+    "title_quote": 106,
+    "credit": 25,
+    "figure_ref": 32,
+    "date_ago": 1
+  },
+  "damage": 63,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 62
+  }
+}

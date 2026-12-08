@@ -1,0 +1,22 @@
+meta:
+  ku_id: saint-acheul
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-saint-acheul-001
+  claim_ids: [clm-saint-acheul-01, clm-saint-acheul-04]
+  stance: supports
+  support_review: 原文给出中文名「圣阿舍利」，未给英文括注（Saint-Acheul 属编目补全）；同一串同时给出地点性质「郊区」，故兼证 place_type。
+- evidence_id: evd-saint-acheul-002
+  claim_ids: [clm-saint-acheul-02]
+  stance: supports
+  support_review: 「法国亚眠」直接给出国别。
+- evidence_id: evd-saint-acheul-003
+  claim_ids: [clm-saint-acheul-03]
+  stance: supports
+  support_review: 「名字起源于…」给出命名关系。
+- evidence_id: evd-saint-acheul-004
+  claim_ids: [clm-saint-acheul-03]
+  stance: supports
+  support_review: 「19世纪人们在那里发现了…样品」给出发现事实，与 003 合证该地的历史身份。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: moto-guzzi
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-moto-guzzi-001
+  claim_ids: [clm-moto-guzzi-01, clm-moto-guzzi-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

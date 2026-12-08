@@ -1,0 +1,338 @@
+[
+  {
+    "line": 181,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "eter Schöffer, 1425—"
+  },
+  {
+    "line": 215,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "New Testament）的木刻插图，"
+  },
+  {
+    "line": 227,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r pellubus animalii."
+  },
+  {
+    "line": 229,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ro detas appellamus."
+  },
+  {
+    "line": 231,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "aee po rui baumetca."
+  },
+  {
+    "line": 233,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "are labiu comientes."
+  },
+  {
+    "line": 235,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ne motu ve mo nachi."
+  },
+  {
+    "line": 241,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "egault tobum corpus."
+  },
+  {
+    "line": 243,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e amomus abbas vatu."
+  },
+  {
+    "line": 245,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ue gullus luggredum."
+  },
+  {
+    "line": 248,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t beihas iniquantur."
+  },
+  {
+    "line": 250,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "dnos pedes babentes."
+  },
+  {
+    "line": 264,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s fingulus babecant."
+  },
+  {
+    "line": 277,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "fi in numine mozada."
+  },
+  {
+    "line": 285,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oies z medn caballı."
+  },
+  {
+    "line": 293,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "plu no fine omnibus."
+  },
+  {
+    "line": 299,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s mobilitare (gnes)."
+  },
+  {
+    "line": 301,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " in le locus non ci."
+  },
+  {
+    "line": 381,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "naturam arq; urturem"
+  },
+  {
+    "line": 387,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "吉耶里（Dante Alghieri）的"
+  },
+  {
+    "line": 392,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ettelli me felle.\n**"
+  },
+  {
+    "line": 396,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s）的一句格言“愈急愈缓”（semper"
+  },
+  {
+    "line": 415,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "repilio è lap fup/}$"
+  },
+  {
+    "line": 437,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "/ tionibus carundem."
+  },
+  {
+    "line": 445,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d rectangula non el."
+  },
+  {
+    "line": 462,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的：第一，他提出了一些形象符号，如重音、"
+  },
+  {
+    "line": 467,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "fyl. Lahe ne dichen,"
+  },
+  {
+    "line": 472,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ence à bon extr clé:"
+  },
+  {
+    "line": 487,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "de bon-\ns au鞹ulance."
+  },
+  {
+    "line": 493,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "p as vout ebre alfa."
+  },
+  {
+    "line": 497,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " la première Saïyre."
+  },
+  {
+    "line": 510,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s (ont RR, repener &"
+  },
+  {
+    "line": 526,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ab le sur le\nmation."
+  },
+  {
+    "line": 530,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ar a bien pronunces."
+  },
+  {
+    "line": 532,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ier nothe, Ha faule,"
+  },
+  {
+    "line": 540,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "雕刻师中，克劳德·加拉蒙蒂（Claude"
+  },
+  {
+    "line": 548,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "LIBER SECVNDVS."
+  },
+  {
+    "line": 578,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "us Calydonius heros."
+  },
+  {
+    "line": 582,
+    "rule": "R3_orphan_head",
+    "confidence": "low",
+    "detail": "段落以几乎不作段首的字开头，疑为续行拼接（窄规则：召回低，仅命中明显孤字）",
+    "snippet": "即便路易十四在艺术领域的主要工程在于规划"
+  },
+  {
+    "line": 586,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "爱好文学的商人，在比利时成立出版社之前曾"
+  },
+  {
+    "line": 599,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nden ande maandy ..."
+  },
+  {
+    "line": 692,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "加农炮工匠奥班（Orban，出生年不详一"
+  },
+  {
+    "line": 745,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "字母表。1592年，梅蒂奇出版社发行了一"
+  },
+  {
+    "line": 769,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "一位希腊东正教僧侣阿布德·阿拉·扎克希尔"
+  },
+  {
+    "line": 797,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Harper & Row, 1987."
+  },
+  {
+    "line": 867,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "itish Library, 2002."
+  },
+  {
+    "line": 879,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d November 1, 2011)."
+  },
+  {
+    "line": 773,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 19 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

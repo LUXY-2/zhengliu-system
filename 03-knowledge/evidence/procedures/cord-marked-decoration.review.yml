@@ -1,0 +1,10 @@
+meta:
+  ku_id: cord-marked-decoration
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-cord-marked-decoration-001
+  claim_ids: [clm-cord-marked-decoration-01]
+  stance: supports
+  support_review: 「绳子按压所形成的图案」给出工序动作。name_en 原文未给，字段记「未核对」，不另立陈述——理由见卡上必须注意。

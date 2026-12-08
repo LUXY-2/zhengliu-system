@@ -1,0 +1,443 @@
+[
+  {
+    "line": 34,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "会（Bond voor Kunst in"
+  },
+  {
+    "line": 42,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "n van der Mey, 1878—"
+  },
+  {
+    "line": 58,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "特丹学派充斥着矛盾，这也解释了为什么它在"
+  },
+  {
+    "line": 99,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "用木板制作的椅背、座位和侧部构成，并用一"
+  },
+  {
+    "line": 122,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "创立了由铁匠制作、定制金属制品的工坊——"
+  },
+  {
+    "line": 124,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "进入这个市场。而这个新工厂是由功能主义派"
+  },
+  {
+    "line": 178,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "大量的福克飞机，其中就包括Fokker-"
+  },
+  {
+    "line": 186,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "纪30年代中期，荷兰图形设计师主要受德国"
+  },
+  {
+    "line": 188,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "用模块组成的抽象形式，没有设计上的参考来"
+  },
+  {
+    "line": 222,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "f 97 f 98 f 99 f 100"
+  },
+  {
+    "line": 224,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "LUTETIA CURSIEF"
+  },
+  {
+    "line": 234,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " d d d d d d d d d d"
+  },
+  {
+    "line": 236,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "TTERGIETERIJ HAARLEM"
+  },
+  {
+    "line": 245,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "此拉开了凡·科里本、莫里森和碧翠丝·沃德"
+  },
+  {
+    "line": 251,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "到之后的设计中。而画家扬·斯吕特（Jan"
+  },
+  {
+    "line": 265,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ".H.凡·德·里乌夫（CH.vander"
+  },
+  {
+    "line": 290,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "景上的一个中心部分，又在小范围内得以凸显"
+  },
+  {
+    "line": 312,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "卡恩（Henny Cahn, 1908—"
+  },
+  {
+    "line": 350,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "他开始接触社会学家奥托·纽拉特（Otto"
+  },
+  {
+    "line": 405,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "独立体（Indépendent）——一种"
+  },
+  {
+    "line": 421,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "在巴黎，但是其他一些国家也有少部分活跃的"
+  },
+  {
+    "line": 502,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1970）和查尔斯·库恩（Charles"
+  },
+  {
+    "line": 517,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·奇肖尔德 Typographische"
+  },
+  {
+    "line": 546,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "塞利克斯担任一家印刷公司的艺术总监时，"
+  },
+  {
+    "line": 569,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "版的简报《工业广告》（Industry-"
+  },
+  {
+    "line": 611,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "”，但英文版本翻译为Asymmetric"
+  },
+  {
+    "line": 636,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "精细特写。除了教学之外，他还经营着一家商"
+  },
+  {
+    "line": 646,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " BIS\n1. FEBRUAR 1928"
+  },
+  {
+    "line": 660,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "N\nFRAUENWAHLRECHT JA"
+  },
+  {
+    "line": 691,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ge © 2003 MoMA, N.V."
+  },
+  {
+    "line": 701,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sier）和皮埃尔·让纳雷（Pierre"
+  },
+  {
+    "line": 754,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "al）不是严格意义上的广告公司，但是它却"
+  },
+  {
+    "line": 778,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（Dmitri Moor）的俄国十月革命"
+  },
+  {
+    "line": 808,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "了友好条约。然而，对皇家复辟的恐惧引发了"
+  },
+  {
+    "line": 850,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "海报，广告也印在金属板上，然后像绘制或印"
+  },
+  {
+    "line": 1003,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "se Publishers, 1966."
+  },
+  {
+    "line": 1021,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ng Publishing, 2004."
+  },
+  {
+    "line": 1027,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "DU Publishers, 1988."
+  },
+  {
+    "line": 1052,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e de l'Affiche, 1980"
+  },
+  {
+    "line": 1054,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "vre Timperman, 2006."
+  },
+  {
+    "line": 1056,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sch, Serge. \"7 Arts\""
+  },
+  {
+    "line": 1060,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e de Belgique, 1976."
+  },
+  {
+    "line": 1066,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "hen: R. Piper, 1962."
+  },
+  {
+    "line": 1093,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Stadt Zürich, 1976."
+  },
+  {
+    "line": 1100,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1982."
+  },
+  {
+    "line": 1106,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "g Lars Muller, 1995."
+  },
+  {
+    "line": 1125,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ans Rodolf Bosshard,"
+  },
+  {
+    "line": 1129,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Verlag Niggli, 1999."
+  },
+  {
+    "line": 1131,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Plakatgestalter 3)."
+  },
+  {
+    "line": 1133,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Plakatgestalter 4)."
+  },
+  {
+    "line": 1137,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "n: Birkhäuser, 2002."
+  },
+  {
+    "line": 1141,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ür Gestaltung, 1981."
+  },
+  {
+    "line": 1145,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e Reina Sofia, 1998."
+  },
+  {
+    "line": 1149,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ona: Publivia, 1988."
+  },
+  {
+    "line": 1151,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "o Gráfico en España:"
+  },
+  {
+    "line": 1154,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nza Editorial, 1997."
+  },
+  {
+    "line": 1190,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1991."
+  },
+  {
+    "line": 1198,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "eaktion Books, 1990."
+  },
+  {
+    "line": 1202,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nds (Special Issue)."
+  },
+  {
+    "line": 1204,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "933 (Special Issue)."
+  },
+  {
+    "line": 1208,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "(Swiss Theme Issue)."
+  },
+  {
+    "line": 1218,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sed March 20, 2012)."
+  },
+  {
+    "line": 888,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 80 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

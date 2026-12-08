@@ -1,0 +1,27 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: biface
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-biface-001
+  claim_ids:
+  - clm-biface-01
+  - clm-biface-02
+  stance: supports
+  support_review: 定义句全在此：命名对象是「两端对称处理」这一特征，不是器物本身。语气词「因此」表明得名由来。
+- evidence_id: evd-biface-002
+  claim_ids:
+  - clm-biface-03
+  stance: supports
+  support_review: 全句主语是阿舍利工具，两面器为其特征的名称；上位器物群由此确定。
+- evidence_id: evd-biface-003
+  claim_ids:
+  - clm-biface-04
+  stance: supports
+  support_review: 只证手斧是阿舍利工具中按形状划分的类型之一；原文未把手斧称作两面器的实例。
+- evidence_id: evd-biface-004
+  claim_ids:
+  - clm-biface-05
+  stance: supports
+  support_review: 「描绘其特征」是原文动词，直接支撑「特征名而非器类」的判断，不属本系统外加。

@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: oracle-bone-script
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-oracle-bone-script-001
+  claim_ids: [clm-oracle-bone-script-02, clm-oracle-bone-script-04, clm-oracle-bone-script-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-oracle-bone-script-002
+  claim_ids: [clm-oracle-bone-script-01, clm-oracle-bone-script-03]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: r80-airship
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-r80-airship-001
+  claim_ids: [clm-r80-airship-01, clm-r80-airship-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

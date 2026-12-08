@@ -1,0 +1,14 @@
+meta:
+  ku_id: milford-wolpoff
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-milford-wolpoff-001
+  claim_ids: [clm-milford-wolpoff-01]
+  stance: supports
+  support_review: 原文括注给出英文名，证译名对应。
+- evidence_id: evd-milford-wolpoff-002
+  claim_ids: [clm-milford-wolpoff-02]
+  stance: supports
+  support_review: 「人类在世界各地相互独立地由早期物种进化而来」是其对抗理论的内容，属原书转述。

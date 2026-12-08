@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ludvik-kysela
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ludvik-kysela-001
+  claim_ids: [clm-ludvik-kysela-01, clm-ludvik-kysela-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

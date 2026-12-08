@@ -1,0 +1,18 @@
+{
+  "chapter": "02-sources\\ch30-latin-america-south\\ch30-latin-america-south.md",
+  "lines": 670,
+  "sections": 39,
+  "paragraphs": 238,
+  "candidates": 405,
+  "by_kind": {
+    "paren_gloss": 274,
+    "title_quote": 116,
+    "figure_ref": 7,
+    "figure_caption": 7,
+    "date_ago": 1
+  },
+  "damage": 27,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 27
+  }
+}

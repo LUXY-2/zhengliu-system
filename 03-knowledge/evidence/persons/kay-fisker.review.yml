@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: kay-fisker
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-kay-fisker-001
+  claim_ids: [clm-kay-fisker-01, clm-kay-fisker-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

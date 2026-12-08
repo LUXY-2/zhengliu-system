@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: new-economic-policy
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-new-economic-policy-001
+  claim_ids: [clm-new-economic-policy-01, clm-new-economic-policy-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

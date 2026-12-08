@@ -1,0 +1,30 @@
+# 组合支持：只属于本卡。
+meta:
+  ku_id: composite-tool
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-composite-tool-02
+  evidence_ids:
+  - evd-composite-tool-002
+  - evd-composite-tool-003
+  roles:
+    evd-composite-tool-002: 连接方式：树脂、筋、皮条捆绑固定
+    evd-composite-tool-003: 材料数判据：两种不同材料结合
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: 两条同段同句群；合证只补全「怎么算复合」，不提高独立印证度。
+- claim_id: clm-composite-tool-03
+  evidence_ids:
+  - evd-composite-tool-004
+  - evd-composite-tool-005
+  roles:
+    evd-composite-tool-004: 矛与箭，明示为复合式工具
+    evd-composite-tool-005: 扁斧，同时给出形制与构造
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: 跨 L79 与 L98 两节，仍是同一本书同一章；不构成独立第二来源。

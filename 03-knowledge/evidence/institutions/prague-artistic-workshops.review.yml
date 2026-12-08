@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: prague-artistic-workshops
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-prague-artistic-workshops-001
+  claim_ids: [clm-prague-artistic-workshops-01, clm-prague-artistic-workshops-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

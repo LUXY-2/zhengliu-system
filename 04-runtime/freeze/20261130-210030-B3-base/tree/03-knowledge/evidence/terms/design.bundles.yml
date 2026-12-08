@@ -1,0 +1,14 @@
+meta:
+  ku_id: design
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-design-02
+  evidence_ids: [evd-design-002, evd-design-003]
+  roles:
+    evd-design-002: 共同点：工具制造与后来的设计之间有相似目的性
+    evd-design-003: 分界：与16世纪（尤其工业革命）的设计有很大不同
+  independence: same_group
+  group_ids: [book_design-history-zh]
+  verdict: supported
+  note: 两条均出自 L10 同一段论证，同组；合证只还原「目的性共同点 + 16世纪分界」的双段结构，不提高独立印证度。

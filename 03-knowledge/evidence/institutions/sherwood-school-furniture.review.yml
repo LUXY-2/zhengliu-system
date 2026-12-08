@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: sherwood-school-furniture
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-sherwood-school-furniture-001
+  claim_ids: [clm-sherwood-school-furniture-01, clm-sherwood-school-furniture-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

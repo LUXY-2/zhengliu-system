@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: elementine-helene-dufau
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-elementine-helene-dufau-001
+  claim_ids: [clm-elementine-helene-dufau-01, clm-elementine-helene-dufau-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

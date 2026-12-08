@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ahiram-sarcophagus
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ahiram-sarcophagus-001
+  claim_ids: [clm-ahiram-sarcophagus-01, clm-ahiram-sarcophagus-02, clm-ahiram-sarcophagus-03, clm-ahiram-sarcophagus-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

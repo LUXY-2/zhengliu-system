@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ministry-of-public-enlightenment-and-propaganda
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ministry-of-public-enlightenment-and-propaganda-001
+  claim_ids: [clm-ministry-of-public-enlightenment-and-propaganda-01, clm-ministry-of-public-enlightenment-and-propaganda-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

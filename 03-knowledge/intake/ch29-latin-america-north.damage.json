@@ -1,0 +1,520 @@
+[
+  {
+    "line": 8,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "农民充当了无需特殊技能的重劳力，而熟练工"
+  },
+  {
+    "line": 36,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·阿尔伯斯（Anni Albers）也曾"
+  },
+  {
+    "line": 46,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "在古巴独立之前，美国早已深入干预了古巴"
+  },
+  {
+    "line": 50,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "因为它拥有特许市场，并在这些地方成立了子"
+  },
+  {
+    "line": 152,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "和雕塑的埃拉迪奥·里瓦达拉（Eladio"
+  },
+  {
+    "line": 162,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "年，国家旅游公司（Corporacion"
+  },
+  {
+    "line": 184,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "0年，马德罗（Madero）在选举中击败"
+  },
+  {
+    "line": 232,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "这份刊物使用最新的进口印刷设备印制，包"
+  },
+  {
+    "line": 236,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "In X-76 L-1654 22"
+  },
+  {
+    "line": 238,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " XIENARE 27 de 1904."
+  },
+  {
+    "line": 242,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " LBS\nGoue en un brug"
+  },
+  {
+    "line": 270,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "enedoro Pérezy Soto,"
+  },
+  {
+    "line": 316,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "向日历艺术的，他也在为商业客户绘制的壁画"
+  },
+  {
+    "line": 347,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "等人创作的插图中经常会出现工人和革命家的"
+  },
+  {
+    "line": 351,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ciones Estridentista"
+  },
+  {
+    "line": 422,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "年之内，《开山刀》已经成为了共产党的官方"
+  },
+  {
+    "line": 508,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "还曾生产过单引擎双翼飞机的原型，但仅完成"
+  },
+  {
+    "line": 536,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "其是第一期封面的设计，一个与封面长边齐高"
+  },
+  {
+    "line": 565,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "é Olympio Editora）曾在"
+  },
+  {
+    "line": 604,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "民希尔德·韦伯（Hilde Weber,"
+  },
+  {
+    "line": 619,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Umberto della Latta,"
+  },
+  {
+    "line": 623,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "9.18）。其他甘蔗酒的标志也五花八门，"
+  },
+  {
+    "line": 636,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·奥瑟夫（Geraldo Orthof，"
+  },
+  {
+    "line": 642,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "称为DIP，这个部门是在之前其他几个机构"
+  },
+  {
+    "line": 666,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ntigny—PUR/RJ, 1997."
+  },
+  {
+    "line": 682,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nes Península, 1977."
+  },
+  {
+    "line": 688,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "mérica Latina, 1990."
+  },
+  {
+    "line": 694,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rica. Ann Arbor: UMI"
+  },
+  {
+    "line": 718,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ura Económica, 1954."
+  },
+  {
+    "line": 774,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "History, Development"
+  },
+  {
+    "line": 786,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "0. Cambridge and New"
+  },
+  {
+    "line": 806,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ork: Palgrave, 2000."
+  },
+  {
+    "line": 810,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ational Books, 1974."
+  },
+  {
+    "line": 858,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "on: Macmillan, 1984."
+  },
+  {
+    "line": 864,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ork: Palgrave, 2000."
+  },
+  {
+    "line": 874,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ton, 2007 (c. 2003)."
+  },
+  {
+    "line": 904,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Massagueriano, 1957."
+  },
+  {
+    "line": 924,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Bellas Artes, 1997."
+  },
+  {
+    "line": 930,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ronicle Books, 2001."
+  },
+  {
+    "line": 936,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oria y Crítica de la"
+  },
+  {
+    "line": 942,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Siglo XX: 1900—1980,"
+  },
+  {
+    "line": 948,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s, 1982, nos. 20—21."
+  },
+  {
+    "line": 954,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ional de Arte, 1997."
+  },
+  {
+    "line": 996,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Contemporaneo, 1994."
+  },
+  {
+    "line": 1014,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oma de México, 1999."
+  },
+  {
+    "line": 1020,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tes/Conaculta, 2010."
+  },
+  {
+    "line": 1026,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oma de México, 1983."
+  },
+  {
+    "line": 1032,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "México/Turner, 1983."
+  },
+  {
+    "line": 1038,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oma de México, 2003."
+  },
+  {
+    "line": 1050,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Ernst & Sohn, 1989."
+  },
+  {
+    "line": 1081,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Museo Soumaya, 1999."
+  },
+  {
+    "line": 1099,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oma de México, 2001."
+  },
+  {
+    "line": 1111,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "exico. Catalog, n.d."
+  },
+  {
+    "line": 1117,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Kulturbesitz, 2002."
+  },
+  {
+    "line": 1167,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ca do Sul S/A, 1978."
+  },
+  {
+    "line": 1191,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Editora UFRJ, 1997."
+  },
+  {
+    "line": 1203,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Macmillan, 1950."
+  },
+  {
+    "line": 1209,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "teris Editora, 1999."
+  },
+  {
+    "line": 1216,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s Brasileiros, 1985."
+  },
+  {
+    "line": 1246,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ica e Editora, 1991."
+  },
+  {
+    "line": 1264,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lo: Cosanaify, 2011."
+  },
+  {
+    "line": 1282,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " de São Paulo, 1995."
+  },
+  {
+    "line": 1306,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Duas Cidades, 1989."
+  },
+  {
+    "line": 1336,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Febrero—Marzo 1992)."
+  },
+  {
+    "line": 1348,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "6) Cuba theme issue."
+  },
+  {
+    "line": 1354,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Mexico theme issue."
+  },
+  {
+    "line": 1360,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Brazil theme issue."
+  },
+  {
+    "line": 1366,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ano,” DX 2—3 (2000)."
+  },
+  {
+    "line": 1372,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "éxico Special Issue."
+  },
+  {
+    "line": 1378,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "no. 2 (Summer 2000)."
+  },
+  {
+    "line": 1384,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ". 1 (February 1996)."
+  },
+  {
+    "line": 1388,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 2, 2014)."
+  },
+  {
+    "line": 1390,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 2, 2014)."
+  },
+  {
+    "line": 1394,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 2, 2014)."
+  }
+]

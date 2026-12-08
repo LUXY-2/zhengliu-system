@@ -1,0 +1,79 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 4
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 简介",
+    "start": 5,
+    "end": 12
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·武器与火炮",
+    "start": 13,
+    "end": 22
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "·海上战争",
+    "start": 23,
+    "end": 26
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "· 空中战争",
+    "start": 27,
+    "end": 67
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "·宣传",
+    "start": 68,
+    "end": 103
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 104,
+    "end": 105
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "文献综述",
+    "start": 106,
+    "end": 111
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "著作",
+    "start": 112,
+    "end": 162
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "论文",
+    "start": 163,
+    "end": 166
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "网络资料",
+    "start": 167,
+    "end": 169
+  }
+]

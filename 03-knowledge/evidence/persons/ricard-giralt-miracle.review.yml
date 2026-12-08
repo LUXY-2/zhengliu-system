@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ricard-giralt-miracle
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ricard-giralt-miracle-001
+  claim_ids: [clm-ricard-giralt-miracle-01, clm-ricard-giralt-miracle-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

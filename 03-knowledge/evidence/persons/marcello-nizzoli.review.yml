@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: marcello-nizzoli
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-marcello-nizzoli-001
+  claim_ids: [clm-marcello-nizzoli-01, clm-marcello-nizzoli-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

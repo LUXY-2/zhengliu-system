@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: man-the-maker
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-man-the-maker-001
+  claim_ids: [clm-man-the-maker-02, clm-man-the-maker-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-man-the-maker-002
+  claim_ids: [clm-man-the-maker-01, clm-man-the-maker-03, clm-man-the-maker-04, clm-man-the-maker-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

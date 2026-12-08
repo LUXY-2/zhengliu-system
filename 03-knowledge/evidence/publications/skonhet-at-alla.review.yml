@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: skonhet-at-alla
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-skonhet-at-alla-001
+  claim_ids: [clm-skonhet-at-alla-01, clm-skonhet-at-alla-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

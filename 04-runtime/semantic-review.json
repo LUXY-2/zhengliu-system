@@ -1,0 +1,680 @@
+{
+  "generated": "2026-12-01",
+  "totals": {
+    "cards": 51,
+    "claims": 286,
+    "evidences": 253,
+    "reviewed": 286,
+    "stale": 0,
+    "unsupported": 0,
+    "problems": 0,
+    "warnings": 0
+  },
+  "problems": [],
+  "warnings": [],
+  "cards": [
+    {
+      "ku": "altamira",
+      "claims": 6,
+      "supported": 6,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "arnhem-land",
+      "claims": 8,
+      "supported": 8,
+      "other": 0,
+      "fields_with_value": 8,
+      "fields_backed": 8,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "art-history",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "auditorium-cave",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "aurignac",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "biface",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "christian-jurgensen-thomsen",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "christopher-stringer",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "civilization",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "composite-tool",
+      "claims": 10,
+      "supported": 10,
+      "other": 0,
+      "fields_with_value": 10,
+      "fields_backed": 10,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "cord-marked-decoration",
+      "claims": 1,
+      "supported": 1,
+      "other": 0,
+      "fields_with_value": 1,
+      "fields_backed": 1,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "daniel-wilson",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "design",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "el-castillo",
+      "claims": 6,
+      "supported": 6,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "english-lake-district",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "font-de-gaume",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "ground-and-polished-stone-tools",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "history",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "history-of-the-world",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "holmgaard-bow",
+      "claims": 10,
+      "supported": 10,
+      "other": 0,
+      "fields_with_value": 9,
+      "fields_backed": 9,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "hunan",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "langdale-pike",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "lascaux",
+      "claims": 6,
+      "supported": 6,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "lascaux-cave-paintings",
+      "claims": 8,
+      "supported": 8,
+      "other": 0,
+      "fields_with_value": 8,
+      "fields_backed": 8,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "levallois-technique",
+      "claims": 11,
+      "supported": 11,
+      "other": 0,
+      "fields_with_value": 11,
+      "fields_backed": 11,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-12-01"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "lewis-mumford",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "louis-leakey",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "marek-kohn",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "melka-kunture",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "mesolithic",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "milford-wolpoff",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "national-museum-of-denmark",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-12-01"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "neolithic",
+      "claims": 13,
+      "supported": 13,
+      "other": 0,
+      "fields_with_value": 8,
+      "fields_backed": 8,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "olary",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "olduvai-gorge",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 7,
+      "fields_backed": 7,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "out-of-africa",
+      "claims": 9,
+      "supported": 9,
+      "other": 0,
+      "fields_with_value": 8,
+      "fields_backed": 8,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "palaeolithic",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 7,
+      "fields_backed": 7,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "pech-merle",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "prehistoric",
+      "claims": 3,
+      "supported": 3,
+      "other": 0,
+      "fields_with_value": 3,
+      "fields_backed": 3,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "prehistory",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "sahara",
+      "claims": 8,
+      "supported": 8,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "saint-acheul",
+      "claims": 4,
+      "supported": 4,
+      "other": 0,
+      "fields_with_value": 4,
+      "fields_backed": 4,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "steven-mithen",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "stone-age",
+      "claims": 11,
+      "supported": 11,
+      "other": 0,
+      "fields_with_value": 10,
+      "fields_backed": 10,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "tassili-n-ajjer",
+      "claims": 6,
+      "supported": 6,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "the-transformations-of-man",
+      "claims": 7,
+      "supported": 7,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-12-01"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "the-visual-arts-a-history",
+      "claims": 6,
+      "supported": 6,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "three-age-system",
+      "claims": 16,
+      "supported": 16,
+      "other": 0,
+      "fields_with_value": 14,
+      "fields_backed": 14,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-12-01"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "vallon-pont-d-arc",
+      "claims": 8,
+      "supported": 8,
+      "other": 0,
+      "fields_with_value": 6,
+      "fields_backed": 6,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "world-history-a-new-perspective",
+      "claims": 5,
+      "supported": 5,
+      "other": 0,
+      "fields_with_value": 5,
+      "fields_backed": 5,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    },
+    {
+      "ku": "writing-system",
+      "claims": 2,
+      "supported": 2,
+      "other": 0,
+      "fields_with_value": 2,
+      "fields_backed": 2,
+      "stale": 0,
+      "reviewed_at": [
+        "2026-11-30"
+      ],
+      "status": "source_backed"
+    }
+  ]
+}

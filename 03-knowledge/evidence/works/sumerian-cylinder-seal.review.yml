@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: sumerian-cylinder-seal
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-sumerian-cylinder-seal-001
+  claim_ids: [clm-sumerian-cylinder-seal-01, clm-sumerian-cylinder-seal-03]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-sumerian-cylinder-seal-002
+  claim_ids: [clm-sumerian-cylinder-seal-01, clm-sumerian-cylinder-seal-02, clm-sumerian-cylinder-seal-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

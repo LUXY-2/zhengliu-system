@@ -1,0 +1,116 @@
+# 受控谓词表 v0.1 —— L7 的唯一权威
+# 依据：手册 §7.1「未列入的谓词不得使用；domain/range 是强制表；related_to、associated_with 一律禁止」
+#
+# 重要限定：手册的 44 谓词表（01-rules/predicates.yml）未随手册提供，本文件**不是**那 44 条的抄本，
+# 而是按本章实际出现的边裁出来的 6 条启用子集，代码为本系统自拟。
+# 与手册对齐（改名／合并／废弃）属 P4，待你裁决；对齐前不得在本文件之外新增谓词。
+#
+# 结构约定：
+#   code        正向谓词代码
+#   zh          中文读法
+#   domain      主语允许的类型（多个用逗号分隔，顺序即优先级）
+#   range       宾语允许的类型
+#   inverse     反向谓词代码（双向都写时用）；none 表示不要求反向
+#   symmetric   对称谓词：双向写同一个代码
+#   note        适用条件
+
+meta:
+  predicate_version: "0.1"
+  updated: "2026-11-30"
+  scope: "设计史第1章实际用到的边；未出现的语义暂不开谓词"
+  banned: ["related_to", "associated_with"]
+  banned_reason: "手册 §7.1 明令禁止泛关联：谓词必须说清是哪一种关系"
+  pending: "P4 与手册 44 谓词对齐"
+
+predicates:
+  exemplifies:
+    zh: 例示
+    direction: forward
+    domain: [work, procedure]
+    range: [term]
+    inverse: exemplified_by
+    symmetric: false
+    note: "以单件或单道工序作为某个类型概念的实例。原文须明确把前者当作后者的例子，仅同段出现不算。"
+    first_seen: "holmgaard-bow → composite-tool（L79）"
+
+  exemplified_by:
+    zh: 被例示
+    direction: inverse
+    domain: [term]
+    range: [work, procedure]
+    inverse: exemplifies
+    symmetric: false
+    note: "exemplifies 的反向，只用于对方卡上写回边。"
+
+  applies:
+    zh: 施用
+    direction: forward
+    domain: [institution, person]
+    range: [term, procedure]
+    inverse: applied_in
+    symmetric: false
+    note: "主体把某套分类／工序实际用于自己的实践，不是「知道」「提及」。"
+    first_seen: "national-museum-of-denmark → three-age-system（L81）"
+
+  applied_in:
+    zh: 被施用于
+    direction: inverse
+    domain: [term, procedure]
+    range: [institution]
+    inverse: applies
+    symmetric: false
+    note: "applies 的反向，只用于体系／工序一侧的卡。"
+
+  discovered_at:
+    zh: 发现于
+    direction: forward
+    domain: [person]
+    range: [place]
+    inverse: discovery_site_of
+    symmetric: false
+    note: "须是实物或遗址的发现，不含「出生于此」「工作于此」。原文须给出动作（发现／发掘）而不只是同段并置。"
+    first_seen: "louis-leakey → olduvai-gorge（L38）"
+
+  discovery_site_of:
+    zh: 是……的发现地
+    direction: inverse
+    domain: [place]
+    range: [person]
+    inverse: discovered_at
+    symmetric: false
+    note: "discovered_at 的反向，只用于地点一侧的卡。"
+
+  located_in:
+    zh: 位于
+    direction: forward
+    domain: [work]
+    range: [place]
+    inverse: contains
+    symmetric: false
+    note: |
+      附着于某地、不可与其载体分离的作品坐落于该地点之内。两端都必须是本图谱的
+      知识元（有卡的对象）。
+
+      domain **故意不含 place**：本章确有「洞穴位于法国西南部／西班牙北部」这类地理
+      归属，但「法国西南部」「西班牙北部」在 ledger 里不是对象、没有卡，写了 range
+      也没有可指的终点。这类归属一律写进 place 卡的 country / administrative_context
+      字段，不建边。等哪天国别成为对象，再放开 place→place。
+    first_seen: "lascaux-cave-paintings → lascaux（L116）"
+
+  contains:
+    zh: 包含
+    direction: inverse
+    domain: [place]
+    range: [work]
+    inverse: located_in
+    symmetric: false
+    note: "located_in 的反向，只用于地点一侧的卡。与 part_of 不是一回事：本谓词指空间承载，不指构成部件。"
+
+# 候选谓词：有语义需求但没有真实边，先登记不使用。
+candidates:
+  - code: part_of
+    zh: 部件属于
+    why: "第1章有「箭镞为细石器」「石斧头 + 木柄」等部件关系，但箭头侧对象为缺口 artifact_type，暂不能建边"
+  - code: precedes
+    zh: 早于
+    why: "Mode 1–5 与前后的分期序列存在时序，但分期对象多为缺口或 term，方向判据未定"

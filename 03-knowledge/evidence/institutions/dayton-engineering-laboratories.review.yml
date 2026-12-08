@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: dayton-engineering-laboratories
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-dayton-engineering-laboratories-001
+  claim_ids: [clm-dayton-engineering-laboratories-01, clm-dayton-engineering-laboratories-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

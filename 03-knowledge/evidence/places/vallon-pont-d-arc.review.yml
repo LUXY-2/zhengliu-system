@@ -1,0 +1,46 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: vallon-pont-d-arc
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-vallon-pont-d-arc-001
+  claim_ids:
+  - clm-vallon-pont-d-arc-01
+  stance: supports
+  support_review: L116 给出中文名与英文括注，一对一，无歧义。
+- evidence_id: evd-vallon-pont-d-arc-002
+  claim_ids:
+  - clm-vallon-pont-d-arc-02
+  stance: partially_supports
+  support_review: 原文说的是「发现于……的岩画」，即岩画被发现于该地；把它归为「岩画地点」是本系统的类型判定，不是原文措辞。
+- evidence_id: evd-vallon-pont-d-arc-003
+  claim_ids:
+  - clm-vallon-pont-d-arc-03
+  stance: supports
+  support_review: 「法国西南部的瓦隆蓬达尔克」，国别为原文所给，与方位同在一串。
+- evidence_id: evd-vallon-pont-d-arc-004
+  claim_ids:
+  - clm-vallon-pont-d-arc-04
+  stance: partially_supports
+  support_review: 前半「法国西南部」是原文；后半「该限定不覆盖并列的五处」是本系统对句法辖域的判读，原文未明言。
+- evidence_id: evd-vallon-pont-d-arc-005
+  claim_ids:
+  - clm-vallon-pont-d-arc-05
+  stance: supports
+  support_review: 「获得最多关注的是……」是原文的比较判断，主语明确指本处岩画。
+- evidence_id: evd-vallon-pont-d-arc-006
+  claim_ids:
+  - clm-vallon-pont-d-arc-06
+  stance: supports
+  support_review: 「学者们将它们的起源归于旧石器时代晚期」；「它们」为复数，覆盖本处，但主体是图画而非地点。
+- evidence_id: evd-vallon-pont-d-arc-007
+  claim_ids:
+  - clm-vallon-pont-d-arc-07
+  stance: supports
+  support_review: 年代区间为原文所给；注意这是图画年代，不是地点使用期。
+- evidence_id: evd-vallon-pont-d-arc-008
+  claim_ids:
+  - clm-vallon-pont-d-arc-08
+  stance: supports
+  support_review: 「远早于新石器时代定居文化的开始」为原文原句，比较对象是定居文化而非某一文化期。

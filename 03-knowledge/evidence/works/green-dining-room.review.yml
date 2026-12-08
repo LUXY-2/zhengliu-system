@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: green-dining-room
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-green-dining-room-001
+  claim_ids: [clm-green-dining-room-01, clm-green-dining-room-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

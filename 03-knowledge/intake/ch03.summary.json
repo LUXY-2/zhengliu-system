@@ -1,0 +1,21 @@
+{
+  "chapter": "02-sources\\ch03-classical-byzantine\\ch03-classical-byzantine.md",
+  "lines": 252,
+  "sections": 12,
+  "paragraphs": 71,
+  "candidates": 114,
+  "by_kind": {
+    "title_quote": 16,
+    "paren_gloss": 65,
+    "date_range_bce": 12,
+    "figure_ref": 6,
+    "figure_caption": 7,
+    "credit": 7,
+    "date_ago": 1
+  },
+  "damage": 5,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 4
+  }
+}

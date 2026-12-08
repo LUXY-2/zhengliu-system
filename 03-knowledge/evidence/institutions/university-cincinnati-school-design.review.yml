@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: university-cincinnati-school-design
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-university-cincinnati-school-design-001
+  claim_ids: [clm-university-cincinnati-school-design-01, clm-university-cincinnati-school-design-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

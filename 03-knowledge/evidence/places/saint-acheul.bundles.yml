@@ -1,0 +1,14 @@
+meta:
+  ku_id: saint-acheul
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-saint-acheul-03
+  evidence_ids: [evd-saint-acheul-003, evd-saint-acheul-004]
+  roles:
+    evd-saint-acheul-003: 命名关系：阿舍利工具名字起源于此
+    evd-saint-acheul-004: 发现事实：19世纪在此发现工具样品
+  independence: same_group
+  group_ids: [book_design-history-zh]
+  verdict: supported
+  note: 两条均出自 L42 同一段，同组；合证只补全「命名+发现」两项，不提高独立印证度。

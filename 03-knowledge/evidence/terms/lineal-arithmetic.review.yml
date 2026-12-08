@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: lineal-arithmetic
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-lineal-arithmetic-001
+  claim_ids: [clm-lineal-arithmetic-01, clm-lineal-arithmetic-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

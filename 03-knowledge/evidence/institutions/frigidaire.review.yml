@@ -1,0 +1,20 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: frigidaire
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-frigidaire-001
+  claim_ids: [clm-frigidaire-01, clm-frigidaire-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-frigidaire-002
+  claim_ids:
+  - clm-frigidaire-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。
+- evidence_id: evd-frigidaire-003
+  claim_ids:
+  - clm-frigidaire-04
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

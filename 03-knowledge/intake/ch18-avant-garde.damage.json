@@ -1,0 +1,611 @@
+[
+  {
+    "line": 3,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "第 18 章 先锋派的艺术与文学"
+  },
+  {
+    "line": 11,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "觉而不是平常的体验。在他于1897年首次"
+  },
+  {
+    "line": 44,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "he Bridge）的小组。这些艺术家以"
+  },
+  {
+    "line": 66,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "赖线索提示或者物体的部分片段去代表一整个"
+  },
+  {
+    "line": 70,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "错觉，并且时刻提醒着看画者这幅画是一个实"
+  },
+  {
+    "line": 78,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "具解释性和装饰性的风格发展，这很快成为向"
+  },
+  {
+    "line": 101,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " France）（图18.06），诗集于"
+  },
+  {
+    "line": 126,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "毕加索用木块或金属块创造了立体派的雕塑，"
+  },
+  {
+    "line": 131,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "sser\nrires et\npleurs"
+  },
+  {
+    "line": 136,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "n'est\npas très\ndroit"
+  },
+  {
+    "line": 141,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e des\ncloch\nes d'ar-"
+  },
+  {
+    "line": 145,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "l'ou\nrs gris\nest las"
+  },
+  {
+    "line": 147,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ctactactactactactact"
+  },
+  {
+    "line": 149,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " peux me pas- ser de"
+  },
+  {
+    "line": 154,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ZSZSZS\nZSZSZS\nZSZSZS"
+  },
+  {
+    "line": 159,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "u\nteilles à\nl'envers"
+  },
+  {
+    "line": 164,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r\nlils d'ar-\ng e n t"
+  },
+  {
+    "line": 169,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "\npas le\npasso\nurà ou"
+  },
+  {
+    "line": 174,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t un\ngros pe-\nlot on"
+  },
+  {
+    "line": 179,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t moi\njesuis\nle chat"
+  },
+  {
+    "line": 181,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "alité sans inconnues"
+  },
+  {
+    "line": 186,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "\ntac tac tac\nmademoi"
+  },
+  {
+    "line": 191,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " le\nchatnotr\neJeanne"
+  },
+  {
+    "line": 193,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "PIERREALBERT-BIROT"
+  },
+  {
+    "line": 198,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "\ns pris da\nnslesfils"
+  },
+  {
+    "line": 214,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "“一个在散弹上呼啸的汽车似乎比胜利女神更"
+  },
+  {
+    "line": 218,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ne. e Thaft, tachal;"
+  },
+  {
+    "line": 229,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", place de la Loiree"
+  },
+  {
+    "line": 245,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ce : Gromes Bocados."
+  },
+  {
+    "line": 254,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "onie :\nJULIÉ JHÈRET."
+  },
+  {
+    "line": 256,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lle smerte » : R. M."
+  },
+  {
+    "line": 258,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "idae » : Dk Lesques."
+  },
+  {
+    "line": 260,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "T G.-A. DE CALLAVET."
+  },
+  {
+    "line": 264,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "spectibles ? Mais tu"
+  },
+  {
+    "line": 266,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "irents de la terre :"
+  },
+  {
+    "line": 270,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e et de la lémérité."
+  },
+  {
+    "line": 272,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "udace et la révolte."
+  },
+  {
+    "line": 274,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "et le coup de poing."
+  },
+  {
+    "line": 276,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "toire de Sarmothère."
+  },
+  {
+    "line": 278,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rcuit de son orbite."
+  },
+  {
+    "line": 280,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "éments primoediques."
+  },
+  {
+    "line": 282,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "cher devant l'homme."
+  },
+  {
+    "line": 284,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "itesse omniprésente."
+  },
+  {
+    "line": 286,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "méparts de la femme."
+  },
+  {
+    "line": 288,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "et toutes les liebe-"
+  },
+  {
+    "line": 290,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s des bibliothèques."
+  },
+  {
+    "line": 292,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ant de leurs images."
+  },
+  {
+    "line": 294,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "asité et injustices."
+  },
+  {
+    "line": 296,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s, à perdre l'adine."
+  },
+  {
+    "line": 298,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e delix aux échilcs!"
+  },
+  {
+    "line": 301,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nsolent aux étoiles!"
+  },
+  {
+    "line": 305,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ux autrement fleurs."
+  },
+  {
+    "line": 314,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ra et Emmanuel Arne."
+  },
+  {
+    "line": 316,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ouvert spirituelles!"
+  },
+  {
+    "line": 318,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "goutiers et galante»"
+  },
+  {
+    "line": 332,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " de paraisse Émpère."
+  },
+  {
+    "line": 336,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tique ? Ka je note :"
+  },
+  {
+    "line": 338,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r, Lukas, El-glyette"
+  },
+  {
+    "line": 342,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Berlin: Terpea beau."
+  },
+  {
+    "line": 346,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Gagnants du Figaro :"
+  },
+  {
+    "line": 358,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " famille du définit."
+  },
+  {
+    "line": 362,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nneur et un tambour."
+  },
+  {
+    "line": 364,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ambour ni trompette."
+  },
+  {
+    "line": 366,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r : avec un bancaur."
+  },
+  {
+    "line": 379,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "3 85, 60, 90, 90, 90"
+  },
+  {
+    "line": 381,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "dîner d'écritumeurs."
+  },
+  {
+    "line": 383,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "a Lorraine-Dietrich."
+  },
+  {
+    "line": 385,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "river à Monte-Carlo."
+  },
+  {
+    "line": 387,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r les référiopathes."
+  },
+  {
+    "line": 389,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es d'un seul cheval."
+  },
+  {
+    "line": 392,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " la\ndua: w de a dure"
+  },
+  {
+    "line": 396,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tes les Parisiennes."
+  },
+  {
+    "line": 400,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ue M. Cailloue et M."
+  },
+  {
+    "line": 427,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "飞机和带有电梯的火车站，约 1914 年"
+  },
+  {
+    "line": 434,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "“三种或四种颜色的油墨，甚至如果必要的话"
+  },
+  {
+    "line": 459,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "6年）和阿尔登格·索菲奇（Ardengo"
+  },
+  {
+    "line": 470,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "书《咖啡协奏曲：惊喜字母表》（Caffē"
+  },
+  {
+    "line": 518,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "是特别排版，而不是文字所表现出来的风格，"
+  },
+  {
+    "line": 520,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "之后。相反，该书由十二篇跨国语言诗组成，"
+  },
+  {
+    "line": 583,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "《伏尔泰酒馆》出版的几个未来主义诗歌，"
+  },
+  {
+    "line": 633,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "消散。前一年，胡森贝克回到柏林，在那里他"
+  },
+  {
+    "line": 684,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Ex Libris, 1977."
+  },
+  {
+    "line": 690,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Ex Libris, 1982."
+  },
+  {
+    "line": 766,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rt Publishers, 2006."
+  },
+  {
+    "line": 790,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "itions Panini, 1984."
+  },
+  {
+    "line": 810,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "er de Gruyter, 2000."
+  },
+  {
+    "line": 637,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 39 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

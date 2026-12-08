@@ -1,0 +1,583 @@
+[
+  {
+    "line": 7,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "匠达比（1678—1717年）成功地从烧"
+  },
+  {
+    "line": 99,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "现在生产出的瓷罐或水壶上，其瓶身由德比郡"
+  },
+  {
+    "line": 141,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "陆上的法国相比，英国人在印刷艺术上投入的"
+  },
+  {
+    "line": 145,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "斜体字，并以此奠定了自己的声誉。在随后的"
+  },
+  {
+    "line": 151,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "整个印刷过程只用在凸起的表面印刷一次，而"
+  },
+  {
+    "line": 163,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "GHIJKL\nABCDEFGHIKLMN"
+  },
+  {
+    "line": 169,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "a,\npatientia nostra?"
+  },
+  {
+    "line": 173,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "a? quamdiu nos etiam"
+  },
+  {
+    "line": 175,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "mdiu nos etiam furor"
+  },
+  {
+    "line": 179,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "mdiu nos etiam furor"
+  },
+  {
+    "line": 183,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "jac-ABCDEFGHJIKLMNOP"
+  },
+  {
+    "line": 187,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "GHIJKLMNOPQRSTUVWXYZ"
+  },
+  {
+    "line": 191,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "DEFGHIJKLMNOPQRSTVUW"
+  },
+  {
+    "line": 195,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "EFGHIJKLMNOPQRSTYUWX"
+  },
+  {
+    "line": 205,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "EOHIFKLMNOPQSTVUWXYZ"
+  },
+  {
+    "line": 209,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "CDEQHJKLMNOQASTUWXYZ"
+  },
+  {
+    "line": 220,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es uneputum uneputum"
+  },
+  {
+    "line": 224,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "HIJKLMNOPQRSTVUWXYZA"
+  },
+  {
+    "line": 228,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r not able to use an"
+  },
+  {
+    "line": 232,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "he time of the year."
+  },
+  {
+    "line": 244,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "common was reliable."
+  },
+  {
+    "line": 250,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " jac-ABCDEFGH7IKLMNO"
+  },
+  {
+    "line": 254,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ABCD EFGHI YKLMNOPQR"
+  },
+  {
+    "line": 258,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " EFGHI YKLMNOPQRSTVU"
+  },
+  {
+    "line": 271,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "HPALNOP : RSVVUE VYE"
+  },
+  {
+    "line": 275,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "7, 2088, 2089, 2090,"
+  },
+  {
+    "line": 279,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", 10:12:30, 10:12:30"
+  },
+  {
+    "line": 283,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "GNITEI IMMOQKSTVWUXZ"
+  },
+  {
+    "line": 287,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "HITKLMNOP #ETPUW XTE"
+  },
+  {
+    "line": 291,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "GHYKEMNOI RYSPOWXYAE"
+  },
+  {
+    "line": 295,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "mines, and theumines"
+  },
+  {
+    "line": 304,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "c##e yop ay#a ##m az"
+  },
+  {
+    "line": 308,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "m ABCDEFODIRLPGOPORC"
+  },
+  {
+    "line": 312,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tries (1, 2, and 3)."
+  },
+  {
+    "line": 318,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " GEINS SVA IN HIMNAI"
+  },
+  {
+    "line": 322,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " 241 ### ### ### ###"
+  },
+  {
+    "line": 326,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ng pujn(9), qunq bpl"
+  },
+  {
+    "line": 332,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "م ١٥٥٥٠ كه سا بحعتمر"
+  },
+  {
+    "line": 336,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s the original text:"
+  },
+  {
+    "line": 340,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ٍ وَلَّهِ الْمَّدَّة"
+  },
+  {
+    "line": 344,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "olumn of the number."
+  },
+  {
+    "line": 348,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ymbols in the image."
+  },
+  {
+    "line": 367,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "הַל\nבַעּוֹם הַל\nבַע‘"
+  },
+  {
+    "line": 371,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "μον δρέλετο, ἐτὶ τὴς"
+  },
+  {
+    "line": 375,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "τὰ Κεζίθε ἀνὸ νεψολι"
+  },
+  {
+    "line": 382,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "est upon the opitana"
+  },
+  {
+    "line": 389,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "w hee, che ye id 12h"
+  },
+  {
+    "line": 395,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "非常接近铜版印刷和钢雕印刷的效果。比威克"
+  },
+  {
+    "line": 397,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "PUBLII VIRGILII"
+  },
+  {
+    "line": 403,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "G E O R G I C A,"
+  },
+  {
+    "line": 411,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ASKERVILLE\nMDCCLVII."
+  },
+  {
+    "line": 421,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "得该设计灵感，以一幅项链的图片象征家族或"
+  },
+  {
+    "line": 427,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "己倒影的情形。沃伦邀请以画讽刺漫画和为查"
+  },
+  {
+    "line": 446,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，出生年不详—1820年）在1803年发"
+  },
+  {
+    "line": 455,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " LINE PICA EGYPTIAN."
+  },
+  {
+    "line": 468,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rine Street, Strand."
+  },
+  {
+    "line": 470,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "present Lent Season."
+  },
+  {
+    "line": 473,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "4, 16, and 17, 1821."
+  },
+  {
+    "line": 480,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Or Grand Transparent"
+  },
+  {
+    "line": 484,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "TOME OF THE SCENERY."
+  },
+  {
+    "line": 486,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "motion of the Earth."
+  },
+  {
+    "line": 491,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "y.\n3rd. GRAND SCENE."
+  },
+  {
+    "line": 493,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Beautiful Spectacle."
+  },
+  {
+    "line": 501,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ORTHERN AND SOUTHERN"
+  },
+  {
+    "line": 503,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "CELESTIAL HEAVENS,"
+  },
+  {
+    "line": 506,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ful and explanatory."
+  },
+  {
+    "line": 510,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "is in Possession of."
+  },
+  {
+    "line": 514,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "TTER GARDEN, LONDON."
+  },
+  {
+    "line": 604,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（Essai d'un Nouvelle"
+  },
+  {
+    "line": 610,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "四本，然而作者只完成了前两本，分别是冲切"
+  },
+  {
+    "line": 625,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "安布罗西有两个儿子。一个儿子皮埃尔·莱内"
+  },
+  {
+    "line": 701,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "为棉花种植园提供了黑人劳动力，也是白人奴"
+  },
+  {
+    "line": 707,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "the Original Model)."
+  },
+  {
+    "line": 719,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "CH-LOADING REVOLVER."
+  },
+  {
+    "line": 737,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，杰斯罗·伍德（Jethro Wood,"
+  },
+  {
+    "line": 777,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "尽管18世纪美国的印刷业波澜不惊，但19"
+  },
+  {
+    "line": 788,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "出来。纽约的达利斯·威尔斯（Darius"
+  },
+  {
+    "line": 790,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nufacturing Company."
+  },
+  {
+    "line": 889,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Craftsman's Role in"
+  },
+  {
+    "line": 895,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d Reinhold, c. 1981."
+  },
+  {
+    "line": 978,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "o.1 (February 1978)."
+  },
+  {
+    "line": 984,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " December 27, 2011)."
+  },
+  {
+    "line": 808,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 39 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

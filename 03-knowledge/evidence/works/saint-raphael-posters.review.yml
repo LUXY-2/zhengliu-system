@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: saint-raphael-posters
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-saint-raphael-posters-001
+  claim_ids: [clm-saint-raphael-posters-01, clm-saint-raphael-posters-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

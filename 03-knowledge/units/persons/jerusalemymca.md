@@ -1,0 +1,72 @@
+---
+title: "和耶路撒冷基督教青年会"
+name_en: "Jerusalem YMCA"
+type: person
+sources:
+  - citation: "设计史 第32章 近东及中东地区（中译本，MinerU 导出）"
+    location: "L653，第32章 近东及中东地区 (1900—1939)"
+    doc_id: ch32-near-middle-east
+    chapter_id: ch32
+    source_file: 02-sources/ch32-near-middle-east/ch32-near-middle-east.md
+    line_start: 653
+    line_end: 653
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+
+# 和耶路撒冷基督教青年会
+
+## 定义
+
+本章在L653以和耶路撒冷基督教青年会为对象陈述：他还为大卫国王酒店（King David Hotel）和耶路撒冷基督教青年会（Jerusalem YMCA）等耶路撒冷建筑设计了建筑类装饰物件，为堪萨斯城（Kansa（L653）。
+
+## 原文陈述
+
+- 和耶路撒冷基督教青年会（L653）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| name_original | 和耶路撒冷基督教青年会 | evd-jerusalemymca-001 |
+| aliases | 未核对 | 原文未给 |
+| birth_death | 未核对 | 原文未给 |
+| birthplace | 未核对 | 原文未给 |
+| deathplace | 未核对 | 原文未给 |
+| nationality | 未核对 | 原文未给 |
+| occupation | 未核对 | 原文未给 |
+| period | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| education | 未核对 | 原文未给 |
+| associated_institutions | 未核对 | 原文未给 |
+| contribution_scope | 未核对 | 原文未给 |
+| major_contributions | 未核对 | 原文未给 |
+| representative_works | 未核对 | 原文未给 |
+| key_publications | 未核对 | 原文未给 |
+| education_and_associations | 未核对 | 原文未给 |
+| awards | 未核对 | 原文未给 |
+| influenced_by | 未核对 | 原文未给 |
+| influences | 未核对 | 原文未给 |
+| family | 未核对 | 原文未给 |
+| research_boundary | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L653。`consensus: tentative`。

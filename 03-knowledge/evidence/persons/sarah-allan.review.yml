@@ -1,0 +1,18 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: sarah-allan
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-sarah-allan-001
+  claim_ids: [clm-sarah-allan-01, clm-sarah-allan-04, clm-sarah-allan-05, clm-sarah-allan-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-sarah-allan-002
+  claim_ids: [clm-sarah-allan-01, clm-sarah-allan-02, clm-sarah-allan-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-sarah-allan-003
+  claim_ids: [clm-sarah-allan-01, clm-sarah-allan-03, clm-sarah-allan-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

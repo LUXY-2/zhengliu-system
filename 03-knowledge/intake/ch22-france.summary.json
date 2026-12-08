@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch22-france\\ch22-france.md",
+  "lines": 621,
+  "sections": 19,
+  "paragraphs": 170,
+  "candidates": 129,
+  "by_kind": {
+    "title_quote": 61,
+    "paren_gloss": 22,
+    "figure_ref": 19,
+    "figure_caption": 19,
+    "date_ago": 1,
+    "credit": 7
+  },
+  "damage": 18,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 17,
+    "R2_struct_heading_midway": 1
+  }
+}

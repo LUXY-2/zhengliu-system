@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: jacob-tostrup-prytz
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-jacob-tostrup-prytz-001
+  claim_ids: [clm-jacob-tostrup-prytz-01, clm-jacob-tostrup-prytz-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

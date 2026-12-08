@@ -1,0 +1,345 @@
+[
+  {
+    "line": 27,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "塔图尔克（Kemal Ataturk）在"
+  },
+  {
+    "line": 137,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "授年轻女孩们学习拉丁字母的图画，书中也有"
+  },
+  {
+    "line": 168,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "间, 穆罕默德·阿里 (Mohammad"
+  },
+  {
+    "line": 188,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "拿这些书籍和对土耳其家庭杂志中经常出现的"
+  },
+  {
+    "line": 190,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ayard）和德亚（Darraq）。埃及"
+  },
+  {
+    "line": 194,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "旅游业也成为了扩建铁路线的动力之一。埃"
+  },
+  {
+    "line": 284,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ociété Egyptienne de"
+  },
+  {
+    "line": 328,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "910年描述了大量在巴格达生产的商品，这"
+  },
+  {
+    "line": 516,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lexander Ezer, 1894—"
+  },
+  {
+    "line": 615,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "制作海报和设计图形。罗宾曾设计过学校两个"
+  },
+  {
+    "line": 628,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "现代化元素是希腊字母，具有强烈的新艺术风"
+  },
+  {
+    "line": 675,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的现代主义。将他的作品与罗宾（Ze'ev"
+  },
+  {
+    "line": 689,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "格式以及设计的精练思想，尽管这些并非先锋"
+  },
+  {
+    "line": 721,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "海报来宣传不同的主题，从庆祝工人阶级（图"
+  },
+  {
+    "line": 797,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "由横线和竖线的笔画结合一定的角度构成所有"
+  },
+  {
+    "line": 803,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "הַעֹתִיָה\n1234567890"
+  },
+  {
+    "line": 873,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " في هُمَا الْبَالَاد"
+  },
+  {
+    "line": 876,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ٌ دَا فِي مَا يُسْت."
+  },
+  {
+    "line": 894,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "جْت . وُلُ اگذىم وَا"
+  },
+  {
+    "line": 898,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "鲁特的一个秘密学会成员张贴了公告（海报的"
+  },
+  {
+    "line": 900,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "لة الانجيلة في النار"
+  },
+  {
+    "line": 918,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ینة، وَنَالات رويّة."
+  },
+  {
+    "line": 994,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "样成功。由于未知因素，容克斯与伊朗政府在"
+  },
+  {
+    "line": 1004,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，政府监督地毯的生产，成功管理市场和生产"
+  },
+  {
+    "line": 1098,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "رُّهِ أُنْت·\nوُرُّةٍ"
+  },
+  {
+    "line": 1107,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "هُمِّدِ الْمُهُمِّدِ"
+  },
+  {
+    "line": 1114,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "۰۱۶۰۰۶۲۰۱۶۰۰۶۲۰۱۶۰-1"
+  },
+  {
+    "line": 1129,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ر آف کر دین کای اکیت"
+  },
+  {
+    "line": 1147,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "مِنَا حِك. مِنَا ل ."
+  },
+  {
+    "line": 1168,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "تُدُ مُلْع·\nأُمْتُدٍ"
+  },
+  {
+    "line": 1268,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "n:\nSaqi Books, 2001."
+  },
+  {
+    "line": 1277,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "nd National Identity"
+  },
+  {
+    "line": 1323,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ris, 2001 (c. 1993)."
+  },
+  {
+    "line": 1390,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Jewish Museum, 1981."
+  },
+  {
+    "line": 1402,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": John Murray, 1921."
+  },
+  {
+    "line": 1408,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": John Murray, 1924."
+  },
+  {
+    "line": 1442,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "l Aviv: The Tel Aviv"
+  },
+  {
+    "line": 1470,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Museum of Art, 1999."
+  },
+  {
+    "line": 1476,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Israel Museum, 2003."
+  },
+  {
+    "line": 1506,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "at Neck Arts Center."
+  },
+  {
+    "line": 1512,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "k Arts Center, 2006."
+  },
+  {
+    "line": 1536,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "eaktion Books, 1996."
+  },
+  {
+    "line": 1561,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Israel Museum, 1983."
+  },
+  {
+    "line": 1577,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "well, 1991 (c.1978)."
+  },
+  {
+    "line": 1642,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " no. 1 (March 2010)."
+  },
+  {
+    "line": 1648,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "m,” Assaph 5 (2000)."
+  },
+  {
+    "line": 1684,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s 21 (October 2006)."
+  },
+  {
+    "line": 1708,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "anda Arts 20 (1994)."
+  },
+  {
+    "line": 1179,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 106 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

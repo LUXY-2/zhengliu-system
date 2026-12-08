@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: philon
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-philon-001
+  claim_ids: [clm-philon-01, clm-philon-02, clm-philon-03, clm-philon-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-philon-002
+  claim_ids: [clm-philon-05, clm-philon-06, clm-philon-07]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hammer-and-sickle
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hammer-and-sickle-001
+  claim_ids: [clm-hammer-and-sickle-01, clm-hammer-and-sickle-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

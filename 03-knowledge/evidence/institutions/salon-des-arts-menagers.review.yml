@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: salon-des-arts-menagers
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-salon-des-arts-menagers-001
+  claim_ids: [clm-salon-des-arts-menagers-01, clm-salon-des-arts-menagers-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

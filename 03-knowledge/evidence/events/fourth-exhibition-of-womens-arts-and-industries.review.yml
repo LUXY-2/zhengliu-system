@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: fourth-exhibition-of-womens-arts-and-industries
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-fourth-exhibition-of-womens-arts-and-industries-001
+  claim_ids: [clm-fourth-exhibition-of-womens-arts-and-industries-01, clm-fourth-exhibition-of-womens-arts-and-industries-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

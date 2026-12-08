@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: brookssteamer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-brookssteamer-001
+  claim_ids: [clm-brookssteamer-01, clm-brookssteamer-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

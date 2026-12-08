@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: neue-deutsche-verlag
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-neue-deutsche-verlag-001
+  claim_ids: [clm-neue-deutsche-verlag-01, clm-neue-deutsche-verlag-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

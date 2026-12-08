@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hogla
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hogla-001
+  claim_ids: [clm-hogla-01, clm-hogla-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

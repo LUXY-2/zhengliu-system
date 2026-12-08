@@ -1,0 +1,31 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: pech-merle
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-pech-merle-001
+  claim_ids:
+  - clm-pech-merle-01
+  stance: supports
+  support_review: L116 括号内给出 Pech Merle，中文名为音译，一一对应。
+- evidence_id: evd-pech-merle-002
+  claim_ids:
+  - clm-pech-merle-02
+  stance: partially_supports
+  support_review: 原文只说它是「地区发现的首批岩画」的并列项之一；「岩画地点」是本系统的类型判定。原文未给它任何单独属性。
+- evidence_id: evd-pech-merle-003
+  claim_ids:
+  - clm-pech-merle-03
+  stance: supports
+  support_review: 「它们」为复数指称，覆盖本处；主体仍是图画。
+- evidence_id: evd-pech-merle-004
+  claim_ids:
+  - clm-pech-merle-04
+  stance: supports
+  support_review: 年代区间共用同一条限定；不可据此声称本处有独立测年。
+- evidence_id: evd-pech-merle-005
+  claim_ids:
+  - clm-pech-merle-05
+  stance: supports
+  support_review: 「这些地方的图画」是复数，覆盖本处，且与「之前提到的其他地方」形成对照。

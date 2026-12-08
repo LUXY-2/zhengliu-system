@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: abd-al-malik
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-abd-al-malik-001
+  claim_ids: [clm-abd-al-malik-01, clm-abd-al-malik-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

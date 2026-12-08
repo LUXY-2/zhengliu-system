@@ -1,0 +1,41 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: olduvai-gorge
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-olduvai-gorge-001
+  claim_ids:
+  - clm-olduvai-gorge-01
+  stance: supports
+  support_review: L38 以「奥杜韦峡谷」指称该地，这是全章唯一一次给出中文名。
+- evidence_id: evd-olduvai-gorge-002
+  claim_ids:
+  - clm-olduvai-gorge-03
+  stance: supports
+  support_review: 原文用「峡谷」限定该地，未给更细的地貌分类。
+- evidence_id: evd-olduvai-gorge-003
+  claim_ids:
+  - clm-olduvai-gorge-04
+  stance: supports
+  support_review: 原文「坦桑尼亚的奥杜韦峡谷」，国别为原文所给。
+- evidence_id: evd-olduvai-gorge-004
+  claim_ids:
+  - clm-olduvai-gorge-05
+  stance: partially_supports
+  support_review: 前半是原文措辞，后半是核对结论（全章无面积/界线表述）；两者同源于同一句。
+- evidence_id: evd-olduvai-gorge-005
+  claim_ids:
+  - clm-olduvai-gorge-06
+  stance: supports
+  support_review: 原文「该文化得名于……」，命名关系为原文断言，属来源主张而非本系统核实。
+- evidence_id: evd-olduvai-gorge-006
+  claim_ids:
+  - clm-olduvai-gorge-07
+  stance: supports
+  support_review: 原文同句给人物、年代、动作、地点，方向明确。
+- evidence_id: evd-olduvai-gorge-007
+  claim_ids:
+  - clm-olduvai-gorge-08
+  stance: supports
+  support_review: L56 图版说明给出土地；与本遗址的排除关系由两处对照得出，属可核事实。

@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: craftsmen-greek-roman-society
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-craftsmen-greek-roman-society-001
+  claim_ids: [clm-craftsmen-greek-roman-society-02, clm-craftsmen-greek-roman-society-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-craftsmen-greek-roman-society-002
+  claim_ids: [clm-craftsmen-greek-roman-society-01, clm-craftsmen-greek-roman-society-03, clm-craftsmen-greek-roman-society-04, clm-craftsmen-greek-roman-society-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

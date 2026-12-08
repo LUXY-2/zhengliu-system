@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: communist-party-of-germany
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-communist-party-of-germany-001
+  claim_ids: [clm-communist-party-of-germany-01, clm-communist-party-of-germany-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

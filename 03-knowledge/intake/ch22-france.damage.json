@@ -1,0 +1,128 @@
+[
+  {
+    "line": 24,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "、家具和消费产品中一种可见的外观风格联系"
+  },
+  {
+    "line": 105,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "还用一张画支持这个笑话，一只男人的鞋底和"
+  },
+  {
+    "line": 202,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "tre\" \"Celtaquatre\" 和"
+  },
+  {
+    "line": 289,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "André Vigneau, 1892—"
+  },
+  {
+    "line": 299,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oCAD: Mo 184-07-2023"
+  },
+  {
+    "line": 301,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " + {S}_{\\Delta QPQ}$"
+  },
+  {
+    "line": 387,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "里奥斯”商店设计的目录封面汇集了立体主义"
+  },
+  {
+    "line": 417,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Studio Vista, 1969."
+  },
+  {
+    "line": 423,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Studio Vista, 1971."
+  },
+  {
+    "line": 463,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " NY: Barron's, 1977."
+  },
+  {
+    "line": 506,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ronicle Books, 1997."
+  },
+  {
+    "line": 512,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ronicle Books, 2005."
+  },
+  {
+    "line": 518,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1991."
+  },
+  {
+    "line": 532,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ger, 1970 (c. 1927)."
+  },
+  {
+    "line": 580,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s Techniques dans la"
+  },
+  {
+    "line": 584,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "in Publishing, 1976."
+  },
+  {
+    "line": 592,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ogne: Taschen, 2002."
+  },
+  {
+    "line": 393,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 40 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

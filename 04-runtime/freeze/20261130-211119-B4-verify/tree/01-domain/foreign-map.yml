@@ -1,0 +1,116 @@
+# 外部卡片映射表 v0.1
+# 作用：把外部体系的知识元卡片机械地重排成本系统字段契约的结构。
+# 边界：只改键名与层级，不改任何一个值；判不了的一律留 pending，不猜、不补、不删。
+#
+# 本文件刻意不重复字段清单——正文字段集合一律从 01-domain/field-schema.yml 读取并与外来键求交集。
+# 本文件只记「外来体系与基准不同」的部分：别名、无处安放的键、标题对应关系。
+
+meta:
+  map_version: "0.1"
+  updated: "2026-11-30"
+  canonical: "01-domain/field-schema.yml"
+  rule: "交集自动直通；别名按 alias 改名；其余进 x_foreign 原样保留。缺值不补。"
+  target_body:
+    sections:
+      - 描述
+      - 核心内容
+      - 外部补足
+      - 历史意义
+      - 比较与研究问题
+      - 在层级体系中的位置
+      - 相关知识元
+      - 验证状态
+      - 参考文献
+    source: "知识元内容与字段详细说明 §3"
+
+systems:
+  info_ku:
+    zh: INFO-KU（信息图表史，8 类示范稿）
+    basis: "D:/知识库/知识元分析(2)/INFO-KU/examples/"
+    detect:
+      body_any: ["核心内容", "外部补足", "在层级体系中的位置"]
+      fm_any: ["primary_theme", "topic_memberships", "hierarchy_scope_note"]
+    alias: {}
+    foreign_only: []
+    sources_sub:
+      alias: {}
+      foreign_only: []
+    relations_sub:
+      alias: {}
+      foreign_only: []
+    body_map:
+      描述: 描述
+      定义: 描述
+      核心内容: 核心内容
+      外部补足: 外部补足
+      历史意义: 历史意义
+      比较与研究问题: 比较与研究问题
+      在层级体系中的位置: 在层级体系中的位置
+      相关知识元: 相关知识元
+      验证状态: 验证状态
+      参考文献: 参考文献
+    body_note: "1:1 对应。8 份示范均自带 12 项公共必填，适配主要是正文重排与子键收口。"
+
+  pnp_ku:
+    zh: PNP-KU（艺术社会史，9 类实卡）
+    basis: "D:/知识库/知识元分析(2)/PNP-KU/知识元/"
+    coarse: true
+    detect:
+      body_any: ["关系与证据"]
+      fm_any: ["process_ref"]
+    alias: {}
+    foreign_only:
+      - key: process_ref
+        status: pending
+        reason: "本系统字段契约无过程引用字段"
+        proposal: "保留在 x_foreign；若长期使用，需在 field-schema 增设 process_ref（属改契约，不在此处自动生效）"
+    sources_sub:
+      alias: {}
+      foreign_only:
+        - key: sentence_summary
+          status: pending
+          reason: "本系统未设句意摘要字段；原文 167 处使用，不能静默丢弃"
+          proposal: "二选一：增设 sources[].sentence_summary，或降级并入 location 说明"
+        - key: original_quotes
+          status: pending
+          reason: "本系统未设原书摘录字段；这是证据可追溯的关键内容"
+          proposal: "建议增设（含 source_span / text），但属改契约，需你确认后再动 field-schema"
+        - key: accessed
+          status: pending
+          reason: "本系统用 last_verified 记核对日期，粒度不同（卡级 vs 源级）"
+          proposal: "保留在 x_foreign；不自动折算成 last_verified"
+    relations_sub:
+      alias: {}
+      foreign_only:
+        - key: role
+          status: pending
+          reason: "本系统 relations[] 无 role 字段，语义最接近 note，但不是一回事"
+          proposal: "保留在 x_foreign；批量观察后再决定是否并入 note"
+        - key: scope
+          status: pending
+          reason: "同上；scope 限定关系适用对象或版本"
+          proposal: "保留在 x_foreign"
+        - key: time
+          status: pending
+          reason: "本系统 relations[] 未设时间字段，但 8 例关系用时间限定适用期"
+          proposal: "建议增设 relations[].time；确认前保留在 x_foreign"
+        - key: evidence_ref.source_span
+          status: pending
+          reason: "本系统用 line_start / line_end 数值定位，PNP 用字符串描述（含印刷页、PDF 页）"
+          proposal: "字符串不自动拆数，留 x_foreign 待人工分解"
+    body_map:
+      内容: 核心内容
+      关系与证据: 相关知识元
+      描述: 描述
+      名称: 核心内容
+      基本信息: 核心内容
+      章前材料中的记录: 核心内容
+      本章相关内容: 核心内容
+      关系记录: 相关知识元
+      身份与外部链接: 外部补足
+      关系候选入口: 相关知识元
+    body_note: "二级标题只到「内容 / 关系与证据」，三级标题类型不固定（已见 20 余种），故映射为粗粒度，一律标 coarse=true，须人工重排。"
+
+  unknown:
+    zh: 未识别体系
+    body_note: "无检测标记命中时使用：全部字段进 x_foreign，不做任何映射。"

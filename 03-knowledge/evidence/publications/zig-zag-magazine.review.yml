@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: zig-zag-magazine
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-zig-zag-magazine-001
+  claim_ids: [clm-zig-zag-magazine-01, clm-zig-zag-magazine-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

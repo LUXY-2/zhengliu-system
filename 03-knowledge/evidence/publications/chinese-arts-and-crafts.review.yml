@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: chinese-arts-and-crafts
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-chinese-arts-and-crafts-001
+  claim_ids: [clm-chinese-arts-and-crafts-01, clm-chinese-arts-and-crafts-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-chinese-arts-and-crafts-002
+  claim_ids: [clm-chinese-arts-and-crafts-01, clm-chinese-arts-and-crafts-02, clm-chinese-arts-and-crafts-03, clm-chinese-arts-and-crafts-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

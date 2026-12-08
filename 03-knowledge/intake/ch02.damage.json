@@ -1,0 +1,86 @@
+[
+  {
+    "line": 11,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "文明出现才正式明确了社会分工，这一时期工"
+  },
+  {
+    "line": 15,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "异的碗(图2.01)。彩陶需要两道工序："
+  },
+  {
+    "line": 41,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "下晒干或放进窑里烤干。由于要负责文字的记"
+  },
+  {
+    "line": 113,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "与到各种不同的项目中，而不仅仅是创造单一"
+  },
+  {
+    "line": 171,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "黎凡特人（Levantine）为原型创造"
+  },
+  {
+    "line": 272,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "铜及铜合金制成的手工艺品，可追溯至公元前"
+  },
+  {
+    "line": 358,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "o. 4 (October 1978)."
+  },
+  {
+    "line": 362,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "heeled_vehicles.html"
+  },
+  {
+    "line": 364,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ptember 20, 2011 ) ."
+  },
+  {
+    "line": 366,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 3, 2011)."
+  },
+  {
+    "line": 368,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d October 3, 2011 )."
+  },
+  {
+    "line": 288,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 13 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

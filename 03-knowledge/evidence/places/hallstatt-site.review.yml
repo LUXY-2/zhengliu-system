@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hallstatt-site
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hallstatt-site-001
+  claim_ids: [clm-hallstatt-site-01, clm-hallstatt-site-02, clm-hallstatt-site-03, clm-hallstatt-site-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

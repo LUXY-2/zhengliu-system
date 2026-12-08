@@ -1,0 +1,16 @@
+meta:
+  ku_id: theodore-herzl
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-theodore-herzl-001
+  claim_ids:
+  - clm-theodore-herzl-01
+  - clm-theodore-herzl-02
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-theodore-herzl-ch32-repair
+  claim_ids:
+  - clm-theodore-herzl-ch32-repair
+  stance: supports
+  support_review: 原文语境支持同一对象的身份指称。

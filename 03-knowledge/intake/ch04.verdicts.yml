@@ -1,0 +1,1332 @@
+# 第4章 中世纪欧洲和伊斯兰世界 (800—1200) 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 本表由 scripts/bulk_chapter.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第4章 中世纪欧洲和伊斯兰世界 (800—1200)
+  source_file: D:/电脑管家迁移文件/xwechat_files/wxid_vuwsn5z40of322_d08f/msg/attach/926cd3da320cb6e05a2faed2d614b00e/2026-12/Rec/0408985224c15f76/F/0/4.md
+  source_lines: 303
+  source_sha256: dfc31c114cfc61c986407eaae935a8b845ec90d9e286af4e3831fd235b35c614
+  judged: '2026-12-03'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: Agent 逐对象判读 53 项 admit；其余 78 项机械候选按类别 reject。引文在生成时逐字校验。
+entries:
+- name: 维京人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id001
+    word_identity: true
+  evidence:
+  - line_start: 16
+    line_end: 16
+    quote: 维京人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 缮写室
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 18
+    line_end: 18
+    quote: 缮写室
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 本笃会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id002
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 虽然本笃会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西多会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 世纪具有远见卓识的西多会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 技术与文明
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id004
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 22
+    line_end: 22
+    quote: 技术与文明
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利·皮雷纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id003
+    single_natural_person: true
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: 亨利·皮雷纳
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 小林恩·怀特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 28
+    line_end: 28
+    quote: 历史学家小林恩·怀特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 康拉德·凯泽
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 32
+    line_end: 32
+    quote: 康拉德·凯泽
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 战争防御工事
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 32
+    line_end: 32
+    quote: 战争防御工事
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨洛温王朝
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 法国墨洛温王朝
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达戈贝特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 国王达戈贝特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 丢勒
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 丢勒
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡尔帕乔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 卡尔帕乔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 圣杰罗姆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 圣杰罗姆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哥特式
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 哥特式
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴黎圣母院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id005
+    made_artifact: true
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 大教堂包括巴黎圣母院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沙特尔大教堂
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 沙特尔大教堂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鲁昂大教堂
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 鲁昂大教堂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 普金
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 101
+    line_end: 101
+    quote: 普金
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃尔特·格罗皮乌斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 103
+    line_end: 103
+    quote: 沃尔特·格罗皮乌斯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维拉尔·德·奥内库尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: 世纪艺术家维拉尔·德·奥内库尔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达·芬奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: ·达·芬奇
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱奥那
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: &id006
+    geographic_entity: true
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 苏格兰爱奥那
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 凯尔经
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 凯尔经
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杜若经
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 杜若经
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 林迪斯法恩福音书
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 林迪斯法恩福音书
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 祈祷书
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 122
+    line_end: 122
+    quote: 祈祷书
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝里公爵的豪华时祷书
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 贝里公爵的豪华时祷书
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝里公爵
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 法国贝里公爵
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 林堡兄弟
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 来自荷兰林堡家
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 凯姆斯科特
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 凯姆斯科特
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布鲁斯·罗杰
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 布鲁斯·罗杰
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 古德休
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 波特伦·格罗夫纳·古德休
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡洛林王朝
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 卡洛林王朝
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 查理曼大帝
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 法兰克国王查理曼大帝
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 红色狮子
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 147
+    line_end: 147
+    quote: 红色狮子
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 绿色的龙
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 147
+    line_end: 147
+    quote: 绿色的龙
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 穆罕默德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 153
+    line_end: 153
+    quote: 先知穆罕默德
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 古兰经
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 153
+    line_end: 153
+    quote: 古兰经
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿卜杜勒·麦利克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 155
+    line_end: 155
+    quote: 阿卜杜勒·麦利克
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 六种笔法
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 163
+    line_end: 163
+    quote: 六种笔法
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 比例书写格式
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 163
+    line_end: 163
+    quote: 比例书写格式
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊本·巴瓦卜
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 165
+    line_end: 165
+    quote: 受到来自伊本·巴瓦卜
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塞尔柱王朝
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 183
+    line_end: 183
+    quote: 塞尔柱
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 诺曼·鲁宾
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 诺曼·鲁宾
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿拔斯王朝
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 阿拔斯王朝
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 铭文器
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 铭文器
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马略卡陶罐
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 马略卡陶罐
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 法恩扎
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 法恩扎
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴勒莫
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 西西里岛首府巴勒莫
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 精巧装置之书
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 199
+    line_end: 199
+    quote: 精巧装置之书
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 唐纳德·劳特利奇·希尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 201
+    line_end: 201
+    quote: 历史学家唐纳德·劳特利奇·希尔
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 精巧机械装置知识
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 213
+    line_end: 213
+    quote: 精巧机械装置知识
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 公元前800年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 8
+    line_end: 8
+    quote: 公元前800年
+  note: 年代数字，非命名对象。
+- name: 虽然本笃会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 虽然本笃会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 世纪具有远见卓识的西多会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 世纪具有远见卓识的西多会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家小林恩·怀特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 28
+    line_end: 28
+    quote: 历史学家小林恩·怀特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 慕黎斯王子
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 32
+    line_end: 32
+    quote: 慕黎斯王子
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 法国墨洛温王朝
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 法国墨洛温王朝
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国王达戈贝特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 国王达戈贝特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图4.01）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: （图4.01）
+  note: 图号引用，非知识对象。
+- name: 图4.02
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 63
+    line_end: 63
+    quote: 图 4.02
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Victoria and Albert Museum, London
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 64
+    line_end: 64
+    quote: Victoria and Albert Museum, London
+  note: 图片版权行，非知识对象。
+- name: （图4.02）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 69
+    line_end: 69
+    quote: （图4.02）
+  note: 图号引用，非知识对象。
+- name: Mary Evans Picture Library/Alamy 同属性，饭毕后再撤下。大部分桌子是长方形的，但也有大型和小型圆桌。修道院中有一类特殊的常用于图书馆的家具，它们是用于展示书籍的诵经台、橱柜及书架。这类家具在丢勒（Dürer）、卡尔帕乔（Carpaccio）及其他艺术家对圣杰罗姆（St. Jerome）的各种描绘中均有明确记载（彩图6）。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: Mary Evans Picture Library/Alamy 同属性，饭毕后再撤下。大部分桌子是长方形的，但也有大型和小型圆桌。修道院中有一类特殊的常用于图书馆的家具，它们是用于展示书籍的诵经台、橱柜及书架。这类家具在丢勒（Dürer）、卡尔帕乔（Carpaccio）及其他艺术家对圣杰罗姆（St. Jerome）的各种描绘中均有明确记载（彩图6）。
+  note: 图片版权行，非知识对象。
+- name: 阿米蒂奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 74
+    line_end: 74
+    quote: 阿米蒂奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: (图4.03)
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 76
+    line_end: 76
+    quote: (图4.03)
+  note: 图号引用，非知识对象。
+- name: 亚当·卢卡斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 78
+    line_end: 78
+    quote: 亚当·卢卡斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉姆·佩尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 85
+    line_end: 85
+    quote: 吉姆·佩尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 论艺术和自然界的秘密以及论魔法荒诞的信
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 89
+    line_end: 89
+    quote: 论艺术和自然界的秘密以及论魔法荒诞的信
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 普罗旺斯红衣主教休
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 91
+    line_end: 91
+    quote: 普罗旺斯红衣主教休
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 十字军东征
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 十字军东征
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 大教堂包括巴黎圣母院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 97
+    line_end: 97
+    quote: 大教堂包括巴黎圣母院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 世纪艺术家维拉尔·德·奥内库尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: 世纪艺术家维拉尔·德·奥内库尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: ·达·芬奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: ·达·芬奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图4.04）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: （图4.04）
+  note: 图号引用，非知识对象。
+- name: Art Gallery Collection/Alamy 版权信息：Image Asset Management Ltd/ Alamy 这种意义上讲，他把绘画当作广泛表达思想的工具，这预示着文艺复兴时期对素描和绘画的重视，同时绘画也成为某类设计师的重要工具。对他们来说，这种才能比运用手工技艺或发明机械装置更让人认可。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 112
+    line_end: 112
+    quote: Art Gallery Collection/Alamy 版权信息：Image Asset Management Ltd/ Alamy 这种意义上讲，他把绘画当作广泛表达思想的工具，这预示着文艺复兴时期对素描和绘画的重视，同时绘画也成为某类设计师的重要工具。对他们来说，这种才能比运用手工技艺或发明机械装置更让人认可。
+  note: 图片版权行，非知识对象。
+- name: 公元初年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 公元初年
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 写作室或缮写室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 写作室或缮写室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 作家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 作家
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 苏格兰爱奥那
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 苏格兰爱奥那
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 德国斯瓦比亚
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 德国斯瓦比亚
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图4.05
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 图 4.05
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 法国贝里公爵
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 法国贝里公爵
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 来自荷兰林堡家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 来自荷兰林堡家
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 波特伦·格罗夫纳·古德休
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 波特伦·格罗夫纳·古德休
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 圣经
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 圣经
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图 4.05）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: （图 4.05）
+  note: 图号引用，非知识对象。
+- name: 比罗马方正字体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 比罗马方正字体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 半安色尔字体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 半安色尔字体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 小草书体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 小草书体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 法兰克国王查理曼大帝
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 法兰克国王查理曼大帝
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图4.06）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: （图4.06）
+  note: 图号引用，非知识对象。
+- name: 图4.06
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: 图 4.06
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: PRISMA ARCHIVO/Alamy
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 140
+    line_end: 140
+    quote: PRISMA ARCHIVO/Alamy
+  note: 图片版权行，非知识对象。
+- name: 力量
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 147
+    line_end: 147
+    quote: 力量
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 先知穆罕默德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 153
+    line_end: 153
+    quote: 先知穆罕默德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 公元前850年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 153
+    line_end: 153
+    quote: 公元前850年
+  note: 年代数字，非命名对象。
+- name: 受到来自伊本·巴瓦卜
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 165
+    line_end: 165
+    quote: 受到来自伊本·巴瓦卜
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 要归功于学者体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 165
+    line_end: 165
+    quote: 要归功于学者体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 哈尼体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 165
+    line_end: 165
+    quote: 哈尼体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图4.07）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 165
+    line_end: 165
+    quote: （图4.07）
+  note: 图号引用，非知识对象。
+- name: 类似林堡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 167
+    line_end: 167
+    quote: 类似林堡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图4.07
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 173
+    line_end: 173
+    quote: 图4.07
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 塞尔柱
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 183
+    line_end: 183
+    quote: 塞尔柱
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西班牙
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 西班牙
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 佛罗伦萨
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 佛罗伦萨
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西西里岛首府巴勒莫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 西西里岛首府巴勒莫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家唐纳德·劳特利奇·希尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 201
+    line_end: 201
+    quote: 历史学家唐纳德·劳特利奇·希尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图4.08
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 213
+    line_end: 213
+    quote: 图 4.08
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Universal Images Group/ SuperStock
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: Universal Images Group/ SuperStock
+  note: 图片版权行，非知识对象。
+- name: 罗森海姆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 223
+    line_end: 223
+    quote: 罗森海姆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图4.08）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 223
+    line_end: 223
+    quote: （图4.08）
+  note: 图号引用，非知识对象。
+- name: 珍·吉姆佩尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 珍·吉姆佩尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 亚当·罗伯特·卢卡斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 亚当·罗伯特·卢卡斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 法国伟大学者亨利·皮雷纳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 法国伟大学者亨利·皮雷纳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 菲利普·梅格斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 菲利普·梅格斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安德鲁·韦尔奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 安德鲁·韦尔奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 中世纪科技和社会变革
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 中世纪科技和社会变革
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 中世纪机器：中世纪工业革命
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 中世纪机器：中世纪工业革命
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 大教堂建设者
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 大教堂建设者
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 科技和文化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 科技和文化
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 家具简史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 家具简史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 工程社会史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 工程社会史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 中世纪城市
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 中世纪城市
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 中世纪欧洲经济社会史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 中世纪欧洲经济社会史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 伊斯兰 金工
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 伊斯兰 金工
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艺术史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 艺术史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 平面设计史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 平面设计史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 穆斯林世界的书法艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 穆斯林世界的书法艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。

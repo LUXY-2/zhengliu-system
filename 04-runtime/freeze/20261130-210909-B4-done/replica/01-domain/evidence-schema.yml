@@ -1,0 +1,133 @@
+# 证据契约 v0.1 —— L4/L5/L6 的唯一权威
+# 依据：《知识蒸馏系统搭建手册》§6.1–6.5（9 列、claim_scope 五级、独立性分组、状态派生、判读三件套）
+#       §7.1–7.3（谓词、关系区、关系门禁）
+#
+# 本文件只定义「长什么样」和「怎么算」，不存任何一条具体证据。证据在 03-knowledge/evidence/。
+# 改本文件必须同时改 scripts/status.py 与 scripts/check_pipeline.py，并跑回归。
+
+meta:
+  schema_version: "0.1"
+  updated: "2026-11-30"
+  basis: "手册 §6.1–6.5 / §7.1–7.3"
+  # 手册允许两种做法，本系统先取一种跑通闭环，等你裁决后再改。
+  # 取值写在这里而不是写死在脚本里，避免第二份清单。
+  provisional:
+    P2_columns: "9 列照搬手册，不按 8 类裁剪"
+    P3_claim_id: "稳定序号 clm-<ku-slug>-NN，不随文本变；变更由 fingerprint 拦，不靠改 id"
+    P4_predicates: "先开本章实际用到的 6 个谓词，其余等出现真实边再开"
+
+# ── 一、证据表 9 列（§6.1）────────────────────────────────
+# 存放：03-knowledge/evidence/<type-dir>/<slug>.md，一张卡一个文件，一张 Markdown 表。
+evidence:
+  table_path: "03-knowledge/evidence/<type-dir>/<slug>.md"
+  columns:
+    - key: evidence_id
+      rule: "全局唯一，evd-<slug>-<NNN>，NNN 三位补零"
+    - key: ku_id
+      rule: "被支持的卡，取 03-knowledge/units/<type>/<slug>.md 的 slug"
+    - key: field
+      rule: "证据支撑的字段名；须出现在该卡 field-schema 的字段清单里，或为 public_required"
+    - key: source_id
+      rule: "精确等于该卡 sources[].doc_id，不接受书名、不接受文件名"
+    - key: source_span
+      rule: "可回访粒度：本系统统一用 L<行号> 或 L<a>-L<b>；跨页断裂段加 torn 后缀"
+    - key: original_quote
+      rule: "原书来源必填逐字，脚本回查原文；外部网页按需摘引，不反译"
+    - key: claim_scope
+      rule: "五级之一，见下；不得越级"
+    - key: independence_group
+      rule: "book_<doc_id> / wikimedia / authority_record / scholarly_independent / archive_original / independent_web"
+    - key: accessed_date
+      rule: "外部来源必填；原书来源写 —"
+  cell_na: "—"
+
+# ── 二、claim_scope 五级（§6.2）──────────────────────────
+claim_scope:
+  entity_identity_only: "只证明对象存在／身份"
+  basic_fact: "一个基本事实（年代、地点、材质）"
+  bibliographic_fact: "书目信息"
+  source_claim: "来源里这样说了"
+  interpretive_claim: "解释性主张"
+  ceiling: "单源一律封顶 source_backed，不能越级"
+
+# ── 三、独立性分组（§6.3）────────────────────────────────
+independence_group:
+  patterns: ["book_<doc_id>", "wikimedia", "authority_record", "scholarly_independent", "archive_original", "independent_web"]
+  rule: "同组不算独立第二来源；分组不同也不自动等于独立，须 independence_reviewed"
+
+# ── 四、语义判读三件套（§6.5）────────────────────────────
+review:
+  row_level:
+    path: "03-knowledge/evidence/<type>/<slug>.review.yml"
+    holds: "evidence_id → claim_ids / stance / support_review"
+    stance: [supports, partially_supports, contradicts, context_only]
+  claim_level:
+    path: "03-knowledge/evidence/<type>/<slug>.claims.jsonl"
+    holds: "claim_id → outcome（supported / partial / unsupported / unverifiable）"
+  bundle_level:
+    path: "03-knowledge/evidence/<type>/<slug>.bundles.yml"
+    holds: "claim_id → 多证据合证 + 各自角色"
+  rule: "审阅完成 ≠ 支持成立。partial / unsupported / unverifiable 仍须修订或补证，不许靠删陈述变绿"
+  why_per_card: |
+    三件套按卡拆开，不是按层拆开。一张卡一份文件，原因很实际：
+    全局单文件意味着「写这张卡＝重写所有人的判读」，两张卡并行时后写的赢，前一张的判读静默消失。
+    例外：_relation_reviews.jsonl 保持全局。边天然跨卡（subject 与 object 分属两张卡），
+    拆到卡里必然重复；改为在 index.py --check 里拦重复 edge_id。
+
+claim_outcome:
+  supported: "证据直接支持该陈述"
+  partial: "只支持其中一部分，或需限定条件"
+  unsupported: "证据与陈述不符或反向"
+  unverifiable: "现有来源无法判定（不等于假）"
+
+# ── 五、状态派生（§6.4）──────────────────────────────────
+# 逐陈述 → 证据 → 字段 → 整卡取最低。脚本只算 evidence_status，不写 confidence。
+# confidence 按 field-schema.yml「不由篇幅或来源数派生」处理，status.py 只给建议值，不落盘。
+status:
+  order: ["unverified", "source_backed", "partially_verified", "externally_verified"]
+  rules:
+    - when: "该字段无任何 evidence 行，或对应 claim 为 partial/unsupported/unverifiable"
+      then: unverified
+      why: "缺证据／支持待核／仅模型推断"
+    - when: "有可回访来源、claim 全部 supported、独立分组只有 1 个"
+      then: source_backed
+      why: "单源封顶"
+    - when: "同一陈述有 ≥2 个不同 independence_group 支持，且无未决冲突"
+      then: partially_verified
+      why: "多组独立印证但尚未人工完整核实"
+    - when: "人工完成完整独立核实"
+      then: externally_verified
+      why: "仅人工赋值，脚本永不自动给出"
+  card_level: "取该卡所有字段状态的最低值；无证据表的卡一律 unverified"
+  # 派生范围：只管类型专有字段（9 列表的 field 列取值域）。
+  # 公共元数据（title/type/created/confidence…）是记录属性，不是原书陈述，不参与派生；
+  # 契约外字段（如 movability）不参与派生，单独报出，避免用未批准的字段把状态拖下水。
+  scope: "type_specific_fields_only"
+  # 同一事实的两种记法只取一次证：year 由 date 摘出，不单独取证，状态随源字段。
+  derived_fields:
+    year: date
+  # 字段状态的判定：有值无据、或有 claim 但非 fully supported，都为 unverified。
+  field_state:
+    empty_markers: ["未核对", "不适用", "—", "-", "无"]
+    rule: "空标记不算有值，不进派生；有正值但无 claim，记 unverified 并在报告里点名。"
+  write_back:
+    field: evidence_status
+    marker: "status_source: derived——由 status.py 写入，手写不算"
+
+# ── 六、关系（§7.1–7.3）─────────────────────────────────
+relations:
+  predicates_path: "01-domain/predicates.yml"
+  rule: "未列入谓词表的不许用；domain/range 强制；related_to / associated_with 一律禁止"
+  bidirectional: "双向都要写，机器去重存一条边"
+  gate:
+    path: "03-knowledge/evidence/_relation_reviews.jsonl"
+    required: ["edge_id", "verdict", "reviewed", "basis", "fingerprint"]
+    verdicts: ["supported", "pending", "rejected"]
+    rule: "证据不足保持 pending，不因带引注自动转正"
+
+# ── 七、断言指纹（§7.3「改内容或来源即失效」）────────────
+fingerprint:
+  method: "sha256 前 12 位"
+  claim_input: "claim_text + 排序后的 evidence_ids + ku_id"
+  edge_input: "subject + predicate + object + note"
+  used_by: "check_pipeline.py 检测判读是否过期；不匹配即报「判读引用失效陈述」"

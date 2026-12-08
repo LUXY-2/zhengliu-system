@@ -1,0 +1,45 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: stone-age
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-stone-age-001
+  claim_ids:
+  - clm-stone-age-01
+  - clm-stone-age-02
+  - clm-stone-age-03
+  - clm-stone-age-04
+  - clm-stone-age-11
+  stance: supports
+  support_review: 一句同时给出名称、体系位置（三者之一）、总结者与时间（19 世纪初）；定义只能由此位置推出，原文无独立定义句。上位概念亦由此句成立。
+- evidence_id: evd-stone-age-002
+  claim_ids:
+  - clm-stone-age-05
+  stance: supports
+  support_review: 给的是相对时长（比后两个时代长很多），不是绝对年代；不得据此推算总跨度。
+- evidence_id: evd-stone-age-003
+  claim_ids:
+  - clm-stone-age-06
+  stance: supports
+  support_review: 明示三分及其三项名称，是本卡下位概念的唯一依据。
+- evidence_id: evd-stone-age-004
+  claim_ids:
+  - clm-stone-age-07
+  stance: supports
+  support_review: 原文对年代区间的普适性作出明确限定；这是限定句本身，不是对本卡的否定。
+- evidence_id: evd-stone-age-005
+  claim_ids:
+  - clm-stone-age-08
+  stance: supports
+  support_review: 补足限定的第二面——各地区脱离石器时代的时间不一致。
+- evidence_id: evd-stone-age-006
+  claim_ids:
+  - clm-stone-age-09
+  stance: supports
+  support_review: 只证「结束时间与文明出现大致一致」，未证二者有因果关系。
+- evidence_id: evd-stone-age-007
+  claim_ids:
+  - clm-stone-age-10
+  stance: supports
+  support_review: 原文自带「然而，应该注意到」这一要求注意的语气，限定立场不是本系统外加；本系统只额外把它归属为作者的解释。

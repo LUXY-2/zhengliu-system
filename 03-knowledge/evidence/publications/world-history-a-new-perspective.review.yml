@@ -1,0 +1,18 @@
+meta:
+  ku_id: world-history-a-new-perspective
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-world-history-a-new-perspective-001
+  claim_ids: [clm-world-history-a-new-perspective-01]
+  stance: supports
+  support_review: 原文括注给出英文题名，证译名对应。
+- evidence_id: evd-world-history-a-new-perspective-002
+  claim_ids: [clm-world-history-a-new-perspective-02]
+  stance: supports
+  support_review: 「克莱夫·庞廷（Clive Ponting）」给出作者（庞廷为 reject 对象，仅书目提及，见卡「必须注意」）。
+- evidence_id: evd-world-history-a-new-perspective-003
+  claim_ids: [clm-world-history-a-new-perspective-03, clm-world-history-a-new-perspective-04, clm-world-history-a-new-perspective-05]
+  stance: supports
+  support_review: 参考文献行给出出版社、出版地、出版年三项，本条同证三句。三条同出一行，不构成互证。

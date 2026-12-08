@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch10-arts-and-crafts\\ch10-arts-and-crafts.md",
+  "lines": 624,
+  "sections": 18,
+  "paragraphs": 182,
+  "candidates": 290,
+  "by_kind": {
+    "paren_gloss": 178,
+    "title_quote": 73,
+    "figure_ref": 15,
+    "figure_caption": 14,
+    "credit": 10
+  },
+  "damage": 25,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 24,
+    "R2_struct_heading_midway": 1
+  }
+}

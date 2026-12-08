@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: p-g-de-pater
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-p-g-de-pater-001
+  claim_ids: [clm-p-g-de-pater-01, clm-p-g-de-pater-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

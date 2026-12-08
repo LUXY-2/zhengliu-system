@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: francesc-dassis-gali
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-francesc-dassis-gali-001
+  claim_ids: [clm-francesc-dassis-gali-01, clm-francesc-dassis-gali-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

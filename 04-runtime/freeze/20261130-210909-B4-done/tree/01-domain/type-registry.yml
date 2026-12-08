@@ -1,0 +1,196 @@
+# 知识元类型注册表 v0.2
+# 唯一权威。新增/修改类型只改本文件，不改脚本。
+# 基准：D:/知识库/知识元分析(2)/INFO-KU/知识元内容与字段详细说明.md（8 类）
+# 与 v0.1 的差别：v0.1 按手册切 15 类，本版按基准文档收敛为 8 类，其余 7 类降为候选。
+# status: core（正式可用） / candidate（候选观察，不得用于建卡）
+# provenance 三值：info_ku（基准文档明写）/ external（其他体系明写）/ mine（本人推断）
+
+meta:
+  registry_version: "0.3"
+  updated: "2026-11-30"
+  domain: "设计史（已由第1章实证；8 类不够，缺口另立 gap-register.yml）"
+  basis: "知识元内容与字段详细说明（8 类）"
+  gap_policy: "8 类装不下的对象进 01-domain/gap-register.yml，不进 candidates。candidates 是可能转正的 type，gap 是已确认无位可放的实例集合。"
+  field_schema: "01-domain/field-schema.yml"
+  inherited_from:
+    info_ku: "D:/知识库/知识元分析(2)/INFO-KU（基准，8 类 + 八份示范）"
+    handbook: "D:/知识库/知识蒸馏系统搭建手册(1).md（15 类，仅参考判定顺序与证据观）"
+    pnp_ku: "D:/知识库/知识元分析(2)/PNP-KU（9 类，参考机器数据外置做法）"
+    copys: "D:/知识库/COPYS(1)/knowledge-distillation-workflow（8 类，参考三层架构）"
+  conflict_rule: "与本文件冲突时，类型归属以本文件为准；字段以 field-schema.yml 为准；差异记 adaptation-matrix.md"
+
+types:
+  - code: person
+    zh: 人物
+    en: person
+    question: "X 是谁，做了什么？"
+    test: "可指认到单个自然人，且来源对其有实质陈述"
+    dir: "03-knowledge/units/persons/"
+    status: core
+    section: "§6.1"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "设计史中大量为设计师、工匠、工程师、出版者；职责差异写进 creator／occupation，不拆新类型"
+
+  - code: institution
+    zh: 机构
+    en: institution
+    question: "这个组织是什么？"
+    test: "成员资格由章程／职务／加入程序决定，是集体"
+    dir: "03-knowledge/units/institutions/"
+    status: core
+    section: "§6.2"
+    provenance: info_ku
+    sub_types:
+      - academy
+      - museum
+      - library
+      - archive
+      - university
+      - school
+      - religious-order
+      - confraternity
+      - society
+      - club
+      - publisher
+      - newspaper
+      - firm
+      - bank
+      - research-institute
+      - foundation
+      - salon
+      - other
+    sub_type_provenance: "external（手册 4.3 明列；基准文档未给受控表）"
+    design_note: "设计事务所、工坊、设计院校、行业协会、厂商设计部门均归此类；用 sub_type 区分"
+
+  - code: place
+    zh: 地点
+    en: place
+    question: "这个地理实体在哪？"
+    test: "可说「在……之内」；含区域、城市、遗址、建筑与内部空间"
+    dir: "03-knowledge/units/places/"
+    status: core
+    section: "§6.3"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "建筑与室内空间按 PNP 做法并入 place；基准文档 §6.3 只管地理对象，此合并属本人适配，见 adaptation-matrix"
+
+  - code: work
+    zh: 作品
+    en: work
+    question: "这件东西是什么？"
+    test: "被制作、可移动、可观看或使用"
+    dir: "03-knowledge/units/works/"
+    status: core
+    section: "§6.4"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "设计史主战场：产品、海报、字体、标识、包装、界面、原型均归此类，靠 sub_type 分；方案与成品须分开（instance_boundary）"
+    adapter_risk: "无形服务与纯软件界面不满足「可移动」；见 candidates.service"
+
+  - code: publication
+    zh: 出版物
+    en: publication
+    question: "这部出版／刊行物是什么？"
+    test: "以文本为载体，经刊行或具书目身份（作者、出版者、年份）"
+    dir: "03-knowledge/units/publications/"
+    status: core
+    section: "§6.5"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "设计刊物、年鉴、样本册、竞赛章程、国标文本先归此类；未刊手稿无此身份，见候选 archive"
+
+  - code: term
+    zh: 术语
+    en: term
+    question: "这个词指什么？"
+    test: "研究对象的身份就是该词所指的概念本身，可下定义"
+    dir: "03-knowledge/units/terms/"
+    status: core
+    section: "§6.6"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "风格名、工艺名、职业名、批评概念需先分辨：是词义（term）、是做法（procedure）、还是组织（institution）"
+
+  - code: procedure
+    zh: 工序／方法
+    en: procedure
+    question: "一般怎么做？"
+    test: "可重复执行，有输入、步骤、产出"
+    dir: "03-knowledge/units/procedures/"
+    status: core
+    section: "§6.7"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "工艺、制作流程、设计方法、评价准则都归此类；core 是 operating_mechanism 而非步骤清单"
+
+  - code: event
+    zh: 事件
+    en: event
+    question: "发生了什么？"
+    test: "一次性、有起止时间与参与者"
+    dir: "03-knowledge/units/events/"
+    status: core
+    section: "§6.8"
+    provenance: info_ku
+    sub_types: ["〔待定〕原文未列受控子类"]
+    design_note: "展览、竞赛、评审、发布、停产均归此类；竞赛章程本身另归 publication"
+
+# ── 候选类型：只记录观察，不进判定树，不得用于建卡 ──────────
+# 晋升门槛：≥3 例真实来源反复无处安放，且无法用现有类型的 sub_type 表达。
+candidates:
+  - code: archive
+    zh: 档案／未刊文献
+    provenance: pnp_ku + handbook
+    reason: "8 类基准无此类；手稿、书信、厂档、图纸原件缺书目身份，会被误判为 work 或 publication"
+    pending: "设计史极可能需要；出现第 1 例未刊原件即重议，不等到 3 例"
+  - code: family
+    zh: 家族
+    provenance: pnp_ku
+    reason: "设计世家、匠户、家族工坊的成员资格由亲缘决定，与 institution 不同"
+    pending: "3 例；否则用 institution + 亲属关系承载"
+  - code: standard
+    zh: 标准与规范
+    provenance: mine
+    reason: "国标／行标／企业规范有编号与发布机构，但无个人作者与 ISBN，书目身份不完整"
+    pending: "3 例；先用 publication.sub_type = standard"
+  - code: brand
+    zh: 品牌与识别系统
+    provenance: mine
+    reason: "持续维护的识别系统，既有别于单件作品，也有别于组织"
+    pending: "3 例；先用 work + institution 两端连接"
+  - code: idea
+    zh: 观念
+    provenance: handbook
+    reason: "需一个以上术语才能说清的思想整体；基准 8 类无此类"
+    pending: "基准文档不承认；除非设计理论章节大量出现，否则不启用"
+  - code: material
+    zh: 材料
+    provenance: mine
+    reason: "做材料史时材料是独立对象；否则只作 work／procedure 字段"
+    pending: "仅当第三章出现材料专章"
+  - code: polity
+    zh: 政治主体
+    provenance: handbook
+    reason: "可立法／征税的统治实体；基准 8 类并入 institution"
+    pending: "设计史一般不需要；出现政策史专章再议"
+  - code: culture
+    zh: 文化形态
+    provenance: handbook
+    reason: "弥散共享的运动／传统，如「包豪斯式现代主义」作为风格整体"
+    pending: "先用 term 或 work 集群表达"
+  - code: civilization
+    zh: 文明
+    provenance: handbook
+    reason: "手册有此层级，基准与其他三套体系均无"
+    pending: "设计史粒度下不启用"
+  - code: architecture
+    zh: 建筑
+    provenance: handbook
+    reason: "手册单列；基准并入 place，PNP 亦然"
+    pending: "不启用，用 place.sub_type = building"
+  - code: service
+    zh: 服务与系统
+    provenance: mine
+    reason: "服务设计对象无实体、不可移动，work 的测试语会漏判"
+    pending: "出现第 1 例即重议"

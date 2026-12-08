@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: harry-roneholm
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-harry-roneholm-001
+  claim_ids: [clm-harry-roneholm-01, clm-harry-roneholm-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

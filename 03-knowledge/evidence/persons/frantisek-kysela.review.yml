@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: frantisek-kysela
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-frantisek-kysela-001
+  claim_ids: [clm-frantisek-kysela-01, clm-frantisek-kysela-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

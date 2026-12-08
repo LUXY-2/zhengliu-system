@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: biedermeier
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-biedermeier-001
+  claim_ids: [clm-biedermeier-01, clm-biedermeier-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

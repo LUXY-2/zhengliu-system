@@ -1,0 +1,41 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: olary
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-olary-001
+  claim_ids:
+  - clm-olary-01
+  stance: supports
+  support_review: 译名与括注一对一，无歧义。
+- evidence_id: evd-olary-002
+  claim_ids:
+  - clm-olary-02
+  stance: supports
+  support_review: 「澳大利亚南部」字面给出国别，无需推断。
+- evidence_id: evd-olary-003
+  claim_ids:
+  - clm-olary-03
+  stance: supports
+  support_review: 「南部」是方位，原文未给州或领地，故只记 spatial_scope。
+- evidence_id: evd-olary-004
+  claim_ids:
+  - clm-olary-04
+  stance: supports
+  support_review: 原文以「发现的石刻」提出该地，未描述地貌或遗址形态。「岩石艺术地点」是类型判定，原文措辞只是「地区」。
+- evidence_id: evd-olary-005
+  claim_ids:
+  - clm-olary-05
+  stance: supports
+  support_review: 圆形、轨道形、杯形逐一列举，属原文清单，不是本系统的归纳。三种形状的措辞不得合并成「几何纹样」。
+- evidence_id: evd-olary-006
+  claim_ids:
+  - clm-olary-06
+  stance: supports
+  support_review: 这句的作用是否认独有性，属限定而非补充。若与 005 合并成一条，会被读成「欧莱里的典型形制」，恰是原文要否定的读法。
+- evidence_id: evd-olary-007
+  claim_ids:
+  - clm-olary-07
+  stance: supports
+  support_review: 「更多早期岩石艺术的例子」是原文给它的定位，不含价值评价。

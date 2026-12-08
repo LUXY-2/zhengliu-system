@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: cretan-script
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-cretan-script-001
+  claim_ids: [clm-cretan-script-01, clm-cretan-script-02, clm-cretan-script-03]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

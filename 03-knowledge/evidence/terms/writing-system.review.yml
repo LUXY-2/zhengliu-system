@@ -1,0 +1,18 @@
+meta:
+  ku_id: writing-system
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-writing-system-001
+  claim_ids: [clm-writing-system-01]
+  stance: supports
+  support_review: 「将意义分解为独立的元素」是功能描述的第一步，非形式定义。
+- evidence_id: evd-writing-system-002
+  claim_ids: [clm-writing-system-01]
+  stance: supports
+  support_review: 「灵活地组织起来…涵盖更广」是功能描述的第二步，与 001 合证完整功能。
+- evidence_id: evd-writing-system-003
+  claim_ids: [clm-writing-system-02]
+  stance: supports
+  support_review: 「图片为书写系统铺平了道路」是因果链措辞，非「起源于」。

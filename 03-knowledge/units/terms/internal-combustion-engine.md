@@ -1,0 +1,71 @@
+---
+title: "内燃机"
+name_en: "Internal combustion engine"
+type: term
+sources:
+  - citation: "设计史 第17章 欧美现代设计 (1900—1917)（中译本，MinerU 导出）"
+    location: "L9，第17章 欧美现代设计 (1900—1917)"
+    doc_id: ch17-modern-design-west
+    chapter_id: ch17
+    source_file: 02-sources/ch17-modern-design-west/ch17-modern-design-west.md
+    line_start: 9
+    line_end: 9
+created: 2026-12-07
+updated: 2026-12-07
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-07
+review_due: 2027-06-07
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+# 内燃机
+
+## 定义
+
+内燃机在19世纪末成为汽车批量生产与飞机最初研发的共同技术基础（L9）。
+
+## 原文陈述
+
+- 内燃机的发明促使人类世界迎来了新一轮的技术变革（L9）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| term_original | 内燃机的发明促使人类世界迎来了新一轮的技术变革 | evd-internal-combustion-engine-001 |
+| term_original_language | 未核对 | 原文未给 |
+| term_zh | 未核对 | 原文未给 |
+| academic_translation_status | 未核对 | 原文未给 |
+| definition | 未核对 | 原文未给 |
+| scope_note | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| characteristics | 未核对 | 原文未给 |
+| proposed_by | 未核对 | 原文未给 |
+| proposed_period | 未核对 | 原文未给 |
+| broader_terms | 未核对 | 原文未给 |
+| narrower_terms | 未核对 | 原文未给 |
+| related_terms | 未核对 | 原文未给 |
+| distinctions | 未核对 | 原文未给 |
+| examples | 未核对 | 原文未给 |
+| applications | 未核对 | 原文未给 |
+| theoretical_lineage | 未核对 | 原文未给 |
+| critiques | 未核对 | 原文未给 |
+| historical_context | 未核对 | 原文未给 |
+| reading_method | 未核对 | 原文未给 |
+| source_interpretation | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L9。`consensus: tentative`。

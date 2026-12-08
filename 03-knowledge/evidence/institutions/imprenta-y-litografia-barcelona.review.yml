@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: imprenta-y-litografia-barcelona
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-imprenta-y-litografia-barcelona-001
+  claim_ids: [clm-imprenta-y-litografia-barcelona-01, clm-imprenta-y-litografia-barcelona-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

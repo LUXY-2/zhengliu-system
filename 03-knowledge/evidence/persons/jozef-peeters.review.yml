@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: jozef-peeters
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-jozef-peeters-001
+  claim_ids: [clm-jozef-peeters-01, clm-jozef-peeters-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

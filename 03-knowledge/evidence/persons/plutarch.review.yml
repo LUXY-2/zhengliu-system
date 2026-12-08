@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: plutarch
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-plutarch-001
+  claim_ids: [clm-plutarch-01, clm-plutarch-02, clm-plutarch-03, clm-plutarch-04, clm-plutarch-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

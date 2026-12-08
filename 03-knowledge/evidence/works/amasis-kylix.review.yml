@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: amasis-kylix
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-amasis-kylix-001
+  claim_ids: [clm-amasis-kylix-01, clm-amasis-kylix-02, clm-amasis-kylix-03, clm-amasis-kylix-04, clm-amasis-kylix-05, clm-amasis-kylix-07]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-amasis-kylix-002
+  claim_ids: [clm-amasis-kylix-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

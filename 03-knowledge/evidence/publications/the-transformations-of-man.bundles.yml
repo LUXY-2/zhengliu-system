@@ -1,0 +1,22 @@
+# 组合支持：只属于本卡。
+meta:
+  ku_id: the-transformations-of-man
+  level: bundle_level
+  note: |
+    唯一需要合证的是 key_concepts_introduced——「文明／文化二分」由两句定义合成，
+    单引「文明」一句只是定义文明，单引「文化」一句只是定义文化，都读不出「二分」。
+bundles:
+- claim_id: clm-the-transformations-of-man-07
+  evidence_ids:
+  - evd-the-transformations-of-man-004
+  - evd-the-transformations-of-man-005
+  roles:
+    evd-the-transformations-of-man-004: 文明一侧的定义
+    evd-the-transformations-of-man-005: 文化一侧的定义，且给出时间与载体限定
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: |
+    两句同段相邻，合证只支撑「本章用这两个定义形成对照」，不支撑「芒福德本人称之为二分」——
+    那是本系统的归纳，已在 clm-07 标 interpretive。不提高独立印证度，整卡封顶 source_backed。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: children-science-book-series
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-children-science-book-series-001
+  claim_ids: [clm-children-science-book-series-01, clm-children-science-book-series-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

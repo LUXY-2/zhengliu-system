@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch17-modern-design-west\\ch17-modern-design-west.md",
+  "lines": 1211,
+  "sections": 44,
+  "paragraphs": 321,
+  "candidates": 514,
+  "by_kind": {
+    "paren_gloss": 343,
+    "title_quote": 90,
+    "figure_caption": 27,
+    "figure_ref": 30,
+    "credit": 22,
+    "date_ago": 2
+  },
+  "damage": 48,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 47,
+    "R2_struct_heading_midway": 1
+  }
+}

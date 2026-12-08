@@ -1,0 +1,18 @@
+meta:
+  ku_id: history-of-the-world
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-history-of-the-world-001
+  claim_ids: [clm-history-of-the-world-01]
+  stance: supports
+  support_review: 原文括注作 Historyof the World（缺空格），照录不改。
+- evidence_id: evd-history-of-the-world-002
+  claim_ids: [clm-history-of-the-world-02]
+  stance: supports
+  support_review: 「J. M. 罗伯茨（J. M. Roberts）」给出作者（罗伯茨为 reject 对象）。
+- evidence_id: evd-history-of-the-world-003
+  claim_ids: [clm-history-of-the-world-03, clm-history-of-the-world-04, clm-history-of-the-world-05]
+  stance: supports
+  support_review: 参考文献行给出出版社、出版地、出版年三项，本条同证三句。三条同出一行，不构成互证。

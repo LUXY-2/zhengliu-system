@@ -1,0 +1,18 @@
+meta:
+  ku_id: hunan
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-hunan-001
+  claim_ids: [clm-hunan-01]
+  stance: supports
+  support_review: 原文直接给出中文名「湖南省」，未给英文括注。
+- evidence_id: evd-hunan-002
+  claim_ids: [clm-hunan-02]
+  stance: supports
+  support_review: 「中国南部」直接给出国别。
+- evidence_id: evd-hunan-003
+  claim_ids: [clm-hunan-03]
+  stance: supports
+  support_review: 「发掘出 18,000 年前的陶器碎片」给出出土地身份。

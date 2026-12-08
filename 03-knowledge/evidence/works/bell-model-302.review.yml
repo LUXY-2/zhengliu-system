@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: bell-model-302
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-bell-model-302-001
+  claim_ids: [clm-bell-model-302-01, clm-bell-model-302-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

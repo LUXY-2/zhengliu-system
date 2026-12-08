@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: baron-of-renfrew
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-baron-of-renfrew-001
+  claim_ids: [clm-baron-of-renfrew-01, clm-baron-of-renfrew-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

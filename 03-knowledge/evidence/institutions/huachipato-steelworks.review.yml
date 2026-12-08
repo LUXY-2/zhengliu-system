@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: huachipato-steelworks
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-huachipato-steelworks-001
+  claim_ids: [clm-huachipato-steelworks-01, clm-huachipato-steelworks-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

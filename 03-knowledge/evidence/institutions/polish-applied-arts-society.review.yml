@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: polish-applied-arts-society
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-polish-applied-arts-society-001
+  claim_ids: [clm-polish-applied-arts-society-01, clm-polish-applied-arts-society-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

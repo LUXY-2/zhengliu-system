@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: giuseppe-magagnoli
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-giuseppe-magagnoli-001
+  claim_ids: [clm-giuseppe-magagnoli-01, clm-giuseppe-magagnoli-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

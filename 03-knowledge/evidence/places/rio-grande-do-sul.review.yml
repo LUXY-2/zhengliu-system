@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: rio-grande-do-sul
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-rio-grande-do-sul-001
+  claim_ids: [clm-rio-grande-do-sul-01, clm-rio-grande-do-sul-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

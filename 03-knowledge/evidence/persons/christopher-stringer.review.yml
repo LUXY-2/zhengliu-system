@@ -1,0 +1,14 @@
+meta:
+  ku_id: christopher-stringer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-christopher-stringer-001
+  claim_ids: [clm-christopher-stringer-01]
+  stance: supports
+  support_review: 原文括注给出英文名，证译名对应。
+- evidence_id: evd-christopher-stringer-002
+  claim_ids: [clm-christopher-stringer-02]
+  stance: supports
+  support_review: 「理论得到了最广泛的支持」是原书对其理论受支持程度的陈述，主语「理论」即其走出非洲理论。

@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: linear-b
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-linear-b-001
+  claim_ids: [clm-linear-b-01, clm-linear-b-03, clm-linear-b-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-linear-b-002
+  claim_ids: [clm-linear-b-01, clm-linear-b-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

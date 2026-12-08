@@ -1,0 +1,331 @@
+[
+  {
+    "line": 11,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "0世纪30年代末，扩充军备的决定阻碍他实"
+  },
+  {
+    "line": 27,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "象征。历史学家丹尼斯·道丹（Dennis"
+  },
+  {
+    "line": 85,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "小米切尔·沃福森收藏，83.2.459."
+  },
+  {
+    "line": 116,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "书籍封面中表现得特别明显。亚历山大·罗德"
+  },
+  {
+    "line": 127,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，但他和瑞卡斯也是最早在意大利推动“新版"
+  },
+  {
+    "line": 169,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "和家具装饰的新趋向，不断将他和其他人在新"
+  },
+  {
+    "line": 173,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "23年组织这场盛会以来，为应用艺术的发展"
+  },
+  {
+    "line": 179,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "。菲吉尼和波里尼接受了这个委托，并邀请了"
+  },
+  {
+    "line": 254,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "馏咖啡机最可能是1905年由帕沃尼（La"
+  },
+  {
+    "line": 311,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "尼 / 阿拉米。© DACS 2014."
+  },
+  {
+    "line": 327,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "特工作的文森佐·兰吉雅(Vincenzo"
+  },
+  {
+    "line": 366,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的插画风格，大量使用法国时装画和漫画，推"
+  },
+  {
+    "line": 417,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "世纪20年代这所学校最著名的学生有阿蒂利"
+  },
+  {
+    "line": 511,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Dorland）的柏林首席设计师是赫伯"
+  },
+  {
+    "line": 517,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Leistung. hinter der"
+  },
+  {
+    "line": 521,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s weiß die fachwelt."
+  },
+  {
+    "line": 523,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Sahgebieten bewohrt"
+  },
+  {
+    "line": 527,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ormwillens Der Zeit!"
+  },
+  {
+    "line": 559,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "德国投降后，大众公司彻底重建时才开始再次"
+  },
+  {
+    "line": 570,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "豪斯·德·格鲁特（Breuhaus de"
+  },
+  {
+    "line": 572,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "响了飞艇作为交通工具的可靠性，有效地将跨"
+  },
+  {
+    "line": 624,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "出版业如何为大众教育做出贡献。这面照片拼"
+  },
+  {
+    "line": 633,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "有一切都以新奇的方式展示出来。这些设计使"
+  },
+  {
+    "line": 659,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "主题，但几年后他们决定每一期都设定一个特"
+  },
+  {
+    "line": 664,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " FASCIST BARBARISM.\""
+  },
+  {
+    "line": 709,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "。著名苏联火车设计师L.力比将斯基（L."
+  },
+  {
+    "line": 748,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1）和何塞·斯图尔特·卡瓦海斯（José"
+  },
+  {
+    "line": 886,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lan: Mazzotta, 1982."
+  },
+  {
+    "line": 942,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "on University, 1979."
+  },
+  {
+    "line": 948,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "urin: Einaudi, 2003."
+  },
+  {
+    "line": 979,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Block Gallery, 1992."
+  },
+  {
+    "line": 1035,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "York: Rizzoli, 1988."
+  },
+  {
+    "line": 1059,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ondadori Arte, 1989."
+  },
+  {
+    "line": 1078,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "itori Laterza, 1993."
+  },
+  {
+    "line": 1115,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "A. Bertarelli, 1972."
+  },
+  {
+    "line": 1127,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " NY: Barron's, 2002."
+  },
+  {
+    "line": 1145,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ecta Editrice, 1981."
+  },
+  {
+    "line": 1163,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ": Basic Books, 1972."
+  },
+  {
+    "line": 1181,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "auhaus-Archiv, 1986."
+  },
+  {
+    "line": 1337,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es and Hudson, 1968."
+  },
+  {
+    "line": 1355,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lectors' Club, 1993."
+  },
+  {
+    "line": 1409,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es Beaux-Arts, 1989."
+  },
+  {
+    "line": 1411,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es and Hudson, 1995."
+  },
+  {
+    "line": 1413,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Book Company, 1979."
+  },
+  {
+    "line": 1423,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1991."
+  },
+  {
+    "line": 810,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 120 段正文，疑标题错位插入",
+    "snippet": ""
+  },
+  {
+    "line": 830,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「参考文献」之后仍有 111 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

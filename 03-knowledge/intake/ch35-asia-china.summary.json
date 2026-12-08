@@ -1,0 +1,18 @@
+{
+  "chapter": "02-sources\\ch35-asia-china\\ch35-asia-china.md",
+  "lines": 672,
+  "sections": 25,
+  "paragraphs": 202,
+  "candidates": 234,
+  "by_kind": {
+    "paren_gloss": 124,
+    "title_quote": 86,
+    "figure_ref": 12,
+    "figure_caption": 12
+  },
+  "damage": 16,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 15,
+    "R2_struct_heading_midway": 1
+  }
+}

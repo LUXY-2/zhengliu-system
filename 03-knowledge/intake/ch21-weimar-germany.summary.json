@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch21-weimar-germany\\ch21-weimar-germany.md",
+  "lines": 854,
+  "sections": 22,
+  "paragraphs": 246,
+  "candidates": 339,
+  "by_kind": {
+    "paren_gloss": 176,
+    "title_quote": 95,
+    "figure_ref": 27,
+    "figure_caption": 23,
+    "credit": 17,
+    "date_ago": 1
+  },
+  "damage": 24,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 23,
+    "R2_struct_heading_midway": 1
+  }
+}

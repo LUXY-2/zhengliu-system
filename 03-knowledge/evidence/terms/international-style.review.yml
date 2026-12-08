@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: international-style
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-international-style-001
+  claim_ids: [clm-international-style-01, clm-international-style-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

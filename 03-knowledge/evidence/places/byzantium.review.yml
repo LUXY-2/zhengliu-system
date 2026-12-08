@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: byzantium
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-byzantium-001
+  claim_ids: [clm-byzantium-01, clm-byzantium-02, clm-byzantium-03, clm-byzantium-04, clm-byzantium-05, clm-byzantium-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

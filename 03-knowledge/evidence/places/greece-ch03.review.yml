@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: greece-ch03
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-greece-ch03-001
+  claim_ids: [clm-greece-ch03-01, clm-greece-ch03-03, clm-greece-ch03-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-greece-ch03-002
+  claim_ids: [clm-greece-ch03-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

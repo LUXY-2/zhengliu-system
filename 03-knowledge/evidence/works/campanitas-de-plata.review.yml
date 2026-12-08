@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: campanitas-de-plata
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-campanitas-de-plata-001
+  claim_ids: [clm-campanitas-de-plata-01, clm-campanitas-de-plata-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

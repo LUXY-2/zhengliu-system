@@ -1,0 +1,43 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: out-of-africa
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-out-of-africa-001
+  claim_ids:
+  - clm-out-of-africa-01
+  - clm-out-of-africa-02
+  - clm-out-of-africa-03
+  stance: supports
+  support_review: 括注给出英文名，句中给出中文译名与提出者，是命名层唯一的依据。
+- evidence_id: evd-out-of-africa-002
+  claim_ids:
+  - clm-out-of-africa-04
+  stance: supports
+  support_review: 理论内容的核心句：起源时间与迁出时段是两个分句，判读时不得合并。
+- evidence_id: evd-out-of-africa-003
+  claim_ids:
+  - clm-out-of-africa-05
+  stance: supports
+  support_review: 姓名与理论同现且是所属关系，可作提出者；原文未给提出年份。
+- evidence_id: evd-out-of-africa-004
+  claim_ids:
+  - clm-out-of-africa-06
+  stance: supports
+  support_review: 只证「得到最广泛的支持」这一相对判断，未给支持率或调查数据。
+- evidence_id: evd-out-of-africa-005
+  claim_ids:
+  - clm-out-of-africa-08
+  stance: supports
+  support_review: 对抗理论的内容明确，但原文未给该理论命名；引文照录，不得补专名。
+- evidence_id: evd-out-of-africa-006
+  claim_ids:
+  - clm-out-of-africa-07
+  stance: supports
+  support_review: 说话人是「研究人员」而非斯特林格，故只证「有研究支持该理论」，不证理论本身。
+- evidence_id: evd-out-of-africa-007
+  claim_ids:
+  - clm-out-of-africa-09
+  stance: supports
+  support_review: 研究结论句，含「智人由非洲迁出且未与当地早期物种基因混合」；属研究结论，非理论原文。

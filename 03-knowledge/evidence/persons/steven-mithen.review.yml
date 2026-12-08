@@ -1,0 +1,14 @@
+meta:
+  ku_id: steven-mithen
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-steven-mithen-001
+  claim_ids: [clm-steven-mithen-01]
+  stance: supports
+  support_review: 原文括注给出英文名，证译名对应。
+- evidence_id: evd-steven-mithen-002
+  claim_ids: [clm-steven-mithen-02]
+  stance: supports
+  support_review: 「许多手斧可能具有象征性的目的」是科恩与米森的共同主张，属「认为」类归属。

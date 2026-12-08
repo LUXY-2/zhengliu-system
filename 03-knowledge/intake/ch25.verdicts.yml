@@ -1,0 +1,8033 @@
+# 第25章 中欧和东欧 (1900—1939) 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 本表由 scripts/bulk_chapter.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第25章 中欧和东欧 (1900—1939)
+  source_file: ''
+  source_lines: 1134
+  source_sha256: 468f8d9d36f858e867fccf9c4da80112a713e021287ca811e680cea111b95778
+  judged: '2026-12-08'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: Agent 逐对象判读 368 项 admit；其余 433 项机械候选按类别 reject。引文在生成时逐字校验。
+entries:
+- name: 捷克斯洛伐克
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: &id001
+    geographic_entity: true
+  evidence:
+  - line_start: 7
+    line_end: 7
+    quote: 合并成为捷克斯洛伐克
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 南斯拉夫王国
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 7
+    line_end: 7
+    quote: 南斯拉夫人于1929年创建了由一些完全不同的部分构成的不稳固的南斯拉夫王国
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 应用艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id003
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 19
+    line_end: 19
+    quote: 应用艺术学院（the School of Applied Arts）的学生和教授们
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 朱利叶斯·安布罗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id002
+    single_natural_person: true
+  evidence:
+  - line_start: 19
+    line_end: 19
+    quote: 由朱利叶斯·安布罗斯（Julius Ambrose, 1857—？）领导的纺织部
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 扬·科特拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 21
+    line_end: 21
+    quote: 捷克最有力的维也纳精神传递者也许是建筑师扬·科特拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艾泰尔
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 一个名叫艾泰尔（Artël）的艺术家合作团体的作品
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪谢克·格塞拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 平面设计艺术家弗兰迪谢克·格塞拉（František Kysela, 1881—1941）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚诺斯拉夫·本达
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 亚诺斯拉夫·本达（Jaroslav Benda, 1882—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 捷克工艺美术协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 由杨·科特拉创建的捷克工艺美术协会（Svaz Českého Díla）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 回旋立体主义
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id006
+    word_identity: true
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 当这种被称为回旋立体主义（Rondo-Cubism）的新方法与民族颜色红、白、蓝相混融
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 玛丽·戴茵尼采诺娃
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 47
+    line_end: 47
+    quote: 壁毯由艾泰尔的创建人之一玛丽·戴茵尼采诺娃手工编织
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔泽·普尔克尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 斯洛文尼亚建筑师乔泽·普尔克尼克（Jože Plečnik, 1872—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·加里格·马萨里克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 新任总统托马斯·加里格·马萨里克（Tomáš Garrigue Masaryk）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·德雷霍诺夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 玻璃雕刻专家约瑟夫·德雷霍诺夫斯基（Josef Drahoňovsky, 1877—1938）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海琳娜·约诺娃
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 艾泰尔创始人之一海琳娜·约诺娃
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德夫采勒
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 战争期间捷克最有影响的先锋运动由德夫采勒（Devětsil）协会引领
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡雷尔·泰格
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 其创始人是艺术家、排版家和理论家卡雷尔·泰格（Karel Teige, 1900—1951）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 生活（杂志）
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id004
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 泰格于1922年参与到《生活》（Život）杂志的出版
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 建筑（杂志）
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 泰格成为建筑类杂志《建筑》(Stavba)的编辑
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝德里奇·费因斯坦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 贝德里奇·费因斯坦（Bedrich Feuerstein, 1892—1936）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡尔·霍奇克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 卡尔·霍奇克（Karel Honzik, 1900—1966）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贾罗米尔·克约特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 贾罗米尔·克约特（Jaromir Krejar, 1895—1949）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德夫采勒评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 63
+    line_end: 63
+    quote: 杂志《德夫采勒评论》（Revue Devêtsil）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 左翼文化工作者和知识分子阵营
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 63
+    line_end: 63
+    quote: 左翼文化工作者和知识分子阵营（the Left Front of Cultural Workers and Intellectual）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 最小住宅
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 65
+    line_end: 65
+    quote: 他将自己的许多想法写进在1932年出版的书籍
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉迪斯拉夫·扎克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 捷克斯洛伐克国内拉迪斯拉夫·扎克（Ladislav Žák）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杨·瓦涅克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 82
+    line_end: 82
+    quote: 杨·瓦涅克（Jan Vaněk, 1891—1962）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工业化艺术工厂UP
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 82
+    line_end: 82
+    quote: 即工业化艺术工厂UP
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈那·库切诺娃·亚维斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 82
+    line_end: 82
+    quote: 哈那·库切诺娃·亚维斯卡（Hana Kučerová Záveská, 1885—1940）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 房屋文化
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 82
+    line_end: 82
+    quote: 瓦涅克在1923年和1924年出版了杂志《房屋文化》（Bytová kultura）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利·哈拉巴拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 亨利·哈拉巴拉（Jindřich Halabala, 1903—1978）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼·奈忍
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 安东尼·奈忍（Antonin Heythum,
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 图跟哈特别墅
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id005
+    made_artifact: true
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 密斯·凡·德·罗于1932年在布尔诺为图跟哈特别墅（Villa Tugendhat）设计的钢制皮革餐椅
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 美丽家装
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 专注于品质设计的零售商店美丽家装（Krasnajizba）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布拉格出版社合作工坊
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 隶属于布拉格出版社合作工坊（Družstevní práce）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉迪斯拉夫·苏特纳尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 平面设计师拉迪斯拉夫·苏特纳尔（Ladislav Sutnar, 1897—1976）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 路德维卡·史密柯瓦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 108
+    line_end: 108
+    quote: 路德维卡·史密柯瓦（Ludvika Smrčková, 1903—1991）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博米尔·胡斯尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 108
+    line_end: 108
+    quote: 博米尔·胡斯尼克（Bohumil Južnič, 1895—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼·凯博尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 108
+    line_end: 108
+    quote: 安东尼·凯博尔（Antonin Kybal, 1901—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米洛斯拉夫·普罗科普
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 照明设计师米洛斯拉夫·普罗科普（Miloslav Prokop, 1896—1954）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 因瓦乌德
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 为玻璃公司因瓦乌德（Inwald）设计的
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·萨德克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 112
+    line_end: 112
+    quote: 实验摄影师约瑟夫·萨德克（Josef Sudek, 1896—1976）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴塔鞋业
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 114
+    line_end: 114
+    quote: 由托马斯·巴塔（Tomáš Bata）管理的巴塔鞋业（the Bata Shoe Works）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·巴塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 114
+    line_end: 114
+    quote: 由托马斯·巴塔（Tomáš Bata）管理
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 路德维克·凯斯拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 建筑师路德维克·凯斯拉（Ludvik Kysela, 1893—1960）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪塞克·利迪亚·加赫拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 弗兰迪塞克·利迪亚·加赫拉（František Lydia Gahura, 1891—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 兹林
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 关于建设巴塔自己的小镇兹林（Zlin）的计划
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰那·斯马特克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 艺术家弗兰那·斯马特克（Frána Smatek, 1899—1978）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杨·巴塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 他同父异母/同母异父的兄弟杨·巴塔（Jan Bata）接管了公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕威尔·海德里奇卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 专业的广告摄影师帕威尔·海德里奇卡（Pavel Hrdlička, 1911—1994）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚历山德·哈肯史密德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 因实验摄影而闻名的亚历山德·哈肯史密德（Alexander Hackenschmied, 1907—2004）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴塔电影工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 公司成立了巴塔电影工作室以制作广告片
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布拉迪斯拉发应用艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 在布拉迪斯拉发的应用艺术学院拥有最雄厚的势力
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·维德拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 画家和艺术史学家约瑟夫·维德拉（Josef Vydra, 1884—1959年）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鲁铎维特·弗拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 画家鲁铎维特·弗拉（Ludovit Fulla, 1902—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 尼古拉斯·加兰达
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 尼古拉斯·加兰达（Mikuláš Galanda, 1895—1938）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 茱莉亚·哈罗瓦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 陶瓷艺术家茱莉亚·哈罗瓦（Júlia Horová, 1906—1978）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪赛克·马里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 纺织设计师弗兰迪赛克·马里（František Maly, 1900—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪赛克·图斯塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 建筑师弗兰迪赛克·图斯塔（František Tröster, 1904—1968）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加罗米·冯柯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 摄影师加罗米·冯柯（Jaromír Funke, 1896—1945）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 登涅克·罗斯曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 平面设计师登涅克·罗斯曼（Zdeněk Rossman, 1905—1984）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡罗尔·普利斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 在卡罗尔·普利斯卡（Karol Plicka, 1894—1987）的指导下学校又成立了电影学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 桑德里克
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 135
+    line_end: 135
+    quote: 其中一些产品由桑德里克（Sandrik）公司销售
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳林与克里门特
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 制造自行车的劳林与克里门特公司（Laurin & Klement）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃驱尔特
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 劳林与克里门特公司于1905年推出的第一款汽车沃驱尔特（Voiturette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯柯达大众
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔特拉
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 143
+    line_end: 143
+    quote: 1919年，中欧第一家汽车制造商内瑟尔斯铎·沃根博公司（Nesselsdorfer Wagenbau-Fabriksgesellschaft）更名为塔特拉
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔特拉11
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 143
+    line_end: 143
+    quote: 并设计了塔特拉11（Tarta 11）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔特拉77
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 并于1933年推出的塔特拉77是一个重大突破
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔特拉97
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 流线型塔特拉97在1939年德 国人占领捷克斯洛伐克之后便停止了生产
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔特拉V570
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 那是一张小型汽车塔特拉V570的平面图
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费迪南德·保时捷
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 因为希特勒（Hitler）认为它与大众汽车（Volksagen）中费迪南德·保时捷（Ferdinand Porsche）的设计太过相似
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 美丽图书运动
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 美丽图书运动（The Book Beautiful movement）是对量产书籍设计的回应
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃杰克·派西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 运动的领导者之一沃杰克·派西（Vojtěch Preissig, 1873—1944）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 派西古字体
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 169
+    line_end: 169
+    quote: 最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体（Preissig Antikva）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪谢克·比拉克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: 弗兰迪谢克·比拉克（František Bílak, 1872—1941）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 道路
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: 在1909年出版的《道路》（Cesta）一书中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·瓦萨尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: 约瑟夫·瓦萨尔（Josef Váchal, 1884—1869）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯拉夫史诗
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 183
+    line_end: 183
+    quote: 被称为斯拉夫史诗（Slav Epic）的组画
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·恰佩克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 约瑟夫·恰佩克（Josef Capek, 1887—1945）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉米·德雷曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 吉米·德雷曼（Jiri Dréman, 1892—1946）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉日·克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 吉日·克（Jiri Kroha, 1893—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦萨夫·斯帕拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 瓦萨夫·斯帕拉（Václav Špálá, 1893—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 六月
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 于1918年为小型文艺刊物《六月》（Červen）设计的海报
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡雷尔·恰佩克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 他的兄弟卡雷尔·恰佩克（Karel Čapek）是话剧《罗梭的万能工人》（R.U.R）的作者
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗梭的万能工人
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: 话剧《罗梭的万能工人》（R.U.R）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 汉斯·杰克什
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 187
+    line_end: 187
+    quote: 汉斯·杰克什（Hans Jakesch, 生卒不详）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华·米伦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 187
+    line_end: 187
+    quote: 爱德华·米伦（Eduard Milén, 1891—1976）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦萨夫·克里马涅
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 瓦萨夫·克里马涅（Václav Klimánek，1892—？）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱奥·埃尔布鲁恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 莱奥·埃尔布鲁恩（Leo Heilbrun，生卒不详）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃米尔·韦斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 埃米尔·韦斯（Emil Weiss，1896—1964）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 日登涅克·里克尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 日登涅克·里克尔（Zdeněk Rykr, 1900—1940）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥尔德里奇·门哈特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 门哈特古体
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 门哈特罗马
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 195
+    line_end: 195
+    quote: 为其后续设计的门哈特罗马（Menhart Roman）字体
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 诗学主义
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 199
+    line_end: 199
+    quote: 泰格于1924年将这种理念融入他包含社会与审美两个维度的诗学主义（Poetism）理论中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 图片诗
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 199
+    line_end: 199
+    quote: 他支持图片诗（obrazové básně）的发展
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 韦杰斯拉夫·勒斯瓦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 诗人韦杰斯拉夫·勒斯瓦（Vitěslav Nezval, 1900—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 扬诺斯拉夫·赛伊冯特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 扬诺斯拉夫·赛伊冯特（Jaroslav Seifert, 1901—1986）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 康斯坦丁·比伯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 康斯坦丁·比伯（Konstantin Biebl, 1898—1951）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥达卡·马克韦奇卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 德夫采勒成员奥达卡·马克韦奇卡（Otakar Mrkvička, 1898—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 茵迪奇·德勒斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 茵迪奇·德勒斯基（Jindřich Štyrsky）为勒斯瓦的诗和散文《哑剧》（Pantomima）设计的封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哑剧
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 勒斯瓦的诗和散文《哑剧》（Pantomima）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 无线电波
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 泰格与赛伊冯特合作出版了诗集《无线电波》（Navjnach TSF）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 字母表
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 在勒斯瓦1926年的诗集《字母表》（Abeceda）中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 妙卡·梅尔诺娃
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 舞者妙卡·梅尔诺娃（Milča Mayerová）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 版饰图像
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 泰格将这种装饰字和摄影图片相结合的形式称为
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 人工主义
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 提出了一种新的美学理论——人工主义（Artificialism）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布拉格超现实主义团体
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 1934年，施德斯基、托恩和泰格成为新成立的布拉格超现实主义团体的成员
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 托恩（又名玛丽亚·切米诺娃）（Toyen，又名 Marie Čermínová, 1902—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·西玛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 约瑟夫·西玛（Josef Šíma, 1881—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰迪谢克·慕思卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 弗兰迪谢克·慕思卡（František Muzika, 1900—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维特·欧博特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 维特·欧博特（Vít Obrtel, 1901—1988）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 扬·弗洛米克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 扬·弗洛米克（Jan Fromek）为其负责人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 欧德恩
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 欧德恩是德夫采勒主要的出版商
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 国家平面设计艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 237
+    line_end: 237
+    quote: 1932年，苏特纳尔成为国家平面设计艺术学院（State School of Graphic Art）的院长
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥古斯丁·西克尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 239
+    line_end: 239
+    quote: 绘画教授奥古斯丁·西克尔（Augustin Tschinkel, 1905—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 符号、迷、字母
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 241
+    line_end: 241
+    quote: 名为《符号、迷、字母》（Symbol, Rebus, Pismeno）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 看照片表面
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 241
+    line_end: 241
+    quote: 国家平面艺术学院出版《看照片表面》（Fotografie vidi povrch）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艺术尝试
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 243
+    line_end: 243
+    quote: 该组织将其杂志的名称改为《艺术尝试》(Vytvarnesnahy)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴巴安居展
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: &id007
+    one_time_occurrence: true
+  evidence:
+  - line_start: 247
+    line_end: 247
+    quote: 巴巴安居展是艺术和工艺协会一个雄心勃勃的项目
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 最小的房子
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 249
+    line_end: 249
+    quote: 他与人合作书籍《最小的房子》（Nejmenši Düm）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 为了生活
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 苏特纳尔又重新设计了《为了生活》的封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 全景DP
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 苏特纳尔汇集了几个早期的出版物以形成《全景DP》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安东尼·佩尔克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 艺术家安东尼·佩尔克（Antonin Pelc 1895—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 区域
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 他在1924年到1926年间为该分会出版的杂志《区域》（Pásmo）设计布局
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 队列
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 为分会1927年出版的文化选集《队列》（Fronta）设计了大胆的封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 广告中的文字与图片
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 他出版了一本重要的书，《广告中的文字与图片》（Lettering and Photography in Advertising）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊曼纽尔·赫尔贝克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 伊曼纽尔·赫尔贝克（Emanuel Hrbek, 1897—1975）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡雷尔·诺瓦克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 卡雷尔·诺瓦克（Karel Novák, 1875—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 雅罗斯拉夫·罗斯勒
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 雅罗斯拉夫·罗斯勒（Jaroslav Rössler, 1902—1990）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博米尔·斯塔斯特尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 博米尔·斯塔斯特尼（Bohumil Št’astny, 1905—1991）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦克拉维·吉鲁
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 瓦克拉维·吉鲁（Václav Jírů, 1910—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿伯特·伦杰·帕茨西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 萨德克为美丽的吉兹巴画廊进行的实验性工作是艾伯特·伦杰·帕茨西（Albert Renger-Patzsch）和沃尔特·比特汉斯（Walter Peterhans）德语广告摄影的先驱
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·毕苏斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 约瑟夫·毕苏斯基（Józef Piłsudski）将军接管政权
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿德里安·巴拉涅茨基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 292
+    line_end: 292
+    quote: 波兰人阿德里安·巴拉涅茨基（Adrjan Baraniecki, 1828—1891）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工业博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 292
+    line_end: 292
+    quote: 他决定用市长提供的资金建立工业博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔迪厄斯·斯特里纳斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 建筑师塔迪厄斯·斯特里纳斯基（Tadeusz Stryjeński, 1849—1943）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯坦尼斯拉夫·维特凯维奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 作家兼艺术家兼艺术评论家斯坦尼斯拉夫·维特凯维奇（Stanisław Witkiewicz, 1851—1915）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 扎科帕内风格
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 开始诠释自己对乍科帕内风格的理解
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 扎科帕内
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 居住在塔特拉山脚下乍科帕内（Zakopane）地区的高山族人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 波兰应用艺术学会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 他们在1901年成立波兰应用艺术学会（Towarzystwo Polska Sztuka Stosowana）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡罗尔·蒂奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 艺术家卡罗尔·蒂奇（Karol Tichy, 1871—1939）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯坦尼斯拉夫·维斯彼斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 斯坦尼斯拉夫·维斯彼斯基（Stanisław Wyspiański, 1869—1907）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杨·斯特普克斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 雕塑家杨·斯特普克斯基（Jan Szczepkowski, 1878—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·柴可夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 建筑师约瑟夫·柴可夫斯基（Józef Czajkowski, 1872—1947）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克拉科夫工作坊
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 308
+    line_end: 308
+    quote: 一些协会成员同他们的同事组成了克拉科夫工作坊（Warsztaty Krakówskie）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 华沙美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: 与在克拉科夫的各种工艺协会和研讨会齐头并进的是华沙美术学院的创立和发展
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 和谐
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 成立新的合作工作坊，命名为“和谐”（Lad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡罗尔·斯特列斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 318
+    line_end: 318
+    quote: 由卡罗尔·斯特列斯基（Karol Stryjeński, 1887—1932）设计的重型木质乡村长椅
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 左菲亚·斯特列斯嘉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 318
+    line_end: 318
+    quote: 他的妻子，左菲亚·斯特列斯嘉（Zofia Stryjeńska, 1891—1976）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃杰赫·亚斯杰博斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 沃杰赫·亚斯杰博斯基（Wojciech Jastrzębowski, 1884—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿道夫·瑟斯加夫·沃夫斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 326
+    line_end: 326
+    quote: 建筑师阿道夫·瑟斯加夫·沃夫斯（Adolf Szyszko-
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊格纳齐·莫希奇茨基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 326
+    line_end: 326
+    quote: 国家总统伊格纳齐·莫希奇茨基（Ignacy Mościcki）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡拉德·亚努斯凯维奇公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 328
+    line_end: 328
+    quote: 由生产了一些这样的家具的卡拉德·亚努斯凯维奇公司（Konrad Jarnuszkiewicz）定制
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦德斯拉夫·斯高切拉斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 330
+    line_end: 330
+    quote: 瓦德斯拉夫·斯高切拉斯（Władysław Skoczylas, 1883—1934）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艺术促进学会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 330
+    line_end: 330
+    quote: 进而成为艺术促进学会的主席
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 方块
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 并推出一本名叫《方块》（Blok）的杂志
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦德斯拉夫·歇米斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 瓦德斯拉夫·歇米斯基（Władysław Strzemiński, 1893—1952）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡达热娜·卡波洛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 他的妻子卡达热娜·卡波洛（Katarzyna Kobro, 1898—1951）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米谢斯拉夫·斯杜卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 米谢斯拉夫·斯杜卡（Mieczysław Szczuka, 1898—1927）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨瑞克·斯塔夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 亨瑞克·斯塔夫斯基（Henryk Stażewski, 1894—1988）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 特蕾莎·阿诺尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 特蕾莎·阿诺尔（Teresa Żarnower, 1895—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 联合
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 349
+    line_end: 349
+    quote: 一个基于斯塔夫斯基的联合（Unizm）理论
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现在
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 355
+    line_end: 355
+    quote: 新杂志《现在》（Praesens）与《方块》的灭亡几乎同时出现
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯奇蒙·西库斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 355
+    line_end: 355
+    quote: 建筑师斯奇蒙·西库斯（Szymon Syrkus, 1893—1964）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯坦尼斯洛·布鲁卡尔斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 359
+    line_end: 359
+    quote: 建筑师斯坦尼斯洛·布鲁卡尔斯基（Stanisrabr Brukalski, 1894—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 芭芭拉·布鲁卡尔斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 359
+    line_end: 359
+    quote: 他的妻子芭芭拉·布鲁卡尔斯卡（Barbara Brukalska, 1899—1980）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯德凡·西尼基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 363
+    line_end: 363
+    quote: 建筑师斯德凡·西尼基（Stefan Sienicki, 1897—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 华沙理工学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 353
+    line_end: 353
+    quote: 他同来自华沙理工学院的数位教授合作办展
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 电力公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 367
+    line_end: 367
+    quote: 无线电制造商电力（Elektrit）公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: CWS T-1
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 369
+    line_end: 369
+    quote: CWS T-1，于1928年首次生产
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Pm36
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 369
+    line_end: 369
+    quote: 更持久的是流线型铁路发动机，被称为Pm36
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡西米尔·泽布鲁斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 369
+    line_end: 369
+    quote: 壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: M/S毕苏斯基
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 制造两艘远洋舰，M/S毕苏斯基和M/S巴托（Batory）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: M/S巴托
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: M/S毕苏斯基和M/S巴托（Batory）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 特尔多拉·埃克森托维斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克拉科夫艺术协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 为克拉科夫艺术协会（Sztuka）设计的海报
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·墨赫夫尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 约瑟夫·墨赫夫尔（Józef Mehoffer, 1869—1946）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡罗尔·弗雷兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 卡罗尔·弗雷兹（Karol Frycz, 1877—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瑟格蒙特·卡米斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 383
+    line_end: 383
+    quote: 瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃德蒙德·巴特洛米切克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 383
+    line_end: 383
+    quote: 埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔迪乌斯·格诺夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: 塔迪乌斯·格诺夫斯基（Tadeusz Gronowski, 1894—1990）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 耶日·格尔巴德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: 耶日·格尔巴德（Jerzy Gelbard, 1894—1944）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海报工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: 共同创立了波兰第一个广告工作室“海报”（Plakat）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: LOT
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 389
+    line_end: 389
+    quote: 他还帮助推进波兰国家航空公司LOT的启用，由民航运输部于1928年建立
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯蒂芬·欧切斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 391
+    line_end: 391
+    quote: 斯蒂芬·欧切斯基（Stefan Osiecki, 1902—1939）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿达姆·博贝斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 391
+    line_end: 391
+    quote: 阿达姆·博贝斯基（Adam Bowbelski, 1903—1968）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马切·诺维斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 391
+    line_end: 391
+    quote: 马切·诺维斯基（Maciej Nowicki, 1910—1951）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯坦尼斯拉瓦·桑德斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 391
+    line_end: 391
+    quote: 斯坦尼斯拉瓦·桑德斯卡（Stanisława Sandecka, 1912—？）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 玛瑞恩·瓦伦诺维奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 391
+    line_end: 391
+    quote: 玛瑞恩·瓦伦诺维奇（Marian Walentynowicz, 1896—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华德·曼提夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 395
+    line_end: 395
+    quote: 爱德华德·曼提夫（Edward Manteuffel, 1908—1941）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安托尼·瓦沃德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 395
+    line_end: 395
+    quote: 安托尼·瓦沃德（Antoni Wajwód, 1905—1944）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚德维嘉·华德奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 395
+    line_end: 395
+    quote: 亚德维嘉·华德奇（Jadwiga Hładki, 1904—1044）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海鸥工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 395
+    line_end: 395
+    quote: 这三个人组成了一个工作室“海鸥”（Mewa）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯特凡·诺布林
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 397
+    line_end: 397
+    quote: 斯特凡·诺布林（Stefan Norblin, 1892—1939）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔迪乌斯·特列克斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 407
+    line_end: 407
+    quote: 塔迪乌斯·特列克斯基（Tadeusz Trepkowski, 1914—1954）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: KAGR
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 409
+    line_end: 409
+    quote: 组成了平面广告艺术家圈（KAGR）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿达姆·耶瑟·博达夫斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 411
+    line_end: 411
+    quote: 阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski, 1881—1952）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博达夫斯基古字体
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 411
+    line_end: 411
+    quote: 在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿列克桑德·沃特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 413
+    line_end: 413
+    quote: 阿列克桑德·沃特（Aleksander Wat, 1900—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿纳托尔·斯特恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 413
+    line_end: 413
+    quote: 阿纳托尔·斯特恩（Anatol Stern, 1899—1968）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布鲁诺·杰西斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 425
+    line_end: 425
+    quote: 诗人布鲁诺·杰西斯基（Bruno Jasieński, 1901—1939）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胃里的刀
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 425
+    line_end: 425
+    quote: 最后一个重要的未来主义出版物是《胃里的刀》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 广告机械师
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 427
+    line_end: 427
+    quote: 合作创办了广告代理公司，名为“广告机械师”（Reklama Mechano）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利克·贝勒维
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 427
+    line_end: 427
+    quote: 艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Mechno-Faktur
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 427
+    line_end: 427
+    quote: 他称之为Mechno-Faktur
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 地球左边
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 441
+    line_end: 441
+    quote: 他们联合出版诗集《地球左边》，采用米谢斯拉夫·斯杜卡的摄影封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 欧洲（诗集）
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 445
+    line_end: 445
+    quote: 斯杜卡为阿列克桑德·斯特恩的另一首诗《欧洲》（Europa）制作了图片插图
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大赦政治犯
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 445
+    line_end: 445
+    quote: 正如他为1926年的海报《大赦政治犯》（Amnesty for Political Prisoners）所设计的那样
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米切斯拉夫·博曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 447
+    line_end: 447
+    quote: 米切斯拉夫·博曼（Mieczysław Berman, 1903—1975）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 私人观点
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 456
+    line_end: 456
+    quote: 1931年到1934年，布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡斯米尔斯·珀斯德奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: SPAF
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 一起创立了克拉科夫工作室（SPAF）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 掌舵
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 460
+    line_end: 460
+    quote: 他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔迪乌斯·派佩尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 460
+    line_end: 460
+    quote: 由诗人塔迪乌斯·派佩尔（Tadeusz Peiper, 1891—1969）创立
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 尤利安·普瑟博斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 尤利安·普瑟博斯（Julian Przyboś）的诗集
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 来自上方
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 对于普瑟博斯的晚期诗集作品《来自上方》（Z Ponad）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 革命艺术家协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 473
+    line_end: 473
+    quote: 由革命艺术家协会（a.r.）的一个前卫团体所出版
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗兹现代艺术博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 475
+    line_end: 475
+    quote: 他们取得的主要成就是在罗兹建立了现代艺术博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 广告设计的原则
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 486
+    line_end: 486
+    quote: 斯塔夫斯基自己排版的书《广告设计的原则》（Zasady Kompozycji Reklamowej）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 红色维也纳
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 494
+    line_end: 494
+    quote: 这座城市被称为“红色维也纳”
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡尔·马克思大院
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 498
+    line_end: 498
+    quote: 卡尔·马克思大院（Karl Marx Hof）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大杜鹃
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 502
+    line_end: 502
+    quote: 《大杜鹃》（Der Kuckuck）是画报杂志之一
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 社会经济博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 506
+    line_end: 506
+    quote: 建造它的目的是通过图表和画报来宣传关于经济和社会现象的资讯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马里·瑞德麦斯特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 510
+    line_end: 510
+    quote: 马里·瑞德麦斯特（Marie Reidemeister, 1898—1986）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉尔德·安茨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 510
+    line_end: 510
+    quote: 纽拉特聘请德国艺术家吉尔德·安茨（Gerd Arntz, 1902—1988）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 社会和经济地图集
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 523
+    line_end: 523
+    quote: 1930年出版了《阿特拉斯的社会与经济》（Society and Economy Atlas）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达戈贝特·佩奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 531
+    line_end: 531
+    quote: 达戈贝特·贝奇（Dagobert Peche, 1887—1923）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 燃烧的树丛
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 533
+    line_end: 533
+    quote: 他将他的想法表达在一本名叫《燃烧的树丛》的书中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 玛丽亚·利卡斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 535
+    line_end: 535
+    quote: 玛丽亚·利卡斯（Maria Likarz, 1893—1956）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 玛尔德·福格
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 535
+    line_end: 535
+    quote: 玛尔德·福格（Mathilde Flögl, 1893—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 房子和花园工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 537
+    line_end: 537
+    quote: 房子和花园工作室（Haus & Garten）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·弗兰克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 537
+    line_end: 537
+    quote: 由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥斯卡·乌拉奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 537
+    line_end: 537
+    quote: 奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科恩·慕达斯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 543
+    line_end: 543
+    quote: 索耐特加入了世界最大的家具企业集团科恩·慕达斯(Kohn-Mundus)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥地利制造联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 553
+    line_end: 553
+    quote: 奥地利制造联盟是其在德国母公司的一个分支协会，成立于1912年
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡戈·哈林
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 来自德国的胡戈·哈林（Hugo Häring, 1882—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 理查德·纽特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 理查德·纽特（Richard Neutra, 1892—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科洛·莫泽
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 科洛·莫泽（Kolo Moser）和阿尔弗瑞德·罗拉（Alfred Roller）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿尔弗瑞德·罗拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 科洛·莫泽（Kolo Moser）和阿尔弗瑞德·罗拉（Alfred Roller）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝尔德·洛夫勒
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 贝尔德·洛夫勒（Berthold Löffler, 1874—1960）定义了战争前维也纳的视觉风格
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维也纳集团
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 他创立了一支名为维也纳集团的设计师队伍
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赫尔曼·科塞尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 赫尔曼·科塞尔（Herman Kosel, 1896—1983）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗尔夫·弗雷
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 罗尔夫·弗雷（Rolf Frey）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维也纳的海报艺术
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 577
+    line_end: 577
+    quote: 一本书名为《维也纳的海报艺术》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海因里希·布莱克纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 588
+    line_end: 588
+    quote: 海因里希·布莱克纳（Heinrich Blechner, 1895—1983）为奥多尔漱口水（Odol mouthwash）设计的海报
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿列克桑德·耶克萨斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 588
+    line_end: 588
+    quote: 阿列克桑德·耶克萨斯（Alexander Exax, 1896—1994）为斯太尔滚珠轴承设计的海报
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 汉斯·瓦古拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 588
+    line_end: 588
+    quote: 汉斯·瓦古拉（Hans Wagula, 1894—1964）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·宾德尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 590
+    line_end: 590
+    quote: 最重要的商业艺术家是约瑟夫·宾德尔（Josef Binder, 1898—1972）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 麦尔咖啡海报
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 592
+    line_end: 592
+    quote: 这幅海报的名字是Meinl moor
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥托·厄克辛尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 592
+    line_end: 592
+    quote: 奥托·厄克辛尔（Otto Exinger, 1897—1957）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伊斯·咖戈
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 594
+    line_end: 594
+    quote: 罗伊斯·咖戈（Lois Gaigg）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥地利平面设计师联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 596
+    line_end: 596
+    quote: 许多人加入了奥地利平面设计师联盟（the Bund Österreichischer Gebrauchsgraphiker）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米克洛什·霍尔蒂
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 议会选举海军上将米克洛什·霍尔蒂（Miklós Horthy）作为摄政无限期的摄政王
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝拉·库恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 任命了贝拉·库恩（BéLa Kun）做短暂的共产党共和国的领导人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 特里亚农条约
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 600
+    line_end: 600
+    quote: 由于在1920年与西方列强签署的特里亚农条约
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 匈牙利质量工作协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 606
+    line_end: 606
+    quote: 在1913年成立的匈牙利质量工作协会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥多·莱克纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 606
+    line_end: 606
+    quote: 匈牙利领导新艺术运动的建筑师奥多·莱克纳（Ödon Lechner, 1845—1945）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔赛夫·瓦戈
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 606
+    line_end: 606
+    quote: 乔赛夫·瓦戈（József Vago, 1877—1947）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉齐斯·克兹玛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 606
+    line_end: 606
+    quote: 拉齐斯·克兹玛（Lajos Kozma, 1884—1948）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·克森卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 608
+    line_end: 608
+    quote: 由机械师和发明家约翰·克森卡（János Csonka, 1852—1939）设计的发动机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: MARTA
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 608
+    line_end: 608
+    quote: 由MARTA匈牙利汽车有限公司生产的“匈牙利制造”的汽车
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 桑德·布赫瓦尔德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 610
+    line_end: 610
+    quote: 桑德·布赫瓦尔德（Sándor Buchwald, 1837—1919）生产了简单的折叠椅和桌子
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西方
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 614
+    line_end: 614
+    quote: 文学杂志《西方》（Nyugat），成立于1908年
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃勒克·法拉斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 614
+    line_end: 614
+    quote: 埃勒克·法拉斯（Elek Falus, 1884—1950）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿帕德·巴西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 616
+    line_end: 616
+    quote: 阿帕德·巴西（Árpád Basch, 1873—1944）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格萨·法拉格
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 616
+    line_end: 616
+    quote: 格萨·法拉格（Géza Faragó, 1877—1928）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 桑德·波特尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 622
+    line_end: 622
+    quote: 桑德·波特尼克（Sándor Bortnyik，1893—1976）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 慕黑
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 622
+    line_end: 622
+    quote: 创立了一所小学校“慕黑”（Mühely）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔治·卡佩斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 622
+    line_end: 622
+    quote: 乔治·卡佩斯（Gyorgy Kepes，1906—2001）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维克托·瓦萨雷里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 622
+    line_end: 622
+    quote: 画家维克托·瓦萨雷里（Victor Vasarely）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 使徒药房
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 624
+    line_end: 624
+    quote: 1929年他的使徒药房（Apostol Pharmacy）设计
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克兹玛巴洛克
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 624
+    line_end: 624
+    quote: 一位评论家称他将曲线巴洛克元素和精致的民间艺术混合为“克兹玛巴洛克”（Kozma Baroque）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 凯托·鲁凯茨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 624
+    line_end: 624
+    quote: 凯托·鲁凯茨（Kató Lukáts, 1900—1990）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 林格尔家具厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 626
+    line_end: 626
+    quote: 卡洛琳（Károly）和亚诺斯·林格尔（János Lingel）经营的家具厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Varia
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 626
+    line_end: 626
+    quote: 以Varia为名，它们的生产线包括14种类型的模块化单元
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 空间与形式
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 628
+    line_end: 628
+    quote: 进步性的建筑和设计杂志《空间与形式》（Térés Forma）诞生
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 匈牙利制造联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 这个组织以其另一个名字更为人所知，匈牙利制造联盟
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 法卡斯·莫奈尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 建筑师法卡斯·莫奈尔（FarkasMolnár, 1897—1945）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格萨·戈卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 陶瓷艺术家格萨·戈卡（Géza Gorka, 1894—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安娜·莱斯兹纳伊
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 画家安娜·莱斯兹纳伊（Anna Lesznai, 1885—1956）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米尔·卡特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 以及出版商米尔·卡特（Imre Kner, 1890—1945）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米兰三年展
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 例如1933年的米兰三年展和1937年的巴黎世界博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Orion 电气公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 638
+    line_end: 638
+    quote: 无线电领先制造商Orion电气公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·波特尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 638
+    line_end: 638
+    quote: 约瑟夫·波特尼克（József Bottlik, 1897—1984）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 笛兹索·博扎
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 638
+    line_end: 638
+    quote: 飞利浦在匈牙利的首席设计师是笛兹索·博扎（Dezsö Bozzay, 1912—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: MAG
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 由MAG公司在1911年至1934年制造的汽车
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 耶鲁·费什
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 640
+    line_end: 640
+    quote: 耶鲁·费什（Jenő Fejes, 1877—1952）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡曼·康多
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 642
+    line_end: 642
+    quote: 卡曼·康多（Kálman Kandó, 1869—1931）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: MÁV 242
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: MAV 在一个流线型蒸汽机车 MÁV 第 242 号上应用
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费伦斯·萨默尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 646
+    line_end: 646
+    quote: 费伦斯·萨默尔（Ferenc Zámor, 1877—1960）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 费伦斯·萨布里亚·费舍夫
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 646
+    line_end: 646
+    quote: 同艺术家和室内设计师费伦斯·萨布里亚·费舍夫（Ferenc Szablya-Frischauf, 1867—1962）进行合作
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Árpád 轨道车
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 646
+    line_end: 646
+    quote: 1934 年的 Árpád 轻型发动机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉霍斯·卡萨克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 拉霍斯·卡萨克（Lajos Kassak, 1887—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 死亡
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 他创立了一本杂志《死亡》（A Tett）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 今天
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 650
+    line_end: 650
+    quote: 卡萨克开始了另一个杂志《今天》（Ma）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 完整的舞台
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: 由实验剧作家和前卫集合设计理论家亚诺斯·玛扎（János Mácza）撰写
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚诺斯·玛扎
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: 亚诺斯·玛扎（János Mácza）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 文件
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 665
+    line_end: 665
+    quote: 他开始了另一个出版物，一本社会和政治杂志《文件》（Dokumentum）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工作（匈牙利杂志）
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 665
+    line_end: 665
+    quote: 卡萨克在他的一个新的杂志《工作》（Munka）转向更多的地方主题
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 匈牙利图形
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 667
+    line_end: 667
+    quote: 为一本印刷和平面设计的杂志《匈牙利图形》（Magyar Grafika）设计封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝拉·乌兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 贝拉·乌兹（Béla Uitz）的《红军士兵，前进！》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 红军士兵前进
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 贝拉·乌兹（Béla Uitz）的《红军士兵，前进！》描绘了几位带肩部步枪的男人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 博塔尔兰·波
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 博塔尔兰·波（Bertalan Pór）的《世界无产者，联合起来！》
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯特·贝尔尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 罗伯特·贝尔尼（Robert Berény）描绘了一个革命性的人物说着“武器！武器”
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉乔治·柯内斯尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 676
+    line_end: 676
+    quote: 包括吉乔治·柯内斯尼（György Konecsni, 1908—1970）的匈牙利艺术家们
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Modiano
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 676
+    line_end: 676
+    quote: 这两个人与一家位于意大利的公司Modiano有密切关系
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯特万·伊沙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 676
+    line_end: 676
+    quote: 后来在巴勒斯坦工作的斯特万·伊沙（István Irsai, 1896—1967）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 依米尔·拉伊
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 676
+    line_end: 676
+    quote: 以及依米尔·拉伊（Imre Lányi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡内尔印刷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 678
+    line_end: 678
+    quote: 他的卡内尔印刷厂负责匈牙利印刷的复兴
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赫尔曼·鲍尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 690
+    line_end: 690
+    quote: 建筑师赫尔曼·鲍尔（Herman Boll, 1845—1926）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 萨格勒布艺术博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 690
+    line_end: 690
+    quote: 为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华·潘卡拉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 692
+    line_end: 692
+    quote: 爱德华·潘卡拉（Eduard Penkala, 1871—1922）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 盆卡拉-莫斯特公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 692
+    line_end: 692
+    quote: 他和一名助手迅速组建了盆卡拉-莫斯特公司（Penkala-Moster）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 嘉德维嘉·玛德福斯卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 703
+    line_end: 703
+    quote: 由其兄长妻子嘉德维嘉·玛德福斯卡（Jadviga Matkovska）绘制
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝拉·希克斯-赛西亚
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 贝拉·希克斯-赛西亚（Bela Čikoš-Sesia, 1864—1931）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托米斯拉夫·克里兹曼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 托米斯拉夫·克里兹曼（Tomislav Krizman, 1882—1955）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙西·克勒蒙特·克里切特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 蒙西·克勒蒙特·克里切特（Menci Klement Crnčić, 1865—1930）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡博·巴比奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 胡博·巴比奇（Ljubo Babić, 1890—1974）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊万·梅斯特罗维奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 雕塑家伊万·梅斯特罗维奇（Ivan Mestrović, 1883—1962）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯奇攀·里巴尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 709
+    line_end: 709
+    quote: 由斯奇攀·里巴尔（Stjepn Hribar 1889—1965）设计的展馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯勒克·萨布杰克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 709
+    line_end: 709
+    quote: 萨列布勒工艺学院教授斯勒克·萨布杰克（Srečko Sabljak, 1892—1938）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卢布尔雅那大学图书馆
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 711
+    line_end: 711
+    quote: 但是在1936年至1941年间完成的大学图书馆才是他的主要成就
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德雷吉萨·布拉索文
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 715
+    line_end: 715
+    quote: 德雷吉萨·布拉索文（Dragiša Brašovan, 1887—1965）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊沃·斯宾切奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 715
+    line_end: 715
+    quote: 建筑师伊沃·斯宾切奇（Ivo Spinčič, 1903—1985）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥托·安东尼尼
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 719
+    line_end: 719
+    quote: 奥托·安东尼尼（Otto Antonini, 1892—1959）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 世界
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 719
+    line_end: 719
+    quote: 是最著名的《世界
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕瓦·嘉弗雷尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 723
+    line_end: 723
+    quote: 帕瓦·嘉弗雷尼克（Pavao Gavranic, 1905—1973）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赛吉亚·格鲁马斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 723
+    line_end: 723
+    quote: 他和赛吉亚·格鲁马斯（Sergije Glumac, 1903—1964）是萨格勒布杰出的海报设计师
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 三画室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 725
+    line_end: 725
+    quote: 第一个平面设计工作室可能是三画室（Atelier Three）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米罗斯拉夫·费勒
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 727
+    line_end: 727
+    quote: 哲学家作家米罗斯拉夫·费勒（Miroslav Feller, 1901—1961）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Imago
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 727
+    line_end: 727
+    quote: 创立了广告科学分析研究所“Imago”
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安卡·科里玛尼克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 727
+    line_end: 727
+    quote: 画家和图形艺术家安卡·科里玛尼克（Anka Krizmanić, 1896—1987）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杜珊·扬科维奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 727
+    line_end: 727
+    quote: 塞尔维亚艺术家杜珊·扬科维奇（Dušan Janković）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 胡波米·密西奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 731
+    line_end: 731
+    quote: 诗人胡波米·密西奇（Ljubomir Micić, 1895—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 顶点团体
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 731
+    line_end: 731
+    quote: 密西奇组建了由艺术家、诗人和评论家组成的顶点团体(Zenith)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 顶点
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 731
+    line_end: 731
+    quote: 顶点团体核心活动是出版同名杂志
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 顶点主义
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 第一个是一个辩论的顶点主义（Zenitism）宣言
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德拉甘·阿列克西奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 德拉甘·阿列克西奇（Dragan Aleksic, 1901—1958）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布兰科·耶·普兰詹斯基
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 布兰科·耶·普兰詹斯基（Branko Ve Poljanski）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 坦克
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 741
+    line_end: 741
+    quote: 《坦克》始创于1927年
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥古斯特·切尔尼格杰
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 741
+    line_end: 741
+    quote: 奥古斯特·切尔尼格杰（August Cernigoj, 1898—1985）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新文学
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 一个更直白的政治杂志《新文学》（Nova Literatura）第二年在贝尔格莱德开始出版
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 诺力特出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 《新文学》由诺力特出版社（Nolit publishing house）出版
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕维勒·比哈耶
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 由帕维勒·比哈耶（Pavle Bihalji, 1898—1941）和他的兄弟奥托（Oto）创立
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 密涅瓦出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 萨格勒布的密涅瓦出版社（Minerva）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰乔·布鲁克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 委托弗兰乔·布鲁克（Franjo Bruck）为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米洛斯拉瓦·克勒萨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 现代
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 758
+    line_end: 758
+    quote: 他在1922年创立了先锋杂志《现代》（Contimporanul）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 75 HP
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 760
+    line_end: 760
+    quote: 《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伊拉·沃罗卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 760
+    line_end: 760
+    quote: 伊拉·沃罗卡（Ilarie Voronca, 1903—1946）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维克多·布劳纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 760
+    line_end: 760
+    quote: 他的朋友艺术家维克多·布劳纳（Victor
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Aviogram
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 769
+    line_end: 769
+    quote: 第一个是沃罗卡提出的，他称之为Aviogram
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 庞克特
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 771
+    line_end: 771
+    quote: 同样出现在1924年的《庞克特》（Punkt）为每周评论
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 积分
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 771
+    line_end: 771
+    quote: 又成立了另一本名为《积分》（Integral）的杂志
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马克思·赫曼·马克西
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 771
+    line_end: 771
+    quote: 画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布加勒斯特装饰艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 771
+    line_end: 771
+    quote: 马克西还参加了1924年在布加勒斯特成立的装饰艺术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Baltars
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 785
+    line_end: 785
+    quote: 创建了瓷器车间Baltars
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗斯·苏塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 785
+    line_end: 785
+    quote: 三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚历山大·贝尔科娃
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 785
+    line_end: 785
+    quote: 他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西吉斯蒙德·维贝格斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 785
+    line_end: 785
+    quote: 西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 路德机械木工公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 787
+    line_end: 787
+    quote: 即AM路德机械木工公司（Luther），该公司成立于1877年
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 鲁特马
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 791
+    line_end: 791
+    quote: 1897年，路德公司以鲁特马（Luterma）的名义销售其家具和胶合板
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: H.约翰逊
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 791
+    line_end: 791
+    quote: H.约翰逊（H.Johanson）为议会大会堂设计了几种不同的椅子
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 皮特·阿伦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 793
+    line_end: 793
+    quote: 皮特·阿伦（Peet Aren, 1889—1970）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚历山大一世
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 682
+    line_end: 682
+    quote: 亚历山大一世（King Alexander I）停止议会宣布实行皇家专政
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米兰·斯托嘉迪诺维奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 682
+    line_end: 682
+    quote: 由前财政部长米兰·斯托嘉迪诺维奇（Milan Stojadinović）担任新总理
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艾尔冯斯·慕恰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 19
+    line_end: 19
+    quote: 艾尔冯斯·慕恰
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 那些维也纳分离派
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 21
+    line_end: 21
+    quote: 那些维也纳分离派
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥托·瓦格纳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 21
+    line_end: 21
+    quote: 奥托·瓦格纳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 21
+    line_end: 21
+    quote: 历史主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一个名叫艾泰尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 一个名叫艾泰尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 象维也纳工作坊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 27
+    line_end: 27
+    quote: 象维也纳工作坊
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 小型艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 27
+    line_end: 27
+    quote: 小型艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 团体也开始推出捷克立体主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 29
+    line_end: 29
+    quote: 团体也开始推出捷克立体主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.01）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 29
+    line_end: 29
+    quote: （图25.01）
+  note: 图号引用，非知识对象。
+- name: 装饰郭卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 装饰郭卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.01
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 37
+    line_end: 37
+    quote: 图 25.01
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 年代照片，西班牙，S. L./Alamy.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 38
+    line_end: 38
+    quote: 年代照片，西班牙，S. L./Alamy.
+  note: 图片版权行，非知识对象。
+- name: 捷克斯洛伐克工艺美术协会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 43
+    line_end: 43
+    quote: 捷克斯洛伐克工艺美术协会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 德意志制造联盟
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 43
+    line_end: 43
+    quote: 德意志制造联盟
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 功能主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 47
+    line_end: 47
+    quote: 功能主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杨·科特拉进入艺术学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 杨·科特拉进入艺术学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 斯拉夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 51
+    line_end: 51
+    quote: 斯拉夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 受到勒·柯布西耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 受到勒·柯布西耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉那瑞德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 吉那瑞德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥则范特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 奥则范特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 也包括曼·雷
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 也包括曼·雷
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 生活
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 生活
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新精神
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: 新精神
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.02）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 59
+    line_end: 59
+    quote: （图25.02）
+  note: 图号引用，非知识对象。
+- name: 通过经常刊登沃尔特·格罗皮乌斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 通过经常刊登沃尔特·格罗皮乌斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 密斯·凡·德·罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 密斯·凡·德·罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纯粹主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 纯粹主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 构成主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 构成主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 远离约翰·伊登
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 远离约翰·伊登
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 魏玛包豪斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 魏玛包豪斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 建筑
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 建筑
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 收到包豪斯学校校长汉斯·迈耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 63
+    line_end: 63
+    quote: 收到包豪斯学校校长汉斯·迈耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 知识分子阵营
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 63
+    line_end: 63
+    quote: 知识分子阵营
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 设计白院聚落
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 设计白院聚落
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.02
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 79
+    line_end: 79
+    quote: 图 25.02
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 托内特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 82
+    line_end: 82
+    quote: 托内特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 布劳耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 布劳耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.03
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 图 25.03
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 家具制造商海因特·戈特沃尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 93
+    line_end: 93
+    quote: 家具制造商海因特·戈特沃尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.04
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 99
+    line_end: 99
+    quote: 图 25.04
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: （图25.03）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: （图25.03）
+  note: 图号引用，非知识对象。
+- name: 零售商店美丽家装
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 零售商店美丽家装
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 社会民主党工人学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 社会民主党工人学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新客观性
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 新客观性
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.04）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: （图25.04）
+  note: 图号引用，非知识对象。
+- name: 玻璃公司因瓦乌德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 玻璃公司因瓦乌德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 模具
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 模具
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿道夫·路斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 阿道夫·路斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马塞尔·布劳耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 110
+    line_end: 110
+    quote: 马塞尔·布劳耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃恩贝达夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 112
+    line_end: 112
+    quote: 沃恩贝达夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.05）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 112
+    line_end: 112
+    quote: （图25.05）
+  note: 图号引用，非知识对象。
+- name: 小镇兹林
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 小镇兹林
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.05
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 124
+    line_end: 124
+    quote: 图 25.05
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 兄弟杨·巴塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 兄弟杨·巴塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包豪斯学院教授约瑟夫·亚伯斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 包豪斯学院教授约瑟夫·亚伯斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纳吉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 纳吉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杨·奇肖尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 杨·奇肖尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔斯特·施密特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 137
+    line_end: 137
+    quote: 乔斯特·施密特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克里门特公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 克里门特公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 第一款汽车沃驱尔特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 第一款汽车沃驱尔特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 苏莎
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 141
+    line_end: 141
+    quote: 苏莎
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 欧第一家汽车制造商内瑟尔斯铎·沃根博公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 143
+    line_end: 143
+    quote: 欧第一家汽车制造商内瑟尔斯铎·沃根博公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.06
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 149
+    line_end: 149
+    quote: 图 25.06
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 希特勒
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 希特勒
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 大众汽车
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 大众汽车
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 中费迪南德·保时捷
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: 中费迪南德·保时捷
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.06）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 152
+    line_end: 152
+    quote: （图25.06）
+  note: 图号引用，非知识对象。
+- name: 象征主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 象征主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 工艺运动
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 工艺运动
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新艺术运动
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 158
+    line_end: 158
+    quote: 新艺术运动
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.07
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 167
+    line_end: 167
+    quote: 图25.07
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 最终捷克国家印刷局
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 169
+    line_end: 169
+    quote: 最终捷克国家印刷局
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.07）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 169
+    line_end: 169
+    quote: （图25.07）
+  note: 图号引用，非知识对象。
+- name: 乌拉基斯拉夫·胡戈·布鲁南
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 171
+    line_end: 171
+    quote: 乌拉基斯拉夫·胡戈·布鲁南
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 无衬线
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 173
+    line_end: 173
+    quote: 无衬线
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 聚集地蒙马特美国酒吧
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 173
+    line_end: 173
+    quote: 聚集地蒙马特美国酒吧
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 凯尔姆斯科特出版社
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: 凯尔姆斯科特出版社
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国家委员会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 181
+    line_end: 181
+    quote: 国家委员会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 捷克民族主义者艾尔冯斯·慕夏
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 181
+    line_end: 181
+    quote: 捷克民族主义者艾尔冯斯·慕夏
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 布拉格城堡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 181
+    line_end: 181
+    quote: 布拉格城堡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 流行报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 187
+    line_end: 187
+    quote: 流行报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 但源于卢奇安·伯恩哈德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 但源于卢奇安·伯恩哈德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 帕克德工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 帕克德工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 笛卡尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 笛卡尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 魏格特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 魏格特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 树根工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 树根工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 帕克尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 帕克尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 埃尔布伦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 埃尔布伦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃迪卡工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 沃迪卡工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿尔罕布拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 阿尔罕布拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卢赛恩歌舞饭店
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 卢赛恩歌舞饭店
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃尔特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 沃尔特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 德国鲍尔铸造公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 德国鲍尔铸造公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 门哈特花体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 193
+    line_end: 193
+    quote: 门哈特花体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 蒙纳公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 195
+    line_end: 195
+    quote: 蒙纳公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 斜体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 195
+    line_end: 195
+    quote: 斜体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.08）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 195
+    line_end: 195
+    quote: （图25.08）
+  note: 图号引用，非知识对象。
+- name: 皮埃罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 皮埃罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纯爱
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 纯爱
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 马戏
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 马戏
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 爱的算盘
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: 爱的算盘
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.09）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 212
+    line_end: 212
+    quote: （图25.09）
+  note: 图号引用，非知识对象。
+- name: 些设计令人联想起荷兰设计师皮特·兹沃特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 些设计令人联想起荷兰设计师皮特·兹沃特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 带来茶和咖啡的船
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 带来茶和咖啡的船
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 裂缝
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 裂缝
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 阿文迪诺
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 阿文迪诺
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 玛拉德奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 玛拉德奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 但希望放弃结构主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 但希望放弃结构主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 立体主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 立体主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.09
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 图 25.09
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 字母
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 字母
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 超现实主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 227
+    line_end: 227
+    quote: 超现实主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 法国方托马斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 227
+    line_end: 227
+    quote: 法国方托马斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 保罗·艾吕雅
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 保罗·艾吕雅
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 情色主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 229
+    line_end: 229
+    quote: 情色主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 发展深受德国平面设计师扬·奇肖尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 发展深受德国平面设计师扬·奇肖尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 他支持无衬线字体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 他支持无衬线字体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包括结构主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 包括结构主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 达达主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 达达主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 字体图像
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 字体图像
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 泰格也认可赫伯特·拜尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 泰格也认可赫伯特·拜尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 版式设计中的交流
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 版式设计中的交流
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新版式设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 新版式设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 版式设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 版式设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 现代版式设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 现代版式设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 亚历山大·罗钦可
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 235
+    line_end: 235
+    quote: 亚历山大·罗钦可
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 左翼艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 235
+    line_end: 235
+    quote: 左翼艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 但拉迪斯拉夫·苏特纳尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 237
+    line_end: 237
+    quote: 但拉迪斯拉夫·苏特纳尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥托·纽拉特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 239
+    line_end: 239
+    quote: 奥托·纽拉特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 受到德国艺术家杰德·安茨
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 239
+    line_end: 239
+    quote: 受到德国艺术家杰德·安茨
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 摄影师杨罗米尔·冯科
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 241
+    line_end: 241
+    quote: 摄影师杨罗米尔·冯科
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 埃尔·利西茨基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 245
+    line_end: 245
+    quote: 埃尔·利西茨基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫尔博特·拜尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 245
+    line_end: 245
+    quote: 赫尔博特·拜尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 白院聚落
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 247
+    line_end: 247
+    quote: 白院聚落
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 建筑师帕维尔·亚那克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 247
+    line_end: 247
+    quote: 建筑师帕维尔·亚那克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国际建筑师协会会议
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 247
+    line_end: 247
+    quote: 国际建筑师协会会议
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.10）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 251
+    line_end: 251
+    quote: （图25.10）
+  note: 图号引用，非知识对象。
+- name: 吉兹巴
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 吉兹巴
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约翰·赫特菲尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 约翰·赫特菲尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马利克出版社
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 马利克出版社
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艺术家安东尼·佩尔克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: 艺术家安东尼·佩尔克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.11）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 257
+    line_end: 257
+    quote: （图25.11）
+  note: 图号引用，非知识对象。
+- name: 图25.10
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 263
+    line_end: 263
+    quote: 图 25.10
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 艾伯特·伦杰·帕茨西
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 艾伯特·伦杰·帕茨西
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃尔特·比特汉斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 沃尔特·比特汉斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.11
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 276
+    line_end: 276
+    quote: 图 25.11
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 多彩周
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 多彩周
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 约翰·拉斯金
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 292
+    line_end: 292
+    quote: 约翰·拉斯金
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫曼·玛斯西斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 赫曼·玛斯西斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 手工艺品回顾
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 手工艺品回顾
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 塔特拉山脚下乍科帕内
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 塔特拉山脚下乍科帕内
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 高山族人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 296
+    line_end: 296
+    quote: 高山族人
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 比利时亨利·范·德费尔·德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 比利时亨利·范·德费尔·德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 花场
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 298
+    line_end: 298
+    quote: 花场
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 成立波兰应用艺术学会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 302
+    line_end: 302
+    quote: 成立波兰应用艺术学会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约瑟夫·霍夫曼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 约瑟夫·霍夫曼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杰瑞工厂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 杰瑞工厂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 希腊曲状椅腿
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 304
+    line_end: 304
+    quote: 希腊曲状椅腿
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家约瑟夫·莫劳扎科
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 306
+    line_end: 306
+    quote: 历史学家约瑟夫·莫劳扎科
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约瑟夫·查沙尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 316
+    line_end: 316
+    quote: 约瑟夫·查沙尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 柴可夫斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 322
+    line_end: 322
+    quote: 柴可夫斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卡济米尔·马列维奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 卡济米尔·马列维奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.12
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 346
+    line_end: 346
+    quote: 图25.12
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 贝内克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 346
+    line_end: 346
+    quote: 贝内克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.12）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 349
+    line_end: 349
+    quote: （图25.12）
+  note: 图号引用，非知识对象。
+- name: 马特·斯达姆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 359
+    line_end: 359
+    quote: 马特·斯达姆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 前格蕾塔·絮特·丽霍斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 363
+    line_end: 363
+    quote: 前格蕾塔·絮特·丽霍斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 大卫·克劳利
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 363
+    line_end: 363
+    quote: 大卫·克劳利
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 无线电制造商电力
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 367
+    line_end: 367
+    quote: 无线电制造商电力
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 电力
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 367
+    line_end: 367
+    quote: 电力
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴托
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 巴托
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 青年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 379
+    line_end: 379
+    quote: 青年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 神圣的春天
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 379
+    line_end: 379
+    quote: 神圣的春天
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 朱利叶斯·克林格尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 朱利叶斯·克林格尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 莱奥尼托·卡皮罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 莱奥尼托·卡皮罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 海报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: 海报
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卡桑德尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 387
+    line_end: 387
+    quote: 卡桑德尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 海鸥
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 395
+    line_end: 395
+    quote: 海鸥
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 扬·莱维特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 397
+    line_end: 397
+    quote: 扬·莱维特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.13
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 403
+    line_end: 403
+    quote: 图 25.13
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Lebrecht 音乐艺术照片库 / Alamy.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 404
+    line_end: 404
+    quote: Lebrecht 音乐艺术照片库 / Alamy.
+  note: 图片版权行，非知识对象。
+- name: （图25.13）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 407
+    line_end: 407
+    quote: （图25.13）
+  note: 图号引用，非知识对象。
+- name: 平面广告艺术家圈
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 409
+    line_end: 409
+    quote: 平面广告艺术家圈
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 广告
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 409
+    line_end: 409
+    quote: 广告
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 未来主义诗歌的第一个波兰年鉴
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 413
+    line_end: 413
+    quote: 未来主义诗歌的第一个波兰年鉴
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图25.14
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 419
+    line_end: 419
+    quote: 图25.14
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: CollectionMerrillC.Berman.照片：Jim Frank和JoelleJensen.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 420
+    line_end: 420
+    quote: CollectionMerrillC.Berman.照片：Jim Frank和JoelleJensen.
+  note: 图片版权行，非知识对象。
+- name: 特奥·凡·杜斯伯格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 427
+    line_end: 427
+    quote: 特奥·凡·杜斯伯格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.14）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 427
+    line_end: 427
+    quote: （图25.14）
+  note: 图号引用，非知识对象。
+- name: 图25.15
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 图 25.15
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Muzeum Sztuki, Łódź.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 436
+    line_end: 436
+    quote: Muzeum Sztuki, Łódź.
+  note: 图片版权行，非知识对象。
+- name: 新文化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 441
+    line_end: 441
+    quote: 新文化
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.15）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 441
+    line_end: 441
+    quote: （图25.15）
+  note: 图号引用，非知识对象。
+- name: 欧洲
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 445
+    line_end: 445
+    quote: 欧洲
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 杠杆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 445
+    line_end: 445
+    quote: 杠杆
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 每月文学
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 447
+    line_end: 447
+    quote: 每月文学
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 红旗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 447
+    line_end: 447
+    quote: 红旗
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图25.16
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 453
+    line_end: 453
+    quote: 图 25.16
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 新闻集团每日快讯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 456
+    line_end: 456
+    quote: 新闻集团每日快讯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.16）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 456
+    line_end: 456
+    quote: （图25.16）
+  note: 图号引用，非知识对象。
+- name: 克拉科夫工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 克拉科夫工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 跨越世界
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 跨越世界
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 世界观察者
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 世界观察者
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 准确
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 458
+    line_end: 458
+    quote: 准确
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图25.17
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 466
+    line_end: 466
+    quote: 图25.17
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 第六第六
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 第六第六
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 用双手
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: 用双手
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.17）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 471
+    line_end: 471
+    quote: （图25.17）
+  note: 图号引用，非知识对象。
+- name: 波兰图形
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 477
+    line_end: 477
+    quote: 波兰图形
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 排版设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 477
+    line_end: 477
+    quote: 排版设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 现代字体设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 477
+    line_end: 477
+    quote: 现代字体设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.18）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 477
+    line_end: 477
+    quote: （图25.18）
+  note: 图号引用，非知识对象。
+- name: 图25.18
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 483
+    line_end: 483
+    quote: 图 25.18
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 来维也纳之前积极支持共产党贝拉·库恩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 494
+    line_end: 494
+    quote: 来维也纳之前积极支持共产党贝拉·库恩
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 维也纳分离派
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 498
+    line_end: 498
+    quote: 维也纳分离派
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西格蒙德·弗洛伊德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 498
+    line_end: 498
+    quote: 西格蒙德·弗洛伊德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥地利社会党中央计划
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 498
+    line_end: 498
+    quote: 奥地利社会党中央计划
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马克思主义计划
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 498
+    line_end: 498
+    quote: 马克思主义计划
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 工作者报纸
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 502
+    line_end: 502
+    quote: 工作者报纸
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 他选择保罗·伦纳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 他选择保罗·伦纳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 未来类型
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 未来类型
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 社会主义者偏向于纽拉特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 508
+    line_end: 508
+    quote: 社会主义者偏向于纽拉特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.19
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 516
+    line_end: 516
+    quote: 图 25.19
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Merrill C. Berman 收集；Jim Frank 和 Joelle Jensen 拍摄。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 520
+    line_end: 520
+    quote: Merrill C. Berman 收集；Jim Frank 和 Joelle Jensen 拍摄。
+  note: 图片版权行，非知识对象。
+- name: 阿特拉斯的社会与经济
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 523
+    line_end: 523
+    quote: 阿特拉斯的社会与经济
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.19）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 523
+    line_end: 523
+    quote: （图25.19）
+  note: 图号引用，非知识对象。
+- name: 花园工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 537
+    line_end: 537
+    quote: 花园工作室
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 现代主义
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 539
+    line_end: 539
+    quote: 现代主义
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一起代表维也纳本土文化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 541
+    line_end: 541
+    quote: 一起代表维也纳本土文化
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 索耐特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 543
+    line_end: 543
+    quote: 索耐特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 家具企业集团科恩·慕达斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 543
+    line_end: 543
+    quote: 家具企业集团科恩·慕达斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫里特·里特费尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 557
+    line_end: 557
+    quote: 赫里特·里特费尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 彼得·贝伦斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 561
+    line_end: 561
+    quote: 彼得·贝伦斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 海报风格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 567
+    line_end: 567
+    quote: 海报风格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 研究机构
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 571
+    line_end: 571
+    quote: 研究机构
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥莱舍
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 573
+    line_end: 573
+    quote: 奥莱舍
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 成员包括维利·威拉布
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 成员包括维利·威拉布
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而且非常欣赏查理·卓别林
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 而且非常欣赏查理·卓别林
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 查尔斯·马丁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 查尔斯·马丁
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 同胞卡尔·克劳斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 575
+    line_end: 575
+    quote: 同胞卡尔·克劳斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 森普利希姆斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 579
+    line_end: 579
+    quote: 森普利希姆斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.20
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 586
+    line_end: 586
+    quote: 图 25.20
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 麦尔咖啡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 586
+    line_end: 586
+    quote: 麦尔咖啡
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 尔漱口水
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 588
+    line_end: 588
+    quote: 尔漱口水
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.20）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 592
+    line_end: 592
+    quote: （图25.20）
+  note: 图号引用，非知识对象。
+- name: 路德维希·霍尔温
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 594
+    line_end: 594
+    quote: 路德维希·霍尔温
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉鲁斯·切瑞
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 616
+    line_end: 616
+    quote: 吉鲁斯·切瑞
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 同步画派
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 616
+    line_end: 616
+    quote: 同步画派
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 前卫团体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 620
+    line_end: 620
+    quote: 前卫团体
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 画家维克托·瓦萨雷里
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 622
+    line_end: 622
+    quote: 画家维克托·瓦萨雷里
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卡洛琳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 626
+    line_end: 626
+    quote: 卡洛琳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 亚诺斯·林格尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 626
+    line_end: 626
+    quote: 亚诺斯·林格尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约瑟夫·海斯拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 630
+    line_end: 630
+    quote: 约瑟夫·海斯拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 匈牙利工人联盟
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 632
+    line_end: 632
+    quote: 匈牙利工人联盟
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家古拉·埃尔尼伊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 634
+    line_end: 634
+    quote: 历史学家古拉·埃尔尼伊
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 国同行亨利德·雷弗斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 国同行亨利德·雷弗斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 雷蒙·德洛威
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 644
+    line_end: 644
+    quote: 雷蒙·德洛威
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 海报与新绘画
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 海报与新绘画
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 人民之声
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 652
+    line_end: 652
+    quote: 人民之声
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 而罗伯特·贝尔尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 而罗伯特·贝尔尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 红军士兵，前进！
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 红军士兵，前进！
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 世界无产者，联合起来！
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: 世界无产者，联合起来！
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.21）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 654
+    line_end: 654
+    quote: （图25.21）
+  note: 图号引用，非知识对象。
+- name: 图25.21
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 660
+    line_end: 660
+    quote: 图 25.21
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 前卫集合设计理论家亚诺斯·玛扎
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: 前卫集合设计理论家亚诺斯·玛扎
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 风格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: 风格
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 今 天
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: 今 天
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图25.22）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 663
+    line_end: 663
+    quote: （图25.22）
+  note: 图号引用，非知识对象。
+- name: 工作
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 665
+    line_end: 665
+    quote: 工作
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 朝向元素性字体
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 667
+    line_end: 667
+    quote: 朝向元素性字体
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图25.22
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 673
+    line_end: 673
+    quote: 图 25.22
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 墨索里尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 682
+    line_end: 682
+    quote: 墨索里尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 重要美乐高公墓
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 690
+    line_end: 690
+    quote: 重要美乐高公墓
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 莫斯特公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 692
+    line_end: 692
+    quote: 莫斯特公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.23
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 698
+    line_end: 698
+    quote: 图 25.23
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Getty Images.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 701
+    line_end: 701
+    quote: Getty Images.
+  note: 图片版权行，非知识对象。
+- name: 兄长妻子嘉德维嘉·玛德福斯卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 703
+    line_end: 703
+    quote: 兄长妻子嘉德维嘉·玛德福斯卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.23）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 703
+    line_end: 703
+    quote: （图25.23）
+  note: 图号引用，非知识对象。
+- name: 莱芙蒙特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 莱芙蒙特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 青年人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 705
+    line_end: 705
+    quote: 青年人
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 萨格勒布艺术家托米斯拉夫·克里茨曼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 709
+    line_end: 709
+    quote: 萨格勒布艺术家托米斯拉夫·克里茨曼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 导师戈特弗里德·辛普
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 713
+    line_end: 713
+    quote: 导师戈特弗里德·辛普
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 应用美术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 717
+    line_end: 717
+    quote: 应用美术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 美丽声音
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 717
+    line_end: 717
+    quote: 美丽声音
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 弗拉基米尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 725
+    line_end: 725
+    quote: 弗拉基米尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伊利亚·埃伦堡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 735
+    line_end: 735
+    quote: 伊利亚·埃伦堡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 前辈阿波利奈尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 前辈阿波利奈尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马里内蒂
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 马里内蒂
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 凡·杜伊斯堡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 凡·杜伊斯堡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 应急车辆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 应急车辆
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 没有发动机的飞机
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 737
+    line_end: 737
+    quote: 没有发动机的飞机
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 促使布兰科·耶·普兰詹斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 促使布兰科·耶·普兰詹斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 达达坦克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 达达坦克
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 达达爵士
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 达达爵士
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 达达约克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 739
+    line_end: 739
+    quote: 达达约克
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 历史学家史蒂文·曼斯巴克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 741
+    line_end: 741
+    quote: 历史学家史蒂文·曼斯巴克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.24）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 741
+    line_end: 741
+    quote: （图25.24）
+  note: 图号引用，非知识对象。
+- name: 兄弟奥托
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 兄弟奥托
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贝托尔特·布莱希特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 贝托尔特·布莱希特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 库尔特·图霍夫斯基
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 库尔特·图霍夫斯基
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安娜·西格斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 安娜·西格斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 厄普顿·辛克莱
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 厄普顿·辛克莱
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔治·格罗兹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 743
+    line_end: 743
+    quote: 乔治·格罗兹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.24
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 749
+    line_end: 749
+    quote: 图 25.24
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 比哈耶还遵循哈特菲尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 比哈耶还遵循哈特菲尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 柏林马利克出版社
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 柏林马利克出版社
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 也通过委托弗兰乔·布鲁克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 752
+    line_end: 752
+    quote: 也通过委托弗兰乔·布鲁克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马塞尔·詹科
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 758
+    line_end: 758
+    quote: 马塞尔·詹科
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.25）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 758
+    line_end: 758
+    quote: （图25.25）
+  note: 图号引用，非知识对象。
+- name: 图25.25
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 766
+    line_end: 766
+    quote: 图 25.25
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: （图25.26）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 769
+    line_end: 769
+    quote: （图25.26）
+  note: 图号引用，非知识对象。
+- name: 瓦洛卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 771
+    line_end: 771
+    quote: 瓦洛卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家史蒂文·曼斯巴赫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 773
+    line_end: 773
+    quote: 历史学家史蒂文·曼斯巴赫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图25.26
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 779
+    line_end: 779
+    quote: 图 25.26
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Biblioteca Academiei Romane. © ADAGP, Paris and DACS, London 2014.
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 780
+    line_end: 780
+    quote: Biblioteca Academiei Romane. © ADAGP, Paris and DACS, London 2014.
+  note: 图片版权行，非知识对象。
+- name: 维涅斯塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 791
+    line_end: 791
+    quote: 维涅斯塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约翰逊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 791
+    line_end: 791
+    quote: 约翰逊
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.27）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 791
+    line_end: 791
+    quote: （图25.27）
+  note: 图号引用，非知识对象。
+- name: 梅斯菲尔德·帕里什
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 793
+    line_end: 793
+    quote: 梅斯菲尔德·帕里什
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图25.28）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 793
+    line_end: 793
+    quote: （图25.28）
+  note: 图号引用，非知识对象。
+- name: 图25.27
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 799
+    line_end: 799
+    quote: 图 25.27
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 图25.28
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 817
+    line_end: 817
+    quote: 图 25.28
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 黎明
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 817
+    line_end: 817
+    quote: 黎明
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 本森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 本森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 曼斯巴赫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 曼斯巴赫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 戴维德·克劳利
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 戴维德·克劳利
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卡洛特·本登
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 卡洛特·本登
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 蒂姆·本登
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 蒂姆·本登
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉斯兰·伍德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 吉斯兰·伍德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 嘉诺斯拉夫·安德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 嘉诺斯拉夫·安德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 中欧前卫：交换与转型1910—1930
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 中欧前卫：交换与转型1910—1930
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 不可能的历史：年南斯拉夫的历史前卫，新前卫和后前卫1918—1991
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 不可能的历史：年南斯拉夫的历史前卫，新前卫和后前卫1918—1991
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 东欧现代艺术：从波罗的海到巴尔干地区约189C—1939
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 东欧现代艺术：从波罗的海到巴尔干地区约189C—1939
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 东欧前卫艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 东欧前卫艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 中欧装饰艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 中欧装饰艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 德国、奥地利和荷兰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 德国、奥地利和荷兰
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 装饰艺术品1910—1939
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 装饰艺术品1910—1939
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷 克建筑新视角 1918—1938
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 捷 克建筑新视角 1918—1938
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克斯洛伐克先锋艺术 1918—1938
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 捷克斯洛伐克先锋艺术 1918—1938
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克功能主义 1918—1938
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 捷克功能主义 1918—1938
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克现代主义 1900—1945
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 捷克现代主义 1900—1945
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克先锋摄影 1918—1948
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 捷克先锋摄影 1918—1948
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 布拉格 1891—1941：建筑与设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 布拉格 1891—1941：建筑与设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 布拉格 1900—1938：前卫的秘密之都
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 823
+    line_end: 823
+    quote: 布拉格 1900—1938：前卫的秘密之都
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 阿列克桑德·凡·维戈萨克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 阿列克桑德·凡·维戈萨克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉瑞·斯维斯迪卡
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 吉瑞·斯维斯迪卡
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 托马斯·弗瑟克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 托马斯·弗瑟克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 捷克立体主义：建筑，家具和装饰艺术，1910—1925
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 捷克立体主义：建筑，家具和装饰艺术，1910—1925
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 1901—1925布拉格的立体派：绘画雕塑工艺美术建筑
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 1901—1925布拉格的立体派：绘画雕塑工艺美术建筑
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 德夫采勒：捷克前卫艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 德夫采勒：捷克前卫艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 德夫采勒：20世纪20年代和30年代的捷克前卫艺术，建筑和设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 德夫采勒：20世纪20年代和30年代的捷克前卫艺术，建筑和设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 波西米亚艺术装饰1918—1938
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 825
+    line_end: 825
+    quote: 波西米亚艺术装饰1918—1938
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 伊娃·莫斯索娃
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 伊娃·莫斯索娃
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伊瑟·利维格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 伊瑟·利维格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 目录包括弗拉基米尔·比尔古斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 目录包括弗拉基米尔·比尔古斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾瑞克·德拉霍思奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 艾瑞克·德拉霍思奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 罗斯特拉夫·斯瓦奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 罗斯特拉夫·斯瓦奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉瑞·慕恰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 吉瑞·慕恰
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 东边的包豪斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 东边的包豪斯
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 斯洛伐克和捷克前卫艺术 1928—1939
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 斯洛伐克和捷克前卫艺术 1928—1939
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 布拉迪斯拉发的前卫派克鲁斯和应用艺术学院，1929—1939
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 布拉迪斯拉发的前卫派克鲁斯和应用艺术学院，1929—1939
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 设计史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 后像
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 后像
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克前卫和捷克书籍设计：20世纪20年代和30年代
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 捷克前卫和捷克书籍设计：20世纪20年代和30年代
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克前卫和书籍1900—1945
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 捷克前卫和书籍1900—1945
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 好的排印：书籍艺术评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 好的排印：书籍艺术评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 捷克前卫艺术：五感诗歌
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 捷克前卫艺术：五感诗歌
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艺术公报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 艺术公报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 雅罗斯拉夫·罗斯勒：捷克前卫摄影师
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 雅罗斯拉夫·罗斯勒：捷克前卫摄影师
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 卡雷尔·泰格1900—1951：捷克现代前卫主义可怕的产物
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 卡雷尔·泰格1900—1951：捷克现代前卫主义可怕的产物
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 扬·科 特拉，1871—1923：现代捷克建筑的创始人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 扬·科 特拉，1871—1923：现代捷克建筑的创始人
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 拉吉斯拉夫·苏特纳尔：布拉格-纽约-设计行动
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 拉吉斯拉夫·苏特纳尔：布拉格-纽约-设计行动
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艾尔冯斯·慕恰：他的生活和艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 827
+    line_end: 827
+    quote: 艾尔冯斯·慕恰：他的生活和艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 玛丽亚·登泽斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 玛丽亚·登泽斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫拉瑞·克里斯丁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 赫拉瑞·克里斯丁
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉米·路维森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 吉米·路维森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 也可见于艾瑟·利维格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 也可见于艾瑟·利维格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 详细文献包括斯泽蒙·波克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 详细文献包括斯泽蒙·波克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 维克斯塔特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 维克斯塔特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 简·卡里尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 简·卡里尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 也可参见彼得·诺维尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 也可参见彼得·诺维尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 赫尔穆特·格鲁伯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 赫尔穆特·格鲁伯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而克里斯托弗尔·隆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 而克里斯托弗尔·隆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 纳德尔·沃斯吉安
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 纳德尔·沃斯吉安
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 民族风格与民族国家：波兰设计从本土复兴到国际风格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 民族风格与民族国家：波兰设计从本土复兴到国际风格
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 共同财富，波兰产品，1899—1999
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 共同财富，波兰产品，1899—1999
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 与众不同：20世纪的波兰设计家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 与众不同：20世纪的波兰设计家
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 克拉科夫研讨会，1913—1926
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 克拉科夫研讨会，1913—1926
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 建构主义在波兰1923—1936
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 建构主义在波兰1923—1936
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 回到外形：乌拉迪斯拉瓦·斯切米斯基及从理想主义的转移
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 回到外形：乌拉迪斯拉瓦·斯切米斯基及从理想主义的转移
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 艺术史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 艺术史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 波兰艺术海报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 波兰艺术海报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 1892年至今的波兰海报，来自维拉诺海报博物馆的藏品
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 1892年至今的波兰海报，来自维拉诺海报博物馆的藏品
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 波兰电影海报100周年诞辰1896—1996
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 波兰电影海报100周年诞辰1896—1996
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 波兰剧院海报1895—1999
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 波兰剧院海报1895—1999
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 维也纳设计师和维纳·维克斯特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 维也纳设计师和维纳·维克斯特
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 达戈波特·比奇和沃纳·维克斯塔特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 达戈波特·比奇和沃纳·维克斯塔特
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 红色维也纳：1919—1934年的工作阶层文化实验
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 红色维也纳：1919—1934年的工作阶层文化实验
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 约瑟夫·弗兰克：生活与工作
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 约瑟夫·弗兰克：生活与工作
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 奥托·纽拉特：全球化希腊的语言
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 829
+    line_end: 829
+    quote: 奥托·纽拉特：全球化希腊的语言
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 古拉·厄尼耶
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 古拉·厄尼耶
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 朱丽叶特·肯奇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 朱丽叶特·肯奇
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 鲁德夫·托克斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 鲁德夫·托克斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 罗斯克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 罗斯克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而约翰·哈拉斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 而约翰·哈拉斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 参见迪博·斯萨图
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 参见迪博·斯萨图
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 拉卡特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 拉卡特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 吉乔治·海曼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 吉乔治·海曼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 匈牙利制造：工业设计150年来匈牙利最好的工业设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 匈牙利制造：工业设计150年来匈牙利最好的工业设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 现代与传统匈牙利家具，1900—1938，三代人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 现代与传统匈牙利家具，1900—1938，三代人
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 装饰传播学
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 装饰传播学
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 匈牙利先锋艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 匈牙利先锋艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 暴风雨中：匈牙利前卫的画家1908—1930
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 暴风雨中：匈牙利前卫的画家1908—1930
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 匈牙利前卫艺术，八，活动家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 匈牙利前卫艺术，八，活动家
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 贝拉·库恩和匈牙利苏维埃共和国：匈牙利共产党在1918—1919年革命中的起源和作用
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 贝拉·库恩和匈牙利苏维埃共和国：匈牙利共产党在1918—1919年革命中的起源和作用
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: ICSAC 笔记
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: ICSAC 笔记
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 与纳吉相遇
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 与纳吉相遇
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: STA日报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: STA日报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 米尔·卡内尔和匈牙利印刷的复兴
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 米尔·卡内尔和匈牙利印刷的复兴
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计期刊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 831
+    line_end: 831
+    quote: 设计期刊
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 汤姆·桑德奎斯特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 汤姆·桑德奎斯特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 沃杰赫·杨·歇玛斯克维茨
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 沃杰赫·杨·歇玛斯克维茨
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 瑟里米尔·克泽维斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 瑟里米尔·克泽维斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 朱瑞·柯米克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 朱瑞·柯米克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而莱昂哈德·拉宾
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 而莱昂哈德·拉宾
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 乔泽·普尔克尼克：1872—1957
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 乔泽·普尔克尼克：1872—1957
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 东方的达达：罗马尼亚歌剧院的歌舞表演
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 东方的达达：罗马尼亚歌剧院的歌舞表演
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 装修与宣传艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 装修与宣传艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 平面现代主义，从波罗的海到巴尔干地区，1910—1935
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 平面现代主义，从波罗的海到巴尔干地区，1910—1935
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 南斯拉夫的海报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 南斯拉夫的海报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 装饰和宣传艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 装饰和宣传艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 路德工厂：胶合板和家具，1877—1940
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 路德工厂：胶合板和家具，1877—1940
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 二十世纪的空间
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 833
+    line_end: 833
+    quote: 二十世纪的空间
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。

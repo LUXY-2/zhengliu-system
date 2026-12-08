@@ -1,0 +1,22 @@
+{
+  "chapter": "02-sources\\ch01-prehistory\\ch01-prehistory.md",
+  "lines": 145,
+  "sections": 7,
+  "paragraphs": 44,
+  "candidates": 76,
+  "by_kind": {
+    "paren_gloss": 34,
+    "date_ago": 10,
+    "title_quote": 5,
+    "date_range_bce": 14,
+    "figure_ref": 5,
+    "credit": 3,
+    "figure_caption": 5
+  },
+  "damage": 4,
+  "damage_by_rule": {
+    "R3_orphan_head": 1,
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 2
+  }
+}

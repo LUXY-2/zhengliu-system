@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: michael-thonet
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-michael-thonet-001
+  claim_ids: [clm-michael-thonet-01, clm-michael-thonet-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

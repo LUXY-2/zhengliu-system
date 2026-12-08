@@ -1,0 +1,25 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: ludwig-hohlwein
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-ludwig-hohlwein-001
+  claim_ids: [clm-ludwig-hohlwein-01, clm-ludwig-hohlwein-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-ludwig-hohlwein-002
+  claim_ids:
+  - clm-ludwig-hohlwein-03
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。
+- evidence_id: evd-ludwig-hohlwein-003
+  claim_ids:
+  - clm-ludwig-hohlwein-04
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。
+- evidence_id: evd-ludwig-hohlwein-004
+  claim_ids:
+  - clm-ludwig-hohlwein-05
+  stance: supports
+  support_review: 本章原句逐字给出，补的是同一对象在另一章的记述。

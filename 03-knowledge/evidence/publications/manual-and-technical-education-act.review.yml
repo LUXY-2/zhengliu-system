@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: manual-and-technical-education-act
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-manual-and-technical-education-act-001
+  claim_ids: [clm-manual-and-technical-education-act-01, clm-manual-and-technical-education-act-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

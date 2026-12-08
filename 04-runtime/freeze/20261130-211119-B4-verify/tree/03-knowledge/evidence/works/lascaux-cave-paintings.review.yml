@@ -1,0 +1,52 @@
+# 行级判读：只属于本卡。判读粒度 evidence_id → claim_ids / stance / support_review。
+meta:
+  ku_id: lascaux-cave-paintings
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」，不判整卡状态
+rows:
+- evidence_id: evd-lascaux-cave-paintings-001
+  claim_ids:
+  - clm-lascaux-cave-paintings-01
+  stance: supports
+  support_review: 同句给出「法国西南部…拉斯科」的地域与具体地点，足证 current_location 的法国西南部拉斯科；「原地保存」是卡的界定，不由本引文证。
+- evidence_id: evd-lascaux-cave-paintings-002
+  claim_ids:
+  - clm-lascaux-cave-paintings-02
+  stance: supports
+  support_review: 原文用「大约」并给区间，卡上保留约数与区间，未擅自精确到单窟测年。
+- evidence_id: evd-lascaux-cave-paintings-003
+  claim_ids:
+  - clm-lascaux-cave-paintings-03
+  stance: supports
+  support_review: 「首批岩画」确立其为洞窟岩画并属最早一批，支撑 format 的「洞窟岩画」；「就地附着」是卡的界定，不由本引文证。
+- evidence_id: evd-lascaux-cave-paintings-004
+  claim_ids:
+  - clm-lascaux-cave-paintings-04
+  stance: supports
+  support_review: 「描绘鸟、动物和狩猎场景」直接支撑 depicted_subject。
+- evidence_id: evd-lascaux-cave-paintings-005
+  claim_ids:
+  - clm-lascaux-cave-paintings-05
+  stance: supports
+  support_review: 「风格化大于现实意义」直接支撑 visual_features；原文用「现实」，卡上写「写实」，判读按原文，差异见交付报告。
+- evidence_id: evd-lascaux-cave-paintings-006
+  claim_ids:
+  - clm-lascaux-cave-paintings-06
+  stance: supports
+  support_review: 断裂段前半「并不是写实的绘画，它们是根」，是 torn 句的前半，须与 evd-007 连读。
+- evidence_id: evd-lascaux-cave-paintings-007
+  claim_ids:
+  - clm-lascaux-cave-paintings-06
+  stance: supports
+  support_review: 断裂段后半「据富有想象力的形式组合而来」，与 evd-006 合成完整句；同书同章，不构成独立印证。
+- evidence_id: evd-lascaux-cave-paintings-008
+  claim_ids:
+  - clm-lascaux-cave-paintings-07
+  stance: supports
+  support_review: 「在洞穴和岩石上描绘」给出媒介是洞壁/岩石绘制；颜料成分原文未给，卡上已注明，不补写。
+- evidence_id: evd-lascaux-cave-paintings-009
+  claim_ids:
+  - clm-lascaux-cave-paintings-08
+  stance: supports
+  support_review: 原文以「拉斯科」这一洞窟为单位指称，未拆出单幅画，故 instance_boundary 记未定。

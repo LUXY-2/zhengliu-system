@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: mariano-medina-febres
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-mariano-medina-febres-001
+  claim_ids: [clm-mariano-medina-febres-01, clm-mariano-medina-febres-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

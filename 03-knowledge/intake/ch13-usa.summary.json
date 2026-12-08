@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch13-usa\\ch13-usa.md",
+  "lines": 1482,
+  "sections": 32,
+  "paragraphs": 438,
+  "candidates": 461,
+  "by_kind": {
+    "title_quote": 149,
+    "paren_gloss": 233,
+    "figure_ref": 30,
+    "figure_caption": 25,
+    "credit": 24
+  },
+  "damage": 136,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 135,
+    "R2_struct_heading_midway": 1
+  }
+}

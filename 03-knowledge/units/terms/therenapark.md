@@ -1,0 +1,72 @@
+---
+title: "雷纳公园"
+name_en: "the Rena Park"
+type: term
+sources:
+  - citation: "设计史 第32章 近东及中东地区（中译本，MinerU 导出）"
+    location: "L748，第32章 近东及中东地区 (1900—1939)"
+    doc_id: ch32-near-middle-east
+    chapter_id: ch32
+    source_file: 02-sources/ch32-near-middle-east/ch32-near-middle-east.md
+    line_start: 748
+    line_end: 748
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+
+# 雷纳公园
+
+## 定义
+
+本章在L748以雷纳公园为对象陈述：特拉维夫市的第一家电影院伊甸园（Eden），建于1914年。尽管电影院最终成为了特拉维夫 文化的一个必不可少的部分，但早期的犹太复国主义者对此的态度褒贬不一。显而易见的是，建立了最早一批电影院的热心的商人相信他们能为电影娱乐业创造观众，这些影院包括奥斯菲尔（the Ophir）、歌剧院（the…（L748）。
+
+## 原文陈述
+
+- 雷纳公园（L748）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| term_original | 雷纳公园 | evd-therenapark-001 |
+| term_original_language | 未核对 | 原文未给 |
+| term_zh | 未核对 | 原文未给 |
+| academic_translation_status | 未核对 | 原文未给 |
+| definition | 未核对 | 原文未给 |
+| scope_note | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| characteristics | 未核对 | 原文未给 |
+| proposed_by | 未核对 | 原文未给 |
+| proposed_period | 未核对 | 原文未给 |
+| broader_terms | 未核对 | 原文未给 |
+| narrower_terms | 未核对 | 原文未给 |
+| related_terms | 未核对 | 原文未给 |
+| distinctions | 未核对 | 原文未给 |
+| examples | 未核对 | 原文未给 |
+| applications | 未核对 | 原文未给 |
+| theoretical_lineage | 未核对 | 原文未给 |
+| critiques | 未核对 | 原文未给 |
+| historical_context | 未核对 | 原文未给 |
+| reading_method | 未核对 | 原文未给 |
+| source_interpretation | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L748。`consensus: tentative`。

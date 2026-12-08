@@ -1,0 +1,37 @@
+[
+  {
+    "line": 28,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "事实上，陶艺画家不仅是一名技艺精湛的陶"
+  },
+  {
+    "line": 47,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "对希腊人来说具有深远的哲学含义。他们的设"
+  },
+  {
+    "line": 124,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "将字母表中字母数量由24个缩减至23个；"
+  },
+  {
+    "line": 166,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "453年奥斯曼土耳其对其发动进攻。在它矗"
+  },
+  {
+    "line": 176,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 17 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

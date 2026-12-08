@@ -1,0 +1,22 @@
+meta:
+  ku_id: langdale-pike
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-langdale-pike-001
+  claim_ids: [clm-langdale-pike-01]
+  stance: supports
+  support_review: 原文括注给出英文名，证译名对应。
+- evidence_id: evd-langdale-pike-002
+  claim_ids: [clm-langdale-pike-02]
+  stance: partially_supports
+  support_review: |-
+    原文的语法是「兰代尔派克的斧头工场产品」，即产品出自该地的工场；「该地是斧头工场」是由产品产地回推的，
+    原文并未把该地判为工场这一类型。故只判部分支持，claim_scope 记 source_claim 而非 basic_fact。
+    切片取完整短语「兰代尔派克（Langdale Pike）斧头工场产品」，不得只截「斧头工场」四字——
+    截短后「产品」消失，会读成原文直说该地就是工场。
+- evidence_id: evd-langdale-pike-003
+  claim_ids: [clm-langdale-pike-03]
+  stance: supports
+  support_review: 「新石器时代，公元前 3500—2100 年」是图1.04 绿岩斧的年代，属产品年代。

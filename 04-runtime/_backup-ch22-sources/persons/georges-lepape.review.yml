@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: georges-lepape
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-georges-lepape-001
+  claim_ids: [clm-georges-lepape-01, clm-georges-lepape-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

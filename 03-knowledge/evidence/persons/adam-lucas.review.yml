@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: adam-lucas
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-adam-lucas-001
+  claim_ids: [clm-adam-lucas-01, clm-adam-lucas-02, clm-adam-lucas-03, clm-adam-lucas-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

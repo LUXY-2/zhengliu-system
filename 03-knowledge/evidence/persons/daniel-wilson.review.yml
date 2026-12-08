@@ -1,0 +1,18 @@
+meta:
+  ku_id: daniel-wilson
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-daniel-wilson-001
+  claim_ids: [clm-daniel-wilson-01, clm-daniel-wilson-04]
+  stance: supports
+  support_review: 原文括注给出英文名与生卒，证译名对应；同一串 1816—1892 年兼证 birth_death。
+- evidence_id: evd-daniel-wilson-002
+  claim_ids: [clm-daniel-wilson-02]
+  stance: supports
+  support_review: 「苏格兰，考古学家」给出籍贯与职业。
+- evidence_id: evd-daniel-wilson-003
+  claim_ids: [clm-daniel-wilson-03]
+  stance: supports
+  support_review: 「向英语大众介绍了史前一词」给出其贡献。

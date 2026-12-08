@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: painted-pottery-two-steps
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-painted-pottery-two-steps-001
+  claim_ids: [clm-painted-pottery-two-steps-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-painted-pottery-two-steps-002
+  claim_ids: [clm-painted-pottery-two-steps-01, clm-painted-pottery-two-steps-02, clm-painted-pottery-two-steps-03]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,36 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: tassili-n-ajjer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-tassili-n-ajjer-001
+  claim_ids:
+  - clm-tassili-n-ajjer-01
+  stance: supports
+  support_review: 原文只给中文名「阿杰尔高原」，未给本名。本行只作同一性认定；Tassili n'Ajjer 属编目补全，不进任何正文字段。
+- evidence_id: evd-tassili-n-ajjer-002
+  claim_ids:
+  - clm-tassili-n-ajjer-02
+  stance: supports
+  support_review: 「在撒哈拉沙漠特别是阿杰尔高原」给出空间归属，层级是「沙漠内被点出的一处」。因谓词表无 place→place，故只落字段不建边。
+- evidence_id: evd-tassili-n-ajjer-003
+  claim_ids:
+  - clm-tassili-n-ajjer-03
+  stance: supports
+  support_review: 原文以「最好的例子」所在提出该处，评价对象是绘画。本卡除此之外无任何独立描述，不得补地貌或规模。
+- evidence_id: evd-tassili-n-ajjer-004
+  claim_ids:
+  - clm-tassili-n-ajjer-04
+  stance: supports
+  support_review: 与撒哈拉卡同引一句，「它们」指绘画。两卡共用同一串文字，独立性组相同，合证不提高印证度。
+- evidence_id: evd-tassili-n-ajjer-005
+  claim_ids:
+  - clm-tassili-n-ajjer-05
+  stance: supports
+  support_review: 「描绘了人类和动物」是题材陈述，与「畜牧情景而非狩猎情景」互为表里，两处均出自原文，不属归纳。
+- evidence_id: evd-tassili-n-ajjer-006
+  claim_ids:
+  - clm-tassili-n-ajjer-06
+  stance: supports
+  support_review: 「特别是」的选择性由原文给出；但「这说明高原更重要」是归纳，原文只把它作为例子所在，故记 interpretive_claim。

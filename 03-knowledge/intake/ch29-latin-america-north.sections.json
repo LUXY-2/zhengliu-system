@@ -1,0 +1,296 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 3
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "·简介",
+    "start": 4,
+    "end": 41
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·古巴",
+    "start": 42,
+    "end": 61
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "装饰艺术",
+    "start": 62,
+    "end": 81
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "平面设计",
+    "start": 82,
+    "end": 83
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "广告和杂志",
+    "start": 84,
+    "end": 145
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "电影海报",
+    "start": 146,
+    "end": 157
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "旅游平面设计",
+    "start": 158,
+    "end": 165
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "·墨西哥",
+    "start": 166,
+    "end": 201
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "制造、装饰艺术与设计",
+    "start": 202,
+    "end": 211
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "农业设备",
+    "start": 212,
+    "end": 215
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "汽车与飞机",
+    "start": 216,
+    "end": 225
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "平面设计",
+    "start": 226,
+    "end": 227
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "杂志、期刊和报纸",
+    "start": 228,
+    "end": 233
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "EL MUNDO | LUSTRADO",
+    "start": 234,
+    "end": 291
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "广告",
+    "start": 292,
+    "end": 307
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "日历艺术",
+    "start": 308,
+    "end": 319
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "电影海报",
+    "start": 320,
+    "end": 336
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "书籍出版",
+    "start": 337,
+    "end": 352
+  },
+  {
+    "index": 19,
+    "level": 1,
+    "title": "CRISOL REVISTADECRITICA",
+    "start": 353,
+    "end": 363
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "为政府进行的平面设计",
+    "start": 364,
+    "end": 419
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "左派政治图形",
+    "start": 420,
+    "end": 442
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "·巴西",
+    "start": 443,
+    "end": 450
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "装饰艺术与家具",
+    "start": 451,
+    "end": 480
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "工业产品",
+    "start": 481,
+    "end": 501
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "制造业和新国家体系",
+    "start": 502,
+    "end": 511
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "20 世纪 30 年代的各类展览",
+    "start": 512,
+    "end": 525
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "平面设计",
+    "start": 526,
+    "end": 527
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "现代艺术周（Semana de Arte Moderna）的影响",
+    "start": 528,
+    "end": 548
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "印刷商和排版商",
+    "start": 549,
+    "end": 554
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "书籍出版和设计",
+    "start": 555,
+    "end": 580
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "杂志",
+    "start": 581,
+    "end": 616
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "广告、包装与宣传",
+    "start": 617,
+    "end": 645
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 646,
+    "end": 647
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "参考文章",
+    "start": 648,
+    "end": 653
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "图书",
+    "start": 654,
+    "end": 655
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "General: Arts",
+    "start": 656,
+    "end": 919
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "墨西哥",
+    "start": 920,
+    "end": 1150
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "巴西",
+    "start": 1151,
+    "end": 1315
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "著作章节",
+    "start": 1316,
+    "end": 1331
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "文章",
+    "start": 1332,
+    "end": 1385
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "网络",
+    "start": 1386,
+    "end": 1396
+  }
+]

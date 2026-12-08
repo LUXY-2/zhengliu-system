@@ -1,0 +1,275 @@
+# 待定池：暂时不立主题的 KU
+#
+# 五种进池理由，各自对应一种「现在立就是编」：
+#   thin_section   分节只有 1 个 KU，立不出主题（门槛见 structure-policy.yml）
+#   topic_missing  分节已够 ≥2 卡，但研究问题还没写，主题未立
+#   untitled_lead  章首页被图版替代，开篇正文没有小节标题，无节可归（第23章）
+#   no_evidence    没有证据表，没有行号可判归属
+#   non_body       落在非正文节（参考文献书目），不是研究内容
+#
+# 出池条件写在各条 note 里。出池要改的是 topics/*.md，不是这个文件——
+# 本文件只登记「为什么现在不立」，不承担归属。
+meta:
+  generated_by: "人写（不是派生）。改完跑 scripts/structure.py --check"
+  updated: "2026-12-08"
+  changelog: "2026-12-04：topic_missing 池 14 条加 hold（暂缓立主题，等图版页牵连的 19 条收尾），不动任何主题文件。2026-12-03：63 个图版页伪标题登记为不切节（见 01-domain/plate-headings.yml），分节重算。9 张卡并入 5 个既有主题（ch04-islamic-engineering、ch06-07、ch06-12、ch07-05、ch09-11）后出池；14 张落回「已够 2 卡但无主题」的节，单列 topic_missing。池 38 → 29。本轮只修读取口径，不新建主题。"
+pools:
+  thin_section:
+    why: 分节只有 1 个 KU，够不上 ≥2 门槛
+    items:
+    - ku: yiddish
+      section: ch32-near-middle-east::图形设计
+      line: L566
+      note: 本节目前只有这一张卡，待有第二张有证据支撑的卡后再立主题。
+    - ku: thehejazrailway
+      section: ch32-near-middle-east::原始工业化和基础设施
+      line: L838
+      note: 本节目前只有这一张卡，待有第二张有证据支撑的卡后再立主题。
+    - ku: jozef-pilsudski
+      section: ch25-central-eastern-europe::波兰
+      line: L286
+      note: 「·波兰」一节只有毕苏斯基一张卡（L286），本节其余正文是分割期与独立的政治背景，无第二个可建对象。等本节第二张卡建出（如波兰共和国政体或克拉科夫文化中心地位）即可立主题。
+    - ku: red-vienna
+      section: ch25-central-eastern-europe::奥地利
+      line: L494
+      note: 「·奥地利」一节只有红色维也纳一张卡（L494），本节其余正文是奥匈崩溃后的政党格局。等本节第二张卡建出（如社会民主党或奥地利马克思主义住房计划）即可立主题。
+    - ku: fad
+      section: ch24-western-southern-europe::西班牙
+      line: L677
+      note: 「西班牙」一节只有装饰艺术推广协会一张卡（L677），不足 ≥2 门槛。等本节第二张卡建出（如加泰罗尼亚现代主义的赞助人或FAD的展览），即可立主题。
+    - ku: writing-system
+      section: ch01-prehistory::语言的发端
+      line: L24
+      note: 「语言的发端」整节只建了文字系统一张卡。原文在这一节还提到洞穴壁画与第一个文字系统之间「没有什么理论能够确定性地联系起来」——那是否定性陈述，不足以立卡。等第二张卡（如「类文字标记」）建出，本节即可立主题。
+    - ku: small-seal
+      section: ch02-early-civilizations::中国汉字
+      line: L266
+      note: 「中国汉字」节只建了小篆一张卡，够不上 ≥2 门槛。等第二张卡（如楷书、隶书或板书工具）建出再立主题。
+    - ku: iznik
+      section: ch06-renaissance-ottoman::伊兹尼克瓷砖与陶瓷
+      line: L662
+      note: 「伊兹尼克瓷砖与陶瓷」节仅一张卡，不足 ≥2 门槛。
+    - ku: alois-senefelder
+      section: ch08-industrial-revolution::印刷技术
+      line: L553
+      note: 「印刷技术」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: giambattista-bodoni
+      section: ch08-industrial-revolution::排版
+      line: L657
+      note: 「排版」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: cracow
+      section: ch08-industrial-revolution::排版、印刷与出版
+      line: L691
+      note: 「排版、印刷与出版」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: sevres
+      section: ch08-industrial-revolution::法国
+      line: L565
+      note: 「法国」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: grammar-of-ornament
+      section: ch09-exhibition-britain::欧文·琼斯与《装饰法则》
+      line: L111
+      note: 「欧文·琼斯与《装饰法则》」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: arthur-lasenby-liberty
+      section: ch10-arts-and-crafts::利伯提公司
+      line: L264
+      note: 「利伯提公司」节仅一张卡，不足 ≥2 门槛。
+    - ku: artemis-yagou
+      section: ch11-exhibition-elsewhere::工业化尝试
+      line: L374
+      note: 「工业化尝试」节仅一张卡，不足 ≥2 门槛。
+    - ku: philiki-etaireia
+      section: ch11-exhibition-elsewhere::希腊
+      line: L364
+      note: 「希腊」节仅一张卡，不足 ≥2 门槛。
+    - ku: illustrazione-italiana
+      section: ch11-exhibition-elsewhere::杂志设计
+      line: L276
+      note: 「杂志设计」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: jan-toorop
+      section: ch12-art-nouveau::书籍设计
+      line: L274
+      note: 「书籍设计」节仅一张卡，不足 ≥2 门槛。
+    - ku: jugendstil
+      section: ch12-art-nouveau::德国
+      line: L328
+      note: 「德国」节仅一张卡，不足 ≥2 门槛。
+    - ku: ver-sacrum
+      section: ch12-art-nouveau::维也纳平面设计
+      line: L522
+      note: 「维也纳平面设计」节只有 1 张卡，不足 ≥2 门槛。等本节第二张卡建出，即可立主题。
+    - ku: zaojun-calendar
+      section: ch15-other-regions::广告
+      line: L420
+      note: 「广告」节只有灶君月份牌一张卡，不足 ≥2 门槛。等本节第二张卡建出再立主题。
+    - ku: eric-hobsbawm
+      section: ch16-asia-africa-preindustrial::简介
+      line: L10
+      note: 「简介」节只有霍布斯本一张卡，不足 ≥2 门槛。等本节第二张卡建出再立主题。
+    - ku: philips
+      section: ch17-modern-design-west::荷兰
+      line: L543
+      note: 「荷兰」节只有飞利浦一张卡，不足 ≥2 门槛。等本节第二张卡（如德里伯德三联盟、荷兰工艺与工业艺术协会）建出再立主题。
+    - ku: single-handle-plow
+      section: ch29-latin-america-north::农业设备
+      line: L214
+      note: 「农业设备」一节（L212–L215）只有单把犁一张卡，不足 ≥2 门槛。原文该节正文只讲莫利诺斯式单把犁与拖拉机替代畜力两件事，后者是背景陈述。等第二张卡（如莫利诺斯式犁的制造商或墨西哥农业机械进口商）建出再立主题。
+    - ku: jose-batlle-y-ordonez
+      section: ch30-latin-america-south::乌拉圭
+      line: L444
+      note: 「·乌拉圭」一节（L440—L447）只有巴特列·奥多涅斯一张卡，不足 ≥2 门槛。该节是乌拉圭部分的政治导言，其余正文讲移民与出口经济。等本节第二张卡建出（如乌拉圭的工业政策机构或1903—1915年改革的其他对象）即可立主题。
+  topic_missing:
+    why: 分节已够 ≥2 卡，但研究问题还没写，主题未立——节对了、主题没建
+    hold: |
+      2026-12-04 定：这 14 张卡先不立主题，也不预先起草研究问题。
+      卡够了不等于该立——本轮只做「把挂错的节改对」，立主题会把两件事混在一起，
+      出了偏差分不清是分节错了还是问题写歪了。
+      解除条件：等图版页牵连的 19 条收尾完（demoted 已落地，剩 exempt 5 条归档、
+      §6 那几处跨页断行登记）再逐节谈。在此之前不得新建 topics/*.md，
+      本节 14 条 note 里的「出池条件」一律按下不表。
+    items:
+    - ku: historia-general-nueva-espana
+      section: ch07-cultural-encounters::土著人的手稿和手抄本
+      line: L94
+      note: 本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建 topics/*.md。
+    - ku: nueva-coronica-buen-gobierno
+      section: ch07-cultural-encounters::土著人的手稿和手抄本
+      line: L162
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「土著人的手稿和手抄本」。本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: algonquin
+      section: ch07-cultural-encounters::第一代美国人
+      line: L182
+      note: 本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建 topics/*.md。
+    - ku: tlingit
+      section: ch07-cultural-encounters::第一代美国人
+      line: L206
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「第一代美国人」。本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: a-rakes-progress
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L442
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: fat-face
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L446
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: general-history-of-quadrupeds
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L415
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: grotesques
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L520
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: history-of-british-birds
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L415
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: thomas-bewick
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L151
+      note: 本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建 topics/*.md。
+    - ku: tuscan
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L522
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: white-line
+      section: ch08-industrial-revolution::排版、印刷与广告
+      line: L395
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「排版、印刷与广告」。本节现有 8 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+    - ku: otto-eckmann
+      section: ch12-art-nouveau::出版物设计和印刷
+      line: L332
+      note: 本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建 topics/*.md。
+    - ku: peter-behrens
+      section: ch12-art-nouveau::出版物设计和印刷
+      line: L386
+      note: 原落「图版页」伪节（OCR 把图版标题当成章节标题），该伪标题已登记为不切节，本卡回到「出版物设计和印刷」。本节现有 2 张卡，已过 ≥2 门槛；研究问题未写、主题未立，故仍不入主题。出池条件：写出该节一句可回答的研究问题并建
+        topics/*.md。
+  untitled_lead:
+    why: 章首页被图版替代，开篇正文没有小节标题可挂；不是缺成员，也不是缺研究问题，是缺一个标题——按 structure-policy.yml §2 exclusion.lost_headings 第 2 条，标题取不到就先不补，等人判
+    items:
+    - ku: stephen-tallents
+      section: ch23-britain::（开篇无标题）
+      line: L6
+      note: 塔伦茨是营销管理局局长。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: empire-marketing-board
+      section: ch23-britain::（开篇无标题）
+      line: L6
+      note: 帝国营销管理局 1926—1933 年以多媒介推销殖民地食品。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: john-grierson
+      section: ch23-britain::（开篇无标题）
+      line: L6
+      note: 格里尔逊主持营销管理局影视部。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: william-crawford
+      section: ch23-britain::（开篇无标题）
+      line: L8
+      note: 克洛福德是广告代理业领导者、顾问团成员。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: beggarstaff-brothers
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 尼科尔森与普瑞德共用的招贴笔名。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: william-nicholson
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 尼科尔森是招贴与平面设计大师。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: james-pryde
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 普瑞德与尼科尔森共用笔名。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: gerald-spencer-pryse
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 普赖斯是营销管理局雇用的海报艺术家。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: fred-taylor
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 泰勒后来为伦敦与东北铁路画海报。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: frank-newbould
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 纽伯德此前替伦敦地铁做招贴。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: charles-pears
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 皮尔斯擅画目的地意象。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: e-barnard-lintott
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 林托特是营销管理局海报艺术家。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: kenneth-shoesmith
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 休史密斯是营销管理局海报艺术家。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: adrian-allinson
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 阿林森是营销管理局海报艺术家。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: edgar-ainsworth
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 安斯沃思后来为壳牌与帝国航空画广告。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: f-c-herrick
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 赫里克为展览设计过正式字体。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: macdonald-gill
+      section: ch23-britain::（开篇无标题）
+      line: L10
+      note: 吉尔此前在伦敦地铁地图设计上已有声誉。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+    - ku: complementary-economy
+      section: ch23-britain::（开篇无标题）
+      line: L12
+      note: 互补经济：殖民地原料换英国工业品。证据行落在第23章开篇 L6—L13，该区间在原文里没有标题行（L1 是章首页图版，L3 是章题），故无节可归。出池条件：定下这一段的小节名（取自本章自身说法）并登记进 plate-headings.yml 的 restored，或由人判为不入结构层。
+  no_evidence:
+    why: 有卡无证据表，没有行号，无法判归属；先补证据再谈主题
+    items: []
+    cleared: 2026-12-01 清空。原在此池的四张（national-museum-of-denmark、three-age-system、levallois-technique、the-transformations-of-man）已补建证据表，行号可判，由
+      structure.py 重算归入主题：三张进「石器技术序列」（L75／L81／L83），the-transformations-of-man 进「设计史起点」（L16）。池子保留为空，是为了让「无证据即无归属」这条规则仍有着落点——规则不因当下没有违反者而删除。

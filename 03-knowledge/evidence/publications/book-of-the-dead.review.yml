@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: book-of-the-dead
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-book-of-the-dead-001
+  claim_ids: [clm-book-of-the-dead-01, clm-book-of-the-dead-03, clm-book-of-the-dead-04, clm-book-of-the-dead-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-book-of-the-dead-002
+  claim_ids: [clm-book-of-the-dead-01, clm-book-of-the-dead-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

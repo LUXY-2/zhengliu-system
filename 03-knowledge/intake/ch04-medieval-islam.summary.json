@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch04-medieval-islam\\ch04-medieval-islam.md",
+  "lines": 303,
+  "sections": 17,
+  "paragraphs": 97,
+  "candidates": 114,
+  "by_kind": {
+    "date_range_bce": 2,
+    "paren_gloss": 69,
+    "title_quote": 25,
+    "figure_ref": 8,
+    "figure_caption": 5,
+    "credit": 5
+  },
+  "damage": 10,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 9,
+    "R2_struct_heading_midway": 1
+  }
+}

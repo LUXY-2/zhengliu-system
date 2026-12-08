@@ -1,0 +1,39 @@
+# 组合支持：候姆皋弓
+# 粒度：claim_id → 多证据合证 + 各自角色（手册 §6.5）
+# 关键限定：同组（同书同段）的两条证据只是「同一处说法的两截」，不是两个独立来源。
+# independence 字段必须照实写 same_group，不得因为条数多就升格。
+
+meta:
+  scope: [holmgaard-bow, lascaux-cave-paintings]
+  reviewed: "2026-11-30"
+
+bundles:
+  - claim_id: clm-holmgaard-bow-05
+    evidence_ids: [evd-holmgaard-bow-005, evd-holmgaard-bow-011]
+    roles:
+      evd-holmgaard-bow-005: "主证：弓身由弯曲木条与弦构成"
+      evd-holmgaard-bow-011: "补证：箭与弦的配合方式，补全 format 的可操作描述"
+    independence: same_group
+    group_ids: [book_design-history-zh]
+    verdict: supported
+    note: "两条均在 L79，同组同段；合证只提高描述完整度，不提高独立印证度，整卡仍封顶 source_backed。"
+
+  - claim_id: clm-holmgaard-bow-06
+    evidence_ids: [evd-holmgaard-bow-006, evd-holmgaard-bow-012]
+    roles:
+      evd-holmgaard-bow-006: "主证：塑形目的是获得拉伸强度"
+      evd-holmgaard-bow-012: "前提：木材须有弹性，构成受力判断的材料条件"
+    independence: same_group
+    group_ids: [book_design-history-zh]
+    verdict: supported
+    note: "同上。此句的 design_analysis 性质是解释，不是可外证的事实。"
+
+  - claim_id: clm-lascaux-cave-paintings-06
+    evidence_ids: [evd-lascaux-cave-paintings-006, evd-lascaux-cave-paintings-007]
+    roles:
+      evd-lascaux-cave-paintings-006: "前半：这些图像并不是写实的绘画，它们是根"
+      evd-lascaux-cave-paintings-007: "后半：据富有想象力的形式组合而来，即看图说话的形式"
+    independence: same_group
+    group_ids: [book_design-history-zh]
+    verdict: supported
+    note: "两半是被「参考文献」标题割断的同一句，同书同章；合证只还原完整句意，不提高独立印证度，整卡封顶 source_backed。"

@@ -1,0 +1,48 @@
+entries:
+- evidence:
+  - line_end: 101
+    line_start: 101
+    quote: 马凯雷雷学院（Makerere College），最初培训木匠和机械技工
+  expect: type:institution
+  features:
+    charter_or_office_based: true
+    collective: true
+  name: 马凯雷雷学院
+  note: 首批语义判定，其他对象待审。
+  role: subject
+  verdict: admit
+- name: 阿奇莫塔学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id001
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 103
+    line_end: 103
+    quote: 成立后不久，阿奇莫塔学院（Achimota College）的教学内容扩展到其他领域，1939年开设了艺术学校
+  note: 原文语义复核，正文有对象专属陈述。
+- name: 约翰·杜比
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 246
+    line_end: 246
+    quote: 约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业学校（Zulu Christian
+      Industrial School）的创始人
+  note: 原文语义复核，正文有对象专属陈述。
+- name: 欧兰芝研究所
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 246
+    line_end: 246
+    quote: 祖鲁基督教工业学校（Zulu Christian Industrial School）的创始人，这所学校在1901年更名为欧兰芝研究所（Ohlange
+      Institute）
+  note: 原文语义复核，正文有对象专属陈述。

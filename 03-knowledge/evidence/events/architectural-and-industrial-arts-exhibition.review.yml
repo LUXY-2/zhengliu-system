@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: architectural-and-industrial-arts-exhibition
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-architectural-and-industrial-arts-exhibition-001
+  claim_ids: [clm-architectural-and-industrial-arts-exhibition-01, clm-architectural-and-industrial-arts-exhibition-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

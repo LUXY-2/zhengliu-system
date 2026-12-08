@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: russian-revolution-of-1905
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-russian-revolution-of-1905-001
+  claim_ids: [clm-russian-revolution-of-1905-01, clm-russian-revolution-of-1905-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

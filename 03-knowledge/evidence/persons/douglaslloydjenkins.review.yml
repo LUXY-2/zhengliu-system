@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: douglaslloydjenkins
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-douglaslloydjenkins-001
+  claim_ids: [clm-douglaslloydjenkins-01, clm-douglaslloydjenkins-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: illustrated-london-news
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-illustrated-london-news-001
+  claim_ids: [clm-illustrated-london-news-01, clm-illustrated-london-news-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

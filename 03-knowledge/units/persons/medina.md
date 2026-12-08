@@ -1,0 +1,72 @@
+---
+title: "朝圣者送往麦地那"
+name_en: "Medina"
+type: person
+sources:
+  - citation: "设计史 第32章 近东及中东地区（中译本，MinerU 导出）"
+    location: "L17，第32章 近东及中东地区 (1900—1939)"
+    doc_id: ch32-near-middle-east
+    chapter_id: ch32
+    source_file: 02-sources/ch32-near-middle-east/ch32-near-middle-east.md
+    line_start: 17
+    line_end: 17
+created: 2026-12-08
+updated: 2026-12-08
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-08
+review_due: 2027-06-08
+version: 1
+evidence_status: source_backed
+status_source: derived
+verification_level: L6
+---
+
+# 朝圣者送往麦地那
+
+## 定义
+
+本章在L17以朝圣者送往麦地那为对象陈述：在国外批量化生产的廉价商品冲击下，再加上奥斯曼帝国中产阶级缺乏创业意识，使得本土工业发展举步维艰。奥斯曼苏丹发起的主要工业生产项目是铁路建设。于1900年奠基，1908年竣工的汉志铁路（Hijaz，沙特阿拉伯某省名）， 在德国工程师的协助下由奥斯曼人修建完成。苏丹阿卜杜勒·哈密德二世（Sult…（L17）。
+
+## 原文陈述
+
+- 朝圣者送往麦地那（L17）
+
+## 类型专有字段
+
+| 字段 | 值 | 依据 |
+|---|---|---|
+| name_original | 朝圣者送往麦地那 | evd-medina-001 |
+| aliases | 未核对 | 原文未给 |
+| birth_death | 未核对 | 原文未给 |
+| birthplace | 未核对 | 原文未给 |
+| deathplace | 未核对 | 原文未给 |
+| nationality | 未核对 | 原文未给 |
+| occupation | 未核对 | 原文未给 |
+| period | 未核对 | 原文未给 |
+| domain | 未核对 | 原文未给 |
+| education | 未核对 | 原文未给 |
+| associated_institutions | 未核对 | 原文未给 |
+| contribution_scope | 未核对 | 原文未给 |
+| major_contributions | 未核对 | 原文未给 |
+| representative_works | 未核对 | 原文未给 |
+| key_publications | 未核对 | 原文未给 |
+| education_and_associations | 未核对 | 原文未给 |
+| awards | 未核对 | 原文未给 |
+| influenced_by | 未核对 | 原文未给 |
+| influences | 未核对 | 原文未给 |
+| family | 未核对 | 原文未给 |
+| research_boundary | 未核对 | 原文未给 |
+
+## 必须注意
+
+本卡证据为单条逐字引文，弱点：单例、无跨源印证。
+
+## 关系
+
+（无。）
+
+## 验证状态
+
+L6：L17。`consensus: tentative`。

@@ -1,0 +1,12 @@
+# 分类账手工对齐表（scripts/ledger.py 的 ③ 号兜底）
+#
+# 只有当对象名与卡上 title / name_en / name_original 都对不上时才写这里。
+# 写了的每一行都要能说出理由；不要用它把两个不同对象硬凑成一张卡。
+#
+# 格式：
+#   map:
+#     原文里的名字: 卡片 slug
+#
+# 现状：本章 51 个 admit 全部按 ① title 或 ② name_en 命中，本表为空。
+
+map: {}

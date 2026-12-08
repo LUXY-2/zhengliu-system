@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 5
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 1905 年革命",
+    "start": 6,
+    "end": 28
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "·十月革命与内战",
+    "start": 29,
+    "end": 103
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "· 维特伯斯克艺术学院",
+    "start": 104,
+    "end": 124
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "· 艺术部、人民教育委员会",
+    "start": 125,
+    "end": 165
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "·1921—1928年新经济政策(NEP)",
+    "start": 166,
+    "end": 175
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "·莫斯科高等艺术暨技术学院",
+    "start": 176,
+    "end": 212
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "·服装、家具和陶瓷",
+    "start": 213,
+    "end": 240
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "·电影、戏剧和展览",
+    "start": 241,
+    "end": 276
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "· 交通运输",
+    "start": 277,
+    "end": 288
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "·广告和包装",
+    "start": 289,
+    "end": 333
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "·书籍和杂志",
+    "start": 334,
+    "end": 403
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 404,
+    "end": 405
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "文献综述",
+    "start": 406,
+    "end": 419
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "著作",
+    "start": 420,
+    "end": 667
+  }
+]

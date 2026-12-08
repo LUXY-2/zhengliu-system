@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: croesus
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-croesus-001
+  claim_ids: [clm-croesus-01, clm-croesus-02, clm-croesus-03, clm-croesus-04, clm-croesus-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-croesus-002
+  claim_ids: [clm-croesus-01]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

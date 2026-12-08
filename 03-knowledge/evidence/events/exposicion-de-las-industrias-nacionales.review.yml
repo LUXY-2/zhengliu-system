@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: exposicion-de-las-industrias-nacionales
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-exposicion-de-las-industrias-nacionales-001
+  claim_ids: [clm-exposicion-de-las-industrias-nacionales-01, clm-exposicion-de-las-industrias-nacionales-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

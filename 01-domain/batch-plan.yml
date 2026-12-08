@@ -1,0 +1,493 @@
+# 42 个 admit 的分批建卡计划
+#
+# 切批原则（三条，顺序即优先级）：
+#   1. 同类型一批。判读口径与字段契约按类型分叉（place 7–18 字段、term 21 字段、
+#      person 12 字段），混批会让「类型特有三问」变成一团。
+#   2. 批内按原文位置成组。同一段里的对象互相牵连（同一句列了六个洞穴），
+#      分到一起才能一次判清「谁是谁、关系怎么走」；拆到两批必然各判一半、关系对不上。
+#   3. 强证据在前，弱证据在后。前几批用来定口径，口径没定就做最弱的那批，
+#      等于把「填编目补全」的习惯批量复制。
+#
+# 批内顺序不代表重要性，只代表先做哪个。
+# 每个对象都是 1 条证据（cases.jsonl 实测），所以「本批能做到什么状态」不看证据条数，
+# 看「有多少字段是真有原文支持的」。铁律：原文没给的字段留空，不许编目补全。
+#
+# 状态：pending / in_progress / done。done 指该批全部卡通过四条命令且状态已派生。
+
+meta:
+  created_at: "2026-11-30"
+  basis: "03-knowledge/ledger.yml（admit_without_card = 42）"
+  total_objects: 42
+  total_batches: 7
+  slug_note: |
+    卡 slug 由 agent 拟定，不是原文所给。原文括注的英文名一律照录进 aliases，
+    包括已知有误的（见 known_source_errors）——P4 未裁决前不许擅自改成通行拼写。
+  card_path: "03-knowledge/units/<type_plural>/<slug>.md"
+
+batches:
+  - id: B1
+    title: 术语·史学元概念
+    type: term
+    type_plural: terms
+    status: done
+    status_note: |
+      六张卡、六张证据表均已落地，check_card 0 错误，状态已派生。
+      但六张全部为 unverified，卡在同一个字段：term_zh 有值无 claim。
+      中文名是同一性认定而非原文断言，需一条 entity_identity_only 陈述才能撑起来，
+      本批的卡没写这条。属实质未完成，见 04-runtime 的复跑报告。
+    why: |
+      这 6 个不是「被提到一次的词」，是全书开篇专门论证的定义性概念（L10–L24）。
+      证据强度最低的一类反而是它们：cases 只挂了一条引文，但原文同一段有整段辨析。
+      放第一批，是因为它们决定「术语卡的定义句该怎么判 scope」——这条口径一旦定错，
+      后面 12 张 term 全错。本批允许在「同段/邻段」增补证据行（必须逐字回查），
+      不许跨段凑。
+    objects:
+      - name: 设计
+        slug: design
+        line: 10
+        note: "L10 全段在论证「用设计一词归纳这项活动是否正当」，定义句与辩护理由并存"
+      - name: 史前
+        slug: prehistoric
+        line: 14
+        note: "L14 与「原始」概念的关系；与「史前史」同段，最容易串字段"
+      - name: 史前史
+        slug: prehistory
+        line: 14
+        note: "L14「对史前史和历史的不同理解」；L16「史前史划分的争论」"
+      - name: 历史
+        slug: history
+        line: 14
+        note: "L14「一些学者已经接受了历史的广义定义」——广义/狭义两义并存，不许只写一义"
+      - name: 文明
+        slug: civilization
+        line: 16
+        note: "L16 明说「文明一词可能会有歧义」，并给出曾被使用的旧义"
+      - name: 书写系统
+        slug: writing-system
+        line: 24
+        note: "L24 从图像到书写系统的因果链；本词在句中作结果，不是被定义项"
+
+  - id: B2
+    title: 术语·时代与工具分类
+    type: term
+    type_plural: terms
+    status: done
+    status_note: |
+      六张卡、六张证据表全部落地，六张均为 source_backed，check_card 0 错误。
+      有值字段数与有据字段数逐卡相等，无一字段靠编目补全。
+    why: |
+      四个「时代」词同出 L83 一句（石器时代三分），必须一起做，否则四张卡的
+      起止年代会互相矛盾。走出非洲是理论名、两面器是器类名，与时代词不同构，
+      放同一批是为了让模型在一批里同时处理「时间分期」「理论」「形制」三种术语。
+    objects:
+      - name: 石器时代
+        slug: stone-age
+        line: 83
+        note: "L81 说是托姆森总结的三个时代之一；L83 说其内部再分三期。两张卡（L81/L83）都要看"
+      - name: 旧石器时代
+        slug: palaeolithic
+        line: 83
+        note: "L83 给起止（200 万年前—公元前 10000 年），并说又分早中晚三期"
+      - name: 中石器时代
+        slug: mesolithic
+        line: 83
+        note: "L83 给起止（公元前 10000—7000 年）"
+      - name: 新石器时代
+        slug: neolithic
+        line: 83
+        note: "L83 给起止（公元前 7000—2300 年）"
+      - name: 走出非洲
+        slug: out-of-africa
+        line: 30
+        note: "带引号的理论名，提出者斯特林格在 B6；跨批关系留到 B6 一起建"
+      - name: 两面器
+        slug: biface
+        line: 44
+        note: "L44「石头的两端经过了对称…」；与手斧（pending）关系须谨慎，不许把 pending 对象当已建卡"
+
+  - id: B3
+    title: 地点·洞穴壁画群（同一句六个对象）
+    type: place
+    type_plural: places
+    status: done
+    status_note: |
+      六张卡、六张证据表全部落地，六张均为 source_backed，check_card 0 错误。
+      证据 35 行 / 陈述 35 条，全部引自 L116 同一句的分片。
+      本批启用了 located_in / contains 一对谓词，仅建 1 条边（拉斯科壁画 → 拉斯科）。
+      located_in 的 domain 故意不含 place：原文的「法国西南部」「西班牙北部」在 ledger
+      里不是对象，无处可指；这类归属进 country / spatial_scope 字段，不建边。
+      建卡时发现并修正了 works/lascaux-cave-paintings 一句超出原文的地理断言。
+    why: |
+      全部出自 L116 一句，是本批最难的结构：一句话列了六个地点，且第一个
+      （瓦隆蓬达尔克）是整句的主语，其余五个是并列。分卡时最容易犯的错是
+      把「获得最多关注的是瓦隆蓬达尔克」写成其余五处也共享的断言。
+      另：拉斯科与已建卡 works/lascaux-cave-paintings 是**同一处的两个面**
+      （地点 vs 壁画作品），必须建双向关系，不许只写一侧。
+    objects:
+      - name: 瓦隆蓬达尔克
+        slug: vallon-pont-d-arc
+        line: 116
+        note: "本句焦点；「获得最多关注」只属于它"
+      - name: 佩什摩尔
+        slug: pech-merle
+        line: 116
+        note: "并列项之一；原文未单独给任何属性"
+      - name: 拉斯科
+        slug: lascaux
+        line: 116
+        note: "★ 与 works/lascaux-cave-paintings.md 是同一处的两面，须双向 relation"
+      - name: 哥姆洞穴
+        slug: font-de-gaume
+        line: 116
+        note: "中文名「哥姆」与括注 Font-de-Gaume 不对应，属译名问题，照录并进 aliases"
+      - name: 阿尔塔米拉
+        slug: altamira
+        line: 116
+        note: "在西班牙北部；原文把这个限定装在「阿尔塔米拉及卡斯蒂约」整体上"
+      - name: 卡斯蒂约
+        slug: el-castillo
+        line: 116
+        note: "与阿尔塔米拉共用「西班牙北部」这一限定，不要给两处都写成独立断言"
+
+  - id: B4
+    title: 地点·早期岩画遗址
+    type: place
+    type_plural: places
+    status: done
+    status_note: |
+      五张卡、五张证据表全部落地，五张均为 source_backed，check_card 0 错误。
+      证据 35 行 / 陈述 36 条，分别出自 L114（三处）与 L126（两处）。
+      本批的核心判断是「主体错位」：290,000 年与 700,000 年的主语是石刻，不是洞穴，
+      故五张卡的 period_active 一律留空，年代只进 historical_context 并保留「石刻」二字。
+      「特别是阿杰尔高原」决定撒哈拉与高原两卡的分工：前者记范围，后者记「最好」的落点，
+      两卡同引一句，独立性组相同，不构成互证。
+      阿纳姆地的「数百处遗迹」「上千幅图画」带原文修辞标记「不夸张地说」，
+      遗迹数与图画数单位不同，不相加、不换算、不当统计值。
+      欧莱里的三种几何形状被原文紧接着否认独有性，不许写成「欧莱里特征」。
+      新增登记原文问题 1 条（L126 句子损坏，known_source_errors 第 8 条），该段前半句不可用作证据。
+      本批不建任何 relation 边：place→place 包含关系在谓词表里无可用谓词
+      （located_in 的 domain 只有 work，part_of 仍在 candidates），故只落 spatial_scope 字段。
+
+      【2026-11-30 补记】part_of / has_part 已开（predicates v0.2），本批补建一条：
+      tassili-n-ajjer --part_of--> sahara（撒哈拉卡写 has_part 回边）。
+      但判读结论是 **pending 不是 supported**：原文只有「撒哈拉沙漠特别是阿杰尔高原」，
+      「特别是」是语用预设，不是显式包含断言。按「证据不足保持 pending」，该边以 pending 挂账，
+      翻案条件写在两卡的关系段里。
+      本批另外三处「阿纳姆地／欧莱里 ⊂ 澳大利亚」「中央邦礼堂洞穴 ⊂ 印度中央邦」
+      「撒哈拉 ⊂ 北非」仍不建边 —— 原因是**终点不是对象**（澳大利亚、中央邦、北非都不在 ledger），
+      与谓词表有没有 part_of 无关。这条区分要留住：缺谓词可以开，缺对象只能先建对象。
+    why: |
+      L114 三个（印度、澳大利亚）与 L126 两个（撒哈拉）。这一批的价值在于
+      「同一句话里的地点，属性归属不同」：中央邦礼堂洞穴有明确年代主张（29 万年、
+      可能 70 万年），欧莱里有形制描述（圆形、轨道形、杯形），阿纳姆地有数量描述
+      （数百处遗迹、上千幅图画）。三处属性完全不可互换。
+    objects:
+      - name: 中央邦礼堂洞穴
+        slug: auditorium-cave
+        line: 114
+        note: "★ 原文括注「Auditorium Cave state of Madhya Pradesh」把洞名与邦名连写，译文作「中央邦礼堂洞穴」，照录并登记"
+      - name: 欧莱里
+        slug: olary
+        line: 114
+        note: "澳大利亚南部；石刻几何形制"
+      - name: 阿纳姆地
+        slug: arnhem-land
+        line: 114
+        note: "澳大利亚北部；数百处遗迹、上千幅图画，原文标「不夸张地说」"
+      - name: 撒哈拉沙漠
+        slug: sahara
+        line: 126
+        note: "与阿杰尔高原同句；高原是沙漠中「最好的例子」所在，不要写成两处等价"
+      - name: 阿杰尔高原
+        slug: tassili-n-ajjer
+        line: 126
+        note: "原文未给本名，只作撒哈拉中的地点；英文名属编目补全，不许填进正文字段"
+
+  - id: B5
+    title: 地点·工具与原料地点
+    type: place
+    type_plural: places
+    status: done
+    status_note: |
+      六张卡、六张证据表全部落地，六张均为 source_backed，check_card 0 错误。
+      证据 20 行 / 陈述 23 条，分别出自 L42（圣阿舍利）、L56（玛卡龚杜雷）、
+      L77（奥瑞纳克）、L89（兰代尔派克）、L98（英国湖区）、L110（湖南省）。
+
+      本批的初稿由外部写入（文件时间 21:16–21:23），本轮做的是核验与修正，不是从零建。
+      核到了三处实质缺陷，均已改正：
+
+      一、兰代尔派克的 place_type 引文过窄。原文是「兰代尔派克（Langdale Pike）斧头工场产品」，
+      初稿只截「斧头工场」四字，丢掉「产品」，会让读者以为原文直说该地就是工场；且 scope 记
+      basic_fact。「该地是工场」是由产品产地回推的，已改为完整短语引用、scope 记 source_claim，
+      行级判读改 partially_supports。
+
+      二、「兰代尔派克位于英国湖区之内」是编目补全，不是原文断言。两张卡原先都把它当既成事实
+      写进字段说明。原文唯一可用的连接是「兰代尔」这一名称同时出现在 L89 与 L98 两处，此外
+      没有一句把两者连起来。已在两卡标明，且不据此填 country、不建边。
+
+      三、四张卡的 place_type 写「未核对」，但原文都给了地点性质：郊区（L42）、村庄（L77）、
+      出土地（L56）、硬石原料地（L98）。「未核对」在本系统中意为「原文未给／查而无据」，
+      原文既给了材料就不该记此值，已各自补值并补 claim。
+
+      另有小修一处：兰代尔派克 clm-langdale-pike-03 原写「该地绿岩斧属新石器时代」，
+      多加了「该地」二字；原文的年代只修饰图版所载的绿岩斧（器物），已改正。
+
+      本批不建任何 relation 边：原料地与工场是 place→place 关系，谓词表无可用谓词
+      （located_in 的 domain 只有 work，part_of 仍在 candidates），只落文字与字段。
+
+      【2026-11-30 补记】part_of 已开（v0.2），本批**仍然不建边**，但理由换了，要分清：
+      兰代尔派克与英国湖区之间，原文唯一的联系是「兰代尔」这个名称在 L89 与 L98 两处同现，
+      没有一句说派克在湖区之内。原先的拦路石是「没有谓词」，现在谓词有了，拦路石是
+      **原文没有这条断言**。两件事不能混：前者靠改配置解决，后者只能等证据。
+      若日后有人拿 part_of 把这两张卡连起来，请回看本批第一处修正（place_type 引文过窄那条）。
+
+      圣阿舍利的原文句尾经核对是完整的（L42「19世纪人们在那里发现了这些工具的样品。」），
+      批次 note 原先怀疑被截断，属误判，已订正。
+    why: |
+      六个地点各挂一件工具史事实，是本批「一卡一断言」最典型的一组：
+      圣阿舍利=阿舍利工具命名地、奥瑞纳克=奥瑞纳文化命名地、
+      玛卡龚杜雷=图1.01 出土地、兰代尔派克=斧头工场、英国湖区=绿岩原料地、
+      湖南省=陶器出土地。每个都只有一件事实，写多即编。
+    objects:
+      - name: 圣阿舍利
+        slug: saint-acheul
+        line: 42
+        note: "法国亚眠郊区；19 世纪发现。原文句尾经核对完整（L42 以「这些工具的样品。」收束），原先怀疑被截断，属误判"
+      - name: 奥瑞纳克
+        slug: aurignac
+        line: 77
+        note: "法国南部村庄；奥瑞纳文化因它得名"
+      - name: 玛卡龚杜雷
+        slug: melka-kunture
+        line: 56
+        note: "★ 原文括注拼作 Melka Kunrure，通行拼写为 Melka Kunture；照录原文，通行拼写只进 aliases"
+      - name: 兰代尔派克
+        slug: langdale-pike
+        line: 89
+        note: "图1.04 说明；斧头工场产品，年代公元前 3500—2100 年"
+      - name: 英国湖区
+        slug: english-lake-district
+        line: 98
+        note: "绿岩原料地；与兰代尔派克是「原料地—工场」关系，方向不许写反"
+      - name: 湖南省
+        slug: hunan
+        line: 110
+        note: "中国南部；18,000 年前陶器碎片"
+
+  - id: B6
+    title: 人物·本章行动者与理论提出者
+    type: person
+    type_plural: persons
+    status: done
+    status_note: |
+      七张卡、七张证据表全部落地，七张均为 source_backed，check_card 0 错误。
+      证据 16 行 / 陈述 18 条，出自 L16（芒福德）、L30（斯特林格、沃尔波夫）、
+      L46（科恩、米森）、L81（托姆森、威尔逊）。
+
+      初稿由外部写入（文件时间 21:16–21:29），本轮做的是核验与修正。核出三处：
+
+      一、托姆森与威尔逊的 birth_death 都记「未核对」，理由写「已并入 name_original」。
+      但原文括注里就写着 1788—1865 与 1816—1892，这不是「原文未给」而是漏采。
+      把原文给了的材料记成「未核对」，会让检索误判该字段无内容。已补值并补 claim。
+
+      二、芒福德的 name_original 填了中文译名「刘易斯·芒福德」。本字段的语义是
+      「原文全名及语言变体」，原文只给中文、未给原名，填中文译名等于把编目补全
+      伪装成原文所给。已改为保留该译名但明确标注「原文未给原名，Lewis Mumford 属编目补全」。
+
+      三、斯特林格—「走出非洲」的跨批关系没有建成边。本批 why 原计划在此补上，
+      但谓词表现有 8 条（exemplifies / exemplified_by / applies / applied_in /
+      discovered_at / discovery_site_of / located_in / contains）无「提出者」类谓词，
+      故只能落 proposed_by 字段与文字。这不是遗漏，是谓词缺口，需裁决是否开 proposed_by。
+
+      【2026-11-30 补记】proposes / proposed_by 已开（predicates v0.2），补建如下：
+
+      建成 2 条：
+        christopher-stringer --proposes--> out-of-africa（两卡各写一侧，均 supported）
+        christian-jurgensen-thomsen --proposes--> three-age-system（同上）
+
+      仍建不成 5 条，原因各不相同，都不是缺谓词：
+        沃尔波夫 —— 原文只说「与之对抗的理论」，**理论未命名**，没有可指的终点；
+        科恩、米森 —— 主张的对象是手斧，手斧是 pending，未建卡；
+        芒福德 —— 原文说的是「将早期文明相关的活动视作文明的表现」，是定义动作，
+          不是提出某个命名理论，挂 proposes 会把它说成比原文更强的东西；
+        威尔逊 —— 他施用三时代系统，不是提出者，故走 applies 不走 proposes。
+
+      另修一处方向误置：national-museum-of-denmark --applies--> three-age-system 原先挂错在机构侧，
+      本轮改挂 daniel-wilson --applies--> three-age-system（applies 的 domain 本就含 person），
+      机构卡两侧已撤，判读记录保留为 rejected 作 history。
+      谓词表原有 8 条时这条就走得通，是我当时读漏了 domain —— 记在这里，免得同类再犯。
+
+      两处守住了的地方也记下来：
+      沃尔波夫卡明写「原文未给该理论名」，未补「多地区起源说」；
+      米森与科恩同出 L46 一句，两卡互为参照，但都停在原文的「则认为…可能具有象征性的目的」，
+      没有升格为定论。
+
+      人名照录：克里斯蒂安斯泰恩森·托姆森（原文漏 Christian）、Jurgensen Thomsen
+      （通行 Christian Jürgensen Thomsen），只在 name_original 与必须注意里说明，不改引文。
+    why: |
+      七人全是「一句话提及」。上一轮 person 卡（利基）能到 source_backed，
+      因为那句话给了人物、年代、动作、对象四要素；本批七人多数只有姓名+一句主张，
+      不要以为同类型就能复制那个结果。两处译名有误（见 known_source_errors）。
+      本批还要把 B2 的「走出非洲」跨批关系补上（斯特林格—理论）。
+    objects:
+      - name: 克里斯托弗·斯特林格
+        slug: christopher-stringer
+        line: 30
+        note: "★ 须与 B2 的 terms/out-of-africa 建关系（提出者）"
+      - name: 米尔福德·沃尔波夫
+        slug: milford-wolpoff
+        line: 30
+        note: "提出「与之对抗的理论」；原文未给该理论名，不许自造"
+      - name: 马雷克·科恩
+        slug: marek-kohn
+        line: 46
+        note: "与米森共同主张手斧具象征目的"
+      - name: 史蒂芬·米森
+        slug: steven-mithen
+        line: 46
+        note: "同上；两人须并列，不许只写一人"
+      - name: 克里斯蒂安·斯泰恩森·托姆森
+        slug: christian-jurgensen-thomsen
+        line: 81
+        note: "★ 原文作「克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）」，丢了 Christian；照录，通行名进 aliases"
+      - name: 丹尼尔·威尔逊
+        slug: daniel-wilson
+        line: 81
+        note: "与三时代系统相关；上一轮 relation 判读认定「博物馆重排」的施动者是他，不是机构"
+      - name: 刘易斯·芒福德
+        slug: lewis-mumford
+        line: 16
+        note: "L16 后段；须读全句确认他在这段里的角色，不许按常识补他的身份"
+
+  - id: B7
+    title: 收尾批·文献与工艺（两类型）
+    type: mixed
+    type_plural: [publications, procedures]
+    status: done
+    status_note: |
+      六张卡、六张证据表全部落地，六张均为 source_backed，check_card 0 错误。
+      证据 16 行 / 陈述 25 条。
+
+      初稿由外部写入（21:32–21:5x），本轮做的是核验与修正。四处：
+
+      一、最严重的一处不在内容，而在文件格式。the-visual-arts-a-history 与
+      world-history-a-new-perspective 的 frontmatter 写作 `name_en: The Visual Arts: A History`，
+      值里的冒号未加引号，YAML 解析直接失败。后果不是这两张卡坏掉，而是**所有扫描
+      units 的脚本同时崩**：pipeline_check 报「0 层 / 0 项」、ledger 报「已建 None」、
+      连覆盖与索引检查一起变红，14 项同时误报，而错误信息指不到真因。已加引号修复。
+      这类「一个冒号瘫痪全链」的情形，值得在 check_card 里加一条 frontmatter 可解析性检查。
+
+      二、四张出版物的 publisher / publication_place（the-visual-arts 另有 edition）
+      有值无据：值取自参考文献行，却没有对应 claim，四张卡因此全部掉到 unverified。
+      已补 9 条陈述，scope 用 bibliographic_fact——契约里本就有这一级，正是为参考文献字段设的。
+
+      三、cord-marked-decoration 的 historical_context 原写「陶器装饰（绳文时代陶器）」。
+      「绳文时代」四字原文没有，且本批 why 里明令「『绳文』本身是 pending，不许当已建卡引用」。
+      已改「未核对」，tags 去掉「绳文」。
+
+      四、两张工序卡的 name_en 原文未给（原文只有中文表述），填英文即编造。
+      但 name_en 是公共必填，删不得；写「未核对」是唯一同时满足必填与不编造的办法。
+      注意：先试过「保留英文名 + 配 unverifiable 陈述」，反而让字段判 unverified、
+      整卡降级——status.py 只认 outcome=supported 的陈述，unverifiable 等于未证。
+      故最终不挂陈述，理由写在卡的必须注意里。
+
+      四张出版物都按要求记录了「作者判 reject、书判 admit」的不一致，没有沉默通过。
+      原文错字照录：Historyof the World（缺空格，第 4 条）、胡哈·安那尔（第 1 条）。
+      两张工序卡的名称都是描述性名称（原文无统一术语），卡上已声明。
+    why: |
+      两类型合批，因为都是「字段少、证据一句话」。但字段契约不同，须分别读
+      field-schema。本批有一个必须先回答的不一致：这 4 本书的作者庞廷、罗伯茨、
+      昂纳、弗莱明、斯托克斯塔德在 adjudication 里全被判 reject（仅书目提及），
+      书本身却 admit。建卡时须在卡上记录这一不一致，不许沉默通过。
+    objects:
+      - name: 世界历史：新观点
+        type: publication
+        slug: world-history-a-new-perspective
+        line: 130
+        note: "庞廷著；原文括注 World History: A New Perspective"
+      - name: 世界历史
+        type: publication
+        slug: history-of-the-world
+        line: 130
+        note: "罗伯茨著；原文括注拼作 Historyof the World（缺空格），照录"
+      - name: 视觉艺术：历史（第四版）
+        type: publication
+        slug: the-visual-arts-a-history
+        line: 130
+        note: "昂纳与弗莱明合著；原文作者译名「胡哈·安那尔」有误"
+      - name: 艺术史
+        type: publication
+        slug: art-history
+        line: 130
+        note: "斯托克斯塔德著"
+      - name: 磨制抛光石器
+        type: procedure
+        slug: ground-and-polished-stone-tools
+        line: 98
+        note: "新石器时代对玄武岩、绿岩的打磨抛光；与已建 procedures/levallois-technique 同类型，可对照"
+      - name: 绳纹装饰
+        type: procedure
+        slug: cord-marked-decoration
+        line: 110
+        note: "日本绳文时代的陶器装饰；「绳文」本身是 pending，不许当已建卡引用"
+
+known_source_errors:
+  note: |
+    原文已知错误清单。P4 未裁决前一律照录原文，通行写法只进 aliases，
+    并在卡的 source_note 里写明「原文作 X，通行作 Y」。
+    不许以「纠正错字」为名改写引文——引文必须逐字可回查。
+  items:
+    - line: 130
+      original: "胡哈·安那尔（Hugh Honour）"
+      conventional: "休·昂纳"
+      why: "同一批 adjudication 记录里写作「休·昂纳」，同一人两个译名"
+    - line: 81
+      original: "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）"
+      conventional: "Christian Jürgensen Thomsen"
+      why: "原文漏 Christian，且把 Jürgensen 并入中文名"
+    - line: 56
+      original: "玛卡龚杜雷（Melka Kunrure）"
+      conventional: "Melka Kunture"
+      why: "括注拼写有误"
+    - line: 130
+      original: "Historyof the World"
+      conventional: "History of the World"
+      why: "缺空格"
+    - line: 114
+      original: "中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）"
+      conventional: "Auditorium Cave，位于印度中央邦（Madhya Pradesh）"
+      why: "括注把洞名与邦名连写，译文据此合成一个不存在的地名"
+    - line: 116
+      original: "哥姆洞穴（Font-de-Gaume）"
+      conventional: "丰德戈姆洞"
+      why: "「哥姆」为 Font-de-Gaume 的音译残片，与原文不对应"
+    - line: 98
+      original: "新时期时代典型的扁斧是复合型工具"
+      conventional: "新石器时代"
+      why: "「新时期」为「新石器」之误，同段前文两处均作「新石器时代」；该句是 B2 新石器卡与 B7 复合工具卡的候选证据，须先登记再照录"
+    - line: 126
+      original: "现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。"
+      conventional: "〔拼接错位，不回填；按 p9 原文分段引用〕"
+      why: |
+        2026-11-30 对 PDF（L2.2 覆盖核对）后更正诊断。原先记「句子损坏、不予还原」，不准。
+
+        真相是两段被错接，缺的是顺序不是字：
+          p9 原文：「…以便证实石器时代、青铜时代和铁器时代的三时代体系，石器时代内部划分为
+                    史前人类、人种以及石器时代工具制造的五阶段体系。」
+          md 把「三时代体系…五阶段体系」挪到了 L130 段首（该句确实在 md 里，没丢），
+          又把壁画段的「它们是根 / 据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。」
+          错接到「…铁器时代的」后面。
+
+        处置不变：L126 仍不得整句引用，撒哈拉与阿杰尔高原两卡只取该段可读的后半
+        （从「欧洲旧石器时代的洞穴壁画之后」起）。变的是说法 —— 不必再说「原文损坏」，
+        该说「原文在 L126 处被错接，完整句子在 PDF 第 9 页」。
+        见 01-domain/transcription-gaps.yml 与 04-runtime/transcription-coverage.md。
+
+excluded:
+  note: |
+    以下对象不在 42 之内，建卡时若遇到，一律不许顺手建：
+    - pending 23 个（手斧、细石器、扁斧、镰刀、陶罐、奥杜韦文化、阿舍利、莫斯特、
+      奥瑞纳、绳文、能人、智人、穴居人、东非直立人、直立猿人、文化、岩石艺术、
+      美索不达米亚、丹麦、苏格兰、巴勒斯坦、约旦、奥杜韦砍斫器）
+    - reject 5 个（克莱夫·庞廷、J. M. 罗伯茨、休·昂纳、约翰·弗莱明、玛丽琳·斯托克斯塔德）
+    - gap 16 个（species / archaeological_culture / artifact_type 三类缺口）

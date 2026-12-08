@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: william-de-morgan
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-william-de-morgan-001
+  claim_ids: [clm-william-de-morgan-01, clm-william-de-morgan-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

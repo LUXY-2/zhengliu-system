@@ -1,0 +1,21 @@
+{
+  "chapter": "02-sources\\ch06-renaissance-ottoman\\ch06-renaissance-ottoman.md",
+  "lines": 879,
+  "sections": 30,
+  "paragraphs": 232,
+  "candidates": 270,
+  "by_kind": {
+    "paren_gloss": 169,
+    "title_quote": 58,
+    "figure_ref": 16,
+    "credit": 12,
+    "figure_caption": 13,
+    "date_ago": 2
+  },
+  "damage": 48,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 46,
+    "R3_orphan_head": 1
+  }
+}

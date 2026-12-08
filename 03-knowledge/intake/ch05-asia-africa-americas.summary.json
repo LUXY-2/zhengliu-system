@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch05-asia-africa-americas\\ch05-asia-africa-americas.md",
+  "lines": 322,
+  "sections": 20,
+  "paragraphs": 102,
+  "candidates": 133,
+  "by_kind": {
+    "paren_gloss": 77,
+    "figure_ref": 11,
+    "date_range_bce": 9,
+    "figure_caption": 8,
+    "credit": 10,
+    "title_quote": 18
+  },
+  "damage": 10,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 9
+  }
+}

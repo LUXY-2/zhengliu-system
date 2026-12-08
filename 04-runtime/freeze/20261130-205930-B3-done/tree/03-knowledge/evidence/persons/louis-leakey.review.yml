@@ -1,0 +1,26 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: louis-leakey
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-louis-leakey-001
+  claim_ids:
+  - clm-louis-leakey-01
+  stance: supports
+  support_review: L38 括注同时给出中英文，一处出现，足证对应关系。
+- evidence_id: evd-louis-leakey-002
+  claim_ids:
+  - clm-louis-leakey-02
+  stance: supports
+  support_review: 原文以「考古学家」作其同位语限定。
+- evidence_id: evd-louis-leakey-003
+  claim_ids:
+  - clm-louis-leakey-03
+  stance: supports
+  support_review: 原文给人物、年代、动作、对象四要素，同句完整。
+- evidence_id: evd-louis-leakey-004
+  claim_ids:
+  - clm-louis-leakey-04
+  stance: supports
+  support_review: 全章 grep「利基」仅 L38 一处，故「仅限」可核；此非原文断言，是核对结论。

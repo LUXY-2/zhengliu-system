@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: oscar-smits-longton
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-oscar-smits-longton-001
+  claim_ids: [clm-oscar-smits-longton-01, clm-oscar-smits-longton-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,18 @@
+# 组合支持：只属于本卡。independence 照实写 same_group，不因条数多升格。
+meta:
+  ku_id: lascaux-cave-paintings
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-lascaux-cave-paintings-06
+  evidence_ids:
+  - evd-lascaux-cave-paintings-006
+  - evd-lascaux-cave-paintings-007
+  roles:
+    evd-lascaux-cave-paintings-006: 前半：这些图像并不是写实的绘画，它们是根
+    evd-lascaux-cave-paintings-007: 后半：据富有想象力的形式组合而来，即看图说话的形式
+  independence: same_group
+  group_ids:
+  - book_design-history-zh
+  verdict: supported
+  note: 两半是被「参考文献」标题割断的同一句，同书同章；合证只还原完整句意，不提高独立印证度，整卡封顶 source_backed。

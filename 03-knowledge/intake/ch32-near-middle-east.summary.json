@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch32-near-middle-east\\ch32-near-middle-east.md",
+  "lines": 1709,
+  "sections": 54,
+  "paragraphs": 453,
+  "candidates": 698,
+  "by_kind": {
+    "paren_gloss": 473,
+    "title_quote": 117,
+    "figure_caption": 40,
+    "credit": 22,
+    "figure_ref": 44,
+    "date_ago": 2
+  },
+  "damage": 49,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 48
+  }
+}

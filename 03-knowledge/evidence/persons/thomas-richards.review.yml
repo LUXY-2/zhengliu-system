@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: thomas-richards
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-thomas-richards-001
+  claim_ids: [clm-thomas-richards-01, clm-thomas-richards-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

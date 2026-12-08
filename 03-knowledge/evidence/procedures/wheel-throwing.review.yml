@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: wheel-throwing
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-wheel-throwing-001
+  claim_ids: [clm-wheel-throwing-01, clm-wheel-throwing-02, clm-wheel-throwing-03, clm-wheel-throwing-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

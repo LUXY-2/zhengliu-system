@@ -1,0 +1,153 @@
+# 摄入工作流 v1 —— 从章节原文到卡片的 10 个环节
+# 设计原则：能机械化的环节一律交给脚本，语义环节一律留给 Agent，中间用可反查的文件交接。
+# 每一步都写明「谁做」「进出什么」「失败怎么办」。不做没有出口的环节。
+#
+# 实测基线（设计史第1章，2026-11-30）：
+#   79 个判定对象，机械抽取精确命中 33（41.8%），加子串命中 40（50.6%）。
+#   即：纯正则的天花板约 51%，另一半只能靠语义阅读。这条数字决定了下面的分工。
+
+meta:
+  workflow_version: "1.1"
+  updated: "2026-11-30"
+  scope: "章节原文 → 判定表 → 卡片"
+  not_in_scope: "字段值的外部核实（L1–L7 具体核验）、跨章节的关系合并"
+
+# automation 三值：
+#   script  脚本可做，可回归，出错是 bug
+#   agent   语义判断，脚本只能校验自洽，出错是判断错
+#   human   必须人决定（改契约、破类型门槛、裁定冲突）
+stages:
+  - id: S1
+    name: 原文落档
+    automation: script
+    who: "cp + sha256sum"
+    input: "用户给出的章节文件"
+    output: "02-sources/<id>/<id>.md 与 02-sources/_catalog.md 条目"
+    rule: "只追加不改写。原件不动，副本入库，记校验值与已知缺陷。"
+    fail: "校验值与原件不符 → 停止，不进入后续环节"
+
+  - id: S2
+    name: 切段与断裂检测
+    automation: script
+    who: "scripts/intake.py --damage"
+    input: "S1 的副本"
+    output: "03-knowledge/intake/<id>.damage.json + 人工确认清单"
+    rule: "只报三种可规则化的异常：段末无终止标点、结构标题插入正文、段首孤字。"
+    fail: "检测为零但人读到断句 → 说明规则漏了形态，补规则，不绕过"
+
+  - id: S3
+    name: 候选抽取
+    automation: script
+    who: "scripts/intake.py --out"
+    input: "S1 的副本"
+    output: "<id>.candidates.jsonl（含 surface / surface_raw / gloss / line / section）"
+    rule: "只抽四种可达形态：括注专名、书名号、图版说明、年代。不猜无括注的中文专名。"
+    ceiling: "上限约 51%。此数字不是缺陷，是分工依据 —— 剩下的一半本来就该由语义读。"
+    fail: "同物异名、限定词粘连（如「澳大利亚北部阿纳姆地」）→ 由 S4 归一，不在 S3 打补丁"
+
+  - id: S4
+    name: 语义判定
+    automation: agent
+    who: "Agent 通读原文"
+    input: "S1 原文 + S3 候选（作提词器，不作边界）"
+    output: "03-knowledge/intake/<id>.verdicts.yml"
+    rule: "每条必须有 evidence（line_start/line_end + 逐字 quote）、role、verdict。"
+    must: "候选清单之外的对象必须补进来；候选清单之内的无实质陈述者可判 reject。"
+    fail: "拿不准类型 → 判 pending 并写明缺什么，不得硬判"
+
+  - id: S5
+    name: 引文反查
+    automation: script
+    who: "scripts/verdicts.py --check-quotes"
+    input: "S4 的判定表 + 原文"
+    output: "通过／逐条不通过清单"
+    rule: "每条 quote 必须逐字出现在声明的行区间内。这是全流程唯一防编造的硬闸门。"
+    fail: "不通过 → 回 S4 改判定或改引文，禁止放宽检查"
+
+  - id: S6
+    name: 判定自洽
+    automation: script
+    who: "scripts/classify.py --batch"
+    input: "S4 编译出的 cases.jsonl"
+    output: "每条的实际类型／缺口、路径、错误"
+    rule: "脚本不判语义，只判：特征是否都在词典里、子类是否受控、禁止角色是否给了 admit、缺口对象是否被 admit。"
+    fail: "与 expect 不符 → 二选一：改判定，或改判定树。改树要记进 04-runtime/type-misfits.md"
+
+  - id: S7
+    name: 分流
+    automation: script
+    who: "verdicts.py --summary + 人工读数"
+    input: "S6 输出"
+    output: "四队列：admit 建卡 / pending 待决 / reject 记 mention / gap 记缺口"
+    rule: "四队列互斥。gap 队列的对象不得出现在建卡队列。"
+    fail: "同一对象同时进两队列 → 判定表写重了，回 S4"
+
+  - id: S8
+    name: 建卡
+    automation: agent
+    who: "Agent 按 field-schema.yml 填"
+    input: "admit 队列 + 原文"
+    output: "03-knowledge/units/<type-dir>/<slug>.md"
+    rule: "12 项公共必填齐全；类型专有字段有则写、无则写「未核对」并给理由；不得用常识补原文没有的值。"
+    fail: "字段需要原文没有的信息 → 留空并标未核对，不填"
+
+  - id: S9
+    name: 卡片体检
+    automation: script
+    who: "scripts/check_card.py"
+    input: "S8 的卡片"
+    output: "错误／提示"
+    rule: "只拦：缺必填、候选类型建卡、受控值非法、来源计数不符、来源文件找不到。专有字段覆盖只提示。"
+    fail: "有错误 → 回 S8 修卡；提示项 → 记录，不强制补"
+
+  - id: S10
+    name: 缺口聚合
+    automation: human
+    who: "人工裁决"
+    input: "S6 里所有 gap 结果 + gap-register.yml"
+    output: "缺口条目更新，或新建 type / 降 sub_type / 用字段承载"
+    rule: "缺口不自动升为类型。晋升须：≥3 例真实来源、无法用 sub_type 表达、且能说清新增哪几组字段。"
+    fail: "证据不足 → 保持 gap，不建类型"
+
+  - id: S11
+    name: 边界审查
+    automation: script
+    who: "scripts/boundary_audit.py"
+    input: "type-registry + field-schema + decision-tree + gap-register + 本章 verdicts"
+    output: "04-runtime/boundary-audit.md（数字），结论写 04-runtime/boundary-findings.md"
+    rule: "审查对象是类型体系本身，不是知识元。M1–M11 十一项指标全部可从配置算出，不接受无据的「边界模糊」。"
+    when: "每章摄入后跑一次；改判定树、改类型表、加缺口后必跑"
+    fail: "出现死类型或定义无叶子 → 停，先修配置；指标偏离基线（M8 > 5pp）→ 逐类型审查，不整体重写"
+    not_do: "不改类型、不改树、不删类型。发现只登记，处置归 S10 或人工裁决。"
+
+# 环节间交接物（全部是文件，可 diff、可回滚）
+handoffs:
+  - "02-sources/<id>/<id>.md          原文副本，不改"
+  - "03-knowledge/intake/<id>.candidates.jsonl  机械抽取，可重跑"
+  - "03-knowledge/intake/<id>.verdicts.yml      语义判定，人工可读可改"
+  - "03-knowledge/intake/<id>.cases.jsonl       由判定表编译，不手改"
+  - "03-knowledge/units/**/*.md                 卡片"
+  - "01-domain/gap-register.yml                 缺口与缺陷登记"
+  - "04-runtime/boundary-audit.md                边界审查数字（脚本生成，勿手改）"
+  - "04-runtime/boundary-findings.md             边界审查结论（人工撰写，带语料证据）"
+
+# 一条命令跑完可机械化的部分
+commands:
+  all: |
+    python scripts/intake.py 02-sources/ch01-prehistory/ch01-prehistory.md \
+        --out 03-knowledge/intake/ch01
+    python scripts/verdicts.py 03-knowledge/intake/ch01.verdicts.yml \
+        --check-quotes 02-sources/ch01-prehistory/ch01-prehistory.md \
+        --jsonl 03-knowledge/intake/ch01.cases.jsonl --summary
+    python scripts/classify.py --batch 03-knowledge/intake/ch01.cases.jsonl
+    python scripts/check_card.py 03-knowledge/units/*/*.md --source-root .
+    python scripts/boundary_audit.py --report 04-runtime/boundary-audit.md
+
+# 这套工作流明确不做什么
+not_done:
+  - "不自动判类型。脚本只走树，特征值必须由人／Agent 填。"
+  - "不自动建卡。字段值必须来自原文，脚本无法判断「原文有没有说」。"
+  - "不自动升类型。缺口转正一律人工裁决。"
+  - "不修原文错误。原文的拼写与译名错误只登记（D4），卡片照录并注异。"
+  - "不自动改类型。边界审查只出数与结论，改类型仍须过 S10 三道门槛。"
+  - "不把边界指标当质量评分。M1/M7 是位置的函数（见 M8 效度检验），读错会得出「该重排顺序」的错误结论。"

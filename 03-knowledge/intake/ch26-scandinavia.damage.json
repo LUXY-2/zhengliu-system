@@ -1,0 +1,191 @@
+[
+  {
+    "line": 11,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "多的原材料和农产品，且都会少量地生产一些"
+  },
+  {
+    "line": 23,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "进了第三位艺术家，雕塑家维克·林德斯特兰"
+  },
+  {
+    "line": 50,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "赫克利斯（Johan Christian"
+  },
+  {
+    "line": 80,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "吸尘器，1921 年。伊莱克斯 PLC."
+  },
+  {
+    "line": 93,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1987）加入该公司以提高该公司摩托车在"
+  },
+  {
+    "line": 101,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "布拉格提卡（Praktika）陶器制品以"
+  },
+  {
+    "line": 140,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "舍尔（Kay Fisker, 1893—"
+  },
+  {
+    "line": 172,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "德烈安斯·格林·奥拉夫森（Andreas"
+  },
+  {
+    "line": 211,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1912年，由阿玛斯·林格伦（Armas"
+  },
+  {
+    "line": 242,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "生产到1940年直到它被奥索尔的另一个系"
+  },
+  {
+    "line": 284,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "普科斯多夫疗养院（Purkersdorf"
+  },
+  {
+    "line": 299,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Images. © DACS 2014."
+  },
+  {
+    "line": 308,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "虽然和艾诺的设计相比，阿尔泰克更倾向于"
+  },
+  {
+    "line": 315,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，地址：纽约皇后区，建筑师：阿尔瓦·奥托"
+  },
+  {
+    "line": 317,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "r/Esto. © DACS 2014."
+  },
+  {
+    "line": 341,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "对其他北欧国家影响较小。丹麦拥有深厚的商"
+  },
+  {
+    "line": 361,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "志《建筑师》（Arkitekten）时，"
+  },
+  {
+    "line": 376,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "斯特罗姆（Forsström,1894—"
+  },
+  {
+    "line": 413,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ew York: Berg, 2012."
+  },
+  {
+    "line": 433,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ish Institute, 1972."
+  },
+  {
+    "line": 442,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ndustrimuseum, 1997."
+  },
+  {
+    "line": 459,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "gton: Praeger, 1969."
+  },
+  {
+    "line": 463,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Juikaisusarja, 1990."
+  },
+  {
+    "line": 479,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1991."
+  },
+  {
+    "line": 489,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "gn History 6 (1996)."
+  },
+  {
+    "line": 501,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "gn History 7 (1997)."
+  },
+  {
+    "line": 389,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 37 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

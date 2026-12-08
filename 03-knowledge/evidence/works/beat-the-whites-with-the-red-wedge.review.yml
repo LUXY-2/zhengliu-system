@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: beat-the-whites-with-the-red-wedge
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-beat-the-whites-with-the-red-wedge-001
+  claim_ids: [clm-beat-the-whites-with-the-red-wedge-01, clm-beat-the-whites-with-the-red-wedge-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

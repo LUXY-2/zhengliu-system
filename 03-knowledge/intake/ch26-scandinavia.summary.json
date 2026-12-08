@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch26-scandinavia\\ch26-scandinavia.md",
+  "lines": 507,
+  "sections": 22,
+  "paragraphs": 167,
+  "candidates": 234,
+  "by_kind": {
+    "paren_gloss": 142,
+    "title_quote": 45,
+    "figure_ref": 20,
+    "figure_caption": 17,
+    "credit": 10
+  },
+  "damage": 27,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 26
+  }
+}

@@ -1,0 +1,18 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: piece-mold-casting
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-piece-mold-casting-001
+  claim_ids: [clm-piece-mold-casting-01, clm-piece-mold-casting-03, clm-piece-mold-casting-04, clm-piece-mold-casting-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-piece-mold-casting-002
+  claim_ids: [clm-piece-mold-casting-01]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-piece-mold-casting-003
+  claim_ids: [clm-piece-mold-casting-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: exhibition-of-regional-art
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-exhibition-of-regional-art-001
+  claim_ids: [clm-exhibition-of-regional-art-01, clm-exhibition-of-regional-art-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

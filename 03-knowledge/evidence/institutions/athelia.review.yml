@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: athelia
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-athelia-001
+  claim_ids: [clm-athelia-01, clm-athelia-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch28-usa\\ch28-usa.md",
+  "lines": 2090,
+  "sections": 38,
+  "paragraphs": 615,
+  "candidates": 581,
+  "by_kind": {
+    "paren_gloss": 296,
+    "title_quote": 217,
+    "date_ago": 9,
+    "figure_ref": 28,
+    "figure_caption": 31
+  },
+  "damage": 70,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 69,
+    "R2_struct_heading_midway": 1
+  }
+}

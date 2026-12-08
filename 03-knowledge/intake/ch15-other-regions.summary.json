@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch15-other-regions\\ch15-other-regions.md",
+  "lines": 700,
+  "sections": 29,
+  "paragraphs": 188,
+  "candidates": 161,
+  "by_kind": {
+    "paren_gloss": 61,
+    "figure_caption": 8,
+    "credit": 9,
+    "title_quote": 74,
+    "figure_ref": 9
+  },
+  "damage": 41,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 40
+  }
+}

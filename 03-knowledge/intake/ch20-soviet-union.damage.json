@@ -1,0 +1,177 @@
+[
+  {
+    "line": 51,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "击。英勇事迹画报采用现实主义风格，刻画从"
+  },
+  {
+    "line": 66,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "是后来产生了多种版本，有的来自蜡纸版，有"
+  },
+  {
+    "line": 73,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ") ПРАВДА\nВ СПИКУ НОЖ"
+  },
+  {
+    "line": 85,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "发新想法：鼓动者或宣传者随行，这样沿途可"
+  },
+  {
+    "line": 89,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "门，在那制造宣传瓷器，该工厂前身为皇家瓷"
+  },
+  {
+    "line": 146,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "特伯格、吉尔吉·斯特伯格和安东·拉温斯基"
+  },
+  {
+    "line": 180,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "工人可以先在教员组织中学习，然后申请进入"
+  },
+  {
+    "line": 219,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "念都来自先锋派艺术，但纳德日达·拉玛诺娃"
+  },
+  {
+    "line": 293,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "鞋，其他国营企业诸如古姆百货公司（GUM"
+  },
+  {
+    "line": 303,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "产品图片，配上马雅科夫斯基设计的粗体文字"
+  },
+  {
+    "line": 320,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Pudovkin）和列维·库勒修（Lev"
+  },
+  {
+    "line": 344,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（Lef）的艺术总监。在新经济政策实行时"
+  },
+  {
+    "line": 356,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "正的爱人莉莉·布里克的照片组成。蒙太奇照"
+  },
+  {
+    "line": 369,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "活动上，并经常与塞奇·森金（Sergei"
+  },
+  {
+    "line": 398,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "1924年2月，共产党颁布法令，宣布了一"
+  },
+  {
+    "line": 430,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Israel Museum, 1987."
+  },
+  {
+    "line": 436,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ra/Flammarion, 2009."
+  },
+  {
+    "line": 460,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "gton: Praeger, 1972."
+  },
+  {
+    "line": 514,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "York: Rizzoli, 1986."
+  },
+  {
+    "line": 520,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " and edited by Vieri"
+  },
+  {
+    "line": 532,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ionsdu Regard, 1990."
+  },
+  {
+    "line": 557,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es and Hudson, 1968."
+  },
+  {
+    "line": 599,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "of Modern Art, 1997."
+  },
+  {
+    "line": 665,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "York: Rizzoli, 1989."
+  },
+  {
+    "line": 406,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 48 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

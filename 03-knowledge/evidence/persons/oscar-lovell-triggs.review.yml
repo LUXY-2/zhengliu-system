@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: oscar-lovell-triggs
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-oscar-lovell-triggs-001
+  claim_ids: [clm-oscar-lovell-triggs-01, clm-oscar-lovell-triggs-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

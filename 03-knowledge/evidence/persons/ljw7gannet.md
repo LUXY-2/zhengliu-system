@@ -1,0 +1,9 @@
+# 证据表：塘鹅（ljw7gannet）
+
+- ku_id：`ljw7gannet`（`persons/ljw7gannet.md`）
+- 来源：`ch31-commonwealth`（独立组 `book_design-history-zh`）
+- 契约：`01-domain/evidence-schema.yml`
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-ljw7gannet-001 | ljw7gannet | name_original | ch31-commonwealth | L346 | 塘鹅 | entity_identity_only | book_design-history-zh | — |

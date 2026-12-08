@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: domus-nova
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-domus-nova-001
+  claim_ids: [clm-domus-nova-01, clm-domus-nova-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

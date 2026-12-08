@@ -1,0 +1,16 @@
+meta:
+  ku_id: el-lissitzky
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-el-lissitzky-001
+  claim_ids:
+  - clm-el-lissitzky-01
+  - clm-el-lissitzky-02
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-el-lissitzky-ch32-repair
+  claim_ids:
+  - clm-el-lissitzky-ch32-repair
+  stance: supports
+  support_review: 原文语境支持同一对象的身份指称。

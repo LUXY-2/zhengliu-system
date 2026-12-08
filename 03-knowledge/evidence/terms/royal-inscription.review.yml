@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: royal-inscription
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-royal-inscription-001
+  claim_ids: [clm-royal-inscription-01, clm-royal-inscription-02, clm-royal-inscription-03, clm-royal-inscription-04, clm-royal-inscription-05, clm-royal-inscription-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,450 @@
+[
+  {
+    "line": 9,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "业化的矛盾心态与对城市生活大部分特征的怀"
+  },
+  {
+    "line": 25,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "da, 1882—1970）和乌拉基斯拉"
+  },
+  {
+    "line": 65,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "自己的许多想法写进在1932年出版的书籍"
+  },
+  {
+    "line": 84,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·奈忍（Antonin Heythum,"
+  },
+  {
+    "line": 158,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "使用。他以变化丰富的交叉树枝为基础建立了"
+  },
+  {
+    "line": 160,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " one unto the other."
+  },
+  {
+    "line": 165,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ut the Hebrides, the"
+  },
+  {
+    "line": 173,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "立体主义的尖锐形式作为他设计的尖角字母的"
+  },
+  {
+    "line": 201,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "20世纪20年代初，虽然泰格把图片诗视作"
+  },
+  {
+    "line": 208,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "34567890!?S†0,⁴*—;.."
+  },
+  {
+    "line": 224,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "k and Joelle Jensen."
+  },
+  {
+    "line": 263,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "k and Joelle Jensen."
+  },
+  {
+    "line": 277,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "The Collected Image."
+  },
+  {
+    "line": 326,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "夫·沃夫斯（Adolf Szyszko-"
+  },
+  {
+    "line": 340,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "《方块》的编辑斯杜卡和阿诺尔于1924年"
+  },
+  {
+    "line": 397,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "刻画了很多波兰风格的英雄形象——来自西里"
+  },
+  {
+    "line": 413,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "形状，但他们反对马里内蒂的“自由话语”对"
+  },
+  {
+    "line": 429,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "种实验性布局，使沃特和其他未来主义诗人产"
+  },
+  {
+    "line": 490,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "而成立一个独立的民主政府是奥地利最现实的"
+  },
+  {
+    "line": 569,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（Rudolf von Larisch,"
+  },
+  {
+    "line": 579,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "画风，尽管在20世纪30年代，科塞尔创作"
+  },
+  {
+    "line": 688,
+    "rule": "R3_orphan_head",
+    "confidence": "low",
+    "detail": "段落以几乎不作段首的字开头，疑为续行拼接（窄规则：召回低，仅命中明显孤字）",
+    "snippet": "统一民族后由塞尔维亚、克罗地亚和斯洛文尼"
+  },
+  {
+    "line": 692,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "盆卡拉的漫画，它有尖头的鼻子和大耳朵，它"
+  },
+  {
+    "line": 733,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "像匈牙利的拉若斯·卡萨克（Lajos"
+  },
+  {
+    "line": 787,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "遵循了美国的先例。还有一个单独的工厂生产"
+  },
+  {
+    "line": 799,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "o 椅子, 1900 年。Kolonn."
+  },
+  {
+    "line": 809,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "davam Eesti ajaleht."
+  },
+  {
+    "line": 811,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " faab määratu kahju."
+  },
+  {
+    "line": 813,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Tallinn, Pikk 1. 2."
+  },
+  {
+    "line": 815,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ti Kirjastus-Uhifus."
+  },
+  {
+    "line": 817,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t Museum of Estonia."
+  },
+  {
+    "line": 841,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es Beaux-Arts, 1989."
+  },
+  {
+    "line": 865,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ublic Library, 2007."
+  },
+  {
+    "line": 879,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Scalo Verlag, 2006."
+  },
+  {
+    "line": 891,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ag Gerd Hatje, 1997."
+  },
+  {
+    "line": 897,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1996."
+  },
+  {
+    "line": 903,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ulio Gonzalez, 1993."
+  },
+  {
+    "line": 917,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "son University, n.d."
+  },
+  {
+    "line": 923,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "l Association, 1987."
+  },
+  {
+    "line": 942,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "o města Prahy, 1986."
+  },
+  {
+    "line": 948,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Design Museum, 1990."
+  },
+  {
+    "line": 960,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "al House/Kant, 2001."
+  },
+  {
+    "line": 972,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "go Publishers, 2003."
+  },
+  {
+    "line": 998,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ty Art Centre, 1994."
+  },
+  {
+    "line": 1004,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es Beaux-Arts, 1997."
+  },
+  {
+    "line": 1016,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Muzeav Prazw, 1984."
+  },
+  {
+    "line": 1028,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Architectural Press/"
+  },
+  {
+    "line": 1032,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "zno Graficzne, 1971."
+  },
+  {
+    "line": 1047,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "le der Künste, 1980."
+  },
+  {
+    "line": 1049,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "leria Plakatu, 1996."
+  },
+  {
+    "line": 1051,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "lny 1899—1999/Polish"
+  },
+  {
+    "line": 1053,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ter Collection, n.d."
+  },
+  {
+    "line": 1055,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ". Warsaw: Bosz, n.d."
+  },
+  {
+    "line": 1075,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "yward Gallery, 1980."
+  },
+  {
+    "line": 1078,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ulio Gonzalez, 1999."
+  },
+  {
+    "line": 1082,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "apest: Corvina, n.d."
+  },
+  {
+    "line": 1112,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es of EasternEurope."
+  },
+  {
+    "line": 1114,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "C Cahier 6/7 (1987)."
+  },
+  {
+    "line": 1116,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ement to Afterimage."
+  },
+  {
+    "line": 1118,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "e on Czechoslovakia."
+  },
+  {
+    "line": 1124,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "slavian theme issue."
+  },
+  {
+    "line": 1130,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ". 1 (February 2001)."
+  },
+  {
+    "line": 1132,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ory 5, no. 4 (1992)."
+  },
+  {
+    "line": 821,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 79 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

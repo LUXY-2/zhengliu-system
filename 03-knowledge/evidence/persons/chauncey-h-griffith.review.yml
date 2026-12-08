@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: chauncey-h-griffith
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-chauncey-h-griffith-001
+  claim_ids: [clm-chauncey-h-griffith-01, clm-chauncey-h-griffith-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

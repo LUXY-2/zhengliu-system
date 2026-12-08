@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: vargueno
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-vargueno-001
+  claim_ids: [clm-vargueno-01, clm-vargueno-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

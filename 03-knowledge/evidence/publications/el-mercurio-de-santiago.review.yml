@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: el-mercurio-de-santiago
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-el-mercurio-de-santiago-001
+  claim_ids: [clm-el-mercurio-de-santiago-01, clm-el-mercurio-de-santiago-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

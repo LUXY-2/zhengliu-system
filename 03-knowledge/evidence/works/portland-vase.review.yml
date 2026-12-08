@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: portland-vase
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-portland-vase-001
+  claim_ids: [clm-portland-vase-01, clm-portland-vase-02, clm-portland-vase-03, clm-portland-vase-04, clm-portland-vase-05, clm-portland-vase-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

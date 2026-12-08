@@ -1,0 +1,34 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: national-museum-of-denmark
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只有 3 行证据、7 条陈述。原文对一座机构的全部提及只有一句，证据行少是原文的限度，不是漏做。
+rows:
+- evidence_id: evd-national-museum-of-denmark-001
+  claim_ids:
+  - clm-national-museum-of-denmark-01
+  - clm-national-museum-of-denmark-02
+  - clm-national-museum-of-denmark-03
+  stance: supports
+  support_review: |
+    六字为原文直出，名称成立无疑。但由名称析出「类型＝博物馆」「国别＝丹麦」属字面析取，
+    强度低于独立陈述：原文既没有说「该馆在丹麦境内」，也没有说「该馆是博物馆」。
+    三条陈述均判 supports，scope 一律 entity_identity_only，正是为了不给它们 source_claim 的强度。
+- evidence_id: evd-national-museum-of-denmark-002
+  claim_ids:
+  - clm-national-museum-of-denmark-04
+  - clm-national-museum-of-denmark-05
+  - clm-national-museum-of-denmark-06
+  stance: supports
+  support_review: |
+    「在丹麦国家博物馆模仿了托姆森的古器排列方式」是原文对馆内行为的唯一陈述。
+    由此可证三件事：此处有陈列行为、陈列对象是古器、方式是托姆森式的。
+    不可证的：陈列持续多久、谁主持、是否延续至今——原文一概未说。
+- evidence_id: evd-national-museum-of-denmark-003
+  claim_ids:
+  - clm-national-museum-of-denmark-07
+  stance: supports
+  support_review: |
+    该片段给出施动者（威尔逊）、其国籍与生卒年、以及「以三时代系统为依据」这一前提。
+    本卡只取「威尔逊在此做过模仿陈列」；生卒年归 persons 卡，不在本卡重复立陈述。

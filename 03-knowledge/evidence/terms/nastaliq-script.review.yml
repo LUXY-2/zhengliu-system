@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: nastaliq-script
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-nastaliq-script-001
+  claim_ids: [clm-nastaliq-script-01, clm-nastaliq-script-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

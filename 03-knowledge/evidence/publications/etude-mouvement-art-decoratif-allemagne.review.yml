@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: etude-mouvement-art-decoratif-allemagne
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-etude-mouvement-art-decoratif-allemagne-001
+  claim_ids: [clm-etude-mouvement-art-decoratif-allemagne-01, clm-etude-mouvement-art-decoratif-allemagne-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

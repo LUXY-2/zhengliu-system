@@ -1,0 +1,14 @@
+meta:
+  ku_id: history
+  level: bundle_level
+  note: 同组多证据只是同一处说法的几截，不提高独立印证度
+bundles:
+- claim_id: clm-history-02
+  evidence_ids: [evd-history-002, evd-history-003]
+  roles:
+    evd-history-002: 广义义项：延伸至宇宙或银河系产生时期
+    evd-history-003: 狭义义项：从语言遗迹开始
+  independence: same_group
+  group_ids: [book_design-history-zh]
+  verdict: supported
+  note: 两条均出自 L14 同一句的「一些学者…但其他学者…」对比结构，同组；合证只还原两义并存，不提高独立印证度。

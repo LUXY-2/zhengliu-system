@@ -1,0 +1,23 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: mesolithic
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 三行判读，对应原文对本时期提供的全部材料。不要为了「像一张完整的卡」而增加行。
+rows:
+- evidence_id: evd-mesolithic-001
+  claim_ids:
+  - clm-mesolithic-01
+  - clm-mesolithic-02
+  stance: supports
+  support_review: 原文对本时期的唯一实体陈述，只有起止年代，无任何内涵描述。
+- evidence_id: evd-mesolithic-002
+  claim_ids:
+  - clm-mesolithic-03
+  stance: supports
+  support_review: 三分句把本时期列为三项之一，未说它是「中间」或「过渡」，只给并列顺序。
+- evidence_id: evd-mesolithic-003
+  claim_ids:
+  - clm-mesolithic-04
+  stance: supports
+  support_review: 限定句本身；对本时期同样适用。

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch33-africa\\ch33-africa.md",
+  "lines": 1089,
+  "sections": 24,
+  "paragraphs": 303,
+  "candidates": 427,
+  "by_kind": {
+    "paren_gloss": 305,
+    "title_quote": 94,
+    "figure_caption": 10,
+    "figure_ref": 10,
+    "credit": 8
+  },
+  "damage": 24,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 23,
+    "R2_struct_heading_midway": 1
+  }
+}

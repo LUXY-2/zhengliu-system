@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: cas-oorthuys
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-cas-oorthuys-001
+  claim_ids: [clm-cas-oorthuys-01, clm-cas-oorthuys-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

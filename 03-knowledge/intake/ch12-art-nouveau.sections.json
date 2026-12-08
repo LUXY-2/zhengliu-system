@@ -1,0 +1,317 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 4
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 简介",
+    "start": 5,
+    "end": 26
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "· 比利时",
+    "start": 27,
+    "end": 87
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "平面艺术",
+    "start": 88,
+    "end": 126
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "·法国",
+    "start": 127,
+    "end": 130
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "巴黎",
+    "start": 131,
+    "end": 201
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "南锡",
+    "start": 202,
+    "end": 214
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "平面艺术",
+    "start": 215,
+    "end": 261
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "· 尼德兰",
+    "start": 262,
+    "end": 271
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "书籍设计",
+    "start": 272,
+    "end": 281
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "· 苏格兰",
+    "start": 282,
+    "end": 325
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "·德国",
+    "start": 326,
+    "end": 329
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "出版物设计和印刷",
+    "start": 330,
+    "end": 347
+  },
+  {
+    "index": 13,
+    "level": 1,
+    "title": "Die Meiterlinger von Nürnberg Sudrun NiBELUNGEN Egmont",
+    "start": 348,
+    "end": 357
+  },
+  {
+    "index": 14,
+    "level": 1,
+    "title": "Ausstellung in Dülfeldorf Kunit RHEINGAU Ideal Schule von Brabant Lied RUBENS Poet Roland Hamlet 5 DON JUAN 7 Frankenthal 4 GUBEN 2",
+    "start": 358,
+    "end": 412
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "装饰艺术",
+    "start": 413,
+    "end": 446
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "·奥匈帝国",
+    "start": 447,
+    "end": 448
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "奥地利",
+    "start": 449,
+    "end": 519
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "维也纳平面设计",
+    "start": 520,
+    "end": 538
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "匈牙利",
+    "start": 539,
+    "end": 558
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "捷克王室领地",
+    "start": 559,
+    "end": 566
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "波兰",
+    "start": 567,
+    "end": 583
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "·俄罗斯",
+    "start": 584,
+    "end": 595
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "· 斯堪的纳维亚",
+    "start": 596,
+    "end": 614
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "·意大利",
+    "start": 615,
+    "end": 634
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "·西班牙",
+    "start": 635,
+    "end": 654
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "·土耳其",
+    "start": 655,
+    "end": 658
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "·美国",
+    "start": 659,
+    "end": 677
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 678,
+    "end": 679
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "文献综述",
+    "start": 680,
+    "end": 691
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "著作",
+    "start": 692,
+    "end": 693
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "综合",
+    "start": 694,
+    "end": 763
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "比利时",
+    "start": 764,
+    "end": 769
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "法国",
+    "start": 770,
+    "end": 807
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "苏格兰",
+    "start": 808,
+    "end": 817
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "德国",
+    "start": 818,
+    "end": 842
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "奥匈帝国",
+    "start": 843,
+    "end": 907
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "俄罗斯",
+    "start": 908,
+    "end": 913
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "斯堪的纳维亚",
+    "start": 914,
+    "end": 919
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "西班牙",
+    "start": 920,
+    "end": 925
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "土耳其",
+    "start": 926,
+    "end": 929
+  },
+  {
+    "index": 41,
+    "level": 2,
+    "title": "美国",
+    "start": 930,
+    "end": 937
+  },
+  {
+    "index": 42,
+    "level": 2,
+    "title": "著作章节",
+    "start": 938,
+    "end": 941
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "论文",
+    "start": 942,
+    "end": 949
+  },
+  {
+    "index": 44,
+    "level": 2,
+    "title": "网络资料",
+    "start": 950,
+    "end": 952
+  }
+]

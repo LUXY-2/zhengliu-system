@@ -1,0 +1,282 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 6
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "·智利",
+    "start": 7,
+    "end": 22
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "私营企业的出现",
+    "start": 23,
+    "end": 44
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "政府对工业的支持",
+    "start": 45,
+    "end": 58
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "行业和应用艺术教育",
+    "start": 59,
+    "end": 96
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "平面设计",
+    "start": 97,
+    "end": 98
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "印刷和排版",
+    "start": 99,
+    "end": 104
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "期刊和书籍",
+    "start": 105,
+    "end": 141
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "广告、标识、海报",
+    "start": 142,
+    "end": 179
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "左翼图形",
+    "start": 180,
+    "end": 189
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "· 阿根廷",
+    "start": 190,
+    "end": 241
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "商业艺术、广告和出版",
+    "start": 242,
+    "end": 243
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "插图杂志和报纸",
+    "start": 244,
+    "end": 268
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "广告",
+    "start": 269,
+    "end": 286
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "书籍设计",
+    "start": 287,
+    "end": 302
+  },
+  {
+    "index": 15,
+    "level": 2,
+    "title": "·哥伦比亚",
+    "start": 303,
+    "end": 304
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "工业化的初步努力",
+    "start": 305,
+    "end": 333
+  },
+  {
+    "index": 17,
+    "level": 2,
+    "title": "1910 年独立百年",
+    "start": 334,
+    "end": 343
+  },
+  {
+    "index": 18,
+    "level": 2,
+    "title": "进一步的工业化",
+    "start": 344,
+    "end": 351
+  },
+  {
+    "index": 19,
+    "level": 2,
+    "title": "手工艺人培训",
+    "start": 352,
+    "end": 357
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "平面设计",
+    "start": 358,
+    "end": 387
+  },
+  {
+    "index": 21,
+    "level": 2,
+    "title": "· 委内瑞拉",
+    "start": 388,
+    "end": 389
+  },
+  {
+    "index": 22,
+    "level": 2,
+    "title": "政治经济发展",
+    "start": 390,
+    "end": 403
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "平面设计",
+    "start": 404,
+    "end": 405
+  },
+  {
+    "index": 24,
+    "level": 2,
+    "title": "杂志、报纸和书籍",
+    "start": 406,
+    "end": 427
+  },
+  {
+    "index": 25,
+    "level": 2,
+    "title": "广告",
+    "start": 428,
+    "end": 439
+  },
+  {
+    "index": 26,
+    "level": 2,
+    "title": "·乌拉圭",
+    "start": 440,
+    "end": 447
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "548 美术圈",
+    "start": 448,
+    "end": 455
+  },
+  {
+    "index": 28,
+    "level": 2,
+    "title": "地域主义及其反对意见",
+    "start": 456,
+    "end": 465
+  },
+  {
+    "index": 29,
+    "level": 2,
+    "title": "工业学校",
+    "start": 466,
+    "end": 483
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "平面设计",
+    "start": 484,
+    "end": 491
+  },
+  {
+    "index": 31,
+    "level": 2,
+    "title": "杂志",
+    "start": 492,
+    "end": 497
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "书籍和文学刊物",
+    "start": 498,
+    "end": 509
+  },
+  {
+    "index": 33,
+    "level": 2,
+    "title": "图书",
+    "start": 510,
+    "end": 511
+  },
+  {
+    "index": 34,
+    "level": 2,
+    "title": "智利",
+    "start": 512,
+    "end": 589
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "阿根廷",
+    "start": 590,
+    "end": 639
+  },
+  {
+    "index": 36,
+    "level": 2,
+    "title": "哥伦比亚",
+    "start": 640,
+    "end": 643
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "委内瑞拉",
+    "start": 644,
+    "end": 654
+  },
+  {
+    "index": 38,
+    "level": 2,
+    "title": "乌拉圭",
+    "start": 655,
+    "end": 661
+  },
+  {
+    "index": 39,
+    "level": 2,
+    "title": "文章",
+    "start": 662,
+    "end": 670
+  }
+]

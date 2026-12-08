@@ -1,0 +1,30 @@
+# Theme 层：休眠
+#
+# 休眠不是没做，是**判定条件还不满足**。空壳 Theme 会让台账变绿而实际为假，
+# 所以本层允许只有一个 _dormant.yml。苏醒条件以 01-domain/structure-policy.yml
+# 的 §revival.theme 为准，此处只是抄一份，免得读文件的人还要翻契约。
+layer: theme
+zh: 主题群
+current: dormant
+updated: "2026-12-01"
+
+definition: "≥2 个 Topic 指向同一条研究取向，且能说出该取向是什么"
+
+blocked_by:
+  - 现有 5 个 Topic 里，T1（设计史的起点）与 T5（本章依据的著作）都在讲「本章怎么叙述」，
+    但前者是史学立场、后者是文献来源，合成一条取向要先把两者判成同一件事——
+    那是替将来的语料先定调，不是现在的证据能支持的。
+  - T3（石器技术序列）与 T4（洞穴岩画）也可以合，但合出来的是「物质与图像遗存」这种
+    大类，等于把分类换个名字，不产生新的研究问题。
+
+revival_when:
+  - 出现第 6 个 Topic，且与现有 5 个中的两个明显不同取向
+  - 或手册给出 Theme 的判定细则
+
+how_to_revive: |
+  1. 在 themes/<theme_id>.md 写清该取向是什么、含哪几个 Topic；
+  2. 把本文件 current 改为 active，并列出 members；
+  3. 改 01-domain/pipeline-coverage.yml 的 L8 条目，把 Theme 纳入门禁；
+  4. 跑 scripts/structure.py --check 与 tests/run_tests.py。
+
+members: []

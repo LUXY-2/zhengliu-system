@@ -1,0 +1,40 @@
+# 第28章：给已有卡补本章来源（不新建卡）。
+# 每条：slug|line|start_marker|end_marker|field|字段值|claim_text|claim_scope
+CHAPTER = {
+    "id": "ch28",
+    "source": "ch28-usa",
+    "title": "第28章 美国 (1917—1941)",
+    "citation": "设计史 第28章 美国 (1917—1941)（中译本，MinerU 导出）",
+    "group": "book_design-history-zh",
+    "today": "2026-12-08",
+}
+
+ADD = [
+    "john-cotton-dana|62|约翰·科顿·达纳（Joh|Cotton Dana）|name_original|John Cotton Dana|达纳是纽瓦克博物馆馆长，早于大都会艺术博物馆举办突破性的应用艺术展览，1920年代持续展出便宜的日用产品以提升公众趣味|source_claim",
+    "lewis-mumford|137|批评家刘易斯·芒福德(L|wis Mumford)|name_original|Lewis Mumford|芒福德是批评家，为《现代美国设计》撰稿，批评炫耀性消费与欧洲阶级体系，呼唤不势利、无阶级区隔的新设计伦理|source_claim",
+    "walter-dorwin-teague|253|沃尔特·道文·提革（Wa|, 1883—1960）|name_original|Walter Dorwin Teague|提革是前广告插画家，以「提革花边」闻名，1927年起为柯达工作，1932年前后为史都本设计玻璃器皿并建议塑造身份象征形象，1933年设计世纪进程展福特展厅，是主要设计师中第一位在展示领域出名者，也是1939年纽约世博会设计委员会成员|source_claim",
+    "horizons|297|他最先在1932年出版的|《地平线》中提出这个概念|title_original|Horizons|《地平线》是盖迪斯1932年的著作，最先提出流线型概念，即物体通过水或空气时造成最小扰动，收入他与员工制作的流线型火车、飞机、汽车、游艇与建筑模型照片，被认为是第一部向公众解释设计师工作的书|source_claim",
+    "streamlining|297|它成为了|风格手段|term_original|streamlining|流线型原指减小流体阻力的外形，1930年代脱离空气动力学起源成为一种风格手段，用于火车、面包机、胸罩与字体，象征制造、销售与消费整个工业系统的效率感|source_claim",
+    "international-harvester|351|万国收割机公司成为他的新|收割机公司成为他的新客户|official_name|International Harvester|万国收割机是农业机械制造商，1937年起请罗维重设奶油分离器与法尔默拖拉机、更新标识与零件包装、设计标准的服务中心|source_claim",
+    "model-t|466|拒绝更改 T 型车的设计|拒绝更改 T 型车的设计|title_original|Model T|T型车是福特的大批量生产车型，1927年停产前共造1500多万辆，亨利·福特拒绝更改其设计，导致1924年起销售下滑|source_claim",
+    "cadillac|500|凯迪拉克、埃尔莫尔（El|埃尔莫尔（Elmore）|official_name|Cadillac|凯迪拉克是通用汽车的高端品牌，与林肯、帕卡德竞争，1932年雪佛兰已具有当年凯迪拉克的全部特征|source_claim",
+    "frigidaire|524|通用收购了生产冰箱的弗瑞|rigidaire）公司|official_name|Frigidaire|弗瑞吉戴尔是通用汽车1919年收购的冰箱公司，斯隆斥重金改进其冷冻系统|source_claim",
+    "tin-goose|640|这架飞机|“锡鹅”|title_original|Tin Goose|锡鹅是福特1927年推出的金属机身三引擎飞机，能载12名乘客，是第一架载人而非运送邮件的美国飞机，福特1933年脱离飞机业务|source_claim",
+    "igor-sikorsky|644|埃格·西科斯基（Igor|, 1889—1972）|name_original|Igor Sikorsky|西科斯基是1919年移民美国的俄国飞机设计师，其公司擅长水上飞机或飞艇，1928年把8座的S-36卖给泛美|source_claim",
+    "marianne-strengell|703|玛丽安·斯特伦格尔（Ma|, 1909—1998）|name_original|Marianne Strengell|斯特伦格尔是芬兰编织工艺家，1937年从赫尔辛基到克兰布鲁克任编织导师，其商业成功的纺织品被诺尔家具、联合航空、拉塞尔·赖特与通用汽车采用|source_claim",
+    "gyorgy-kepes|711|杰奥杰·凯普斯（Gyor|yorgy Kepes）|name_original|Gyorgy Kepes|凯普斯曾与莫霍利在柏林与伦敦工作，领导芝加哥设计学校的特殊照明车间，整合摄影、电影、字体与版式，以灯光、空间、线条、色彩与蒙太奇等抽象元素为课程基础，1944年出版《视觉语言》|source_claim",
+    "charles-dana-gibson|819|查尔斯·戴纳·吉布森（C|Dana Gibson）|name_original|Charles Dana Gibson|吉布森是美国插画家，把「吉布森女孩」塑造为世纪之交的理想女性形象，其封面与插画曾提升《科利尔周刊》的销量|source_claim",
+    "society-of-illustrators|829|宣传插画的插画协会成立于|插画协会成立于1901年|official_name|Society of Illustrators|插画协会1901年成立，吸引该领域的领袖人物，一战期间与政府合作设计宣传海报，1920年公司化并开始接纳女性为全职会员|source_claim",
+    "de-beers|833|如德·比尔斯联合矿业公司|如德·比尔斯联合矿业公司|official_name|De Beers Consolidated Mines|德·比尔斯是钻石矿业公司，属艾耶父子能借现代艺术标榜质量与独家经销的奢侈品客户|source_claim",
+    "aunt-jemima|888|采用了他们称为“杰迈玛阿|迈玛阿姨”的黑人厨师形象|term_original|Aunt Jemima|杰迈玛阿姨是煎饼面粉的形象商标，1890年左右起多次修改，1917年左右重绘为有闪亮白牙的刻板形象，一直不讨人喜欢，1924年随品牌被桂格燕麦接管|source_claim",
+    "bruce-rogers|964|布鲁斯·罗杰斯（Bruc|ruce Rogers）|name_original|Bruce Rogers|罗杰斯是美国最著名的版面设计师之一、高品质印刷的追随者，为兰登书屋1920年代更多的限量版书籍设计排版|source_claim",
+    "american-type-founders|980|纽约美国铸字公司（ATF|约美国铸字公司（ATF）|official_name|American Type Founders|ATF是一战后购买大多数美国其他铸字厂、占据近乎独家字体设计权的公司，1923年制作超过1100页的样品书，主要设计师含本顿、史密斯、帕克与鲍威尔，1929年起与伯恩哈德合作|source_claim",
+    "morris-fuller-benton|984|莫里斯·富勒·本顿（Mo|, 1872—1948）|name_original|Morris Fuller Benton|本顿是ATF主要设计师之一，既设计传统字体也设计现代字体，如奇克体1927、巴黎人体1928、百老汇体1927，百老汇体因被城市标识采用而成为美国字体现代主义的代表，他还设计障碍中字体、托尔体与菲尼克斯体|source_claim",
+    "daniel-berkeley-updike|1062|像丹尼尔·伯克利·厄普代|eley Updike）|name_original|Daniel Berkeley Updike|厄普代克是书籍与排版设计师，被德威金斯归为负责艺术品印刷的印刷艺术家|source_claim",
+    "ladislav-sutnar|1084|捷克人拉迪斯拉夫·萨特纳|slav Sutnar）|name_original|Ladislav Sutnar|萨特纳是捷克著名的现代主义设计师，来纽约修建1939年世博会捷克政府展厅，因德国入侵捷克斯洛伐克而滞留下来|source_claim",
+    "jean-carlu|1084|法国著名海报设计师让·卡|（Jean Carlu）|name_original|Jean Carlu|卡吕是法国海报设计师，来美国为法国信息服务处组织1939年世博会的展览，德国占领法国后选择留下，1953年返回法国|source_claim",
+    "joseph-galamb|479|约瑟夫·加兰（Józef|, 1881—1955）|name_original|Józef Galamb|加兰是1905年从匈牙利移民美国的工程师，加入福特后成为总工程师，1913年规划产品线并设计T型车的许多部分，后参与福特森拖拉机、A型车与V-8型车|source_claim",
+    "life-magazine|898|《财富》和《生活》杂志也|和《生活》杂志也同样如此|title_original|Life|《生活》是卢斯1936年独自创办的图片杂志，与《财富》一样以单个单词标题标识品质而非个性|source_claim",
+    "condé-nast|917|康泰·纳仕和威廉·伦道夫|仕和威廉·伦道夫·赫斯特|name_original|Condé Nast|纳仕1897年加入《科利尔周刊》，用吉布森的封面与插画提升销量，1909年左右从《时尚》起建立出版帝国，后增加《家居与庭院》与《名利场》|source_claim",
+    "n-w-ayer-son|831|费城的艾耶父子广告公司|费城的艾耶父子广告公司|official_name|N. W. Ayer & Son|艾耶父子是美国历史最悠久的广告公司，也是第一家聘请美术总监的广告公司，科恩1924年入职、1929年升美术总监、1936年成为副总裁|source_claim",
+]

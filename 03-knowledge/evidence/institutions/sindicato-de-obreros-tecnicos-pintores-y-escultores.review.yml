@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: sindicato-de-obreros-tecnicos-pintores-y-escultores
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-sindicato-de-obreros-tecnicos-pintores-y-escultores-001
+  claim_ids: [clm-sindicato-de-obreros-tecnicos-pintores-y-escultores-01, clm-sindicato-de-obreros-tecnicos-pintores-y-escultores-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hero
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hero-001
+  claim_ids: [clm-hero-01, clm-hero-02, clm-hero-03, clm-hero-04, clm-hero-05, clm-hero-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

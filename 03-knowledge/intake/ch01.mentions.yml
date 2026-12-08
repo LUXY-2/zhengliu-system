@@ -1,0 +1,365 @@
+# mention 表 —— 判过但没建卡的对象（L3.4）
+#
+# 由 scripts/mentions.py 从 ch01.verdicts.yml 生成，勿手改。
+# 改判定表后重跑：python scripts/mentions.py
+# 校验：python scripts/mentions.py --check（判定表有、本表无 → 退 1）
+meta:
+  chapter: 第1章 史前时代
+  source_file: D:/电脑管家迁移文件/xwechat_files/wxid_vuwsn5z40of322_d08f/msg/file/2026-11/MinerU_markdown_5第1章史前时代_2127337877300948992.md
+  generated_by: scripts/mentions.py（脚本生成，勿手改）
+  generated_at: '2026-11-30'
+  counts:
+    total: 28
+    gap: 16
+    type: 7
+    reject: 5
+  rule: 本表收「已判定但未建卡」的对象：pending 23 + reject 5 = 28。范围由 ch01.verdicts.yml 唯一决定，判定表加一条本表重跑即多一行。不是「原文出现过的所有词」——那要靠机械抽取，覆盖率仅 41.8%，会缺一半、又把噪声当对象。
+  why_reject_kept: reject 的对象仍有价值，两个用处：一是判别口径的负样本（下次遇到同类可对照），二是 P8 复活池。判 reject 说的是「不作为该类型单独建卡」，不是「此人不存在于本书」。
+  revive_rules:
+    gap: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+    type: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+    reject: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+entries:
+- name: 能人
+  role: subject
+  verdict: pending
+  target: gap:species
+  pool: gap
+  lines:
+  - 8
+  quotes:
+  - line: 8
+    text: 生存在260万年到170万年前
+  why: 本章开篇的起点。有实质陈述（年代、工具关联），但 8 类无物种位。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 智人
+  role: subject
+  verdict: pending
+  target: gap:species
+  pool: gap
+  lines:
+  - 18
+  quotes:
+  - line: 18
+    text: 人类祖先逐渐进化成智人
+  why: L18、L30、L75、L77 反复出现，是本章的工具制造主体。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 穴居人
+  role: subject
+  verdict: pending
+  target: gap:species
+  pool: gap
+  lines:
+  - 75
+  quotes:
+  - line: 75
+    text: 穴居人是现代人或智人的一个亚种群
+  why: 被明确定义为亚种群，person 的「单个自然人」判据直接不成立。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 东非直立人
+  role: subject
+  verdict: pending
+  target: gap:species
+  pool: gap
+  lines:
+  - 38
+  quotes:
+  - line: 38
+    text: 亚种东非直立人、直立猿人
+  why: 原文只在并列中被点名，无独立陈述。仍计入缺口例数，但不建议单独建卡。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 直立猿人
+  role: subject
+  verdict: pending
+  target: gap:species
+  pool: gap
+  lines:
+  - 38
+  quotes:
+  - line: 38
+    text: 亚种东非直立人、直立猿人
+  why: 同东非直立人，并列点名。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 奥杜韦文化
+  role: subject
+  verdict: pending
+  target: gap:archaeological_culture
+  pool: gap
+  lines:
+  - 38
+  quotes:
+  - line: 38
+    text: 称为奥杜韦文化（Oldowan）
+  - line: 38
+    text: 该文化得名于坦桑尼亚的奥杜韦峡谷
+  why: 命名遗址、命名者、器物组合、后续分期（Mode 1）俱全，正是 8 类装不下的那四项。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 阿舍利
+  role: subject
+  verdict: pending
+  target: gap:archaeological_culture
+  pool: gap
+  lines:
+  - 42
+  quotes:
+  - line: 42
+    text: 名字起源于法国亚眠一个叫圣阿舍利的郊区
+  why: 与奥杜韦文化同构：遗址命名 + 年代 + 器物组合（手斧三变体）。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 莫斯特
+  role: subject
+  verdict: pending
+  target: gap:archaeological_culture
+  pool: gap
+  lines:
+  - 75
+  quotes:
+  - line: 75
+    text: 莫斯特（Mousterian）类型
+  why: Mode 3。以技术工序（勒瓦卢瓦）而非遗址为定义核心，故与「工业」同义。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 奥瑞纳
+  role: subject
+  verdict: pending
+  target: gap:archaeological_culture
+  pool: gap
+  lines:
+  - 77
+  quotes:
+  - line: 77
+    text: 对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克
+  why: Mode 4。除石器外还有装饰物（项链、手镯、象牙珠），跨器物类。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 绳文
+  role: subject
+  verdict: pending
+  target: gap:archaeological_culture
+  pool: gap
+  lines:
+  - 106
+  quotes:
+  - line: 106
+    text: 陶制炊具，早期绳文文化时期，约公元前5000年
+  why: 陶器与绳压纹为其标志，仍是时空 + 器物组合的整体。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 奥杜韦砍斫器
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 40
+  quotes:
+  - line: 40
+    text: 工具制造者用球面的石锤击打岩心以去除其断裂处的碎片
+  why: 器类。与图1.01 的单件砍斫器构成对照：一个是形制，一个是实物。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 手斧
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 42
+  quotes:
+  - line: 42
+    text: 以心形、锥形、卵形等形状划分的几种类型的手斧
+  why: 三个变体即形制谱系，work 的字段（尺寸／收藏地）无法表达谱系。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 细石器
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 79
+  quotes:
+  - line: 79
+    text: 智人还发明了“Mode 5”工具，即一种细石器
+  why: 器类，且是复合工具（矛／箭）的部件，本身不单独使用。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 扁斧
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 98
+  quotes:
+  - line: 98
+    text: 扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头
+  why: 器类，且被明确描述为复合型（石制斧头 + 木柄）。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 镰刀
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 100
+  quotes:
+  - line: 100
+    text: 镰刀作为一种用来割草或谷物的弯刀片工具
+  why: 器类。原文还给了使用方式差异（拉锯 vs 扫割），属器类字段。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 陶罐
+  role: subject
+  verdict: pending
+  target: gap:artifact_type
+  pool: gap
+  lines:
+  - 110
+  quotes:
+  - line: 110
+    text: 陶罐作为一种满足人类需求的新型器物，在设计上有所突破
+  why: 器类。原文强调「功能数千年未变」，这是器类级论断，单件卡无法承载。
+  revive: 缺口转正后重议。转正需 ≥3 例实证来源（AGENTS 铁律 3），单例不足以开类型
+- name: 文化
+  role: subject
+  verdict: pending
+  target: type:term
+  pool: type
+  lines:
+  - 16
+  quotes:
+  - line: 16
+    text: 将文化定义为与组织化生活方式的分离
+  why: D5：此处 culture 与 L38「奥杜韦文化」同名异义。建卡前须先写 distinctions，否则必混。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 岩石艺术
+  role: subject
+  verdict: pending
+  target: type:term
+  pool: type
+  lines:
+  - 114
+  quotes:
+  - line: 114
+    text: 关于第一个史前岩石艺术的时代和位置
+  why: 歧义未决：作为类别概念是术语，具体洞窟画面又是不可移动作品（D2）。建卡前须定层级。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 美索不达米亚
+  role: context
+  verdict: pending
+  target: type:place
+  pool: type
+  lines:
+  - 26
+  quotes:
+  - line: 26
+    text: 公元前3200年左右出现在美索不达米亚
+  why: 仅在文字起源年代句中作地点。信息量不足一张卡，待补。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 丹麦
+  role: context
+  verdict: pending
+  target: type:place
+  pool: type
+  lines:
+  - 79
+  quotes:
+  - line: 79
+    text: 来自丹麦的候姆皋弓
+  why: 仅作候姆皋弓出土地出现。国名作知识元需更具体范围，待定。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 苏格兰
+  role: context
+  verdict: pending
+  target: type:place
+  pool: type
+  lines:
+  - 81
+  quotes:
+  - line: 81
+    text: 在苏格兰，考古学家丹尼尔·威尔逊
+  why: 仅作威尔逊活动地出现。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 巴勒斯坦
+  role: context
+  verdict: pending
+  target: type:place
+  pool: type
+  lines:
+  - 100
+  quotes:
+  - line: 100
+    text: 人们在巴勒斯坦附近和约旦境内发现了镰刀的残余
+  why: 仅作镰刀出土地出现。原文用「附近」，范围不确定。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 约旦
+  role: context
+  verdict: pending
+  target: type:place
+  pool: type
+  lines:
+  - 100
+  quotes:
+  - line: 100
+    text: 人们在巴勒斯坦附近和约旦境内发现了镰刀的残余
+  why: 同上。
+  revive: 类型已有，卡在准入：补齐 admission.yml 四问里没过的那条再议
+- name: 克莱夫·庞廷
+  role: apparatus
+  verdict: reject
+  target: type:person
+  pool: reject
+  lines:
+  - 130
+  quotes:
+  - line: 130
+    text: 我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》
+  why: Q4 失败：书目作者属学术装置。仅记入 mention，不建卡。
+  revive: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+  absorbed_by: publications/world-history-a-new-perspective
+- name: J. M. 罗伯茨
+  role: apparatus
+  verdict: reject
+  target: type:person
+  pool: reject
+  lines:
+  - 130
+  quotes:
+  - line: 130
+    text: J. M. 罗伯茨（J. M. Roberts）的《世界历史》
+  why: 同上。
+  revive: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+  absorbed_by: publications/history-of-the-world
+- name: 休·昂纳
+  role: apparatus
+  verdict: reject
+  target: type:person
+  pool: reject
+  lines:
+  - 130
+  quotes:
+  - line: 130
+    text: 如胡哈·安那尔（Hugh Honour）和约翰·弗莱明（John Fleming）的《视觉艺术：历史（第四版）》
+  why: 同上。原文译名作「胡哈·安那尔」，通译休·昂纳（D4）。
+  revive: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+  absorbed_by: publications/the-visual-arts-a-history
+- name: 约翰·弗莱明
+  role: apparatus
+  verdict: reject
+  target: type:person
+  pool: reject
+  lines:
+  - 130
+  quotes:
+  - line: 130
+    text: 如胡哈·安那尔（Hugh Honour）和约翰·弗莱明（John Fleming）的《视觉艺术：历史（第四版）》
+  why: 同上。
+  revive: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+  absorbed_by: publications/the-visual-arts-a-history
+- name: 玛丽琳·斯托克斯塔德
+  role: apparatus
+  verdict: reject
+  target: type:person
+  pool: reject
+  lines:
+  - 130
+  quotes:
+  - line: 130
+    text: 玛丽琳·斯托克斯塔德（Marilyn Stokstad）的《艺术史》（Art History）
+  why: 同上。
+  revive: 除非原文出现超出「仅提及」的实质陈述（年代、动作、主张任一），否则不复活
+  absorbed_by: publications/art-history

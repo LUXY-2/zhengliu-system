@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: jaeger-le-coultre
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-jaeger-le-coultre-001
+  claim_ids: [clm-jaeger-le-coultre-01, clm-jaeger-le-coultre-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

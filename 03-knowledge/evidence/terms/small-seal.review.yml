@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: small-seal
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-small-seal-001
+  claim_ids: [clm-small-seal-01, clm-small-seal-02, clm-small-seal-03, clm-small-seal-04, clm-small-seal-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

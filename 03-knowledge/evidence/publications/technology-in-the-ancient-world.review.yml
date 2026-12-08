@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: technology-in-the-ancient-world
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-technology-in-the-ancient-world-001
+  claim_ids: [clm-technology-in-the-ancient-world-01, clm-technology-in-the-ancient-world-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-technology-in-the-ancient-world-002
+  claim_ids: [clm-technology-in-the-ancient-world-01, clm-technology-in-the-ancient-world-02, clm-technology-in-the-ancient-world-03, clm-technology-in-the-ancient-world-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

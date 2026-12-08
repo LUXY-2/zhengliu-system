@@ -1,0 +1,184 @@
+[
+  {
+    "line": 74,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "特劳布（Marianne Straub,"
+  },
+  {
+    "line": 142,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·莫顿·尚德（Philip Morton"
+  },
+  {
+    "line": 164,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "西斯·培根（Francis Bacon,"
+  },
+  {
+    "line": 236,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "EVERYWHERE YOU GO"
+  },
+  {
+    "line": 254,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "扫频设计形式受到了德国火车所采用的空"
+  },
+  {
+    "line": 325,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "品的影响，他可能是将考福尔1917年海报"
+  },
+  {
+    "line": 347,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "NO THICKS AND THING:"
+  },
+  {
+    "line": 352,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Condensed : TITLING"
+  },
+  {
+    "line": 364,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " - CENTURY CLASSIC\":"
+  },
+  {
+    "line": 382,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "哈文登所设计的图形看，他们三个曾经为克莱"
+  },
+  {
+    "line": 430,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "酒设计的一系列招贴广告。罗伊当时是广告代"
+  },
+  {
+    "line": 504,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "esign Council, 1986."
+  },
+  {
+    "line": 547,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " King Penguin, 1947."
+  },
+  {
+    "line": 553,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Allen & Unwin, 1934."
+  },
+  {
+    "line": 578,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Gordon Fraser, 1979."
+  },
+  {
+    "line": 615,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " & Kegan Paul, 1984."
+  },
+  {
+    "line": 665,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Great Britain, 1979."
+  },
+  {
+    "line": 689,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", VT: Ashgate, 2002."
+  },
+  {
+    "line": 701,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ok Publishing, 1979."
+  },
+  {
+    "line": 707,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: l'Arca, 1988."
+  },
+  {
+    "line": 717,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ory 8, no. 4 (1995)."
+  },
+  {
+    "line": 719,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Art Advertising and"
+  },
+  {
+    "line": 723,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "no. 1 (Spring 2000)."
+  },
+  {
+    "line": 759,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", no. 2 (July 2000)."
+  },
+  {
+    "line": 777,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ory 2, no. 1 (1989)."
+  },
+  {
+    "line": 447,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 71 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

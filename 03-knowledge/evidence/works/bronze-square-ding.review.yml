@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: bronze-square-ding
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-bronze-square-ding-001
+  claim_ids: [clm-bronze-square-ding-01]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-bronze-square-ding-002
+  claim_ids: [clm-bronze-square-ding-01, clm-bronze-square-ding-02, clm-bronze-square-ding-03]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

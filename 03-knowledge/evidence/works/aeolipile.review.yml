@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: aeolipile
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-aeolipile-001
+  claim_ids: [clm-aeolipile-01, clm-aeolipile-02, clm-aeolipile-03, clm-aeolipile-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-aeolipile-002
+  claim_ids: [clm-aeolipile-05, clm-aeolipile-06, clm-aeolipile-07]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

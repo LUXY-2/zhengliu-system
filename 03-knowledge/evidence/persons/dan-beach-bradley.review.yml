@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: dan-beach-bradley
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-dan-beach-bradley-001
+  claim_ids: [clm-dan-beach-bradley-01, clm-dan-beach-bradley-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

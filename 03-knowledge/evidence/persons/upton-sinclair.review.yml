@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: upton-sinclair
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-upton-sinclair-001
+  claim_ids: [clm-upton-sinclair-01, clm-upton-sinclair-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

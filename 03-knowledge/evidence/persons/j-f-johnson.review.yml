@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: j-f-johnson
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-j-f-johnson-001
+  claim_ids: [clm-j-f-johnson-01, clm-j-f-johnson-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

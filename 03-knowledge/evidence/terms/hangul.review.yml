@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hangul
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hangul-001
+  claim_ids: [clm-hangul-01, clm-hangul-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

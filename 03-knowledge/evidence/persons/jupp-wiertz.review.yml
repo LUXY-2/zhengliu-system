@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: jupp-wiertz
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-jupp-wiertz-001
+  claim_ids: [clm-jupp-wiertz-01, clm-jupp-wiertz-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

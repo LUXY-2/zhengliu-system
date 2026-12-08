@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: constantine
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-constantine-001
+  claim_ids: [clm-constantine-01, clm-constantine-02, clm-constantine-03, clm-constantine-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

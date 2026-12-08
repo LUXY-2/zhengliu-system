@@ -1,0 +1,338 @@
+[
+  {
+    "line": 11,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "的出现使我们能够轻松地完成长途旅行。由此"
+  },
+  {
+    "line": 25,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "姆勒（Gottlieb Daimler,"
+  },
+  {
+    "line": 42,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "西永（Marius Rossillon,"
+  },
+  {
+    "line": 205,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ") Metallcortals-9, 8"
+  },
+  {
+    "line": 303,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "15）。1913年，艾姆克开始在慕尼黑的"
+  },
+  {
+    "line": 324,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "奥托·艾克曼和彼得·贝伦斯给新艺术带来"
+  },
+  {
+    "line": 356,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "种相辅相成的协调感，以此促进整体审美和谐"
+  },
+  {
+    "line": 360,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "影、戏剧、音乐剧等等的服装设计。1915"
+  },
+  {
+    "line": 362,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ot）为佩尼托铸造厂（Peignot &"
+  },
+  {
+    "line": 395,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "66—1934 年）于 1913 年成立"
+  },
+  {
+    "line": 422,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "相反，海报设计者们仍是来自商业插画行业或"
+  },
+  {
+    "line": 429,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " LNER Enquiry Office"
+  },
+  {
+    "line": 443,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ailway）的字体之后，皮克要求他去设"
+  },
+  {
+    "line": 452,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ". H. 梅森（J. H. Mason,"
+  },
+  {
+    "line": 468,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "衬衫扣子这种日常任务。通过把孩子们当作未"
+  },
+  {
+    "line": 483,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "为“牛”（Mucca）的机车，它的设计者"
+  },
+  {
+    "line": 506,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ein）、爱德华·彭菲尔德（Edward"
+  },
+  {
+    "line": 513,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "报，上面画着一只猴子，一手挂在树上，另一"
+  },
+  {
+    "line": 527,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "念对丹麦的银匠格奥尔格·詹森（Georg"
+  },
+  {
+    "line": 658,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，运用缩放仪的原理，设置刳刨机制定大小，"
+  },
+  {
+    "line": 668,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "N\nSpecial Employment"
+  },
+  {
+    "line": 673,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "准的系统。1886年，其他文字铸造厂都决"
+  },
+  {
+    "line": 675,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "shman Leaving Gotham"
+  },
+  {
+    "line": 679,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "inter Became Alarmed"
+  },
+  {
+    "line": 683,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ariners Hunt Caribou"
+  },
+  {
+    "line": 688,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ble Examined Burglar"
+  },
+  {
+    "line": 693,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ive Woman Explaining"
+  },
+  {
+    "line": 699,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "es\nHAWJAN MAJIL 2015"
+  },
+  {
+    "line": 707,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "294687890 Won Second"
+  },
+  {
+    "line": 710,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "t\n10.4.4.4 4.6.4.4.4"
+  },
+  {
+    "line": 714,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "文字。因这项技艺获得殊荣的是伊丽莎白·科"
+  },
+  {
+    "line": 716,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "UNDING UPON BOSSIEM."
+  },
+  {
+    "line": 721,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "W\nWESTERN CONTINENT."
+  },
+  {
+    "line": 725,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " STOLEN\nLOST HISTORY"
+  },
+  {
+    "line": 729,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "T YINE ALLEY\nFLOWING"
+  },
+  {
+    "line": 808,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "antheon Books, 1986."
+  },
+  {
+    "line": 820,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Milan: Electa, 1990."
+  },
+  {
+    "line": 826,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Macmillan, 1972."
+  },
+  {
+    "line": 854,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "egger & Spiess, 2014"
+  },
+  {
+    "line": 904,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ademie Verlag, 1967."
+  },
+  {
+    "line": 934,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Neue Sammlung, 1975."
+  },
+  {
+    "line": 948,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " et Chaussees, 1994."
+  },
+  {
+    "line": 1006,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Gordon Fraser, 1979."
+  },
+  {
+    "line": 1040,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "aly: Olivetti, 1979."
+  },
+  {
+    "line": 1142,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "n Metal Typefaces of"
+  },
+  {
+    "line": 1148,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "k Knoll Books, 1993."
+  },
+  {
+    "line": 1178,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "arland, 1985 (1903)."
+  },
+  {
+    "line": 744,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 81 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

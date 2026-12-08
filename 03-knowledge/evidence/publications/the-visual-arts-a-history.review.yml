@@ -1,0 +1,18 @@
+meta:
+  ku_id: the-visual-arts-a-history
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-the-visual-arts-a-history-001
+  claim_ids: [clm-the-visual-arts-a-history-01]
+  stance: supports
+  support_review: 原文括注给出英文题名，证译名对应。
+- evidence_id: evd-the-visual-arts-a-history-002
+  claim_ids: [clm-the-visual-arts-a-history-02]
+  stance: supports
+  support_review: 「胡哈·安那尔（Hugh Honour）」译名有误（通行休·昂纳），照录；二人为 reject 对象。
+- evidence_id: evd-the-visual-arts-a-history-003
+  claim_ids: [clm-the-visual-arts-a-history-03, clm-the-visual-arts-a-history-04, clm-the-visual-arts-a-history-05, clm-the-visual-arts-a-history-06]
+  stance: supports
+  support_review: 该行跨 L133/L135 断裂，本条引文取含出版信息的 L135 一段，同证出版年、出版社、出版地、版本四项。四项同出一行，不构成互证。

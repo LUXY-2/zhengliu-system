@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: topaze-chile
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-topaze-chile-001
+  claim_ids: [clm-topaze-chile-01, clm-topaze-chile-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

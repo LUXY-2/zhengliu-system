@@ -1,0 +1,42 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: sahara
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-sahara-001
+  claim_ids:
+  - clm-sahara-01
+  stance: supports
+  support_review: 撒哈拉为范围，「特别是阿杰尔高原」是范围内的限定一处。译名只有一个，原文未给外文名。
+- evidence_id: evd-sahara-002
+  claim_ids:
+  - clm-sahara-02
+  stance: supports
+  support_review: 「北非该地区」给出大区，不是国别。撒哈拉跨多国，故 country 无据。
+- evidence_id: evd-sahara-003
+  claim_ids:
+  - clm-sahara-03
+  - clm-sahara-08
+  stance: supports
+  support_review: 原文以「最好的例子」的所在提出该地，评价对象是绘画而非地貌。故 place_type 写「这类绘画的所在地」，不写「岩画遗址群」。同句亦支撑 08：本句是本章对这批图像给出的唯一评价性定位（「最好」），落点在阿杰尔高原，故 03 记范围、08 记评价存在这一事实。
+- evidence_id: evd-sahara-004
+  claim_ids:
+  - clm-sahara-04
+  stance: supports
+  support_review: 「它们」指上句的绘画，年代属作品。本行若被读成地点活跃期，即为主体错位，故卡上 period_active 留空。
+- evidence_id: evd-sahara-005
+  claim_ids:
+  - clm-sahara-05
+  stance: supports
+  support_review: 题材对比（畜牧／狩猎）是原文的明确判断，且下一句给出了原因。两处必须分开记，否则原因会被当成结论的同义反复。
+- evidence_id: evd-sahara-006
+  claim_ids:
+  - clm-sahara-06
+  stance: supports
+  support_review: 「之后」是时序，比较项是欧洲旧石器时代的洞穴壁画。原文未与印度石刻比较，把三者排成时间线是本库读者的误读，不是原文断言。
+- evidence_id: evd-sahara-007
+  claim_ids:
+  - clm-sahara-07
+  stance: supports
+  support_review: 「最好的例子」是本卡与阿杰尔高原卡的分界点。本行只记「在此范围可找到」，把「最好」的落点留给高原卡，两卡不重复主张同一件事。

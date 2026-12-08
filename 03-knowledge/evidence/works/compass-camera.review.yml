@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: compass-camera
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-compass-camera-001
+  claim_ids: [clm-compass-camera-01, clm-compass-camera-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

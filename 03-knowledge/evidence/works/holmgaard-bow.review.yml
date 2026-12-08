@@ -1,0 +1,67 @@
+# 行级判读：只属于本卡。判读粒度 evidence_id → claim_ids / stance / support_review。
+meta:
+  ku_id: holmgaard-bow
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」，不判整卡状态
+rows:
+- evidence_id: evd-holmgaard-bow-001
+  claim_ids:
+  - clm-holmgaard-bow-01
+  stance: supports
+  support_review: 括注给出英文原名，与中文名同一处出现，足证译名对应关系。
+- evidence_id: evd-holmgaard-bow-002
+  claim_ids:
+  - clm-holmgaard-bow-02
+  stance: supports
+  support_review: 原文用「大约」，故卡上写「约公元前 9000 年」，year 记 -9000 并标约数，未擅自精确到日。
+- evidence_id: evd-holmgaard-bow-003
+  claim_ids:
+  - clm-holmgaard-bow-03
+  stance: supports
+  support_review: 「现存最古老完好」是原书判断，非本系统核实；故记为 source_claim，不写成 basic_fact。
+- evidence_id: evd-holmgaard-bow-004
+  claim_ids:
+  - clm-holmgaard-bow-04
+  stance: supports
+  support_review: 「木条」即木材，原文未给树种；material_medium 只写木材，不补树名。
+- evidence_id: evd-holmgaard-bow-005
+  claim_ids:
+  - clm-holmgaard-bow-05
+  stance: supports
+  support_review: 给出「弯曲木条做弦」的构造，支撑 format 的弓身部分。
+- evidence_id: evd-holmgaard-bow-006
+  claim_ids:
+  - clm-holmgaard-bow-06
+  stance: supports
+  support_review: 「塑形以便赋予拉伸强度」是原文对工艺目的的说明，支撑 design_analysis 的材料—受力判断。
+- evidence_id: evd-holmgaard-bow-007
+  claim_ids:
+  - clm-holmgaard-bow-07
+  stance: supports
+  support_review: 原文以「这就意味着」引出制作者须熟悉结合方式，属原书的解释性主张，记 interpretive_claim。
+- evidence_id: evd-holmgaard-bow-008
+  claim_ids:
+  - clm-holmgaard-bow-08
+  stance: supports
+  support_review: 原文冠以「一些学者认为」，是学术意见而非定论，卡上须保留这一限定，不得写成事实。
+- evidence_id: evd-holmgaard-bow-009
+  claim_ids:
+  - clm-holmgaard-bow-09
+  stance: supports
+  support_review: 「今天人们仍然遵循」是原书对后世的判断，未给当代制弓者来源，故只记 source_claim。
+- evidence_id: evd-holmgaard-bow-010
+  claim_ids:
+  - clm-holmgaard-bow-10
+  stance: supports
+  support_review: 原文以单数指称这一件弓；核对范围为 L79 全段，该段未提同批其他样本。属否定式陈述，不越段推断。
+- evidence_id: evd-holmgaard-bow-011
+  claim_ids:
+  - clm-holmgaard-bow-05
+  stance: supports
+  support_review: 补充箭的构造（凹槽—弦—弹射），与 evd-005 同段，合并支撑 format，不构成独立印证。
+- evidence_id: evd-holmgaard-bow-012
+  claim_ids:
+  - clm-holmgaard-bow-06
+  stance: supports
+  support_review: 「木材必须有弹性」是 006 的力学前提，两条同段合证同一句，组内不独立。

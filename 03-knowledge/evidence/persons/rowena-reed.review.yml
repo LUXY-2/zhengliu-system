@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: rowena-reed
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-rowena-reed-001
+  claim_ids: [clm-rowena-reed-01, clm-rowena-reed-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

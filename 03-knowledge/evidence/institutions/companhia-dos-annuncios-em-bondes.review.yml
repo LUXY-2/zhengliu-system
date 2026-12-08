@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: companhia-dos-annuncios-em-bondes
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-companhia-dos-annuncios-em-bondes-001
+  claim_ids: [clm-companhia-dos-annuncios-em-bondes-01, clm-companhia-dos-annuncios-em-bondes-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

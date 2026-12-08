@@ -1,0 +1,191 @@
+[
+  {
+    "line": 1,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "第 30 章 拉丁美洲：智利、阿根廷、"
+  },
+  {
+    "line": 37,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，过去为国家铁路生产机车的大多数铸造厂已"
+  },
+  {
+    "line": 41,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "a Chilena de Aviones"
+  },
+  {
+    "line": 47,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "eneral de Industrias"
+  },
+  {
+    "line": 67,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "制造装饰品的制造和室内装潢，而不是为工业"
+  },
+  {
+    "line": 77,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "56）成为应用艺术学院的院长，并任职长达"
+  },
+  {
+    "line": 109,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "2）和路易斯·费尔南多·罗哈斯（Luis"
+  },
+  {
+    "line": 144,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "anda Fonck），以及另两家成立于"
+  },
+  {
+    "line": 170,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s，生卒不详）和路易斯·奥维多（Luis"
+  },
+  {
+    "line": 205,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "蒂完成的意大利展馆等。展览后，他们继续在"
+  },
+  {
+    "line": 265,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "名的包括《阿根廷世界》（El Mundo"
+  },
+  {
+    "line": 273,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "（Privat Livemont）设计的"
+  },
+  {
+    "line": 321,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "URO'S SOUVENIR STORE"
+  },
+  {
+    "line": 412,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "后者由胡安·德·古鲁萨加（Juan de"
+  },
+  {
+    "line": 480,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "军的家具公司卡维利亚（Mueblería"
+  },
+  {
+    "line": 502,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "抽象艺术家团体圆和方（Cercle et"
+  },
+  {
+    "line": 528,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " del Pacífico, 2008."
+  },
+  {
+    "line": 534,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ardo, ed. Artesanos,"
+  },
+  {
+    "line": 546,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "bros Editores, 2006."
+  },
+  {
+    "line": 594,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Antorcha, 2007."
+  },
+  {
+    "line": 636,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " Buenos Aires, 1985."
+  },
+  {
+    "line": 642,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "te Colombiano de los"
+  },
+  {
+    "line": 648,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "vila Editores, 1987."
+  },
+  {
+    "line": 657,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "4. Montevideo: Museo"
+  },
+  {
+    "line": 660,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Manuel Blanes,\n2004."
+  },
+  {
+    "line": 664,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "no. 2 (Spring 2009)."
+  },
+  {
+    "line": 666,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "gentine theme issue."
+  }
+]

@@ -1,0 +1,14 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: did-they-or-didnt-they-invent-it
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-did-they-or-didnt-they-invent-it-001
+  claim_ids: [clm-did-they-or-didnt-they-invent-it-01, clm-did-they-or-didnt-they-invent-it-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-did-they-or-didnt-they-invent-it-002
+  claim_ids: [clm-did-they-or-didnt-they-invent-it-01, clm-did-they-or-didnt-they-invent-it-02, clm-did-they-or-didnt-they-invent-it-03, clm-did-they-or-didnt-they-invent-it-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

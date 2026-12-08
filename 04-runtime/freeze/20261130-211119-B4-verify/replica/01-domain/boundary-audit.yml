@@ -1,0 +1,161 @@
+# 边界审查配置 v0.1
+# 用途：给「类型边界」这件事定可机械核对的判据。审查对象是类型体系本身，不是知识元。
+# 与 classify.py 的分工：classify 判「这个对象是哪类」，本文件的指标判「这个类型的边界是否站得住」。
+#
+# 三条铁律：
+#   1. 所有指标必须能从 01-domain/*.yml 算出来，不接受「我觉得边界模糊」这类无据判断。
+#   2. 指标低不等于要改类型。改类型须再过工作流 S10 的三道门槛（≥3 例实证、无法用 sub_type 表达、能说清新增哪几组字段）。
+#   3. 本文件只做审查与登记，不自动改 type-registry。发现登记在 04-runtime/boundary-findings.md。
+
+meta:
+  audit_version: "0.1"
+  updated: "2026-11-30"
+  scope: "8 个类型 + 3 个缺口的边界"
+  basis:
+    - "01-domain/decision-tree.yml v0.3（判据）"
+    - "01-domain/field-schema.yml（字段）"
+    - "01-domain/type-registry.yml（类型定义与 question）"
+    - "01-domain/gap-register.yml（缺口）"
+    - "03-knowledge/intake/ch01.verdicts.yml（79 条实例，第1章）"
+
+# ══════════════════════════════════════════════════════════════
+# 一、指标与阈值
+# 阈值是本系统的判定标准，不是行业标准。改动须写明理由。
+metrics:
+  - code: M1
+    name: 判据域体积
+    what: "枚举全部特征组合（2^13 = 8192），统计落入该叶子（类型／缺口／未命中）的组合数"
+    why: "体积为 0 = 死类型，树上永远到不了；体积畸大 = 该类型吞掉了过多判据空间"
+    unit: "组合数 / 8192"
+    caveat: "这是判据空间，不是现实对象空间。特征间存在现实不可能的组合（如既是物种又是单个自然人），体积只表示判据覆盖面，不表示现实占比。"
+
+  - code: M2
+    name: 上游判定数
+    what: "到达该类型之前，链上必须被判为 false 的判定节点数"
+    why: "链式判定中，上游每个判定都是一次误判机会。上游越多，该类型越容易被上游的错误吞掉或淹没。"
+    unit: "个"
+
+  - code: M3
+    name: 单特征翻转邻接
+    what: "对每个组合翻转一个特征，统计结果从 A 变 B 的边数与触发特征"
+    why: "A 与 B 之间的共享边界面积。面积集中在单一特征上 = 该边界是单点依赖，一错就穿。"
+    unit: "组合数"
+
+  - code: M4
+    name: 现实承担份额
+    what: "该类型在真实语料判定结果中的占比"
+    why: "与 M1／M2 对照：判据空间大但现实 0 例 = 疑似冗余；上游多但份额高 = 高风险残余类"
+    unit: "例数 / 总数"
+
+  - code: M5
+    name: 字段区分度
+    what: "两类型专有字段集合的 Jaccard 相似度"
+    why: "字段重叠高 = 语义上靠字段分不开，边界只能靠判据；重叠低 = 边界完全由判定树承担，判定树质量即全部质量"
+    unit: "0–1"
+
+  - code: M6
+    name: 缺口字段可用率
+    what: "缺口所需字段概念中，能在现有 8 类字段里找到对应者的比例"
+    why: "这是「该扩字段还是该新建类型」的唯一量化依据。可用率高 → 扩字段即可；低 → 现有 8 类确实装不下"
+    unit: "0–1"
+
+  - code: M7
+    name: 边界自身贡献率
+    what: "该类型的翻转边中，由它自己的判据特征触发的比例"
+    why: "区分正面定义与排除式定义。比率低 = 该类型的身份主要靠「前面都不是」排除出来，上游改判会直接推翻它"
+    unit: "0–1"
+    formula: "self_edges / total_edges，self_edges = 翻转该节点 feature 导致离开该叶子的组合数"
+
+thresholds:
+  dead_type_volume: 0          # M1 = 0 即死类型，必须处理
+  redundant_share: 0.0         # M4 = 0 且 M1 > 0.05 → 登记为疑似冗余，不自动删
+  boundary_single_point: 0.5   # M3 中单一特征占该类型全部翻转边的比例 ≥ 此值 → 单点依赖
+  field_collision: 0.5         # M5 ≥ 此值 → 字段层无法区分
+  gap_extend_field: 0.6        # M6 ≥ 此值 → 优先扩字段而非新建类型
+  residual_risk_depth: 5       # M2 ≥ 此值且 M4 ≥ 0.15 → 残余类风险
+  exclusion_style_rate: 0.2    # M7 < 此值 → 排除式边界（自身判据贡献不足 1/5）
+  null_ceiling: 0.01           # 未命中出口占判据空间 ≤ 此值 → 分类接近全函数，安全阀形同虚设
+
+# ══════════════════════════════════════════════════════════════
+# 二、缺口所需字段 vs 现有字段（M6 的输入）
+# 需求项来自 gap-register.yml 的 decision_needed，逐条对应原文陈述。
+# 映射只认「字段语义能承载该概念」，不认字段名相似。none = 8 类中无承载位置。
+gap_field_need:
+  species:
+    zh: 物种／古人类种群
+    needs:
+      - concept: 体质特征
+        existing: none
+        note: "person 无形态学字段；person.contribution_scope 是贡献不是体质"
+      - concept: 地质年代
+        existing: none
+        note: "place.period_active 可装地点存续期，但物种的生存年代不是地点属性"
+      - concept: 分布区
+        existing: place.spatial_scope
+        note: "语义可承载，但需以 place 卡为宿主，物种卡自身无此字段"
+      - concept: 共生动物群
+        existing: none
+        note: "8 类无任何「伴生集合」字段"
+
+  archaeological_culture:
+    zh: 考古学文化／工业
+    needs:
+      - concept: 时空范围
+        existing: none
+        note: "place.spatial_scope + place.period_active 合起来才是，但文化不是 place（见 gap-register why_not_existing）"
+      - concept: 器物组合
+        existing: none
+        note: "work.material_medium 是单件材料，装不了「一组器物的构成」"
+      - concept: 命名遗址
+        existing: none
+        note: "place.historical_names 是别名，不是「以该遗址命名」这个关系"
+      - concept: 命名者
+        existing: term.proposed_by
+        note: "可承载，但 term 无器物组合与分期序列，单靠此项不足以让文化落进 term"
+      - concept: 分期序列
+        existing: none
+        note: "Mode 1–5 编号需要有序序列结构，8 类无任何序列字段"
+
+  artifact_type:
+    zh: 器类（形制规范）
+    needs:
+      - concept: 形制特征
+        existing: work.visual_features
+        note: "单件可用，但器类要的是「规范的共同特征」而非某件的外观描述"
+      - concept: 变体划分
+        existing: none
+        note: "手斧的心形／锥形／卵形三变体，work 无变体字段，只能写成散文"
+      - concept: 分布
+        existing: none
+        note: "work 无分布字段（单件只有 current_location，即现藏地）"
+      - concept: 存续年代
+        existing: none
+        note: "work.date / year 是单件制作年代，不是器类的存续区间"
+      - concept: 关联工序
+        existing: none
+        note: "procedure.example_works 是「工序→作品」反向，器类需要「器类→工序」"
+
+# ══════════════════════════════════════════════════════════════
+# 三、已知的重叠对（由 M5 与实例共同确认，供人工复核）
+# 这些不是错误，是必须靠判据而非字段分开的对。审查时逐对确认判据是否够用。
+overlap_pairs:
+  - pair: [place, work]
+    surface: 洞穴壁画
+    detail: "同一洞穴既是 place（可说在……之内），又承载 work（画面本身）。D2 已登记。"
+    separated_by: "⑥ geographic_entity：画在洞壁上的是 work，洞穴本身是 place。同一段原文覆盖两个对象，需两卡两关系。"
+  - pair: [term, procedure]
+    surface: 木口木刻／勒瓦卢瓦技术
+    detail: "同一名称既可指工艺（procedure）又可指术语（term）。"
+    separated_by: "① word_identity：问「这张卡是在给一个词做定义吗」。"
+  - pair: [place, archaeological_culture]
+    surface: 奥杜韦文化
+    detail: "以遗址命名，⑥ 会说「可说在……之内」，会被误判为 place。"
+    separated_by: "g2 闸门前置：先判是否为考古学文化，命中即返回 gap，不进入 ⑥。"
+  - pair: [work, artifact_type]
+    surface: 奥杜韦砍斫器
+    detail: "同一词根指单件（图 1.01）与器类（形制规范）两种对象。"
+    separated_by: "g3 闸门：artifact_class 前置，器类先于单件被拦出。"
+  - pair: [term, event]
+    surface: 三时代系统／克里米亚战争卫生改革
+    detail: "命名体系是 term，其确立过程若单独成卡则是 event。"
+    separated_by: "③ one_time_occurrence。本章 0 例 event，该边界尚未被实证检验。"

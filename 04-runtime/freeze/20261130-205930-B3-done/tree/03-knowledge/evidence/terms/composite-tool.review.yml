@@ -1,0 +1,57 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: composite-tool
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-composite-tool-001
+  claim_ids:
+  - clm-composite-tool-01
+  stance: supports
+  support_review: 定义句本身；原文用「被认为是」，照抄其限定语气。
+- evidence_id: evd-composite-tool-002
+  claim_ids:
+  - clm-composite-tool-02
+  stance: partially_supports
+  support_review: 只证连接方式（树脂/筋/皮条）一条；材料数由 003 补。
+- evidence_id: evd-composite-tool-003
+  claim_ids:
+  - clm-composite-tool-02
+  stance: partially_supports
+  support_review: 只证材料数判据一条；连接方式由 002 补。
+- evidence_id: evd-composite-tool-004
+  claim_ids:
+  - clm-composite-tool-03
+  - clm-composite-tool-07
+  stance: supports
+  support_review: 矛与箭为明示实例，同时是「用于分类」这一用法的依据。
+- evidence_id: evd-composite-tool-005
+  claim_ids:
+  - clm-composite-tool-03
+  stance: supports
+  support_review: 扁斧为第二处实例，且是唯一同时给出形制与构造的实例。
+- evidence_id: evd-composite-tool-006
+  claim_ids:
+  - clm-composite-tool-04
+  stance: partially_supports
+  support_review: 同句被用来支撑「判据是材料数」的澄清；原文无「不是结构复杂」这类话，属本系统的解释。
+- evidence_id: evd-composite-tool-007
+  claim_ids:
+  - clm-composite-tool-05
+  stance: partially_supports
+  support_review: 形制描述在此句，构造描述在 005；两条对照才成立，故本行只证一半。
+- evidence_id: evd-composite-tool-008
+  claim_ids:
+  - clm-composite-tool-06
+  stance: supports
+  support_review: 「即一种细石器」，细石器是被固定物。
+- evidence_id: evd-composite-tool-009
+  claim_ids:
+  - clm-composite-tool-08
+  stance: supports
+  support_review: 新石器时段的扁斧为复合工具。
+- evidence_id: evd-composite-tool-010
+  claim_ids:
+  - clm-composite-tool-09
+  stance: supports
+  support_review: 限定语本身即措辞证据。

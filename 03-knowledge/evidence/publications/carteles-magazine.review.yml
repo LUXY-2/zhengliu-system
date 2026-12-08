@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: carteles-magazine
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-carteles-magazine-001
+  claim_ids: [clm-carteles-magazine-01, clm-carteles-magazine-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

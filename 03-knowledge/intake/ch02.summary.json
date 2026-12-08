@@ -1,0 +1,21 @@
+{
+  "chapter": "02-sources\\ch02-early-civilizations\\ch02-early-civilizations.md",
+  "lines": 368,
+  "sections": 14,
+  "paragraphs": 114,
+  "candidates": 149,
+  "by_kind": {
+    "paren_gloss": 50,
+    "date_range_bce": 54,
+    "figure_ref": 11,
+    "figure_caption": 11,
+    "credit": 8,
+    "title_quote": 13,
+    "date_ago": 2
+  },
+  "damage": 12,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 11,
+    "R2_struct_heading_midway": 1
+  }
+}

@@ -1,0 +1,18 @@
+meta:
+  ku_id: art-history
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-art-history-001
+  claim_ids: [clm-art-history-01]
+  stance: supports
+  support_review: 原文括注给出英文题名，证译名对应。
+- evidence_id: evd-art-history-002
+  claim_ids: [clm-art-history-02]
+  stance: supports
+  support_review: 「玛丽琳·斯托克斯塔德（Marilyn Stokstad）」给出作者（reject 对象）。
+- evidence_id: evd-art-history-003
+  claim_ids: [clm-art-history-03, clm-art-history-04, clm-art-history-05]
+  stance: supports
+  support_review: 参考文献行给出出版社、出版地、出版年三项，本条同证三句：年份、出版社（冒号后）、出版地（冒号前）。三条同出一行，不构成互证。

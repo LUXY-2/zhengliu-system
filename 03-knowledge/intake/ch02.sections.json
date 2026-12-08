@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "level": 0,
+    "title": "(文首)",
+    "start": 1,
+    "end": 4
+  },
+  {
+    "index": 1,
+    "level": 2,
+    "title": "· 简介",
+    "start": 5,
+    "end": 8
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "· 美索不达米亚",
+    "start": 9,
+    "end": 92
+  },
+  {
+    "index": 3,
+    "level": 2,
+    "title": "·腓尼基",
+    "start": 93,
+    "end": 125
+  },
+  {
+    "index": 4,
+    "level": 2,
+    "title": "·埃及",
+    "start": 126,
+    "end": 166
+  },
+  {
+    "index": 5,
+    "level": 2,
+    "title": "· 爱琴海文明",
+    "start": 167,
+    "end": 178
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "·印度河流域文明",
+    "start": 179,
+    "end": 211
+  },
+  {
+    "index": 7,
+    "level": 2,
+    "title": "·中国",
+    "start": 212,
+    "end": 263
+  },
+  {
+    "index": 8,
+    "level": 2,
+    "title": "中国汉字",
+    "start": 264,
+    "end": 267
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "· 其他早期文化",
+    "start": 268,
+    "end": 285
+  },
+  {
+    "index": 10,
+    "level": 2,
+    "title": "· 参考文献",
+    "start": 286,
+    "end": 287
+  },
+  {
+    "index": 11,
+    "level": 2,
+    "title": "文献综述",
+    "start": 288,
+    "end": 293
+  },
+  {
+    "index": 12,
+    "level": 2,
+    "title": "著作",
+    "start": 294,
+    "end": 337
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "论文",
+    "start": 338,
+    "end": 359
+  },
+  {
+    "index": 14,
+    "level": 2,
+    "title": "网络资料",
+    "start": 360,
+    "end": 368
+  }
+]

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: screw-press
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-screw-press-001
+  claim_ids: [clm-screw-press-01, clm-screw-press-02, clm-screw-press-03, clm-screw-press-04, clm-screw-press-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

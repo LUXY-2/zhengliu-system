@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: hugo-boss
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-hugo-boss-001
+  claim_ids: [clm-hugo-boss-01, clm-hugo-boss-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

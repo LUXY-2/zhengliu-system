@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: waste-in-industry-1921
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-waste-in-industry-1921-001
+  claim_ids: [clm-waste-in-industry-1921-01, clm-waste-in-industry-1921-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

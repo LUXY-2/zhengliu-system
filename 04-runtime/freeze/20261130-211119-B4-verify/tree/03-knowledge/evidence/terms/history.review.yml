@@ -1,0 +1,22 @@
+meta:
+  ku_id: history
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-history-001
+  claim_ids: [clm-history-01]
+  stance: supports
+  support_review: 原文括注给出英文 history，证译名对应。
+- evidence_id: evd-history-002
+  claim_ids: [clm-history-02]
+  stance: supports
+  support_review: 「广义定义…延伸至宇宙或银河系产生时期」给出第一义。
+- evidence_id: evd-history-003
+  claim_ids: [clm-history-02]
+  stance: supports
+  support_review: 「从语言痕迹开始理解历史」给出第二义（狭义）。
+- evidence_id: evd-history-004
+  claim_ids: [clm-history-03]
+  stance: supports
+  support_review: 「笔者拥护后者的理论」明确作者择狭义。

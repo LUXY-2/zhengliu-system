@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: manuel-monleon
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-manuel-monleon-001
+  claim_ids: [clm-manuel-monleon-01, clm-manuel-monleon-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

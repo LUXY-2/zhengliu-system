@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch18-avant-garde\\ch18-avant-garde.md",
+  "lines": 810,
+  "sections": 18,
+  "paragraphs": 217,
+  "candidates": 265,
+  "by_kind": {
+    "paren_gloss": 111,
+    "title_quote": 91,
+    "figure_ref": 23,
+    "figure_caption": 23,
+    "credit": 17
+  },
+  "damage": 87,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 86,
+    "R2_struct_heading_midway": 1
+  }
+}

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: otago-school-of-art
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-otago-school-of-art-001
+  claim_ids: [clm-otago-school-of-art-01, clm-otago-school-of-art-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

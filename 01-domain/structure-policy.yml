@@ -1,0 +1,133 @@
+# 结构层（L8）契约
+#
+# 这一层的职责是「KU → Topic → Theme → Dimension → Domain」。
+# 手册只给了层级名与两道门槛（Topic ≥2 KU；攒够 20 个新 KU 触发一次增量发现），
+# **没有给各层的判定细则**。所以下面每条细则都标明是「本项目细则」，
+# 不假装是手册原文。手册若有更明确的定义，以手册为准并回来改这份文件。
+meta:
+  version: "0.2"
+  updated: "2026-12-03"
+  status: provisional          # 见 §1：本层 v0 的归属依据是原文分节，不是语义涌现
+  owner: "scripts/structure.py（生成与核验）；topics/*.md 的研究问题由人写"
+
+# ── 1. 为什么这一层现在是 provisional ────────────────────────
+provisional:
+  why: |
+    真正的 Topic 应当从 KU 之间「未被现有分类收纳的共性」里涌现，
+    而涌现需要跨节合流的判断，属于语义工作，脚本判不了。
+    本轮先把层级容器与归属规则搭起来，归属依据取**原文自身的分节**：
+    卡片的证据行号落在哪一节，就归哪一节。这个依据可复核、可重算，
+    但它是「编目推断」，不是「语义涌现」——两者差一层，必须写在脸上。
+  revision_when:
+    - 出现跨节合流的候选（例如「技术复杂度」同时取 T3 与 T4 的卡）
+    - 有了第二个来源，能做跨来源的主题比对
+    - 手册给出 Topic/Theme 的判定细则
+  on_revision: |
+    改主题只改 topics/*.md 的研究问题与 overrides；
+    members 由 scripts/structure.py 重算，不手改。
+
+# ── 2. 归属判定规则（本项目细则）────────────────────────────
+membership:
+  basis: "证据行的 source_span 行号落在哪一节"
+  rule: |
+    每张卡取其全部证据行的行号（source_span），按所在分节计数，
+    取行数最多的那一节为**主属节**；并列时取行号更早的一节。
+  cross_section: |
+    证据跨两节及以上的卡，除主属节外，在 topic 文件里单列「跨节引用」，
+    写明另一节的行号与该处的原文作用。跨节不等于归属不成立，但必须写清。
+  override:
+    allowed: true
+    why: |
+      原文本身有错接（见 01-domain/transcription-gaps.yml 的 moved 段），
+      行号落在 A 节、内容实属 B 节时，按行号归会归错。
+      允许 override，但必须写理由、必须指到具体行号。
+    requirement: "overrides 里每条要有 ku / to / from / line / reason 四个键"
+  exclusion:
+    no_evidence: "无证据表的卡不入任何 Topic，进 topics/_pending.yml 的 no_evidence 池"
+    non_body: "下列分节不是研究内容，不得作为 Topic：参考文献（L122–L123 是书单）"
+    threshold: "成员 <2 KU 的分节不成立 Topic，进 _pending.yml 的 thin_section 池"
+    threshold2: |
+      成员已过 ≥2 卡、但研究问题还没写的分节，同样暂不成立 Topic，进 _pending.yml 的
+      topic_missing 池。与 thin_section 分开记：一个是缺成员，一个是缺判断——
+      混在一池里，会让人误以为「再建一张卡就能立」，其实卡早就够了。
+    untitled_lead: |
+      章首页被图版替代时，开篇正文前面没有小节标题（第23章 L6—L13 就是这种情形：L1 是章首页
+      图版，L3 是章题，正文从 L6 直接开始）。这类卡既不缺成员，也不缺研究问题，缺的是一个标题——
+      按 lost_headings 第 2 条，标题只能取自本章自身说法，取不到就先不补，登记进 _pending.yml 的
+      untitled_lead 池，等人判。不并入 thin_section（那里是缺成员）也不并入 topic_missing
+      （那里是缺判断）：三者混记，出池条件就说不清了。
+      出池两条路：一是定下该段的小节名并登记进 plate-headings.yml 的 restored；二是由人判定
+      这段不入结构层，把卡留在池里作已知欠账。
+    plate_headings: |
+      OCR 把图版页上的字体样本字串、外文图版标题、报纸广告抬头识别成 markdown 标题（#），
+      紧随其后的正文就被切进「伪节」，卡随之挂错节。判定与处理如下：
+        1. 逐条登记在 01-domain/plate-headings.yml 的 demoted 里，写清 source / line /
+           原行文本 / 回落的中文节 / 受影响的卡；
+        2. structure.py 与 intake.py 分节时跳过这些行，其后内容归上一个真节；
+        3. 未登记的无汉字标题行由 structure.py --check 直接判失败——不是嫌它非中文，
+           而是要求每条都有「为什么它不算正文小节」的书面理由。
+      判据是「该行之下是正文段、且正文段的卡因此挂错节」，不是「标题不含汉字」：
+      含汉字而被误识别的标题同样按此处理，只是本库目前没遇到。
+      来源原文不改写（02-sources/_catalog.md：只追加），错在读取方式就改读取方式。
+    lost_headings: |
+      图版页整页替代了正文页时，那一页上的**小节标题**会连同正文一起消失，后续段落被并进上一节，
+      卡的证据行无处可落。这类不是「多出一个假标题」，而是「少了一个真标题」，降级处理不了。判据与做法：
+        1. 先证明标题确实丢了：该行区间里有成段正文，且区间内只剩图版标题或版面抬头；
+        2. 标题只能取自**本章自己的说法**（如本章参考文献分节的书目小标题、正文里对该节的称法），
+           不能从书外知识补——取不到就先不补，把卡登记进 thin_section / topic_missing，等人判；
+        3. 登记在 01-domain/plate-headings.yml 的 restored 里，写清 source / line / title / why，
+           why 里必须写明「标题丢在哪一页」与「标题取自哪一行」；
+        4. structure.py 与 intake.py 把它当分节边界读，原文一个字不改；--check 校验四键齐、
+           标题含汉字、行号在原文内、且该行不是真标题（否则切出两个同名边界）；
+        5. 同一图版页上的版面抬头仍按 demoted 处理，两者配套使用。
+      本章实例：第18章意大利未来主义一节（L210 补回，标题取自 L778 书目小标题）。
+
+  non_body_sections: [参考文献]
+
+# ── 3. 四层各级的定义（本项目细则）──────────────────────────
+levels:
+  topic:
+    zh: 主题
+    holds: "成员 KU 集合"
+    condition: "≥2 个 KU，且能写出一句可回答的研究问题"
+    file: "03-knowledge/structure/topics/<topic_id>.md"
+    status_values: [provisional, active, retired]
+  theme:
+    zh: 主题群
+    holds: "成员 Topic 集合"
+    condition: "≥2 个 Topic 指向同一条研究取向，且能说出该取向是什么"
+    file: "03-knowledge/structure/themes/<theme_id>.md"
+    current: dormant
+    dormant_reason: |
+      现有 5 个 Topic 分属三件事：本章的叙述框架（T1、T5）、人类起源（T2）、
+      物质与图像遗存（T3、T4）。要合成 Theme 得先判定「T1 与 T5 是同一条取向」
+      还是「都在讲本章怎么写」——后者是文献学的取向，不是设计史的取向。
+      这个判断现在做，等于替将来的语料先定调。
+  dimension:
+    zh: 分析维度
+    holds: "跨 Topic 的分析轴（不收纳成员，只声明轴与适用 Topic）"
+    condition: "至少两个 Topic 共有该轴，且轴上能排出可比的位置"
+    file: "03-knowledge/structure/dimensions/<dimension_id>.md"
+    current: dormant
+    dormant_reason: |
+      时间轴（旧石器—中石器—新石器）看似现成，但 T1、T5 的卡不在时间轴上，
+      轴上只有 T3、T4 两组，排出来的不是比较而是并列。等第三个来源进来再定。
+  domain:
+    zh: 领域
+    holds: "成员 Theme 集合"
+    condition: "≥2 个 Theme，且能划出该领域的问题域边界"
+    file: "03-knowledge/structure/domains/<domain_id>.md"
+    current: dormant
+    dormant_reason: "一章之内立不起领域。「设计史」这个词的边界要靠多章语料互证，单章只有作者的一句话。"
+
+# ── 4. 苏醒条件（写死在契约里，免得日后凭感觉解冻）──────────
+revival:
+  theme:
+    - 出现第 6 个 Topic，且与现有 5 个中的两个明显不同取向
+    - 或手册给出 Theme 的判定细则
+  dimension:
+    - 三个及以上 Topic 共享同一分析轴
+    - 且该轴上每组至少 3 个 KU（少于 3 个排不出位置）
+  domain:
+    - 第二个来源入库（跨来源比对是本库 domain 层的唯一硬依据）
+  rule: "条件不满足时建文件即违规：空壳 Theme 会让台账变绿而实际为假。"

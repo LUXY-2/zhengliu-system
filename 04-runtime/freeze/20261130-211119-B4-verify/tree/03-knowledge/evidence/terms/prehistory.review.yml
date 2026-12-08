@@ -1,0 +1,22 @@
+meta:
+  ku_id: prehistory
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-prehistory-001
+  claim_ids: [clm-prehistory-01]
+  stance: supports
+  support_review: 原文括注给出英文 prehistory，证译名对应。
+- evidence_id: evd-prehistory-002
+  claim_ids: [clm-prehistory-02]
+  stance: supports
+  support_review: 「以新石器时期定居生活为起点的史前史叙述」是作者的叙述选择，不是学界通例。
+- evidence_id: evd-prehistory-003
+  claim_ids: [clm-prehistory-03]
+  stance: supports
+  support_review: 「不同理解超越了进化史范畴」是原文对史前史与历史之辨的总起。
+- evidence_id: evd-prehistory-004
+  claim_ids: [clm-prehistory-04]
+  stance: supports
+  support_review: 「以石头、青铜、铁…划分」讲的是划分方式（三时代系统），不是史前史本身的分期。

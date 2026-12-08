@@ -1,0 +1,16 @@
+meta:
+  ku_id: rezashahpahlavi
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-rezashahpahlavi-001
+  claim_ids:
+  - clm-rezashahpahlavi-01
+  - clm-rezashahpahlavi-02
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-rezashahpahlavi-ch32-repair
+  claim_ids:
+  - clm-rezashahpahlavi-ch32-repair
+  stance: supports
+  support_review: 原文语境支持同一对象的身份指称。

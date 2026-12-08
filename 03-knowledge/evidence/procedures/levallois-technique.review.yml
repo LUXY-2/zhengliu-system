@@ -1,0 +1,50 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: levallois-technique
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 6 行证据、11 条陈述。证据行少是因为原文只有三句，不是因为只做了三句。
+rows:
+- evidence_id: evd-levallois-technique-001
+  claim_ids:
+  - clm-levallois-technique-01
+  - clm-levallois-technique-02
+  - clm-levallois-technique-09
+  - clm-levallois-technique-10
+  stance: supports
+  support_review: |
+    原句给出三件事：Mode 3 以此技术制作、中文名、英文括注。
+    「产出即 Mode 3 石器」与「示例即 Mode 3 石器」是由此句传递得出，非另立断言。
+- evidence_id: evd-levallois-technique-002
+  claim_ids:
+  - clm-levallois-technique-03
+  - clm-levallois-technique-04
+  - clm-levallois-technique-11
+  stance: supports
+  support_review: |
+    「系统的方法」「通体磨光」为原文全部动作描述，只有一句。
+    判 supports 而非部分支持，是因为陈述严格限定在原文这句之内；
+    真正的问题是这句本身太概括，而这不是判读能补的，只能由 `step_attribution` 明记。
+- evidence_id: evd-levallois-technique-003
+  claim_ids:
+  - clm-levallois-technique-05
+  stance: supports
+  support_review: 「鳞片石」直出；岩种（燧石？石英？）原文未提，故只写到「石」。
+- evidence_id: evd-levallois-technique-004
+  claim_ids:
+  - clm-levallois-technique-07
+  stance: supports
+  support_review: 原文六字「这种技术与穴居人有关」。未说因果、未说排他，陈述照此限。
+- evidence_id: evd-levallois-technique-005
+  claim_ids:
+  - clm-levallois-technique-08
+  stance: partially_supports
+  support_review: |
+    原句主语是「Mode 3／莫斯特类型」，不是本技术。把「由阿舍利演变」记在本卡名下，
+    依据是同句把技术与类型绑定（该类型「由……勒瓦卢瓦技术……制作而成」）。
+    这层传递成立，但比直陈弱一档，故判 partially。
+- evidence_id: evd-levallois-technique-006
+  claim_ids:
+  - clm-levallois-technique-06
+  stance: supports
+  support_review: 「鳞片石石芯」为动作的直接宾语，对象无疑。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: el-siglo-chile
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-el-siglo-chile-001
+  claim_ids: [clm-el-siglo-chile-01, clm-el-siglo-chile-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

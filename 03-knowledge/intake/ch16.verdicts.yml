@@ -1,0 +1,2164 @@
+# 第16章 亚非地区及前工业化国家 (1750—1900) 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 本表由 scripts/bulk_chapter.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第16章 亚非地区及前工业化国家 (1750—1900)
+  source_file: D:/电脑管家迁移文件/xwechat_files/wxid_vuwsn5z40of322_d08f/msg/attach/926cd3da320cb6e05a2faed2d614b00e/2026-12/Rec/0408985224c15f76/F/12/16.md
+  source_lines: 451
+  source_sha256: 1551dbc3c61ff4ad10884f35a70a09de07c4f498ef45f0ab7ae457194ef5aaa4
+  judged: '2026-12-07'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: Agent 逐对象判读 99 项 admit；其余 115 项机械候选按类别 reject。引文在生成时逐字校验。
+entries:
+- name: 艾瑞克·霍布斯本
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id001
+    single_natural_person: true
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 艾瑞克·霍布斯本（Eric Hobsbawm）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·福布斯·罗耶尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: 约翰·福布斯·罗耶尔（John Forbes Royale
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 东印度公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id002
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 26
+    line_end: 26
+    quote: 东印度公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达尔豪西勋爵
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 总督达尔豪西勋爵（Lord Dalhousie）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯特·斯蒂芬孙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 罗伯特·斯蒂芬孙（Robert Stephenson）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 东孟加拉铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 东孟加拉铁路公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度双层火车
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id003
+    made_artifact: true
+  evidence:
+  - line_start: 39
+    line_end: 39
+    quote: 印度本土双层火车的设计研发
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 孟买、巴罗达、印度中央铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 39
+    line_end: 39
+    quote: 孟买、巴罗达、印度中央铁路公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 去工业化
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id006
+    word_identity: true
+  evidence:
+  - line_start: 43
+    line_end: 43
+    quote: 去工业化”（de-industrialization）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 佛德瑞克·柯本
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 佛德瑞克·柯本（Frederick Corbyn
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加尔各答力学研究所和艺术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚历山大·亨特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 亚历山大·亨特博士（Alexander Hunter
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马德拉斯艺术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 于1850年创办了一所艺术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 适合英国制造业需要的印度原材料
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id004
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 适合英国制造业需要的印度原材料》（The Raw Products of India Suited to the Manufacturing Wants of Great Britain）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉吉先生艺术与工业学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 69
+    line_end: 69
+    quote: 吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贾舍吉·吉吉拜
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 69
+    line_end: 69
+    quote: 贾舍吉·吉吉拜（Jamshedji Jijibhai
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·洛克伍德·吉卜林
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 71
+    line_end: 71
+    quote: 约翰·洛克伍德·吉卜林（John Lockwood Kipling
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉合尔梅奥艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 71
+    line_end: 71
+    quote: 拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拜·朗姆·孙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 拜·朗姆·孙（Bhai Ram Singh
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥斯本庄园官方接待处
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: 奥斯本庄园官方接待处
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度艺术与工业周刊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 75
+    line_end: 75
+    quote: 印度艺术与工业周刊》（Journal of Indian Art and Industry）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔治·伯德伍德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 乔治·伯德伍德（George Birdwood
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度工业制造博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 印度工业制造博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度的工业艺术
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 印度的工业艺术》（The Industrial Arts of India）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贾师德·N.塔塔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 贾师德·N.塔塔（Jamshedji N. Tata
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斋浦尔展览
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: &id005
+    one_time_occurrence: true
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 斋浦尔展览
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·霍尔本·亨得利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 托马斯·霍尔本·亨得利（Thomas Holbein Hendley
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斋浦尔博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 在1887年合办了一个向公众开放的博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吉而斯·提洛森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 吉而斯·提洛森（Giles Tillotson）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 殖民文化与印度文明展会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: 殖民文化与印度文明展会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓜廖尔大门石刻
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: 瓜廖尔大门石刻
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.B.基思
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: J.B.基思（J.B.Keith
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰弗瑞·L.斯皮尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: 杰弗瑞·L.斯皮尔（Jeffrey L. Spear）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯瓦黛西
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 斯瓦黛西”（swadeshi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加斯提斯·买哈德·歌韦德·拉内德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: G.V.乔什
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: G.V.乔什（G.V.Joshi
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德希提拉
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 德希提拉（Deshi Tirjat）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕拉马森纳·博斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 帕拉马森纳·博斯（Pramathanath Bose
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科学工业
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 科学工业”（science-industries）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度工业协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 117
+    line_end: 117
+    quote: 印度工业协会就此成立
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度国民大会党
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 119
+    line_end: 119
+    quote: 印度国民大会党（INC）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 达达拜·那鲁吉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 119
+    line_end: 119
+    quote: 达达拜·那鲁吉（Dadabhai Naroji
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 孟加拉公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 125
+    line_end: 125
+    quote: 孟加拉公报》（Bengal Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加尔各答公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 125
+    line_end: 125
+    quote: 加尔各答公报》（Calcutta Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马德拉斯快递
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 125
+    line_end: 125
+    quote: 马德拉斯快递》（Madras Courier）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 孟买报道
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 125
+    line_end: 125
+    quote: 孟买报道》（Bombay Herald）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 查理斯·威尔肯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 查理斯·威尔肯（Charles Wilkins
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 潘产南·卡玛卡
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 潘产南·卡玛卡（Panchanan Karmakar
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 孟加拉语语法
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 孟加拉语语法》（A Grammar of the Bengali Language）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 梵语语法
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 梵语语法》（A Grammar of the Sanskrit Language）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 赛兰普·米申出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 赛兰普·米申出版社（Serampore MissionPress）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·克里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 威廉·克里（William Carey
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克斯纳什·米斯特里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 133
+    line_end: 133
+    quote: 克斯纳什·米斯特里（Kashinash
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加尔各答艺术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 137
+    line_end: 137
+    quote: 加尔各答艺术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 德里速写集
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: 德里速写集》（Delhi Sketchbook）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度潘趣
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: 印度潘趣》（IndianPunch）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度喧闹
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: 印度喧闹》（The Indian Charivari）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Basantak
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: Basantak
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安纳达·普拉萨·巴各吉
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 144
+    line_end: 144
+    quote: 安纳达·普拉萨·巴各吉（Annada Prasad Bagchi
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加尔各答艺术工作室
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 162
+    line_end: 162
+    quote: 加尔各答艺术工作室
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 拉亚·拉维·瓦尔玛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 拉亚·拉维·瓦尔玛（Raja Ravi Varma
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: Ravi Varma出版社
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: Ravi Varma 出版社
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沙坤塔拉的诞生
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 沙坤塔拉的诞生》（Birth of Shakuntala）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 摩诃婆罗多
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 摩诃婆罗多》（Mahabharata）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加特林机枪
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 加特林机枪
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 理查德·乔丹·加特林
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 理查德·乔丹·加特林（Richard Jordan Gatling
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马克沁机枪
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 自动便携式机枪
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 海勒姆·马克沁
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: 海勒姆·马克沁（Hiram Maxim
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戴恩枪
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 戴恩枪
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 跋涉的波尔人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 跋涉的波尔人”（trekboers）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塞西尔·罗兹
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 塞西尔·罗兹（Cecil Rhodes
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戴比尔斯联合矿业有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 皮尔斯肥皂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 222
+    line_end: 222
+    quote: 皮尔斯肥皂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·理查德斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 托马斯·理查德斯（Thomas Richards）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 邦布拉鞋油海报
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 235
+    line_end: 235
+    quote: 邦布拉鞋油海报
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 女神游乐厅
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 235
+    line_end: 235
+    quote: 女神游乐厅
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 保罗·杜梅
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 243
+    line_end: 243
+    quote: 保罗·杜梅（Paul Doumer
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 印度支那联邦
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 241
+    line_end: 241
+    quote: 印度支那联邦
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 河内博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 245
+    line_end: 245
+    quote: 河内博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克莱芒蒂娜·埃莱娜·杜芙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 245
+    line_end: 245
+    quote: 克莱芒蒂娜·埃莱娜·杜芙（Clémentine-Helène Dufau
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 耕作制度
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 251
+    line_end: 251
+    quote: 耕作制度”（Cultivation System）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米南加保人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 米南加保人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 婆罗浮屠
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 婆罗浮屠寺庙
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蜡染棉布
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 蜡染棉布
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克里斯匕首
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 克里斯匕首
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 甘美兰
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 甘美兰
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哇扬戏剧院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 253
+    line_end: 253
+    quote: 哇扬戏剧院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 殖民地博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 殖民地博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 艾伯特·彼特·哈恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 艾伯特·彼特·哈恩（Albert Pieter HahnSr.
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔斯特·科特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 乔斯特·科特（Joost Coté）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆士·娄
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 詹姆士·娄（James Low）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 泰式语法
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 泰式语法》（A Grammar of the Thai）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 美国公理会差会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 美国公理会差会（ABCFM）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 丹·比奇·布莱德利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 丹·比奇·布莱德利（Dr. Dan Beach Bradley
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 曼谷记录者
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 曼谷记录者》（Bangkok Recorder）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙固王
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 国王拉玛四世，也被称为蒙固王（King Mongkut）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 皇家公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 皇家公报》（Royal Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 朱拉隆功国王
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 朱拉隆功国王（Chulalongkom）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 普兰巧克力公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 法国的普兰巧克力公司（Chocolat Poulain）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 历史学家艾瑞克·霍布斯本
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 10
+    line_end: 10
+    quote: 历史学家艾瑞克·霍布斯本
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 利·科尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 利·科尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 一理念通过约瑟夫·帕克斯顿
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 20
+    line_end: 20
+    quote: 一理念通过约瑟夫·帕克斯顿
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.01）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 24
+    line_end: 24
+    quote: （图16.01）
+  note: 图号引用，非知识对象。
+- name: 图16.01
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 图 16.01
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: © Victoria and Albert Museum, London 英国的侵占造成了挑战，但是英国仍然在1859年建立了对印度次大陆的完全统治，这种统治方式既包括直接干政，也包括通过独立公国的决策者实现统治。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: © Victoria and Albert Museum, London 英国的侵占造成了挑战，但是英国仍然在1859年建立了对印度次大陆的完全统治，这种统治方式既包括直接干政，也包括通过独立公国的决策者实现统治。
+  note: 图片版权行，非知识对象。
+- name: 总督达尔豪西勋爵
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 总督达尔豪西勋爵
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 开明观点来源于罗伯特·斯蒂芬孙
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 开明观点来源于罗伯特·斯蒂芬孙
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾萨姆博·垦丁·布鲁诺
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 艾萨姆博·垦丁·布鲁诺
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.02）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 39
+    line_end: 39
+    quote: （图16.02）
+  note: 图号引用，非知识对象。
+- name: 图16.02
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 57
+    line_end: 57
+    quote: 图 16.02
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Mary Evans Picture Library
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 58
+    line_end: 58
+    quote: Mary Evans Picture Library
+  note: 图片版权行，非知识对象。
+- name: 欧文·琼斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 欧文·琼斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 比·怀特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 比·怀特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 亨利·戴斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 亨利·戴斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 理查德·德雷夫斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 理查德·德雷夫斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艺术学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 67
+    line_end: 67
+    quote: 艺术学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 工业学校
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 69
+    line_end: 69
+    quote: 工业学校
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 理查德·瑞德戈瑞
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 69
+    line_end: 69
+    quote: 理查德·瑞德戈瑞
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 英国著名作家卢亚德·吉卜林
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 71
+    line_end: 71
+    quote: 英国著名作家卢亚德·吉卜林
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 加入拉合尔梅奥艺术学院
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 71
+    line_end: 71
+    quote: 加入拉合尔梅奥艺术学院
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.03）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: （图16.03）
+  note: 图号引用，非知识对象。
+- name: 图16.03
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 81
+    line_end: 81
+    quote: 图 16.03
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 混合形式
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 84
+    line_end: 84
+    quote: 混合形式
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 柯夫塔加莉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 柯夫塔加莉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家吉而斯·提洛森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 94
+    line_end: 94
+    quote: 历史学家吉而斯·提洛森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.04）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 96
+    line_end: 96
+    quote: （图16.04）
+  note: 图号引用，非知识对象。
+- name: 图16.04
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 图 16.04
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Illustrated London News Ltd/Mary Evans 中心纪念馆馆长，他成功地说服了瓜廖尔的王公赞助这一项目，他坚称这一项目一方面可以帮助2000名穷困的印度手工业者；另一方面还能为印度的石刻工艺打开出口市场。正如杰弗瑞·L.斯皮尔（Jeffrey L. Spear）所说，基思混合了印度教和穆斯林在不同时期的教义并一次生成了一个混合的结果。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: Illustrated London News Ltd/Mary Evans 中心纪念馆馆长，他成功地说服了瓜廖尔的王公赞助这一项目，他坚称这一项目一方面可以帮助2000名穷困的印度手工业者；另一方面还能为印度的石刻工艺打开出口市场。正如杰弗瑞·L.斯皮尔（Jeffrey L. Spear）所说，基思混合了印度教和穆斯林在不同时期的教义并一次生成了一个混合的结果。
+  note: 图片版权行，非知识对象。
+- name: 斯皮尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 105
+    line_end: 105
+    quote: 斯皮尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伦敦时报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 107
+    line_end: 107
+    quote: 伦敦时报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 正像穆罕默德·甘地
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 115
+    line_end: 115
+    quote: 正像穆罕默德·甘地
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 内森尼尔·布拉西·哈尔海德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 127
+    line_end: 127
+    quote: 内森尼尔·布拉西·哈尔海德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 凯里
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 凯里
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马太福音
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 马太福音
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 梵文语法
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 129
+    line_end: 129
+    quote: 梵文语法
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 女婿马纳哈
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 131
+    line_end: 131
+    quote: 女婿马纳哈
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.05）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: （图16.05）
+  note: 图号引用，非知识对象。
+- name: （图16.06）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 139
+    line_end: 139
+    quote: （图16.06）
+  note: 图号引用，非知识对象。
+- name: 图16.05
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 149
+    line_end: 149
+    quote: 图 16.05
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Private Collection/Photo © Christie's Images/The Bridgeman Art Library
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 151
+    line_end: 151
+    quote: Private Collection/Photo © Christie's Images/The Bridgeman Art Library
+  note: 图片版权行，非知识对象。
+- name: 图16.06
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 157
+    line_end: 157
+    quote: 图 16.06
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Reproduced from the digitally stored collection of the Urban History Documentation Archive of the Centre for Studies in Social Sciences, Calcutta
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 160
+    line_end: 160
+    quote: Reproduced from the digitally stored collection of the Urban History Documentation Archive of the Centre for Studies in Social Sciences, Calcutta
+  note: 图片版权行，非知识对象。
+- name: 世俗画家柯里尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 162
+    line_end: 162
+    quote: 世俗画家柯里尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾夫斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 162
+    line_end: 162
+    quote: 艾夫斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 约翰·埃弗里特·米莱斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 约翰·埃弗里特·米莱斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图 16.07）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: （图 16.07）
+  note: 图号引用，非知识对象。
+- name: 图16.07
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 170
+    line_end: 170
+    quote: 图 16.07
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Wellcome Library, London
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 174
+    line_end: 174
+    quote: Wellcome Library, London
+  note: 图片版权行，非知识对象。
+- name: 图16.08
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 181
+    line_end: 181
+    quote: 图 16.08
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Jim Masselos Archive, Art Gallery of NSW Research Library and Archive, Sydney
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 182
+    line_end: 182
+    quote: Jim Masselos Archive, Art Gallery of NSW Research Library and Archive, Sydney
+  note: 图片版权行，非知识对象。
+- name: （图16.08）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 185
+    line_end: 185
+    quote: （图16.08）
+  note: 图号引用，非知识对象。
+- name: （图16.09）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 191
+    line_end: 191
+    quote: （图16.09）
+  note: 图号引用，非知识对象。
+- name: 图16.09
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 199
+    line_end: 199
+    quote: 图 16.09
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 波尔人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 波尔人
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 限公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 限公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伦敦新闻画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 222
+    line_end: 222
+    quote: 伦敦新闻画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图16.10
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 231
+    line_end: 231
+    quote: 图 16.10
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Mary Evans Picture Library/Alamy 的光环（图16.10）。商品的教化作用还可以在另一则皮尔斯肥皂的广告上得到体现，一个健壮的深色皮肤的不知具体来自于哪一个殖民地的当地人拿着一块皮尔斯肥皂，“文明的诞生，来自海洋的一条讯息”，这样的一句话被刻在图像的边框上。肥皂装在一个盒子里，被海水冲刷到海岸上，仿佛它的到来有如神助般幸运。在图像的下方是一句引述，它把购买肥皂的行为等同于人类的财富、文明、健康和纯洁。正如历史学家托马斯·理查德斯（Thomas
+    Richards）所指出的那样，在19世纪末期，英国的商品成为可靠的国家价值的散播者，将其散播到被认为是疏远的、使人困惑的和原始的殖民地。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: Mary Evans Picture Library/Alamy 的光环（图16.10）。商品的教化作用还可以在另一则皮尔斯肥皂的广告上得到体现，一个健壮的深色皮肤的不知具体来自于哪一个殖民地的当地人拿着一块皮尔斯肥皂，“文明的诞生，来自海洋的一条讯息”，这样的一句话被刻在图像的边框上。肥皂装在一个盒子里，被海水冲刷到海岸上，仿佛它的到来有如神助般幸运。在图像的下方是一句引述，它把购买肥皂的行为等同于人类的财富、文明、健康和纯洁。正如历史学家托马斯·理查德斯（Thomas
+      Richards）所指出的那样，在19世纪末期，英国的商品成为可靠的国家价值的散播者，将其散播到被认为是疏远的、使人困惑的和原始的殖民地。
+  note: 图片版权行，非知识对象。
+- name: 历史学家托马斯·理查德斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: 历史学家托马斯·理查德斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.10）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 233
+    line_end: 233
+    quote: （图16.10）
+  note: 图号引用，非知识对象。
+- name: 朱尔斯·谢雷特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 235
+    line_end: 235
+    quote: 朱尔斯·谢雷特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家乔斯特·科特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: 历史学家乔斯特·科特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.11）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 255
+    line_end: 255
+    quote: （图16.11）
+  note: 图号引用，非知识对象。
+- name: 图16.11
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 261
+    line_end: 261
+    quote: 图 16.11
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 英国人詹姆士·娄
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 英国人詹姆士·娄
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 卖给美国公理会差会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 卖给美国公理会差会
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图16.12）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: （图16.12）
+  note: 图号引用，非知识对象。
+- name: 图16.12
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 图 16.12
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Look and Learn
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 285
+    line_end: 285
+    quote: Look and Learn
+  note: 图片版权行，非知识对象。
+- name: 杰夫瑞·奥尔巴赫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 杰夫瑞·奥尔巴赫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 保罗·格林哈尔希
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 保罗·格林哈尔希
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 霍芬伯格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 霍芬伯格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 路易斯·帕布里克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 路易斯·帕布里克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 包括安迪塔·戈肖
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 包括安迪塔·戈肖
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 塔帕蒂·古哈塔克塔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 塔帕蒂·古哈塔克塔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 1851年展览会：展览国家
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 1851年展览会：展览国家
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 短暂的回顾：通用博览会，伟大的展览和世博会，1851—1939年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 短暂的回顾：通用博览会，伟大的展览和世博会，1851—1939年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 展会中的帝国：从水晶宫到世界大战中的英国、印度和澳大利亚世博会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 展会中的帝国：从水晶宫到世界大战中的英国、印度和澳大利亚世博会
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 1851年世博会：新的跨学科论文
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 1851年世博会：新的跨学科论文
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 印刷的影响力：殖民地社会的通俗出版与语言文化
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 印刷的影响力：殖民地社会的通俗出版与语言文化
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新“印度”艺术的创作：艺术家、美学
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 新“印度”艺术的创作：艺术家、美学
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 孟加拉的民族主义，约1850至1920年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 291
+    line_end: 291
+    quote: 孟加拉的民族主义，约1850至1920年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 帕尔塔·米特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 帕尔塔·米特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克里斯托弗·平尼
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 克里斯托弗·平尼
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 毕班·钱德拉
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 毕班·钱德拉
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 苏尼尔·库马尔森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 苏尼尔·库马尔森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 印度的设计：殖民历史和文化展示
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 印度的设计：殖民历史和文化展示
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 印度殖民地的艺术与民族主义，1850—1922年：西方取向
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 印度殖民地的艺术与民族主义，1850—1922年：西方取向
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 饱受诟病的怪物：欧洲历史对印度艺术的反应
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 饱受诟病的怪物：欧洲历史对印度艺术的反应
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: “众神的照片”：印度的印刷形象与政治斗争
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: “众神的照片”：印度的印刷形象与政治斗争
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 皇家亚洲学会
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 皇家亚洲学会
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 1883斋浦尔展
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 1883斋浦尔展
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 英国1500—1900时期的文学研究
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 英国1500—1900时期的文学研究
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 从瓜廖尔不知去往何处的南肯辛顿网关
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 从瓜廖尔不知去往何处的南肯辛顿网关
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 印度经济民族主义的兴起与发展
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 印度经济民族主义的兴起与发展
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 印度国家主导的经济政策，1880—1905年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 印度国家主导的经济政策，1880—1905年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 印度的经济政策与发展，1848—1939年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 293
+    line_end: 293
+    quote: 印度的经济政策与发展，1848—1939年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 萨米特·萨卡尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 萨米特·萨卡尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 拉尔夫·奥斯丁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 拉尔夫·奥斯丁
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 福布斯·蒙罗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 福布斯·蒙罗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 罗伊·西贝尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 罗伊·西贝尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 托马斯·理查兹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 托马斯·理查兹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 雷蒙德·巴肖莱
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 雷蒙德·巴肖莱
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴什密·德博
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 巴什密·德博
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克洛德列里尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 克洛德列里尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克里斯蒂娜佩里埃
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 克里斯蒂娜佩里埃
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奥耐克·乃艾格蒙
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 奥耐克·乃艾格蒙
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 孟加拉的抵制英货运动，1903—1908年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 孟加拉的抵制英货运动，1903—1908年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 非洲经济史：内部发展与外部依赖
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 非洲经济史：内部发展与外部依赖
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 非洲与国际经济，1800—1960年：撒哈拉南部非洲近代经济史导论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 非洲与国际经济，1800—1960年：撒哈拉南部非洲近代经济史导论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 非洲家具和家居物品
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 非洲家具和家居物品
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 维多利亚时期英国的商品文化：广告与眼镜，1851—1914年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 维多利亚时期英国的商品文化：广告与眼镜，1851—1914年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: NégriPub:广告中的黑人形象
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: NégriPub:广告中的黑人形象
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 一个世纪的泰国平面设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id006
+  evidence:
+  - line_start: 295
+    line_end: 295
+    quote: 一个世纪的泰国平面设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。

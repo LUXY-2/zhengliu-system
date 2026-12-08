@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: polykleitos
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-polykleitos-001
+  claim_ids: [clm-polykleitos-01, clm-polykleitos-02, clm-polykleitos-03, clm-polykleitos-04, clm-polykleitos-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,18 @@
+meta:
+  ku_id: papyrus
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-papyrus-001
+  claim_ids: [clm-papyrus-01]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。
+- evidence_id: evd-papyrus-002
+  claim_ids: [clm-papyrus-02]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。
+- evidence_id: evd-papyrus-003
+  claim_ids: [clm-papyrus-03]
+  stance: supports
+  support_review: 原文逐字给出，直接支持对应陈述。

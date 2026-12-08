@@ -1,0 +1,45 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: the-transformations-of-man
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 6 行证据、7 条陈述，全部落在 L16 一句之内。证据薄是原文的限度，不是只做到一半。
+rows:
+- evidence_id: evd-the-transformations-of-man-001
+  claim_ids:
+  - clm-the-transformations-of-man-01
+  stance: supports
+  support_review: |
+    中译名与英文括注同句并出，题名身份无疑。
+    但中译名「人类进化过程」与英文题名并无严格对应（transformations ≠ evolution），
+    这是译名问题，不是证据问题；照录原文，不代为改译，也不据英文题名反推内容。
+- evidence_id: evd-the-transformations-of-man-002
+  claim_ids:
+  - clm-the-transformations-of-man-02
+  stance: supports
+  support_review: 原文给出中文姓名。英文 Lewis Mumford 是编目补全——通行译名对照，非本章所出，已在 confidence_note 标明。
+- evidence_id: evd-the-transformations-of-man-003
+  claim_ids:
+  - clm-the-transformations-of-man-03
+  stance: supports
+  support_review: 「一书」为原文对该出版物的定性，据此判专著；原文未称其为论文或文集，故不细化到子类型。
+- evidence_id: evd-the-transformations-of-man-004
+  claim_ids:
+  - clm-the-transformations-of-man-04
+  - clm-the-transformations-of-man-07
+  stance: supports
+  support_review: |
+    句子主语是芒福德，谓语是「将……视作」——转述而非引用。原文无引号、无页码，
+    无法判断这两个「定义」是原书术语还是本章概括，故一律按 source_claim 处理，
+    这是本卡最关键的一处判读：把转述当原书断言，就会让一张只有一句转引的卡显得比实际更硬。
+- evidence_id: evd-the-transformations-of-man-005
+  claim_ids:
+  - clm-the-transformations-of-man-05
+  - clm-the-transformations-of-man-07
+  stance: supports
+  support_review: 同上。另注：句中「这种组织方式指的是……」可能是原文在解释芒福德，也可能是芒福德的原话，本章未作区分，故不强行归属。
+- evidence_id: evd-the-transformations-of-man-006
+  claim_ids:
+  - clm-the-transformations-of-man-06
+  stance: supports
+  support_review: 「在石器时代定居生活开始前就已消亡」是「文化」定义的时间限定，缺此句则定义只剩「分离」，语义不完整，故单独立陈述。

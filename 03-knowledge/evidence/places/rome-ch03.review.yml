@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: rome-ch03
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-rome-ch03-001
+  claim_ids: [clm-rome-ch03-01, clm-rome-ch03-02, clm-rome-ch03-03, clm-rome-ch03-04]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

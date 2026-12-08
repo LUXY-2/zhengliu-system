@@ -1,0 +1,254 @@
+[
+  {
+    "line": 15,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "天皇的登基典礼，时代之初，它继承了大正时"
+  },
+  {
+    "line": 43,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "给新成立的农林部，而该部门的商业事务则转"
+  },
+  {
+    "line": 53,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "武茂介（1909—1993）等声名赫赫的"
+  },
+  {
+    "line": 98,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "·桑迪（Jordan Sand）的提议，"
+  },
+  {
+    "line": 104,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "了分裂主义或新艺术的装饰元素。尽管这些家"
+  },
+  {
+    "line": 116,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "是除汽车制造商外最早在产线上安装传送带的"
+  },
+  {
+    "line": 144,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "厂生产军舰，并在生产的规格标准上高于英国"
+  },
+  {
+    "line": 227,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "川哥磨”和日本的图卢兹-劳特累克。竹久梦"
+  },
+  {
+    "line": 265,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "和现代服装，但1937年，他开始采用一种"
+  },
+  {
+    "line": 275,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "6.06）。尽管这是日本首次有意暴露女性"
+  },
+  {
+    "line": 294,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "计师杉浦非水和理论家滨田益二（1892—"
+  },
+  {
+    "line": 352,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "集体创造。像F.T.马里内蒂一样，秋原恭"
+  },
+  {
+    "line": 413,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "影家是原村弘（1903—1986），他是"
+  },
+  {
+    "line": 478,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "品出售；二是在保留土著工艺设计的基础上，"
+  },
+  {
+    "line": 519,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "企业家们开始打击日本殖民政府，抵制日本货"
+  },
+  {
+    "line": 540,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "于韩国中低阶层，报纸中与政治有关的内容出"
+  },
+  {
+    "line": 548,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "韩国现代书籍的出版深受基督传教士的影"
+  },
+  {
+    "line": 574,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "u Shuppan-sha, 1968."
+  },
+  {
+    "line": 580,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "of Modern Art, 2005."
+  },
+  {
+    "line": 598,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "odern Library, 2003."
+  },
+  {
+    "line": 610,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Asian Series no. 7)."
+  },
+  {
+    "line": 671,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "antheon Books, 1980."
+  },
+  {
+    "line": 677,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ntre Pompidou, 1986."
+  },
+  {
+    "line": 731,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "s Institution, 1931."
+  },
+  {
+    "line": 750,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ank of Nagoya, 1989."
+  },
+  {
+    "line": 792,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "odernity, Nostalgia,"
+  },
+  {
+    "line": 798,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ademy of Arts, 2001."
+  },
+  {
+    "line": 898,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ry 27, no. 4 (2014)."
+  },
+  {
+    "line": 904,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ry 10, no. 4 (1997)."
+  },
+  {
+    "line": 910,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ory 5, no. 4 (1992)."
+  },
+  {
+    "line": 920,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " 3 (September 2004)."
+  },
+  {
+    "line": 922,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": ", no. 4 (Fall 2009)."
+  },
+  {
+    "line": 936,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 2, 2014)."
+  },
+  {
+    "line": 938,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ed October 2, 2014)."
+  },
+  {
+    "line": 940,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ssed April 6, 2012)."
+  },
+  {
+    "line": 554,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 78 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

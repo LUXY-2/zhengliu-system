@@ -1,0 +1,72 @@
+[
+  {
+    "line": 14,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，但它在建筑、艺术、科技以及贸易方面取得"
+  },
+  {
+    "line": 40,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "工；表面上雇佣工也可以成为大师，但这并不"
+  },
+  {
+    "line": 101,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ugin)、威廉·莫里斯(William"
+  },
+  {
+    "line": 167,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "卡马尔·博扎德（Kamal ud-Din"
+  },
+  {
+    "line": 197,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "l-Hasan ibn Musa ibn"
+  },
+  {
+    "line": 205,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "同的音调。其他实用性的发明还包括，可在水"
+  },
+  {
+    "line": 253,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " House, 1988 (1976)."
+  },
+  {
+    "line": 291,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rd, New York: Oxford"
+  },
+  {
+    "line": 301,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "d November 1, 2011)."
+  },
+  {
+    "line": 227,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 17 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

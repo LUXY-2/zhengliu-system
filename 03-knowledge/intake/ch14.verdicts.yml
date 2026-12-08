@@ -1,0 +1,4247 @@
+# 第14章 加拿大、澳大利亚和新西兰 (1300—1900) 语义判定表 v1
+# Agent 语义判断；脚本只校验自洽与引文可查。
+# 本表由 scripts/bulk_chapter.py 生成；引文在生成时逐字校验过。
+
+meta:
+  chapter: 第14章 加拿大、澳大利亚和新西兰 (1300—1900)
+  source_file: D:/电脑管家迁移文件/xwechat_files/wxid_vuwsn5z40of322_d08f/msg/attach/926cd3da320cb6e05a2faed2d614b00e/2026-12/Rec/0408985224c15f76/F/10/MinerU_markdown_202612020058496_3255b8ed.md
+  source_lines: 742
+  source_sha256: e4c01a0b4455bb2f875d3f0cd501169aec3fdfef0457c52e7eff6b2cbd0e879c
+  judged: '2026-12-07'
+  judge: agent（未经人工复核）
+  rules_applied: 01-domain/admission.yml 四问 + 01-domain/decision-tree.yml v0.3
+  note: Agent 逐对象判读 229 项 admit；其余 193 项机械候选按类别 reject。引文在生成时逐字校验。
+entries:
+- name: 让·泰龙
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id005
+    single_natural_person: true
+  evidence:
+  - line_start: 9
+    line_end: 9
+    quote: 让·泰龙（Jean Talon
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 福尔日·圣-莫里斯
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id004
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 9
+    line_end: 9
+    quote: 福尔日·圣-莫里斯（Forges St.-Maurice）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 米克马克人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id001
+    word_identity: true
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 米克马克人会用麋鹿毛刺绣
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥吉布瓦人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 在奥吉布瓦人中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 桦树皮天书
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: &id002
+    made_artifact: true
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 桦树皮天书
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 因纽特人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 因纽特人自古生活在加拿大的北极和亚北极地区
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 木架蒙皮船
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 被称为木架蒙皮船的大船
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新法兰西
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: &id003
+    geographic_entity: true
+  evidence:
+  - line_start: 13
+    line_end: 13
+    quote: 新法兰西
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 魁北克殖民地
+  expect: type:place
+  role: subject
+  verdict: admit
+  features: *id003
+  evidence:
+  - line_start: 13
+    line_end: 13
+    quote: 魁北克殖民地
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哥伦布号
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 哥伦布号和仁弗鲁男爵号
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 仁弗鲁男爵号
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 25
+    line_end: 25
+    quote: 哥伦布号和仁弗鲁男爵号
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大太平洋铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 29
+    line_end: 29
+    quote: 加拿大太平洋铁路公司（Canadian Pacific Railway
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大国家铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 29
+    line_end: 29
+    quote: 加拿大国家铁路公司（Canadian National Railways）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.J.布朗
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: J.J.布朗（J.J.Brown）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰姆斯·古德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 杰姆斯·古德（James Goode
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大西部铁路公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 大西部铁路公司（Great Western Railway）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: W.A.罗宾逊
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: W.A.罗宾逊（W.A.Robinson
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰姆斯·克罗森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: 杰姆斯·克罗森（James Crossen
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 科堡车辆厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: 科堡车辆厂（Cobourg Car Works）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒂利关税法案
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id007
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: 蒂利关税法案
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利·拉坦
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 35
+    line_end: 35
+    quote: 亨利·拉坦（Henry Ruttan
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱斯利兄弟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 37
+    line_end: 37
+    quote: 莱斯利兄弟公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·A.麦克唐纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 39
+    line_end: 39
+    quote: 约翰·A.麦克唐纳（John A. MacDonald）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威尔弗里德·劳雷尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 41
+    line_end: 41
+    quote: 威尔弗里德·劳雷尔（Wilfrid Laurier）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 梅西公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 梅西是早期公司之一
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 凯旋式割草机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 凯旋式割草机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伯劳尔收割机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 伯劳尔收割机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕特森兄弟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 帕特森兄弟公司（Patterson & Bros.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·豪公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 约瑟夫·豪公司（Joseph Hall Co.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: LP索耶公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: LP索耶公司（L. and P. Sawyer）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 梅西-哈里斯公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 47
+    line_end: 47
+    quote: 梅西-哈里斯公司（Massey-Harris）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 开放式捆扎机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 47
+    line_end: 47
+    quote: 开放式捆扎机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕特森-威斯纳公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 帕特森-威斯纳公司(Paterson-Wisner)
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 维里蒂耕犁公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 维里蒂耕犁公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝恩公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 贝恩公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塞缪尔·梅菲尔德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 塞缪尔·梅菲尔德（Samuel Mayfield
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 埃德加制造公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 埃德加制造公司（Edgar Manufacturing Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大车轮与马达公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 加拿大车轮与马达公司（Canadian Cycle and Motor Company
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗素汽车公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: 罗素汽车公司（Russell Motor Car Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·福布斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: 翰·福布斯（John Forbes
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: R.M.万纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: R.M.万纳(R.M.Wanzer
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 万纳灯
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: 名为万纳灯
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 小万纳
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: 名为小万纳
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多工业展览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: &id006
+    one_time_occurrence: true
+  evidence:
+  - line_start: 77
+    line_end: 77
+    quote: 多伦多工业展览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大国家博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 77
+    line_end: 77
+    quote: 加拿大国家博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙特利尔博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 77
+    line_end: 77
+    quote: 蒙特利尔博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 英联邦
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 79
+    line_end: 79
+    quote: 英联邦
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈利法克斯公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 哈利法克斯公报》（Halifax Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 魁北克公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 魁北克公报》（Quebec Gazette/Gazette de Québec）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 商业与文学公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 商业与文学公报》（Gazette du Commerce et Literature）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新斯科舍杂志与比较文学评论
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 新斯科舍杂志与比较文学评论》（Nova Scotia Magazine and Comparative Review of Literature）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 魁北克杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 魁北克杂志》（The Quebec Magazine）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克里语音律的赞美诗
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 克里语音律的赞美诗》（Cree Syllabic Hymn Book）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆斯·埃文斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 86
+    line_end: 86
+    quote: 詹姆斯·埃文斯（James Evans
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙特利尔铸字厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 蒙特利尔铸字厂（Montreal Type Foundry）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多铸字厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 多伦多铸字厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡蒂亚字体
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 卡蒂亚字体
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 韦斯特曼和贝克公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 韦斯特曼和贝克公司（Westman and Baker）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙特利尔的莱诺铸排机公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 蒙特利尔的莱诺铸排机公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·阿伦森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 约翰·阿伦森（John Allanson
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 英美杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 英美杂志》（Anglo-American Magazine）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 加拿大杂志》（Canadian Journal）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗雷德里克·布里格登
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 弗雷德里克·布里格登（Frederick Brigden Sr.
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多刻版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 多伦多刻版公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 风景如画的加拿大
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 风景如画的加拿大》（Picturesque Canada）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卢修斯·李察·奥布莱恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 卢修斯·李察·奥布莱恩（Lucius Richard O'Brien
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大皇家美术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: 加拿大皇家美术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大照相凸版印刷公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 加拿大照相凸版印刷公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 汤姆森刻版公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 汤姆森刻版公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 安森·麦基姆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 安森·麦基姆（Anson McKim
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: A.麦基姆公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: A.麦基姆公司（A. McKim and Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多平版印刷公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 多伦多平版印刷公司（Toronto Lithographing Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: W.D.布罗切
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: W.D.布罗切（W.D.Blatchly
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·本戈
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 威廉·本戈（William Bengough
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.D.凯利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: J.D.凯利（J.D.Kelly
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: C.W.杰弗里斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: C.W.杰弗里斯（C.W.Jefferys
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.E.H.麦克唐纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: J.E.H.麦 克唐纳（J. E. H. McDonald
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 网版技术
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 网版技术
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔治·爱德华·德巴拉茨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·莱戈
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 威廉·莱戈（William Leggo
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 加拿大新闻画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 加拿大新闻画报》（Canadian Illustrated News）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 民意
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: 民意》（L'Opinion Publique）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亨利·朱利安
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 亨利·朱利安（Henri Julien
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 蒙特利尔明星报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 116
+    line_end: 116
+    quote: 蒙特利尔明星报》（Montreal Star）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多米宁画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 多米宁画报》（Dominion Illustrated）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 星期六夜报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 星期六夜报》（Saturday Night）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格里普
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 格里普》（Grip）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·本戈
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 约翰·本戈（John Bengough
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 格里普有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 格里普有限公司（Grip Ltd）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多艺术学生联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 多伦多艺术学生联盟
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 多伦多美术联盟
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 多伦多美术联盟
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: A.H.霍华德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: A.H.霍华德（A.H.Howard
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯特·维尔·克劳奇
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 罗伯特·维尔·克劳奇（Robert Weir Crouch
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚瑟·亨利·海德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 122
+    line_end: 122
+    quote: 亚瑟·亨利·海德 （Arthur Henry Hider
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗雷德里克·斯普劳斯顿·查利纳
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 122
+    line_end: 122
+    quote: 弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·科尼利厄斯·范·霍恩
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 126
+    line_end: 126
+    quote: 威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚伯达号
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 亚伯达号
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚拉巴马号
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 亚拉巴马号
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿萨巴斯卡号
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 阿萨巴斯卡号
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗兰特纳克饭店
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 弗兰特纳克饭店
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 班芙温泉酒店
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 128
+    line_end: 128
+    quote: 班 芙温泉酒店
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新公路向东
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: 新公路向东：越过加拿大的高山，草原与河流》（The New Highway to the East
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·诺特曼父子公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 132
+    line_end: 132
+    quote: 威廉·诺特曼父子公司（William Notman and Son）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戴维·麦克尼克尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 134
+    line_end: 134
+    quote: 戴维·麦克尼克尔（David McNicholl
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔治·汉姆
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 134
+    line_end: 134
+    quote: 乔治·汉姆（George Ham
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 因纽特雪屋
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: 住在坚硬的雪块中
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚原住民
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 142
+    line_end: 142
+    quote: 澳洲原住民
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托雷斯海峡岛民
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 142
+    line_end: 142
+    quote: 托雷斯海峡岛民
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 回飞镖
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 154
+    line_end: 154
+    quote: 回飞镖（boomerang）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·利文斯敦·米歇尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 171
+    line_end: 171
+    quote: 托马斯·利文斯敦·米歇尔（Thomas Livingstone Mitchell
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 小麦剥离机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 173
+    line_end: 173
+    quote: 小麦剥离机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·拉索尔·布尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 173
+    line_end: 173
+    quote: 约翰·拉索尔·布尔（John Wrathall Bull
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·里德利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 175
+    line_end: 175
+    quote: 约翰·里德利（John Ridley
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 库尔加迪保冷食柜
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: 库尔加迪保冷食柜
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: A.P.麦考密克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: A.P.麦考密克（A.P.McCormick
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆斯·哈里森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 187
+    line_end: 187
+    quote: 詹姆斯·哈里森（James Harrison
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 西比兄弟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 187
+    line_end: 187
+    quote: 西比兄弟公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗里德里克·约克·沃尔斯利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 弗里德里克·约克·沃尔斯利（Frederick York Wolseley
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 沃尔斯利剪毛机有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 189
+    line_end: 189
+    quote: 沃尔斯利剪毛机有限公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 垦荒犁
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 垦荒犁
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 理查德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 理查德（Richard, 1837—1919年）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 克拉伦斯·史密斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 克拉伦斯·史密斯（Clarence Smith
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布雷布鲁克工具公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 布雷布鲁克工具公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阳光收割机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 阳光收割机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 休·维克多·麦凯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: 休·维克多·麦凯（Hugh Victor McKay
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 弗菲水车
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 202
+    line_end: 202
+    quote: 弗菲水车
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·弗菲
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 202
+    line_end: 202
+    quote: 约翰·弗菲（John Furphy
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦拉赫兄弟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 214
+    line_end: 214
+    quote: 瓦拉赫兄弟公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 考斯梅克有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 考斯梅克有限公司（Kosmic Co.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆斯·马歇尔公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 詹姆斯·马歇尔公司（James Marshall & Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工艺美术
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 工艺美术》（Arts and Crafts）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工艺美术论集
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 工艺美术论集》（Arts and Crafts Essays）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 伯纳德·霍尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 222
+    line_end: 222
+    quote: 伯纳德·霍尔（Bernard Hall
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 盖伊恩·珀切斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 222
+    line_end: 222
+    quote: 盖伊恩·珀切斯（Guyon Purchas
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 马什曼兄弟公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 马什曼兄弟公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 本迪戈陶瓷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 本迪戈陶瓷厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 阿德莱德陶瓷和排水管工厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 阿德莱德陶瓷和排水管工厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 诺思科特陶瓷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 224
+    line_end: 224
+    quote: 诺思科特陶瓷厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·罗斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 226
+    line_end: 226
+    quote: 约瑟夫·罗斯（Joseph Ross
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚玻璃制品公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 226
+    line_end: 226
+    quote: 澳大利亚玻璃制品公司（Australian Glass Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚玻璃制造有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 226
+    line_end: 226
+    quote: 澳大利亚玻璃制造有限公司（Australian Glass Manufacturers Company Ltd）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 丹尼尔·怀特有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 丹尼尔·怀特有限公司（Daniel White & Co. Ltd
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 邓肯和弗雷泽公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 邓肯和弗雷泽公司（Duncan& Fraser）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 柯布有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 234
+    line_end: 234
+    quote: 柯布有限公司（Cobb & Co.）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 凤凰铸铁厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 236
+    line_end: 236
+    quote: 凤凰铸铁厂（Phoenix Foundry）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 纽波特铁路工厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 236
+    line_end: 236
+    quote: 纽波特铁路工厂（Newport Railway Workshops）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 工业和技术博物馆
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 240
+    line_end: 240
+    quote: 工业和技术博物馆
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吕西安·亨利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 250
+    line_end: 250
+    quote: 吕西安·亨利（Lucien Henry
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚艺术
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 250
+    line_end: 250
+    quote: 澳大利亚艺术》（Australian Art）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 吕西安·迪尚尼约
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 250
+    line_end: 250
+    quote: 吕西安·迪尚尼约（Lucien Dechaineaux
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 劳动者学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 252
+    line_end: 252
+    quote: 劳动者学院成立于1887年
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈里·吉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 252
+    line_end: 252
+    quote: 哈里·吉尔（Harry Gill
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 南澳艺术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 252
+    line_end: 252
+    quote: 南澳艺术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰姆斯·W.R.林顿
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 254
+    line_end: 254
+    quote: 杰姆斯·W.R.林顿（James W.R.Linton
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 林顿艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 254
+    line_end: 254
+    quote: 林顿艺术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约瑟夫·奥古斯丁·克拉克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 256
+    line_end: 256
+    quote: 约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布里斯班技术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 256
+    line_end: 256
+    quote: 布里斯班技术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 刘易斯·贾维斯·哈维
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 256
+    line_end: 256
+    quote: 刘易斯·贾维斯·哈维（Lewis Jarvis Harvey
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 悉尼公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 260
+    line_end: 260
+    quote: 悉尼公报》（Sydney Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新南威尔士广告报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 260
+    line_end: 260
+    quote: 新南威尔士广告报》（New South Wales Advertiser）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚人
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 260
+    line_end: 260
+    quote: 澳大利亚人》（Australian）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 悉尼先驱报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 260
+    line_end: 260
+    quote: 悉尼先驱报》（Sydney Herald）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 墨尔本潘趣
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 262
+    line_end: 262
+    quote: 墨尔本潘趣》（Melbourne Punch）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 巴拉腊特潘趣
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 巴拉腊特潘趣》（Ballarat Punch, 1857）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塔斯马尼亚潘趣
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 塔斯马尼亚潘趣》（Tasmanian Punch, 1866）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大利亚新闻画报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 澳大利亚新闻画报》（The Illustrated Australian News）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 公报》（Bulletin）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: J.F.阿奇博尔德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: J.F.阿奇博尔德（J.F.Archibald
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 约翰·海恩斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 约翰·海恩斯（John Haynes
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 利文斯顿·跳·霍普金斯
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 利文斯顿·“跳”·霍普金斯（Livingston “Hop” Hopkins
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 来自曼利的小男孩
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 来自曼利的小男孩》（Little Boy from Manly）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 菲尔·梅
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: 菲尔·梅（Phil May
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 查尔斯·绰德尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 299
+    line_end: 299
+    quote: 查尔斯·绰德尔（Charles Troedel
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 绰德尔有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 299
+    line_end: 299
+    quote: 绰德尔有限公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 悉尼艺术家协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 303
+    line_end: 303
+    quote: 悉尼艺术家协会在1897年举办了展览
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 布拉迈尔·杨
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 305
+    line_end: 305
+    quote: 布拉迈尔·杨（Blamire Young
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 栎树茶公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 305
+    line_end: 305
+    quote: 栎树茶公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈利·韦斯顿
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 307
+    line_end: 307
+    quote: 哈利·韦斯顿（Harry Weston
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 诺尔曼·林赛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 307
+    line_end: 307
+    quote: 诺尔曼·林赛（Norman Lindsay
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莱昂内尔·林赛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 307
+    line_end: 307
+    quote: 莱昂内尔（Lionel, 1874—1961年）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 塞缪尔·托马斯·吉尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 309
+    line_end: 309
+    quote: 塞缪尔·托马斯·吉尔（Samuel Thomas Gill
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 澳大拉西亚殖民银行
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 309
+    line_end: 309
+    quote: 澳大拉西亚殖民银行
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 比利茶
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 311
+    line_end: 311
+    quote: 比利茶
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杰姆斯英格利斯有限公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 311
+    line_end: 311
+    quote: 杰姆斯英格利斯有限公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 毛利人
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 325
+    line_end: 325
+    quote: 毛利人
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 瓦卡奥拉
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 325
+    line_end: 325
+    quote: 瓦卡奥拉”（waka hourua）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 杭吉
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 325
+    line_end: 325
+    quote: 杭吉”（hangi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆斯·库克
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 334
+    line_end: 334
+    quote: 詹姆斯·库克（James Cook
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 帕奇哈
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id001
+  evidence:
+  - line_start: 334
+    line_end: 334
+    quote: 帕奇哈”（Pakeha）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 怀唐伊条约
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 334
+    line_end: 334
+    quote: 怀唐伊条约》（Treaty of Waitangi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·戴维森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 威廉·戴维森（William Davidson
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 托马斯·布赖登
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 托马斯·布赖登（Thomas Brydone
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 贝尔科尔曼压缩式制冷机
+  expect: type:work
+  role: subject
+  verdict: admit
+  features: *id002
+  evidence:
+  - line_start: 338
+    line_end: 338
+    quote: 贝尔科尔曼压缩式制冷机
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 古斯塔夫·德·拉瓦尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 340
+    line_end: 340
+    quote: 古斯塔夫·德·拉瓦尔（Gustaf de Laval
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 本土工业和生产发展协会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 346
+    line_end: 346
+    quote: 本土工业和生产发展协会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 殖民地工业委员会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 348
+    line_end: 348
+    quote: 殖民地工业委员会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 詹姆斯·赖特
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 350
+    line_end: 350
+    quote: 詹姆斯·赖特（James Wright
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 乔治·博伊德
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 350
+    line_end: 350
+    quote: 乔治·博伊德（George Boyd
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 纽顿陶瓷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 350
+    line_end: 350
+    quote: 纽顿陶瓷厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 密尔顿陶瓷厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 352
+    line_end: 352
+    quote: 密尔顿陶瓷厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 354
+    line_end: 354
+    quote: 新西兰博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 威廉·梅森
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 354
+    line_end: 354
+    quote: 威廉·梅森（William Mason
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 汤森·加利克公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 356
+    line_end: 356
+    quote: 汤森·加利克公司（Tonson Garlick Company）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 斯库拉和奇瑟姆公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 356
+    line_end: 356
+    quote: 斯库拉和奇瑟姆公司（Scoullar and Chisholm）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰和南部海域博览会
+  expect: type:event
+  role: subject
+  verdict: admit
+  features: *id006
+  evidence:
+  - line_start: 358
+    line_end: 358
+    quote: 新西兰和南部海域博览会
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥塔哥艺术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 369
+    line_end: 369
+    quote: 奥塔哥艺术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 戴维·肯·赫顿
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 戴维·肯·赫顿（David Con Hutton
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 大卫·布莱尔
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 大卫·布莱尔（David Blair
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 坎特伯雷艺术学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 坎特伯雷艺术学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 爱德华·威廉·佩顿
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 爱德华·威廉·佩顿（Edward William Payton
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥克兰埃兰艺术与设计学院
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 奥克兰埃兰艺术与设计学院
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 亚瑟·杜赫斯特·赖利
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 亚瑟·杜赫斯特·赖利（Arthur Dewhurst Riley
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 惠灵顿技术学校
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 371
+    line_end: 371
+    quote: 惠灵顿技术学校
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 手工和技术教育法案
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 373
+    line_end: 373
+    quote: 手工和技术教育法案
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰先驱报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 新西兰先驱报》（The New Zealand Herald）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 奥克兰公报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 奥克兰公报》（Auckland Gazette）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 南十字星报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 南十字星报》（The Southern Cross）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰人报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 377
+    line_end: 377
+    quote: 新西兰人报》（New
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 南十字星日报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 379
+    line_end: 379
+    quote: 南十字星日报》（The Daily Southern Cross）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰信报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 379
+    line_end: 379
+    quote: 新西兰信报》（Te Karereo Niu Tireni）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 军舰鸟报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 379
+    line_end: 379
+    quote: 军舰鸟报》（Te Hokioi）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 新西兰图景和妇女杂志
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 罗伯特·库普兰·哈丁
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id005
+  evidence:
+  - line_start: 383
+    line_end: 383
+    quote: 罗伯特·库普兰·哈丁（Robert Coupland Harding
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 哈丁新西兰年鉴
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 383
+    line_end: 383
+    quote: 哈丁新西兰年鉴》（Harding's New Zealand Almanac）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 排字工
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: '排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review）'
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 晚邮报
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 396
+    line_end: 396
+    quote: 晚邮报》（Evening Post）
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 卡派制靴厂
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 卡派制靴厂
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 火山牌肥皂公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 398
+    line_end: 398
+    quote: 火山牌肥皂公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 惠特科姆和图穆兹公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id004
+  evidence:
+  - line_start: 400
+    line_end: 400
+    quote: 惠特科姆和图穆兹公司
+  note: Agent 语义判读；原文逐字引文见 evidence。
+- name: 莫里斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 9
+    line_end: 9
+    quote: 莫里斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.01）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 11
+    line_end: 11
+    quote: （图14.01）
+  note: 图号引用，非知识对象。
+- name: © 2d Alan King/Alamy
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 14
+    line_end: 14
+    quote: © 2d Alan King/Alamy
+  note: 图片版权行，非知识对象。
+- name: 布朗
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 布朗
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 而大西部铁路公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 31
+    line_end: 31
+    quote: 而大西部铁路公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 普尔曼豪华车辆公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: 普尔曼豪华车辆公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 巴尼史密斯车辆公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 33
+    line_end: 33
+    quote: 巴尼史密斯车辆公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 麦克唐纳
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 39
+    line_end: 39
+    quote: 麦克唐纳
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 法裔加拿大人威尔弗里德·劳雷尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 41
+    line_end: 41
+    quote: 法裔加拿大人威尔弗里德·劳雷尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 索耶公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 45
+    line_end: 45
+    quote: 索耶公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 哈里斯公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 47
+    line_end: 47
+    quote: 哈里斯公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 威斯纳公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 49
+    line_end: 49
+    quote: 威斯纳公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.02）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 53
+    line_end: 53
+    quote: （图14.02）
+  note: 图号引用，非知识对象。
+- name: 包括辛格公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: 包括辛格公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 惠勒威尔森公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: 惠勒威尔森公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.03）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 55
+    line_end: 55
+    quote: （图14.03）
+  note: 图号引用，非知识对象。
+- name: 图14.02
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 61
+    line_end: 61
+    quote: 图 14.02
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Western Development Museum Collection, Saskatoon SK, Canada
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 65
+    line_end: 65
+    quote: Western Development Museum Collection, Saskatoon SK, Canada
+  note: 图片版权行，非知识对象。
+- name: 图14.03
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 72
+    line_end: 72
+    quote: 图 14.03
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Getty Images
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 73
+    line_end: 73
+    quote: Getty Images
+  note: 图片版权行，非知识对象。
+- name: Canadian National Exhibition Archives, Prize List Collection, 1885 游说各方，使多伦多成为永久主办地，自1879年后实施。起初的多伦多工业展览会后来成为加拿大国家博览会，每年举办一次（图14.04）。加拿大直到1967年才举办了世界性博览会，这就是蒙特利尔博览会。同时，国家博览会也充当了该国各类产品的秀场，包括工艺和美术，农产品和工业产品。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 77
+    line_end: 77
+    quote: Canadian National Exhibition Archives, Prize List Collection, 1885 游说各方，使多伦多成为永久主办地，自1879年后实施。起初的多伦多工业展览会后来成为加拿大国家博览会，每年举办一次（图14.04）。加拿大直到1967年才举办了世界性博览会，这就是蒙特利尔博览会。同时，国家博览会也充当了该国各类产品的秀场，包括工艺和美术，农产品和工业产品。
+  note: 图片版权行，非知识对象。
+- name: （图14.04）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 77
+    line_end: 77
+    quote: （图14.04）
+  note: 图号引用，非知识对象。
+- name: 雷尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 79
+    line_end: 79
+    quote: 雷尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 贝克公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 88
+    line_end: 88
+    quote: 贝克公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 木刻家托马斯·比尤伊克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 木刻家托马斯·比尤伊克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 林登
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 林登
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伦敦新闻画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 90
+    line_end: 90
+    quote: 伦敦新闻画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图14.05）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 92
+    line_end: 92
+    quote: （图14.05）
+  note: 图号引用，非知识对象。
+- name: 图14.05
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 98
+    line_end: 98
+    quote: 图 14.05
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Library and Archives Canada
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 99
+    line_end: 99
+    quote: Library and Archives Canada
+  note: 图片版权行，非知识对象。
+- name: 麦基姆公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 102
+    line_end: 102
+    quote: 麦基姆公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 平版印刷公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 平版印刷公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾伍兹公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 104
+    line_end: 104
+    quote: 艾伍兹公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.06）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 106
+    line_end: 106
+    quote: （图14.06）
+  note: 图号引用，非知识对象。
+- name: 图14.06
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 112
+    line_end: 112
+    quote: 图 14.06
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 限公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 限公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图说加拿大
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 118
+    line_end: 118
+    quote: 图说加拿大
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 于沃尔特·克兰
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 于沃尔特·克兰
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 威尔·布拉德利
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 威尔·布拉德利
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 刘易斯·里德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 刘易斯·里德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 书籍装饰插图
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 书籍装饰插图
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 工作室
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 120
+    line_end: 120
+    quote: 工作室
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新公路向东：越过加拿大的高山，草原与河流
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: 新公路向东：越过加拿大的高山，草原与河流
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图14.07
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 164
+    line_end: 164
+    quote: 图 14.07
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: © Mary Evans Picture Library/Alamy
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 168
+    line_end: 168
+    quote: © Mary Evans Picture Library/Alamy
+  note: 图片版权行，非知识对象。
+- name: （图 14.08）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 177
+    line_end: 177
+    quote: （图 14.08）
+  note: 图号引用，非知识对象。
+- name: 图14.08
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 183
+    line_end: 183
+    quote: 图 14.08
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 'Collection: Museum of Applied Arts & Sciences, Sydney. Photo: Penelope Clay'
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 184
+    line_end: 184
+    quote: 'Collection: Museum of Applied Arts & Sciences, Sydney. Photo: Penelope Clay'
+  note: 图片版权行，非知识对象。
+- name: State Library of South Australia, B64256
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 196
+    line_end: 196
+    quote: State Library of South Australia, B64256
+  note: 图片版权行，非知识对象。
+- name: （图14.09）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 200
+    line_end: 200
+    quote: （图14.09）
+  note: 图号引用，非知识对象。
+- name: （图 14.10）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 202
+    line_end: 202
+    quote: （图 14.10）
+  note: 图号引用，非知识对象。
+- name: 图14.10
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 208
+    line_end: 208
+    quote: 图 14.10
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: State Library of Victoria, H35367
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 209
+    line_end: 209
+    quote: State Library of Victoria, H35367
+  note: 图片版权行，非知识对象。
+- name: 安·加尔巴利
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 216
+    line_end: 216
+    quote: 安·加尔巴利
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家迈克尔·伯格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 218
+    line_end: 218
+    quote: 历史学家迈克尔·伯格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 历史学家格雷斯·科克伦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 220
+    line_end: 220
+    quote: 历史学家格雷斯·科克伦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 弗雷泽公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 弗雷泽公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 丹尼尔·怀特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 230
+    line_end: 230
+    quote: 丹尼尔·怀特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 1882年前
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 236
+    line_end: 236
+    quote: 1882年前
+  note: 相对年代表述，非命名对象。
+- name: 彼得·霍芬伯格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 240
+    line_end: 240
+    quote: 彼得·霍芬伯格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 建筑师维欧勒·勒·杜克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 250
+    line_end: 250
+    quote: 建筑师维欧勒·勒·杜克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安妮·格雷
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 254
+    line_end: 254
+    quote: 安妮·格雷
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伦敦先驱报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 262
+    line_end: 262
+    quote: 伦敦先驱报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 潘趣
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 262
+    line_end: 262
+    quote: 潘趣
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图14.11）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 262
+    line_end: 262
+    quote: （图14.11）
+  note: 图号引用，非知识对象。
+- name: 图14.11
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 267
+    line_end: 267
+    quote: 图 14.11
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Monash University Library, Rare Books Collection 尼潘趣》（Sydney Punch）和《巴拉腊特潘趣》（Ballarat Punch, 1857）、《塔斯马尼亚潘趣》（Tasmanian Punch, 1866）、《阿德莱德潘趣》（Adelaide Punch, 1868）以及《昆士兰潘趣》（Queensland Punch, 1878）。《墨尔本潘趣》是澳大利亚第一份通俗画报，日后成为许多澳大利亚插画家的立业之所。这些期刊都要有讽刺画，早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas
+    Chevalier, 1828—1902年）、托马斯·卡林顿（Thomas Carrington, 1843—1918年）和尤金·蒙塔古·斯科特（Eugene Montagu Scott, 1835—1909年），其中卡林顿是一个来自欧洲的风景画家，但他也为《澳大利亚新闻画报》（The Illustrated Australian News）画插图。这些早期画家在木版上作画，而后交给刻工处理。其他一些于不同时代在杂志上发表作品的画家包括J.
+    C. 班克斯（J. C. Bancks, 1889—1952年）、威尔·戴森（Will, 1880—1938年）和安布罗斯·戴森（Ambrose Dyson, 1876—1913年）、珀西·利森（Percy Leason, 1889—1959年）、亚历克·萨斯（Alek Sass, 1877—1922年）和塞西尔·“大叔”·怀特（Cecil “Unk” White, 1900—1986年）。最初的幽默表达的是英国式的价值观，因为受众是中产和商人阶层以及富农阶层，但澳大利亚属性还是开始出现了，并且一直持续到1925年《墨尔本潘趣》停刊，这已经是在其他城市的《潘趣》纷纷倒闭的许多年以后了。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: Monash University Library, Rare Books Collection 尼潘趣》（Sydney Punch）和《巴拉腊特潘趣》（Ballarat Punch, 1857）、《塔斯马尼亚潘趣》（Tasmanian Punch, 1866）、《阿德莱德潘趣》（Adelaide Punch, 1868）以及《昆士兰潘趣》（Queensland Punch, 1878）。《墨尔本潘趣》是澳大利亚第一份通俗画报，日后成为许多澳大利亚插画家的立业之所。这些期刊都要有讽刺画，早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas
+      Chevalier, 1828—1902年）、托马斯·卡林顿（Thomas Carrington, 1843—1918年）和尤金·蒙塔古·斯科特（Eugene Montagu Scott, 1835—1909年），其中卡林顿是一个来自欧洲的风景画家，但他也为《澳大利亚新闻画报》（The Illustrated Australian News）画插图。这些早期画家在木版上作画，而后交给刻工处理。其他一些于不同时代在杂志上发表作品的画家包括J.
+      C. 班克斯（J. C. Bancks, 1889—1952年）、威尔·戴森（Will, 1880—1938年）和安布罗斯·戴森（Ambrose Dyson, 1876—1913年）、珀西·利森（Percy Leason, 1889—1959年）、亚历克·萨斯（Alek Sass, 1877—1922年）和塞西尔·“大叔”·怀特（Cecil “Unk” White, 1900—1986年）。最初的幽默表达的是英国式的价值观，因为受众是中产和商人阶层以及富农阶层，但澳大利亚属性还是开始出现了，并且一直持续到1925年《墨尔本潘趣》停刊，这已经是在其他城市的《潘趣》纷纷倒闭的许多年以后了。
+  note: 图片版权行，非知识对象。
+- name: 阿德莱德潘趣
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 阿德莱德潘趣
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 昆士兰潘趣
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 268
+    line_end: 268
+    quote: 昆士兰潘趣
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 花招
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 花招
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 席间闲谈
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 席间闲谈
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 牛蚁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 牛蚁
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 蚂蚁
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 蚂蚁
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 评论的评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 评论的评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 斯特德评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 斯特德评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 克拉里恩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 克拉里恩
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 漫步者
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 漫步者
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚杂志
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 澳大利亚杂志
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 约翰·斯隆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 约翰·斯隆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 德华·潘菲尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 德华·潘菲尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 牛虻
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 272
+    line_end: 272
+    quote: 牛虻
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨尔本新闻画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 墨尔本新闻画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨尔本时代报画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 墨尔本时代报画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 墨尔本邮报插图版
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 墨尔本邮报插图版
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 悉尼新闻画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 悉尼新闻画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚邮政画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 澳大利亚邮政画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚掠影
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 274
+    line_end: 274
+    quote: 澳大利亚掠影
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图14.12
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 280
+    line_end: 280
+    quote: 图 14.12
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Monash University Library, Rare Books Collection
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 281
+    line_end: 281
+    quote: Monash University Library, Rare Books Collection
+  note: 图片版权行，非知识对象。
+- name: 澳大利亚画报
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: 澳大利亚画报
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图14.12）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 284
+    line_end: 284
+    quote: （图14.12）
+  note: 图号引用，非知识对象。
+- name: 亨利·劳森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 286
+    line_end: 286
+    quote: 亨利·劳森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.13）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 288
+    line_end: 288
+    quote: （图14.13）
+  note: 图号引用，非知识对象。
+- name: 图14.13
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 294
+    line_end: 294
+    quote: 图 14.13
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 朱尔斯·谢雷
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 303
+    line_end: 303
+    quote: 朱尔斯·谢雷
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 阿尔丰斯·穆夏
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 303
+    line_end: 303
+    quote: 阿尔丰斯·穆夏
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杜德利·哈代
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 303
+    line_end: 303
+    quote: 杜德利·哈代
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 莱恩德克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 303
+    line_end: 303
+    quote: 莱恩德克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克拉克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 309
+    line_end: 309
+    quote: 克拉克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 图14.14
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 317
+    line_end: 317
+    quote: 图 14.14
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Courtesy Mimmo Cozzolino
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 318
+    line_end: 318
+    quote: Courtesy Mimmo Cozzolino
+  note: 图片版权行，非知识对象。
+- name: 澳洲
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 321
+    line_end: 321
+    quote: 澳洲
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.14）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 321
+    line_end: 321
+    quote: （图14.14）
+  note: 图号引用，非知识对象。
+- name: 乌姆
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 325
+    line_end: 325
+    quote: 乌姆
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.15）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 325
+    line_end: 325
+    quote: （图14.15）
+  note: 图号引用，非知识对象。
+- name: 图14.15
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 330
+    line_end: 330
+    quote: 图 14.15
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: © Interfoto/Alamy
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 332
+    line_end: 332
+    quote: © Interfoto/Alamy
+  note: 图片版权行，非知识对象。
+- name: 探险家詹姆斯·库克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 334
+    line_end: 334
+    quote: 探险家詹姆斯·库克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 按照克里斯托弗·汤姆普森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 348
+    line_end: 348
+    quote: 按照克里斯托弗·汤姆普森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 奇瑟姆公司
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 356
+    line_end: 356
+    quote: 奇瑟姆公司
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 格拉斯·劳埃德·詹金斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 356
+    line_end: 356
+    quote: 格拉斯·劳埃德·詹金斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: （图14.16）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 358
+    line_end: 358
+    quote: （图14.16）
+  note: 图号引用，非知识对象。
+- name: 图14.16
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 366
+    line_end: 366
+    quote: 图 14.16
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: Special Collections, University of Maryland Libraries 没有为这一目标做出什么贡献。在纯艺术和装饰艺术方面，几乎没有过什么教育活动，直到1870年奥塔哥艺术学校的建立，情况才有所改变。1879年，一个皇家教育委员会宣称，艺术设计学校对于制造业的发展有很高的实用价值。当然，以前建立的学校都太过模仿英国范例，它们没有能够实现这一目标。首先，它们都强调某种装饰艺术，如木刻、金工、染织以及陶绘等，而这些都并没有进入工业的系统。其次，大批的装饰艺术的学生都是中产阶级妇女，她们不大可能成为新的工业艺术家群体的骨干。这是因为，社会上广泛散播着某种偏见，反对女性参与工业生产，而持有这种偏见的，正是她们的家庭和行业本身。再次，这些学校教授的是工艺而不是更为切中要害的产业应用技术。这样，这些学生投到各种展览中的作品虽然证实了他们在某种工艺的圆熟，但却使他们脱离了与经济竞争力或经济发展相关的主题。
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 369
+    line_end: 369
+    quote: Special Collections, University of Maryland Libraries 没有为这一目标做出什么贡献。在纯艺术和装饰艺术方面，几乎没有过什么教育活动，直到1870年奥塔哥艺术学校的建立，情况才有所改变。1879年，一个皇家教育委员会宣称，艺术设计学校对于制造业的发展有很高的实用价值。当然，以前建立的学校都太过模仿英国范例，它们没有能够实现这一目标。首先，它们都强调某种装饰艺术，如木刻、金工、染织以及陶绘等，而这些都并没有进入工业的系统。其次，大批的装饰艺术的学生都是中产阶级妇女，她们不大可能成为新的工业艺术家群体的骨干。这是因为，社会上广泛散播着某种偏见，反对女性参与工业生产，而持有这种偏见的，正是她们的家庭和行业本身。再次，这些学校教授的是工艺而不是更为切中要害的产业应用技术。这样，这些学生投到各种展览中的作品虽然证实了他们在某种工艺的圆熟，但却使他们脱离了与经济竞争力或经济发展相关的主题。
+  note: 图片版权行，非知识对象。
+- name: 新西兰图景
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: 新西兰图景
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图14.17）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 381
+    line_end: 381
+    quote: （图14.17）
+  note: 图号引用，非知识对象。
+- name: 排字工：月报和文学评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: 排字工：月报和文学评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: （图14.18）
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 385
+    line_end: 385
+    quote: （图14.18）
+  note: 图号引用，非知识对象。
+- name: 内陆印刷商
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 396
+    line_end: 396
+    quote: 内陆印刷商
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 图14.18
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 421
+    line_end: 421
+    quote: 图 14.18
+  note: 图注说明，非正文陈述；不单独建卡。
+- name: 排字错误：月报和文学评论
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 421
+    line_end: 421
+    quote: 排字错误：月报和文学评论
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: Courtesy of Victoria University of Wellington, New Zealand
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 423
+    line_end: 423
+    quote: Courtesy of Victoria University of Wellington, New Zealand
+  note: 图片版权行，非知识对象。
+- name: 内勒
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 内勒
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 伊斯特布鲁克
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 伊斯特布鲁克
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 艾特肯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 艾特肯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 马尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 马尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 帕特森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 帕特森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 书目包括梅里尔·丹尼森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 书目包括梅里尔·丹尼森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 诺伊费尔德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 诺伊费尔德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 菲利普斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 菲利普斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 史蒂文斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 史蒂文斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 可参见亨利·戈登·格林
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 可参见亨利·戈登·格林
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 泰西
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 泰西
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 流亡的想法:加拿大发明的历史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 流亡的想法:加拿大发明的历史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大商业史，1867—1914
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大商业史，1867—1914
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大经济史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大经济史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大：一部经济史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大：一部经济史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 收获胜利：梅西·哈里斯的故事
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 收获胜利：梅西·哈里斯的故事
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 一家全球性公司：梅西·弗格森公司的国际发展史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 一家全球性公司：梅西·弗格森公司的国际发展史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大的农业工具：竞争研究
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大的农业工具：竞争研究
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大国家铁路史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大国家铁路史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大手工艺传统
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大手工艺传统
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大海报图册
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大海报图册
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 加拿大海报100年
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 429
+    line_end: 429
+    quote: 加拿大海报100年
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 彼得·科克伦
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 彼得·科克伦
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 霍尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 霍尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杰弗里·瑟尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 杰弗里·瑟尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 相关研究包括彼得·科夫里
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 相关研究包括彼得·科夫里
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 弗兰西斯·威尔豪斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 弗兰西斯·威尔豪斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 斯图尔特·威尔逊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 斯图尔特·威尔逊
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 工业化与依存关系：澳大利亚经济发展之路，1870—1939
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 工业化与依存关系：澳大利亚经济发展之路，1870—1939
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 制造商：20世纪60年代的澳大利亚制造业成就
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 制造商：20世纪60年代的澳大利亚制造业成就
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 先知从沙漠来：澳大利亚的创造精神，1788—1972
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 先知从沙漠来：澳大利亚的创造精神，1788—1972
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 吊灯和比利茶：澳大利亚生活目录，1880—1940
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 吊灯和比利茶：澳大利亚生活目录，1880—1940
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 杠杆到旋转挖铲：澳大利亚的乡村男人与机械
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 杠杆到旋转挖铲：澳大利亚的乡村男人与机械
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚人生活中的维勒威、飞镖和CA-15
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 澳大利亚人生活中的维勒威、飞镖和CA-15
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 展览帝国：自水晶宫到第一次世界大战期间英国、印度和澳大利亚的展览
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 431
+    line_end: 431
+    quote: 展览帝国：自水晶宫到第一次世界大战期间英国、印度和澳大利亚的展览
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 迈克尔·伯格
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 迈克尔·伯格
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 西蒙·杰克逊
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 西蒙·杰克逊
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 书籍包括罗宾·博伊德
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 书籍包括罗宾·博伊德
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 哈丽特·艾奎斯特
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 哈丽特·艾奎斯特
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 特伦斯·莱恩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 特伦斯·莱恩
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杰西·瑟尔
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 杰西·瑟尔
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 克里斯托弗·门兹
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 克里斯托弗·门兹
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 杰弗里·卡班
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 杰弗里·卡班
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 专题研究见米姆·科佐利诺
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 专题研究见米姆·科佐利诺
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 罗伯特·霍尔登
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 罗伯特·霍尔登
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 文恩·林赛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 文恩·林赛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 林赛
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 林赛
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 澳大利亚设计，1880—1970
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 澳大利亚设计，1880—1970
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 设计澳大利亚：设计史读物
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 设计澳大利亚：设计史读物
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 无名的学科：澳大利亚工业设计史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 无名的学科：澳大利亚工业设计史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚家庭
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 澳大利亚家庭
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 现代主义的先驱：澳大利亚的艺术与手工艺运动
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 现代主义的先驱：澳大利亚的艺术与手工艺运动
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚人在国内：自1788年至1914年澳大利亚国内室内装饰的历史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 澳大利亚人在国内：自1788年至1914年澳大利亚国内室内装饰的历史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 莫里斯公司：拉斐尔前派画家和澳大利亚南部的工艺美术运动
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 莫里斯公司：拉斐尔前派画家和澳大利亚南部的工艺美术运动
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 细线：澳大利亚商业艺术史
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 细线：澳大利亚商业艺术史
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 澳大利亚的符号
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 澳大利亚的符号
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 封面：澳大利亚杂志封面的艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 封面：澳大利亚杂志封面的艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 我们走的路：澳大利亚流行杂志，1856—1969
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 我们走的路：澳大利亚流行杂志，1856—1969
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 涂染：澳大利亚漫画艺术调查
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 433
+    line_end: 433
+    quote: 涂染：澳大利亚漫画艺术调查
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 安·卡尔霍恩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 安·卡尔霍恩
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 道格拉斯·劳埃德·詹金斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 道格拉斯·劳埃德·詹金斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 安·彼得森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 安·彼得森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 发表于巴巴拉·布鲁克斯
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 发表于巴巴拉·布鲁克斯
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 平面设计方面可参考哈米什·汤普森
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 平面设计方面可参考哈米什·汤普森
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 理查德·沃尔夫
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 理查德·沃尔夫
+  note: 括注中的指称：或为上下文人物／地点而非常驻对象，或为 OCR 截取残句，语义判读后不建卡。
+- name: 新西兰的艺术和手工艺运动，1870—1940：妇女的功绩
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 新西兰的艺术和手工艺运动，1870—1940：妇女的功绩
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 在国内：一个世纪的新西兰设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 在国内：一个世纪的新西兰设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新西兰国内的毛利艺术在欧洲的应用，约1890—1914
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 新西兰国内的毛利艺术在欧洲的应用，约1890—1914
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 在新西兰的家：房屋、历史、人
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 在新西兰的家：房屋、历史、人
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 张贴：一个世纪的新西兰海报艺术
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 张贴：一个世纪的新西兰海报艺术
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。
+- name: 新西兰的精良制造：百年商标设计
+  expect: type:term
+  role: mention_only
+  verdict: reject
+  features: *id001
+  evidence:
+  - line_start: 435
+    line_end: 435
+    quote: 新西兰的精良制造：百年商标设计
+  note: 书名号文献：或为参考文献栏著录（apparatus），或已被同名卡覆盖，不重复建卡。

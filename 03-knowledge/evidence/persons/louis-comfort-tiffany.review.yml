@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: louis-comfort-tiffany
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-louis-comfort-tiffany-001
+  claim_ids: [clm-louis-comfort-tiffany-01, clm-louis-comfort-tiffany-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

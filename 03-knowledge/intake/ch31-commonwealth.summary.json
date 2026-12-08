@@ -1,0 +1,18 @@
+{
+  "chapter": "02-sources\\ch31-commonwealth\\ch31-commonwealth.md",
+  "lines": 1233,
+  "sections": 39,
+  "paragraphs": 399,
+  "candidates": 763,
+  "by_kind": {
+    "paren_gloss": 610,
+    "title_quote": 124,
+    "date_ago": 2,
+    "figure_ref": 14,
+    "figure_caption": 13
+  },
+  "damage": 32,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 32
+  }
+}

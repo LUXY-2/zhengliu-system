@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch07-cultural-encounters\\ch07-cultural-encounters.md",
+  "lines": 640,
+  "sections": 31,
+  "paragraphs": 199,
+  "candidates": 195,
+  "by_kind": {
+    "paren_gloss": 105,
+    "figure_caption": 16,
+    "credit": 9,
+    "figure_ref": 15,
+    "title_quote": 44,
+    "date_ago": 6
+  },
+  "damage": 59,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 58,
+    "R2_struct_heading_midway": 1
+  }
+}

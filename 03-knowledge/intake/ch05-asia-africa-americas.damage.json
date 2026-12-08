@@ -1,0 +1,72 @@
+[
+  {
+    "line": 33,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "制品，它一度成为中国出口到欧洲最大规模的"
+  },
+  {
+    "line": 41,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "暂时期内，中国经历了一系列的动荡，经过了"
+  },
+  {
+    "line": 100,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "宋的政治背景。由此导致黄庭坚被贬谪到了南"
+  },
+  {
+    "line": 184,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "阿拉伯人大张旗鼓地传播伊斯兰教，到了"
+  },
+  {
+    "line": 246,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "们最终被图勒（Thule）的原始因纽特人"
+  },
+  {
+    "line": 276,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Leiden: Brill, 1998."
+  },
+  {
+    "line": 314,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "oma de México, 1995."
+  },
+  {
+    "line": 320,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " November 28, 2011)."
+  },
+  {
+    "line": 322,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " November 28, 2011)."
+  },
+  {
+    "line": 250,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 22 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

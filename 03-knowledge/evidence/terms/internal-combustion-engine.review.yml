@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: internal-combustion-engine
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-internal-combustion-engine-001
+  claim_ids: [clm-internal-combustion-engine-01, clm-internal-combustion-engine-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

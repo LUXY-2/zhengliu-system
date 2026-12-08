@@ -1,0 +1,25 @@
+# Domain 层：休眠
+#
+# 一层语料立不起领域。「设计史」这个词在本库里只出现过一次（`design` 卡的
+# 字段值），拿一句话的词当作领域边界，是把引用当定义。
+layer: domain
+zh: 领域
+current: dormant
+updated: "2026-12-01"
+
+definition: "≥2 个 Theme，且能划出该领域的问题域边界"
+
+blocked_by:
+  - Theme 层仍休眠，没有成员可收。
+  - 单来源：本章是同一本书的一章，跨来源比对是本层唯一硬依据。
+
+revival_when:
+  - 第二个来源入库（不同作者或不同书）
+  - 且已至少有一个 active 的 Theme
+
+how_to_revive: |
+  1. 在 domains/<domain_id>.md 写清问题域边界：收什么、不收什么、边界案例怎么判；
+  2. 列出成员 Theme；
+  3. 改本文件 current 为 active，并同步门禁。
+
+members: []

@@ -1,0 +1,72 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: three-age-system
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 12 行证据、15 条陈述，其中 001 与 011 各被两条陈述共用（名称／比较判断）。
+rows:
+- evidence_id: evd-three-age-system-001
+  claim_ids:
+  - clm-three-age-system-01
+  - clm-three-age-system-15
+  - clm-three-age-system-16
+  stance: supports
+  support_review: L81 在述及威尔逊时直书「以三时代系统为依据」，中文名与英文通行名 three-age system 的对应属译名对照，非原文断言；语言标识随该补全一并标注。
+- evidence_id: evd-three-age-system-002
+  claim_ids:
+  - clm-three-age-system-02
+  - clm-three-age-system-14
+  stance: partially_supports
+  support_review: L16 原句主语是「这个系统」，未点名三时代系统；把它接回本术语，依据是 L81 用同一组材料命名三时代。属跨段接合，判 partially。
+- evidence_id: evd-three-age-system-003
+  claim_ids:
+  - clm-three-age-system-03
+  - clm-three-age-system-04
+  stance: supports
+  support_review: 原文同时给出提出者、生卒年与「19世纪初系统总结」，人物与时间两项均为直陈。
+- evidence_id: evd-three-age-system-004
+  claim_ids:
+  - clm-three-age-system-05
+  stance: supports
+  support_review: 原句直接补出青铜、铁器两个时代；需与 evd-003 合看才凑齐三项。
+- evidence_id: evd-three-age-system-005
+  claim_ids:
+  - clm-three-age-system-08
+  stance: supports
+  support_review: 「托姆森的目的是……」为原文直陈的动机，非本系统推断。
+- evidence_id: evd-three-age-system-006
+  claim_ids:
+  - clm-three-age-system-06
+  stance: supports
+  support_review: 原文列举「外观、材料和其他因素」，照录不缩为单一判据。
+- evidence_id: evd-three-age-system-007
+  claim_ids:
+  - clm-three-age-system-07
+  stance: supports
+  support_review: 年代排序与时代特征归类的因果关系为原文所给。
+- evidence_id: evd-three-age-system-008
+  claim_ids:
+  - clm-three-age-system-09
+  stance: partially_supports
+  support_review: 原文说「模仿了托姆森的古器排列方式」，「重排陈列」是本系统对该动作的概括说法，四字未见于原文。
+- evidence_id: evd-three-age-system-009
+  claim_ids:
+  - clm-three-age-system-10
+  stance: supports
+  support_review: L83 明确三分，且说明理由是石器时代持续时间长。
+- evidence_id: evd-three-age-system-010
+  claim_ids:
+  - clm-three-age-system-11
+  stance: supports
+  support_review: 该句是原文自设的限定，直接约束 L83 年代区间的适用范围，故归 reading_method 而非 critiques——它是作者自己的读法提醒，不是他人的批评。
+- evidence_id: evd-three-age-system-011
+  claim_ids:
+  - clm-three-age-system-12
+  - clm-three-age-system-14
+  stance: supports
+  support_review: 原句明确两工具属石器时代。此句同时是 Mode 与三时代并存的直接痕迹（同句出现「石器时代」与「另外三种工具制造的技术」），故并供 distinctions 之用。
+- evidence_id: evd-three-age-system-012
+  claim_ids:
+  - clm-three-age-system-13
+  stance: supports
+  support_review: 原文用「大致……是一致的」，保留其近似性，不作精确等同。

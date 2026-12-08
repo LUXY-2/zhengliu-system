@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch20-soviet-union\\ch20-soviet-union.md",
+  "lines": 667,
+  "sections": 14,
+  "paragraphs": 181,
+  "candidates": 302,
+  "by_kind": {
+    "paren_gloss": 163,
+    "title_quote": 94,
+    "figure_caption": 17,
+    "credit": 13,
+    "figure_ref": 15
+  },
+  "damage": 25,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 24
+  }
+}

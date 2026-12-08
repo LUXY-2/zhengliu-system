@@ -1,0 +1,36 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: altamira
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-altamira-001
+  claim_ids:
+  - clm-altamira-01
+  stance: supports
+  support_review: L116 括号内给出 Altamira，中文为音译，一一对应。
+- evidence_id: evd-altamira-002
+  claim_ids:
+  - clm-altamira-02
+  stance: partially_supports
+  support_review: 「岩画地点」来自并列句，是本系统的类型判定；原文未称其为洞穴。
+- evidence_id: evd-altamira-003
+  claim_ids:
+  - clm-altamira-03
+  stance: supports
+  support_review: 「西班牙北部的阿尔塔米拉及卡斯蒂约」，国别为原文所给；该限定为两处共用，不是各给一条。
+- evidence_id: evd-altamira-004
+  claim_ids:
+  - clm-altamira-04
+  stance: supports
+  support_review: 「北部」是方位而非行政区划；填 spatial_scope 而非 administrative_context，正是为了不把方位升格为建制。
+- evidence_id: evd-altamira-005
+  claim_ids:
+  - clm-altamira-05
+  stance: supports
+  support_review: 「它们」为复数指称，覆盖本处。
+- evidence_id: evd-altamira-006
+  claim_ids:
+  - clm-altamira-06
+  stance: supports
+  support_review: 年代区间共用同一条限定，非本处独立测年。

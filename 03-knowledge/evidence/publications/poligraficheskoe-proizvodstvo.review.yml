@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: poligraficheskoe-proizvodstvo
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-poligraficheskoe-proizvodstvo-001
+  claim_ids: [clm-poligraficheskoe-proizvodstvo-01, clm-poligraficheskoe-proizvodstvo-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

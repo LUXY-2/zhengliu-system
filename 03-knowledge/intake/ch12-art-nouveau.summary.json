@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch12-art-nouveau\\ch12-art-nouveau.md",
+  "lines": 952,
+  "sections": 44,
+  "paragraphs": 271,
+  "candidates": 503,
+  "by_kind": {
+    "paren_gloss": 299,
+    "title_quote": 120,
+    "figure_ref": 32,
+    "figure_caption": 27,
+    "credit": 25
+  },
+  "damage": 50,
+  "damage_by_rule": {
+    "R2_struct_heading_midway": 1,
+    "R1_tail_no_terminator": 49
+  }
+}

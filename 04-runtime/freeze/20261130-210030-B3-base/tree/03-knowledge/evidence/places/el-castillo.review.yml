@@ -1,0 +1,36 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: el-castillo
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-el-castillo-001
+  claim_ids:
+  - clm-el-castillo-01
+  stance: supports
+  support_review: L116 括号内给出 El Castillo，中文「卡斯蒂约」为音译，一一对应。
+- evidence_id: evd-el-castillo-002
+  claim_ids:
+  - clm-el-castillo-02
+  stance: partially_supports
+  support_review: 「岩画地点」来自并列句，是本系统的类型判定。
+- evidence_id: evd-el-castillo-003
+  claim_ids:
+  - clm-el-castillo-03
+  stance: supports
+  support_review: 与阿尔塔米拉共用「西班牙北部的」这一前置限定；本行引同一串文字，不另造切片。
+- evidence_id: evd-el-castillo-004
+  claim_ids:
+  - clm-el-castillo-04
+  stance: supports
+  support_review: 「北部」为方位。原文的「地区」是两处合称，不是第三个对象，故 subregions 留空。
+- evidence_id: evd-el-castillo-005
+  claim_ids:
+  - clm-el-castillo-05
+  stance: supports
+  support_review: 「它们」为复数指称，覆盖本处。
+- evidence_id: evd-el-castillo-006
+  claim_ids:
+  - clm-el-castillo-06
+  stance: supports
+  support_review: 年代区间共用同一条限定。

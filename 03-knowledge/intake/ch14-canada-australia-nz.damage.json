@@ -1,0 +1,170 @@
+[
+  {
+    "line": 20,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "X KAIYACKS AND BOAT."
+  },
+  {
+    "line": 25,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "工人、修帆工、木工和造船工人一夜之间没了"
+  },
+  {
+    "line": 154,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "这是一种弯曲的飞镖，可用于狩猎或战争（图"
+  },
+  {
+    "line": 173,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "Wrathall Bull, 1804—"
+  },
+  {
+    "line": 218,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "le）所指出的那样，约翰·拉斯金的影响是"
+  },
+  {
+    "line": 230,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "车，也有更为讲究的带篷四轮小马车和维多利"
+  },
+  {
+    "line": 236,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ps），它于1882年前后在墨尔本附近开"
+  },
+  {
+    "line": 242,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "图仿效那些欧洲自1851年之后举办的历次"
+  },
+  {
+    "line": 252,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，他雄心勃勃地引入了一个陶瓷设计和装饰的"
+  },
+  {
+    "line": 262,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "《潘趣》出现在澳大利亚其他城市，包括《悉"
+  },
+  {
+    "line": 274,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "利亚掠影》（The Australian"
+  },
+  {
+    "line": 360,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "，而19世纪新西兰的美术和设计教育却几乎"
+  },
+  {
+    "line": 377,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "益的支持与竞争对手《新西兰人报》（New"
+  },
+  {
+    "line": 391,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "And Ladies' Journal."
+  },
+  {
+    "line": 411,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " THE TYPOGRAPHIC ART"
+  },
+  {
+    "line": 413,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": " AND KINDRED TRADES."
+  },
+  {
+    "line": 419,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "PLAND HARDING.\n1887."
+  },
+  {
+    "line": 473,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ier of Canada, 1970."
+  },
+  {
+    "line": 627,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ne: Heinemann, 1970."
+  },
+  {
+    "line": 702,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "David Bateman, 1984."
+  },
+  {
+    "line": 718,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "rk: Routledge, 1998."
+  },
+  {
+    "line": 734,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "orate Archives, n.d."
+  },
+  {
+    "line": 736,
+    "rule": "R1_tail_no_terminator",
+    "confidence": "high",
+    "detail": "段落末尾无句末标点，疑跨页被切断",
+    "snippet": "ery of Canada, 2008."
+  },
+  {
+    "line": 427,
+    "rule": "R2_struct_heading_midway",
+    "confidence": "medium",
+    "detail": "结构性标题「文献综述」之后仍有 59 段正文，疑标题错位插入",
+    "snippet": ""
+  }
+]

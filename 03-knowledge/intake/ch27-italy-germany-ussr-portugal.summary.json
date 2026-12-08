@@ -1,0 +1,20 @@
+{
+  "chapter": "02-sources\\ch27-italy-germany-ussr-portugal\\ch27-italy-germany-ussr-portugal.md",
+  "lines": 1443,
+  "sections": 37,
+  "paragraphs": 395,
+  "candidates": 528,
+  "by_kind": {
+    "paren_gloss": 299,
+    "title_quote": 142,
+    "figure_caption": 42,
+    "figure_ref": 42,
+    "date_ago": 2,
+    "credit": 1
+  },
+  "damage": 47,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 45,
+    "R2_struct_heading_midway": 2
+  }
+}

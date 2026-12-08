@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: tyra-lundgren
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-tyra-lundgren-001
+  claim_ids: [clm-tyra-lundgren-01, clm-tyra-lundgren-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

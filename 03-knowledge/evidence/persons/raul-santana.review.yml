@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: raul-santana
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-raul-santana-001
+  claim_ids: [clm-raul-santana-01, clm-raul-santana-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: typographische-gestaltung
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-typographische-gestaltung-001
+  claim_ids: [clm-typographische-gestaltung-01, clm-typographische-gestaltung-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

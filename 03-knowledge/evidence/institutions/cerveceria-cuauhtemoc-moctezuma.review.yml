@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: cerveceria-cuauhtemoc-moctezuma
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-cerveceria-cuauhtemoc-moctezuma-001
+  claim_ids: [clm-cerveceria-cuauhtemoc-moctezuma-01, clm-cerveceria-cuauhtemoc-moctezuma-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: fritz-hesse
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-fritz-hesse-001
+  claim_ids: [clm-fritz-hesse-01, clm-fritz-hesse-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

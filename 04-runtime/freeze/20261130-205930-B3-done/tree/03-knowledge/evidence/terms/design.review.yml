@@ -1,0 +1,22 @@
+meta:
+  ku_id: design
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+  note: 只判「这条引文支持哪句话」
+rows:
+- evidence_id: evd-design-001
+  claim_ids: [clm-design-01]
+  stance: supports
+  support_review: 原文括注给出英文 design，与中文名同处，证译名对应。
+- evidence_id: evd-design-002
+  claim_ids: [clm-design-02]
+  stance: supports
+  support_review: 「目的性相似」是作者论证工具制造可归入设计的关键理由。
+- evidence_id: evd-design-003
+  claim_ids: [clm-design-02]
+  stance: supports
+  support_review: 「与16世纪…工业革命期间称作的设计有很大不同」给出分界，与目的性相似合证双段结构。
+- evidence_id: evd-design-004
+  claim_ids: [clm-design-03]
+  stance: supports
+  support_review: 「到了18世纪，生存被赋予了不同的意义」是作者给的历史分界。

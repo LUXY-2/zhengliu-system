@@ -1,0 +1,57 @@
+# 准入规则 v0.1
+# 铁律：准入是语义判断，脚本只校验「Agent 给出的结论是否自洽」，不替 Agent 判断。
+
+roles:
+  admissible:
+    - code: subject
+      zh: 研究对象
+    - code: actor
+      zh: 行动者
+    - code: context
+      zh: 背景
+    - code: source_document
+      zh: 证据文献
+  forbidden:
+    - code: mention_only
+      zh: 仅提及
+    - code: subject_matter
+      zh: 作品题材
+    - code: apparatus
+      zh: 学术装置（被致谢者、书目作者）
+
+questions:
+  - id: Q1
+    name: 断言问
+    ask: "来源是否作出了超出「名字」的陈述？"
+    fail_effect: "reject"
+  - id: Q2
+    name: 端点问
+    ask: "是否是某条正式关系不可替代的端点？"
+    fail_effect: "pending"
+  - id: Q3
+    name: 区分问
+    ask: "与既有知识元是否可明确区分？"
+    fail_effect: "pending"
+  - id: Q4
+    name: 角色问
+    ask: "角色是否属于可建卡角色？"
+    fail_effect: "reject"
+    hard_gate: true
+
+verdicts:
+  admit:
+    meaning: "四问通过"
+    action: "建卡"
+  pending:
+    meaning: "有断言／端点，但身份或范围未定"
+    action: "不建卡，待决"
+  reject:
+    meaning: "角色不可建卡，或断言与端点皆无"
+    action: "记 mention 表，不建卡"
+
+misuse:
+  - "出现频率高"
+  - "是名人"
+  - "以后可能用到"
+  - "为了连关系而造知识元"
+note: "以上四条都不是断言，一律不构成 admit 理由。"

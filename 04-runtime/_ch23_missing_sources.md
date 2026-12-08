@@ -1,0 +1,31 @@
+| 本章写法 | 已有卡 | 本章首次出现 |
+|---|---|---|
+| 尼古拉·佩夫斯纳 | nikolaus-pevsner | L16 |
+| 工业设计协会 | design-and-industries-association | L22 |
+| 麦克莱特·考福尔 | edward-mcknight-kauffer | L10 |
+| 恩斯特·吉姆森 | ernest-gimson | L22 |
+| C.R.W.内文森 | c-r-w-nevinson | L49 |
+| 保罗·福洛 | paul-follot | L88 |
+| 新法兰克福 | new-frankfurt | L108 |
+| 克里斯汀·戴尔 | christian-dell | L183 |
+| 阿道夫·迈耶 | adolf-meyer | L196 |
+| 亨利·福特 | henry-ford-automaker | L204 |
+| 大西部铁路公司 | great-western-railway | L283 |
+| 浮世绘 | ukiyo-e | L271 |
+| 丘纳德公司 | cunard-line | L287 |
+| 约翰·哈索尔 | john-hassall | L428 |
+| 好商佳 | bon-marche | L88 |
+| 邓肯·格朗特 | duncan-grant | L160 |
+| 凡奈莎·贝尔 | vanessa-bell | L160 |
+| 欧米茄工作坊 | omega-workshops | L160 |
+| 威廉姆·莱瑟比 | william-lethaby | L190 |
+| 赫伯特·拜尔 | herbert-bayer | L194 |
+| 法古斯工厂 | fagus-factory | L196 |
+| T型小汽车 | model-t | L204 |
+| 赫伯特·奥斯丁 | herbert-austin | L216 |
+| 泡沫 | bubbles-painting | L281 |
+| 爱德华·约翰斯顿 | edward-johnston | L347 |
+| 漩涡派 | vorticism | L397 |
+| 保罗·科林 | paul-colin | L416 |
+| 奥斯丁7 | austin-seven | L216 |
+| 蒙纳公司（老卡为 term「自动铸字机」，类型待重判） | monotype | L271 |

@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: roman-mold-casting
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-roman-mold-casting-001
+  claim_ids: [clm-roman-mold-casting-01, clm-roman-mold-casting-02, clm-roman-mold-casting-03, clm-roman-mold-casting-04, clm-roman-mold-casting-05, clm-roman-mold-casting-06]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -1,0 +1,19 @@
+{
+  "chapter": "02-sources\\ch23-britain\\ch23-britain.md",
+  "lines": 784,
+  "sections": 22,
+  "paragraphs": 216,
+  "candidates": 396,
+  "by_kind": {
+    "paren_gloss": 241,
+    "title_quote": 97,
+    "figure_ref": 21,
+    "figure_caption": 20,
+    "credit": 17
+  },
+  "damage": 26,
+  "damage_by_rule": {
+    "R1_tail_no_terminator": 25,
+    "R2_struct_heading_midway": 1
+  }
+}

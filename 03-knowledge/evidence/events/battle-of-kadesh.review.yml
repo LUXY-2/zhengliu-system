@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: battle-of-kadesh
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-battle-of-kadesh-001
+  claim_ids: [clm-battle-of-kadesh-01, clm-battle-of-kadesh-02, clm-battle-of-kadesh-03, clm-battle-of-kadesh-04, clm-battle-of-kadesh-05]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

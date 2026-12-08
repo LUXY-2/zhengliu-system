@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: francis-wayland-ayer
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-francis-wayland-ayer-001
+  claim_ids: [clm-francis-wayland-ayer-01, clm-francis-wayland-ayer-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
