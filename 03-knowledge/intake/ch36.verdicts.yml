@@ -75,3 +75,26 @@ entries:
     line_end: 9
     quote: 接受现代化精神的年轻人被称为现代男孩（mobo），他们的女朋友被称为现代女孩（moga）
   note: 正文证据支持独立知识对象。
+- name: 福原信三
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 310
+    line_end: 310
+    quote: 福原信三在1915年设计了资生堂的标志
+  note: 正文支持独立知识对象。
+- name: 汉城周刊
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 540
+    line_end: 540
+    quote: 《汉城报》更名为《汉城周刊》得以再次发行，该周刊以汉字及韩语字符混合体的形式发布
+  note: 正文支持独立知识对象。

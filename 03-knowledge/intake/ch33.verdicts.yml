@@ -57,3 +57,14 @@ entries:
     line_end: 10
     quote: 柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆的基本规则
   note: 正文证据支持独立知识对象。
+- name: 菲利斯·诺里
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 210
+    line_end: 210
+    quote: 由建筑师菲利斯·诺里（Felice Nori，生卒不详）设计，是整个展览的象征性入口
+  note: 正文支持独立知识对象。

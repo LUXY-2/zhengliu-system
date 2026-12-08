@@ -56,3 +56,26 @@ entries:
     line_end: 314
     quote: 张光宇为《时代漫画》第一期绘制的封面向世人宣告杂志将采取战斗的姿态，他将一个墨水瓶画成坐在马背上的战士，马的身体是一张纸
   note: 正文证据支持独立知识对象。
+- name: 陈之佛
+  expect: type:person
+  role: subject
+  verdict: admit
+  features:
+    single_natural_person: true
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 陈之佛还在上海和广州教授商业美术，并出版了一些基础设计类的书籍
+  note: 正文支持独立知识对象。
+- name: 图案过程
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 270
+    line_end: 270
+    quote: 陈之佛还在上海和广州教授商业美术，并出版了一些基础设计类的书籍，其中包括大众教科书《图案过程》
+  note: 正文支持独立知识对象。
