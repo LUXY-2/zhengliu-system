@@ -40,7 +40,7 @@
 
 | 原记录 | 原文行 | 二次复核结论 | 依据 |
 | --- | ---: | --- | --- |
-| albers | 534 | 待消歧 | L534 只有姓氏和共同学习语境，不能锁定约瑟夫或安妮。 |
+| albers | 534 | 身份确认，已有卡覆盖 | 摩西·拉维夫在德绍包豪斯的老师约瑟夫·亚伯斯（Josef Albers），归并到现有卡。 |
 | ayalon | 572 | 已有卡覆盖 | L570 给出 Ami Ayalon 全名，L572 同一报刊史讨论沿用姓氏；这里只作为引述来源。 见现有卡 amiayalon。 |
 | bezalel | 449 | 重建候选 | L449 的手工艺品语境与 L467 的旧贝扎雷学校相符。原展品归属仍需注明旧校语境，不能并到新校或同名人物。 |
 | charlesissawi | 19 | 引述来源 | L19 主体是进口机械与工业化，伊萨维是该判断的出处。 |
@@ -60,6 +60,8 @@
 | free-french | 832 | 重建候选 | L832 明确给出自由法国军队（Free French）及 1943 年的行动，旧泛称应修正；准入时须明确军事组织与政治实体的边界。 |
 | friedrichernsthubschverlag | 689 | 委托语境 | L689 证明克劳兹曾为该出版社设计书籍，宜留在人物／作品证据，暂无独立机构卡所需的更多正文。 |
 
-19 项均已形成明确后续处置。重建候选尚未写成正式卡；Albers 仍因身份未定而暂缓。该清单补充历史处置记录。
+19 项均已形成明确后续处置。7 项重建候选随后已入库；Albers 经机构资料和研究文献交叉核对，归并到已有卡。该清单补充历史处置记录。
 
 已落实：6 项缺口见[转写补遗](../02-sources/ch32-near-middle-east/ch32-transcription-supplement.md)；7 项重建已入库，见[重建映射](ch32-evidence-repair/rebuilt-2026-12-08.yml)。
+
+Albers 消歧证据见[蓬皮杜中心 Moï Ver 专文](https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/moi-ver-le-chainon-manquant-du-modernisme)及其中链接到的[Josef Albers 人物页](https://www.centrepompidou.fr/fr/ressources/personne/cL9KMp)，以及[研究论文正文](https://www.llti.lt/failai/mindaugas.pdf#page=14)。

@@ -21,3 +21,13 @@ records:
 - old_id: free-french
   target: free-french-forces-ch32
   disposition: rebuilt_card
+- old_id: albers
+  target: josef-albers
+  disposition: merged_into_existing
+  original_source: ch32-near-middle-east
+  original_line: 534
+  basis: 蓬皮杜中心 Moï Ver 专文的 Albers 链接直接指向 Josef Albers 人物页；2021 年研究正文也明确列其为摩西·拉维夫在德绍包豪斯的老师。
+  references:
+  - https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/moi-ver-le-chainon-manquant-du-modernisme
+  - https://www.centrepompidou.fr/fr/ressources/personne/cL9KMp
+  - https://www.llti.lt/failai/mindaugas.pdf#page=14
