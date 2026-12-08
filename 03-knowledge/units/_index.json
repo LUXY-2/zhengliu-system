@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-08",
-  "count": 6889,
+  "count": 6896,
   "by_type": {
     "event": 158,
-    "institution": 1561,
-    "person": 2919,
+    "institution": 1563,
+    "person": 2920,
     "place": 100,
-    "procedure": 18,
+    "procedure": 19,
     "publication": 789,
     "term": 541,
-    "work": 803
+    "work": 806
   },
   "units": [
     {
@@ -3823,6 +3823,18 @@
       "title": "贝斯提尼、图米内利和特里尔出版社",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/bestetti-tuminelli-treves.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "bezalel-school-original-ch32",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "贝扎雷学校（旧校）",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/bezalel-school-original-ch32.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -8599,6 +8611,18 @@
       "title": "福斯托里亚玻璃公司",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/fostoria-glass-company.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "free-french-forces-ch32",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "自由法国军队",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/free-french-forces-ch32.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -29635,6 +29659,18 @@
       "title": "初级读本",
       "sub_type": null,
       "path": "03-knowledge/units/persons/entitledalfabe.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "ephraim-moshe-lilien-ch32",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "埃弗兰·摩西·利林",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/ephraim-moshe-lilien-ch32.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -56893,6 +56929,18 @@
       "out_edges": 0
     },
     {
+      "ku": "damascene-metalworking-ch32",
+      "type": "procedure",
+      "type_dir": "procedures",
+      "title": "大马士革金属镶嵌技艺",
+      "sub_type": null,
+      "path": "03-knowledge/units/procedures/damascene-metalworking-ch32.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 2,
+      "out_edges": 0
+    },
+    {
       "ku": "gitterwerk",
       "type": "procedure",
       "type_dir": "procedures",
@@ -75937,6 +75985,18 @@
       "out_edges": 0
     },
     {
+      "ku": "dome-of-the-rock-model-wembley",
+      "type": "work",
+      "type_dir": "works",
+      "title": "圆顶清真寺模型（温布利展出）",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/dome-of-the-rock-model-wembley.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "dona-barbara",
       "type": "work",
       "type_dir": "works",
@@ -79717,6 +79777,18 @@
       "out_edges": 0
     },
     {
+      "ku": "persian-imperial-bank-banknotes-ch32",
+      "type": "work",
+      "type_dir": "works",
+      "title": "波斯帝国银行发行的波斯纸币",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/persian-imperial-bank-banknotes-ch32.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "perugia-shoe-advertisement",
       "type": "work",
       "type_dir": "works",
@@ -81319,6 +81391,18 @@
       "title": "SZ3真空吸尘器",
       "sub_type": null,
       "path": "03-knowledge/units/works/sz3-vacuum.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "tabernacle-model-wembley",
+      "type": "work",
+      "type_dir": "works",
+      "title": "神龛模型（温布利展出）",
+      "sub_type": null,
+      "path": "03-knowledge/units/works/tabernacle-model-wembley.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,

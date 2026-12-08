@@ -61,3 +61,5 @@
 | friedrichernsthubschverlag | 689 | 委托语境 | L689 证明克劳兹曾为该出版社设计书籍，宜留在人物／作品证据，暂无独立机构卡所需的更多正文。 |
 
 19 项均已形成明确后续处置。重建候选尚未写成正式卡；Albers 仍因身份未定而暂缓。该清单补充历史处置记录。
+
+已落实：6 项缺口见[转写补遗](../02-sources/ch32-near-middle-east/ch32-transcription-supplement.md)；7 项重建已入库，见[重建映射](ch32-evidence-repair/rebuilt-2026-12-08.yml)。

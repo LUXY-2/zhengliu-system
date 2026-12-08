@@ -1,0 +1,16 @@
+meta:
+  ku_id: damascene-metalworking-ch32
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-damascene-metalworking-ch32-001
+  claim_ids:
+  - clm-damascene-metalworking-ch32-01
+  - clm-damascene-metalworking-ch32-02
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。
+- evidence_id: evd-damascene-metalworking-ch32-002
+  claim_ids:
+  - clm-damascene-metalworking-ch32-03
+  stance: supports
+  support_review: 原文括注明确给出英文。

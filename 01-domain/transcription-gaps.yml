@@ -89,3 +89,201 @@ sources:
           第一句的后半（「据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。」）
           则被错误地接到了「…铁器时代的」后面 —— 而这两句在 PDF 上分别属于壁画段与文献综述段。
           结论：缺的不是字，是顺序。引文仍不得跨段拼接，但也不必再说「原文损坏」。
+
+  ch32-near-middle-east:
+    md_sha256: 747d07c4baabcb669a45e3b1f61099ec20d2951d9efce8b212cd1f408ccafaaf
+    pdf_sha256: 483096eb17a6ccf82a6c1bbd6117af2bd1b33c1a3c54e7d03a6f7c22f349afee
+    coverage: 0.938
+    md: 02-sources/ch32-near-middle-east/ch32-near-middle-east.md
+    pdf: 02-sources/ch32-near-middle-east/ch32-near-middle-east.pdf
+    checked: '2026-12-08'
+    missing:
+    - id: GAP-ch32-01
+      page: 12
+      chars: 13
+      head: 许多帮助学生轻松学习的插画
+      intake_crossref: '04-runtime/ch32-itemized-review.md #1'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-02
+      page: 16
+      chars: 138
+      head: 立方体家具cubicfUmitute的建议相提并
+      intake_crossref: '04-runtime/ch32-itemized-review.md #2'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-03
+      page: 16
+      chars: 101
+      head: 的首个出租车公司在1907年至1908年间于亚历
+      intake_crossref: '04-runtime/ch32-itemized-review.md #3'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-04
+      page: 18
+      chars: 49
+      head: 金旺丘匚壮6U白QA始WDSdJ5bJbjj3己
+      intake_crossref: '04-runtime/ch32-itemized-review.md #4'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-05
+      page: 22
+      chars: 34
+      head: 图3216好莱坞香烟广告版权信息Courtesy
+      intake_crossref: '04-runtime/ch32-itemized-review.md #5'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-06
+      page: 24
+      chars: 21
+      head: EGYPTIANSTATERAILWAYS
+      intake_crossref: '04-runtime/ch32-itemized-review.md #6'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-07
+      page: 44
+      chars: 130
+      head: 第32章近东及中东地区19001939最重要的项
+      intake_crossref: '04-runtime/ch32-itemized-review.md #7'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-08
+      page: 45
+      chars: 180
+      head: 格1923年罗宾Raban联合另位贝扎雷学校的老
+      intake_crossref: '04-runtime/ch32-itemized-review.md #8'
+      disposition: supplement
+      why: 见第32章转写补遗，保留原转写行号。
+    - id: GAP-ch32-09
+      page: 45
+      chars: 128
+      head: INDUSTRIAL5丿5HTIljTjrZl二
+      intake_crossref: '04-runtime/ch32-itemized-review.md #9'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-10
+      page: 46
+      chars: 76
+      head: 第32章近东及中东地区19001939图3231
+      intake_crossref: '04-runtime/ch32-itemized-review.md #10'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-11
+      page: 48
+      chars: 63
+      head: 第32章近东及中东地区19001939Kym22
+      intake_crossref: '04-runtime/ch32-itemized-review.md #11'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-12
+      page: 54
+      chars: 127
+      head: UTwbipyneGqc4JSjrmm1S4z丁
+      intake_crossref: '04-runtime/ch32-itemized-review.md #12'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-13
+      page: 55
+      chars: 29
+      head: NlPLtlS力5J1p1mWTpsVV2EKn
+      intake_crossref: '04-runtime/ch32-itemized-review.md #13'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-14
+      page: 55
+      chars: 206
+      head: XIpM5amnrvnp3nrrKnTnivmn
+      intake_crossref: '04-runtime/ch32-itemized-review.md #14'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-15
+      page: 56
+      chars: 23
+      head: aHnTinrA3x1口u口口力71nujwy
+      intake_crossref: '04-runtime/ch32-itemized-review.md #15'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-16
+      page: 56
+      chars: 64
+      head: nlsianTinnuNnuinprnauDii
+      intake_crossref: '04-runtime/ch32-itemized-review.md #16'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-17
+      page: 58
+      chars: 19
+      head: 第32章近东及中东地区190A1939
+      intake_crossref: '04-runtime/ch32-itemized-review.md #17'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-18
+      page: 60
+      chars: 58
+      head: 章近东及中东地区19001939卜MMlkLJV
+      intake_crossref: '04-runtime/ch32-itemized-review.md #18'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-19
+      page: 61
+      chars: 87
+      head: 心LH4戶13ab1jfb皿瓜bk息dy昵修3M
+      intake_crossref: '04-runtime/ch32-itemized-review.md #19'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-20
+      page: 61
+      chars: 25
+      head: 眺戸i翁lEkqjguM1cLajwqv富jd0
+      intake_crossref: '04-runtime/ch32-itemized-review.md #20'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-21
+      page: 61
+      chars: 73
+      head: 324132ULjgVu罠j収Jj砲OibF3J
+      intake_crossref: '04-runtime/ch32-itemized-review.md #21'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-22
+      page: 61
+      chars: 105
+      head: Z434口1丄32聞JiUq直Iiia4Gooj
+      intake_crossref: '04-runtime/ch32-itemized-review.md #22'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-23
+      page: 61
+      chars: 126
+      head: 世2U口皿VWwW冲贸q33w拇D樓现窜山53j
+      intake_crossref: '04-runtime/ch32-itemized-review.md #23'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-24
+      page: 61
+      chars: 237
+      head: 3Nj5abMtoVC開IUk仙虐gua吃心冷4
+      intake_crossref: '04-runtime/ch32-itemized-review.md #24'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-25
+      page: 70
+      chars: 233
+      head: 予4jJJfA41iJJJT43Mad戸iJwT
+      intake_crossref: '04-runtime/ch32-itemized-review.md #25'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-26
+      page: 70
+      chars: 89
+      head: AJyMzAAwJtFWjgcJiajjjiMt
+      intake_crossref: '04-runtime/ch32-itemized-review.md #26'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。
+    - id: GAP-ch32-27
+      page: 74
+      chars: 19
+      head: 第32章近东及中东地区190A1939
+      intake_crossref: '04-runtime/ch32-itemized-review.md #27'
+      disposition: keep
+      why: 见第32章逐项复核表。已覆盖、页眉或图版内容。

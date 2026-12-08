@@ -1,0 +1,23 @@
+checked: '2026-12-08'
+records:
+- old_id: bezalel
+  target: bezalel-school-original-ch32
+  disposition: rebuilt_card
+- old_id: lilien
+  target: ephraim-moshe-lilien-ch32
+  disposition: rebuilt_card
+- old_id: thedomeoftherock
+  target: dome-of-the-rock-model-wembley
+  disposition: rebuilt_card
+- old_id: thetabernacle
+  target: tabernacle-model-wembley
+  disposition: rebuilt_card
+- old_id: damascenework
+  target: damascene-metalworking-ch32
+  disposition: rebuilt_card
+- old_id: eskenas
+  target: persian-imperial-bank-banknotes-ch32
+  disposition: rebuilt_card
+- old_id: free-french
+  target: free-french-forces-ch32
+  disposition: rebuilt_card
