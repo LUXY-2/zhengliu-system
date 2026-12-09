@@ -273,3 +273,160 @@ pools:
     items: []
     cleared: 2026-12-01 清空。原在此池的四张（national-museum-of-denmark、three-age-system、levallois-technique、the-transformations-of-man）已补建证据表，行号可判，由
       structure.py 重算归入主题：三张进「石器技术序列」（L75／L81／L83），the-transformations-of-man 进「设计史起点」（L16）。池子保留为空，是为了让「无证据即无归属」这条规则仍有着落点——规则不因当下没有违反者而删除。
+
+  chapter_topics_pending:
+    reason: 新入库卡按证据定位登记；所属小节尚无正式主题，留待主题审查。
+    items:
+    - ku: achimoto-college
+      section: ch33-africa::手工艺学校
+      note: 来源分节已定位，主题待审。
+    - ku: african-arts-and-crafts-schools
+      section: ch33-africa::手工艺学校
+      note: 来源分节已定位，主题待审。
+    - ku: aw-boon-haw
+      section: ch34-asia-india::缅甸
+      note: 来源分节已定位，主题待审。
+    - ku: bantu-world-ch33
+      section: ch33-africa::报纸和杂志
+      note: 来源分节已定位，主题待审。
+    - ku: berhanena-salam
+      section: ch33-africa::脚本和音节
+      note: 来源分节已定位，主题待审。
+    - ku: berlin-conference-ch33
+      section: ch33-africa::简介
+      note: 来源分节已定位，主题待审。
+    - ku: black-byzantium-ch33
+      section: ch33-africa::手工业的实践
+      note: 来源分节已定位，主题待审。
+    - ku: casablanca-school-of-fine-arts
+      section: ch33-africa::法属北非：工艺品和商业
+      note: 来源分节已定位，主题待审。
+    - ku: chen-zhifo-ch35
+      section: ch35-asia-china::出版业和五四运动
+      note: 来源分节已定位，主题待审。
+    - ku: colonial-development-act-1929
+      section: ch33-africa::简介
+      note: 来源分节已定位，主题待审。
+    - ku: compagnie-francaise-afrique-occidentale
+      section: ch33-africa::手工业的实践
+      note: 来源分节已定位，主题待审。
+    - ku: d-g-phalke
+      section: ch34-asia-india::印度的电影海报
+      note: 来源分节已定位，主题待审。
+    - ku: felice-nori-ch33
+      section: ch33-africa::意大利属北非：殖民者和殖民化
+      note: 来源分节已定位，主题待审。
+    - ku: folklore-taiwan-ch36
+      section: ch36-asia-japan::海外的日本人
+      note: 来源分节已定位，主题待审。
+    - ku: fukuhara-shinzo-ch36
+      section: ch36-asia-japan::美术设计的成熟期
+      note: 来源分节已定位，主题待审。
+    - ku: gandhi-ch34
+      section: ch34-asia-india::甘地与“印度土布”的政治
+      note: 来源分节已定位，主题待审。
+    - ku: gold-coast-leader
+      section: ch33-africa::报纸和杂志
+      note: 来源分节已定位，主题待审。
+    - ku: hanseong-sunbo
+      section: ch36-asia-japan::海外的日本人
+      note: 来源分节已定位，主题待审。
+    - ku: hanseong-weekly-ch36
+      section: ch36-asia-japan::海外的日本人
+      note: 来源分节已定位，主题待审。
+    - ku: illanga-lase-natal
+      section: ch33-africa::报纸和杂志
+      note: 来源分节已定位，主题待审。
+    - ku: john-langalibalele-dube
+      section: ch33-africa::704 · 南非
+      note: 来源分节已定位，主题待审。
+    - ku: liangyou-huabao
+      section: ch35-asia-china::期刊杂志
+      note: 来源分节已定位，主题待审。
+    - ku: lotus-film-company
+      section: ch34-asia-india::印度的电影海报
+      note: 来源分节已定位，主题待审。
+    - ku: makerere-college
+      section: ch33-africa::手工艺学校
+      note: 来源分节已定位，主题待审。
+    - ku: margaret-trowell
+      section: ch33-africa::手工艺学校
+      note: 来源分节已定位，主题待审。
+    - ku: menelik-ii-ch33
+      section: ch33-africa::脚本和音节
+      note: 来源分节已定位，主题待审。
+    - ku: miller-hand-press
+      section: ch33-africa::制造业的努力
+      note: 来源分节已定位，主题待审。
+    - ku: mobo-ch36
+      section: ch36-asia-japan::简介
+      note: 来源分节已定位，主题待审。
+    - ku: modern-sketch-ch35
+      section: ch35-asia-china::漫画和讽刺期刊
+      note: 来源分节已定位，主题待审。
+    - ku: modern-sketch-first-cover
+      section: ch35-asia-china::漫画和讽刺期刊
+      note: 来源分节已定位，主题待审。
+    - ku: moga-ch36
+      section: ch36-asia-japan::简介
+      note: 来源分节已定位，主题待审。
+    - ku: negro-factories-corporation
+      section: ch33-africa::制造业的努力
+      note: 来源分节已定位，主题待审。
+    - ku: negro-world-ch33
+      section: ch33-africa::制造业的努力
+      note: 来源分节已定位，主题待审。
+    - ku: ohlange-institute
+      section: ch33-africa::704 · 南非
+      note: 来源分节已定位，主题待审。
+    - ku: peripheral-capitalism-ch33
+      section: ch33-africa::简介
+      note: 来源分节已定位，主题待审。
+    - ku: pinet-laprade-school
+      section: ch33-africa::手工艺学校
+      note: 来源分节已定位，主题待审。
+    - ku: raja-harishchandra
+      section: ch34-asia-india::印度的电影海报
+      note: 来源分节已定位，主题待审。
+    - ku: shiseido-ch36
+      section: ch36-asia-japan::美术设计的成熟期
+      note: 来源分节已定位，主题待审。
+    - ku: shiseido-monthly
+      section: ch36-asia-japan::美术设计的成熟期
+      note: 来源分节已定位，主题待审。
+    - ku: siamese-kingdom-exhibition
+      section: ch35-asia-china::手工艺与经济
+      note: 来源分节已定位，主题待审。
+    - ku: societe-commerciale-ouest-africain
+      section: ch33-africa::手工业的实践
+      note: 来源分节已定位，主题待审。
+    - ku: swadeshi-movement-ch34
+      section: ch34-asia-india::抵制英国货运动
+      note: 来源分节已定位，主题待审。
+    - ku: tabliers-roadside-stalls-ch33
+      section: ch33-africa::手工业的实践
+      note: 来源分节已定位，主题待审。
+    - ku: tao-yuanqing
+      section: ch35-asia-china::出版业和五四运动
+      note: 来源分节已定位，主题待审。
+    - ku: tripoli-trade-fair
+      section: ch33-africa::意大利属北非：殖民者和殖民化
+      note: 来源分节已定位，主题待审。
+    - ku: tuan-goucheng-ch35
+      section: ch35-asia-china::出版业和五四运动
+      note: 来源分节已定位，主题待审。
+    - ku: united-africa-company-ch33
+      section: ch33-africa::手工业的实践
+      note: 来源分节已定位，主题待审。
+    - ku: visit-morocco-poster-ch33
+      section: ch33-africa::旅游图形
+      note: 来源分节已定位，主题待审。
+    - ku: west-african-pilot-ch33
+      section: ch33-africa::报纸和杂志
+      note: 来源分节已定位，主题待审。
+    - ku: workers-herald-ch33
+      section: ch33-africa::报纸和杂志
+      note: 来源分节已定位，主题待审。
+    - ku: yanagi-soetsu-ch36
+      section: ch36-asia-japan::民间艺术和新兴民间艺术
+      note: 来源分节已定位，主题待审。

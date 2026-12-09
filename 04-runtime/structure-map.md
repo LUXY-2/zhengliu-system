@@ -1,6 +1,6 @@
 # 结构层现状（脚本生成，勿手改）
 
-- 生成：2026-12-08　状态：**provisional**　来源：`02-sources/ch01-prehistory/ch01-prehistory.md`、`02-sources/ch02-early-civilizations/ch02-early-civilizations.md`、`02-sources/ch03-classical-byzantine/ch03-classical-byzantine.md`、`02-sources/ch05-asia-africa-americas/ch05-asia-africa-americas.md`、`02-sources/ch04-medieval-islam/ch04-medieval-islam.md`、`02-sources/ch06-renaissance-ottoman/ch06-renaissance-ottoman.md`、`02-sources/ch07-cultural-encounters/ch07-cultural-encounters.md`、`02-sources/ch08-industrial-revolution/ch08-industrial-revolution.md`、`02-sources/ch09-exhibition-britain/ch09-exhibition-britain.md`、`02-sources/ch10-arts-and-crafts/ch10-arts-and-crafts.md`、`02-sources/ch11-exhibition-elsewhere/ch11-exhibition-elsewhere.md`、`02-sources/ch12-art-nouveau/ch12-art-nouveau.md`、`02-sources/ch13-usa/ch13-usa.md`、`02-sources/ch14-canada-australia-nz/ch14-canada-australia-nz.md`、`02-sources/ch15-other-regions/ch15-other-regions.md`、`02-sources/ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md`、`02-sources/ch17-modern-design-west/ch17-modern-design-west.md`、`02-sources/ch18-avant-garde/ch18-avant-garde.md`、`02-sources/ch19-first-world-war/ch19-first-world-war.md`、`02-sources/ch20-soviet-union/ch20-soviet-union.md`、`02-sources/ch21-weimar-germany/ch21-weimar-germany.md`、`02-sources/ch22-france/ch22-france.md`、`02-sources/ch23-britain/ch23-britain.md`、`02-sources/ch24-western-southern-europe/ch24-western-southern-europe.md`、`02-sources/ch25-central-eastern-europe/ch25-central-eastern-europe.md`、`02-sources/ch26-scandinavia/ch26-scandinavia.md`、`02-sources/ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md`、`02-sources/ch28-usa/ch28-usa.md`、`02-sources/ch29-latin-america-north/ch29-latin-america-north.md`、`02-sources/ch30-latin-america-south/ch30-latin-america-south.md`、`02-sources/ch31-commonwealth/ch31-commonwealth.md`、`02-sources/ch32-near-middle-east/ch32-near-middle-east.md`、`02-sources/ch33-africa/ch33-africa.md`、`02-sources/ch34-asia-india/ch34-asia-india.md`、`02-sources/ch35-asia-china/ch35-asia-china.md`、`02-sources/ch36-asia-japan/ch36-asia-japan.md`
+- 生成：2026-12-09　状态：**provisional**　来源：`02-sources/ch01-prehistory/ch01-prehistory.md`、`02-sources/ch02-early-civilizations/ch02-early-civilizations.md`、`02-sources/ch03-classical-byzantine/ch03-classical-byzantine.md`、`02-sources/ch05-asia-africa-americas/ch05-asia-africa-americas.md`、`02-sources/ch04-medieval-islam/ch04-medieval-islam.md`、`02-sources/ch06-renaissance-ottoman/ch06-renaissance-ottoman.md`、`02-sources/ch07-cultural-encounters/ch07-cultural-encounters.md`、`02-sources/ch08-industrial-revolution/ch08-industrial-revolution.md`、`02-sources/ch09-exhibition-britain/ch09-exhibition-britain.md`、`02-sources/ch10-arts-and-crafts/ch10-arts-and-crafts.md`、`02-sources/ch11-exhibition-elsewhere/ch11-exhibition-elsewhere.md`、`02-sources/ch12-art-nouveau/ch12-art-nouveau.md`、`02-sources/ch13-usa/ch13-usa.md`、`02-sources/ch14-canada-australia-nz/ch14-canada-australia-nz.md`、`02-sources/ch15-other-regions/ch15-other-regions.md`、`02-sources/ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md`、`02-sources/ch17-modern-design-west/ch17-modern-design-west.md`、`02-sources/ch18-avant-garde/ch18-avant-garde.md`、`02-sources/ch19-first-world-war/ch19-first-world-war.md`、`02-sources/ch20-soviet-union/ch20-soviet-union.md`、`02-sources/ch21-weimar-germany/ch21-weimar-germany.md`、`02-sources/ch22-france/ch22-france.md`、`02-sources/ch23-britain/ch23-britain.md`、`02-sources/ch24-western-southern-europe/ch24-western-southern-europe.md`、`02-sources/ch25-central-eastern-europe/ch25-central-eastern-europe.md`、`02-sources/ch26-scandinavia/ch26-scandinavia.md`、`02-sources/ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md`、`02-sources/ch28-usa/ch28-usa.md`、`02-sources/ch29-latin-america-north/ch29-latin-america-north.md`、`02-sources/ch30-latin-america-south/ch30-latin-america-south.md`、`02-sources/ch31-commonwealth/ch31-commonwealth.md`、`02-sources/ch32-near-middle-east/ch32-near-middle-east.md`、`02-sources/ch33-africa/ch33-africa.md`、`02-sources/ch34-asia-india/ch34-asia-india.md`、`02-sources/ch35-asia-china/ch35-asia-china.md`、`02-sources/ch36-asia-japan/ch36-asia-japan.md`
 - 生成器：`scripts/structure.py`　契约：`01-domain/structure-policy.yml`
 
 归属依据是**证据行号落在原文哪一节**，属编目推断，不是语义涌现。改法见契约 §1。
@@ -446,16 +446,16 @@
 | `ch32-11` | 旅游宣传如何将建筑和地方文化转化为可识别的图像？ | 3 | ch32-near-middle-east::旅游业推广 |
 | `ch32-12` | 伊拉克的河流交通与地方生产怎样影响舟船设计？ | 5 | ch32-near-middle-east::伊拉克 |
 | `ch32-13` | 外约旦的政治中心与服饰工艺如何呈现地方身份？ | 6 | ch32-near-middle-east::外约旦 |
-| `ch32-14` | 贝扎雷工艺美术学校如何借专业分工组织工艺生产？ | 20 | ch32-near-middle-east::贝扎雷工艺美术学校的起源 |
+| `ch32-14` | 贝扎雷工艺美术学校如何借专业分工组织工艺生产？ | 23 | ch32-near-middle-east::贝扎雷工艺美术学校的起源 |
 | `ch32-15` | 英国托管下的巴勒斯坦如何借公共建筑呈现治理形象？ | 2 | ch32-near-middle-east::英国控制下的巴勒斯坦 |
-| `ch32-16` | 英国托管时期的展览与工艺教育怎样改变阿拉伯手工艺的生产与展示？ | 24 | ch32-near-middle-east::英国的管理和阿拉伯的手工艺 |
+| `ch32-16` | 英国托管时期的展览与工艺教育怎样改变阿拉伯手工艺的生产与展示？ | 26 | ch32-near-middle-east::英国的管理和阿拉伯的手工艺 |
 | `ch32-17` | 工业政策与展会如何为巴勒斯坦本地产品创造市场？ | 37 | ch32-near-middle-east::奥斯曼时期至20世纪30年代期间的工业 |
 | `ch32-18` | 阿拉伯语报刊怎样依托巴勒斯坦的城市网络发展？ | 9 | ch32-near-middle-east::阿拉伯的印刷文化 |
 | `ch32-19` | 犹太复国主义图形如何借艺术家与视觉符号传达政治诉求？ | 13 | ch32-near-middle-east::犹太复国主义图形 |
 | `ch32-20` | 特拉维夫的商品品牌和广告工作室如何塑造商业图形语言？ | 34 | ch32-near-middle-east::特拉维夫的商业图形设计 |
 | `ch32-21` | 特拉维夫的电影放映与宣传海报如何彼此配合？ | 15 | ch32-near-middle-east::特拉维夫市的电影海报 |
 | `ch32-22` | 希伯来印刷的字体设计如何回应不同读者和排印需求？ | 28 | ch32-near-middle-east::希伯来印刷术 |
-| `ch32-23` | 托管安排与主权变动如何改变叙利亚和黎巴嫩的制度背景？ | 3 | ch32-near-middle-east::奥斯曼人和法国人统治下的叙利亚和黎巴嫩 |
+| `ch32-23` | 托管安排与主权变动如何改变叙利亚和黎巴嫩的制度背景？ | 4 | ch32-near-middle-east::奥斯曼人和法国人统治下的叙利亚和黎巴嫩 |
 | `ch32-24` | 史家如何解释叙利亚和黎巴嫩的手工业与工业之间的联系？ | 4 | ch32-near-middle-east::手工艺和工业 |
 | `ch32-25` | 奥斯曼时期的印刷机构和报刊如何形成地区出版网络？ | 8 | ch32-near-middle-east::奥斯曼时期 |
 | `ch32-26` | 托管时期叙利亚和黎巴嫩的出版物如何呈现新的公共议题？ | 10 | ch32-near-middle-east::托管时期 |
@@ -463,7 +463,7 @@
 | `ch32-28` | 卡加时期的宫廷、议会与工艺机构如何参与波斯的制度变革？ | 7 | ch32-near-middle-east::波斯（1935年以后称为伊朗） |
 | `ch32-29` | 早期工业化中，艺术教育如何适应伊朗的新生产需求？ | 5 | ch32-near-middle-east::早期的工业化尝试 |
 | `ch32-30` | 伊朗的新工业政策如何通过铁路与航空项目引入技术？ | 9 | ch32-near-middle-east::新工业政策 |
-| `ch32-31` | 卡加时期的印刷品和商品如何呈现传统与外来技术的结合？ | 9 | ch32-near-middle-east::卡加王朝（Qajar） |
+| `ch32-31` | 卡加时期的印刷品和商品如何呈现传统与外来技术的结合？ | 10 | ch32-near-middle-east::卡加王朝（Qajar） |
 | `ch32-32` | 礼萨·帕列维时期的报刊如何传播伊朗现代化议题？ | 8 | ch32-near-middle-east::礼萨·帕列维（Reza Shah Pahlavi）政权 |
 | `chapter-bibliography` | 这一章站在哪些通史与艺术通史著作上？ | 4 | ch01-prehistory::文献综述 |
 | `design-history-origins` | 设计史的起点为什么被推到史前？ | 7 | ch01-prehistory::简介 |
@@ -1288,9 +1288,9 @@
 | ch32-near-middle-east::伊拉克 | L320–L344 | 5 |
 | ch32-near-middle-east::外约旦 | L345–L352 | 6 |
 | ch32-near-middle-east::巴勒斯坦 | L353–L358 | 0 |
-| ch32-near-middle-east::贝扎雷工艺美术学校的起源 | L359–L398 | 20 |
+| ch32-near-middle-east::贝扎雷工艺美术学校的起源 | L359–L398 | 23 |
 | ch32-near-middle-east::英国控制下的巴勒斯坦 | L399–L408 | 2 |
-| ch32-near-middle-east::英国的管理和阿拉伯的手工艺 | L409–L458 | 24 |
+| ch32-near-middle-east::英国的管理和阿拉伯的手工艺 | L409–L458 | 26 |
 | ch32-near-middle-east::第一次世界大战后的贝扎雷学校 | L459–L468 | 0 |
 | ch32-near-middle-east::奥斯曼时期至20世纪30年代期间的工业 | L469–L561 | 37 |
 | ch32-near-middle-east::图形设计 | L562–L567 | 1 |
@@ -1299,7 +1299,7 @@
 | ch32-near-middle-east::特拉维夫的商业图形设计 | L667–L745 | 34 |
 | ch32-near-middle-east::特拉维夫市的电影海报 | L746–L772 | 15 |
 | ch32-near-middle-east::希伯来印刷术 | L773–L823 | 28 |
-| ch32-near-middle-east::奥斯曼人和法国人统治下的叙利亚和黎巴嫩 | L824–L833 | 3 |
+| ch32-near-middle-east::奥斯曼人和法国人统治下的叙利亚和黎巴嫩 | L824–L833 | 4 |
 | ch32-near-middle-east::原始工业化和基础设施 | L834–L841 | 1 |
 | ch32-near-middle-east::手工艺和工业 | L842–L853 | 4 |
 | ch32-near-middle-east::印刷、出版和广告 | L854–L855 | 0 |
@@ -1311,7 +1311,7 @@
 | ch32-near-middle-east::早期的工业化尝试 | L968–L981 | 5 |
 | ch32-near-middle-east::新工业政策 | L982–L1011 | 9 |
 | ch32-near-middle-east::印刷、出版和广告 | L1012–L1013 | 0 |
-| ch32-near-middle-east::卡加王朝（Qajar） | L1014–L1047 | 9 |
+| ch32-near-middle-east::卡加王朝（Qajar） | L1014–L1047 | 10 |
 | ch32-near-middle-east::礼萨·帕列维（Reza Shah Pahlavi）政权 | L1048–L1176 | 8 |
 | ch32-near-middle-east::参考文献 | L1177–L1178 | 0 |
 | ch32-near-middle-east::文献综述 | L1179–L1192 | 0 |
@@ -1325,18 +1325,18 @@
 | ch32-near-middle-east::叙利亚和黎巴嫩 | L1581–L1605 | 0 |
 | ch32-near-middle-east::著作章节 | L1606–L1635 | 0 |
 | ch32-near-middle-east::文章 | L1636–L1709 | 0 |
-| ch33-africa::简介 | L6–L35 | 0 |
+| ch33-africa::简介 | L6–L35 | 3 |
 | ch33-africa::东非与西非：从手工业到制造业 | L36–L37 | 0 |
-| ch33-africa::手工业的实践 | L38–L90 | 0 |
-| ch33-africa::手工艺学校 | L91–L120 | 0 |
-| ch33-africa::制造业的努力 | L121–L154 | 0 |
-| ch33-africa::法属北非：工艺品和商业 | L155–L190 | 0 |
-| ch33-africa::意大利属北非：殖民者和殖民化 | L191–L241 | 0 |
-| ch33-africa::704 · 南非 | L242–L304 | 0 |
-| ch33-africa::脚本和音节 | L305–L340 | 0 |
-| ch33-africa::报纸和杂志 | L341–L370 | 0 |
+| ch33-africa::手工业的实践 | L38–L90 | 5 |
+| ch33-africa::手工艺学校 | L91–L120 | 5 |
+| ch33-africa::制造业的努力 | L121–L154 | 3 |
+| ch33-africa::法属北非：工艺品和商业 | L155–L190 | 1 |
+| ch33-africa::意大利属北非：殖民者和殖民化 | L191–L241 | 2 |
+| ch33-africa::704 · 南非 | L242–L304 | 2 |
+| ch33-africa::脚本和音节 | L305–L340 | 2 |
+| ch33-africa::报纸和杂志 | L341–L370 | 5 |
 | ch33-africa::广告、标志和包装 | L371–L386 | 0 |
-| ch33-africa::旅游图形 | L387–L444 | 0 |
+| ch33-africa::旅游图形 | L387–L444 | 1 |
 | ch33-africa::欧洲广告中的非洲人形象 | L445–L466 | 0 |
 | ch33-africa::参考文献 | L467–L468 | 0 |
 | ch33-africa::文献综述 | L469–L484 | 0 |
@@ -1352,17 +1352,17 @@
 | ch34-asia-india::简介 | L7–L14 | 0 |
 | ch34-asia-india::印度 | L15–L16 | 0 |
 | ch34-asia-india::手工业角色 | L17–L38 | 0 |
-| ch34-asia-india::抵制英国货运动 | L39–L54 | 0 |
+| ch34-asia-india::抵制英国货运动 | L39–L54 | 1 |
 | ch34-asia-india::东方学专家和手工浪漫主义 | L55–L72 | 0 |
 | ch34-asia-india::国外设计师和印度消费者 | L73–L96 | 0 |
-| ch34-asia-india::甘地与“印度土布”的政治 | L97–L120 | 0 |
+| ch34-asia-india::甘地与“印度土布”的政治 | L97–L120 | 1 |
 | ch34-asia-india::工业化：英国政策 | L121–L144 | 0 |
 | ch34-asia-india::工业化：印度的回应 | L145–L168 | 0 |
 | ch34-asia-india::版式、印刷以及广告 | L169–L178 | 0 |
 | ch34-asia-india::广告 | L179–L188 | 0 |
 | ch34-asia-india::এ, এচ, জহরের অভিবাদন সহ প্রীতি উপহার। | L189–L247 | 0 |
-| ch34-asia-india::印度的电影海报 | L248–L268 | 0 |
-| ch34-asia-india::缅甸 | L269–L281 | 0 |
+| ch34-asia-india::印度的电影海报 | L248–L268 | 3 |
+| ch34-asia-india::缅甸 | L269–L281 | 1 |
 | ch34-asia-india::其他地区 | L282–L297 | 0 |
 | ch34-asia-india::参考书目 | L298–L299 | 0 |
 | ch34-asia-india::文献综述 | L300–L311 | 0 |
@@ -1378,13 +1378,13 @@
 | ch35-asia-china::国货运动 | L113–L135 | 0 |
 | ch35-asia-china::广告 | L136–L212 | 0 |
 | ch35-asia-china::出版业 | L213–L216 | 0 |
-| ch35-asia-china::期刊杂志 | L217–L251 | 0 |
-| ch35-asia-china::出版业和五四运动 | L252–L288 | 0 |
+| ch35-asia-china::期刊杂志 | L217–L251 | 1 |
+| ch35-asia-china::出版业和五四运动 | L252–L288 | 3 |
 | ch35-asia-china::版式与字体 | L289–L294 | 0 |
-| ch35-asia-china::漫画和讽刺期刊 | L295–L315 | 0 |
+| ch35-asia-china::漫画和讽刺期刊 | L295–L315 | 2 |
 | ch35-asia-china::新兴版画运动和宣传画 | L316–L327 | 0 |
 | ch35-asia-china::暹罗 | L328–L329 | 0 |
-| ch35-asia-china::手工艺与经济 | L330–L355 | 0 |
+| ch35-asia-china::手工艺与经济 | L330–L355 | 1 |
 | ch35-asia-china::平面设计 | L356–L369 | 0 |
 | ch35-asia-china::参考书目 | L370–L371 | 0 |
 | ch35-asia-china::文献综述 | L372–L385 | 0 |
@@ -1395,23 +1395,23 @@
 | ch35-asia-china::摘录 | L650–L661 | 0 |
 | ch35-asia-china::论文 | L662–L669 | 0 |
 | ch35-asia-china::网络资料 | L670–L672 | 0 |
-| ch36-asia-japan::简介 | L5–L18 | 0 |
+| ch36-asia-japan::简介 | L5–L18 | 2 |
 | ch36-asia-japan::发展设计的策略 | L19–L28 | 0 |
 | ch36-asia-japan::法国的影响 | L29–L40 | 0 |
 | ch36-asia-japan::工业合理化运动 | L41–L91 | 0 |
 | ch36-asia-japan::生活方式改革和西式产品 | L92–L121 | 0 |
-| ch36-asia-japan::民间艺术和新兴民间艺术 | L122–L137 | 0 |
+| ch36-asia-japan::民间艺术和新兴民间艺术 | L122–L137 | 1 |
 | ch36-asia-japan::重工业和交通 | L138–L193 | 0 |
 | ch36-asia-japan::平面设计 | L194–L211 | 0 |
 | ch36-asia-japan::平面设计的诞生 | L212–L239 | 0 |
 | ch36-asia-japan::愛して頂載 ピックダ-民謠曲I | L240–L252 | 0 |
 | ch36-asia-japan::美人画海报 | L253–L291 | 0 |
-| ch36-asia-japan::美术设计的成熟期 | L292–L345 | 0 |
+| ch36-asia-japan::美术设计的成熟期 | L292–L345 | 3 |
 | ch36-asia-japan::前卫和无产阶级美术 | L346–L353 | 0 |
 | ch36-asia-japan::maVo | L354–L381 | 0 |
 | ch36-asia-japan::广告和出版物中的摄影 | L382–L414 | 0 |
 | ch36-asia-japan::島津又ネキノ新作品展覧會 5月56日於札幌駅前ブランドホテル2階大宴會場 | L415–L439 | 0 |
-| ch36-asia-japan::海外的日本人 | L440–L551 | 0 |
+| ch36-asia-japan::海外的日本人 | L440–L551 | 3 |
 | ch36-asia-japan::参考文献 | L552–L553 | 0 |
 | ch36-asia-japan::文献综述 | L554–L569 | 0 |
 | ch36-asia-japan::著作 | L570–L855 | 0 |
@@ -1423,15 +1423,27 @@
 ## 未归属主题（理由逐条记在 _pending.yml）
 
 - `a-rakes-progress`（浪子回头）
+- `achimoto-college`（阿奇莫塔学院）
 - `adrian-allinson`（艾德里安·阿林森）
+- `african-arts-and-crafts-schools`（非洲艺术与手工艺：在学校的发展）
 - `algonquin`（阿尔冈昆）
 - `alois-senefelder`（阿罗斯·塞尼菲尔德）
 - `artemis-yagou`（阿特密斯·雅格）
 - `arthur-lasenby-liberty`（亚瑟·莱森比·利伯提）
+- `aw-boon-haw`（胡文虎）
+- `bantu-world-ch33`（班图世界）
 - `beggarstaff-brothers`（巴格斯大夫·布拉泽斯）
+- `berhanena-salam`（摄政王出版社）
+- `berlin-conference-ch33`（柏林会议）
+- `black-byzantium-ch33`（黑色拜占庭）
+- `casablanca-school-of-fine-arts`（卡萨布兰卡美术学院）
 - `charles-pears`（查尔斯·皮尔斯）
+- `chen-zhifo-ch35`（陈之佛）
+- `colonial-development-act-1929`（殖民地发展法案）
+- `compagnie-francaise-afrique-occidentale`（法国西非公司）
 - `complementary-economy`（互补经济）
 - `cracow`（克拉科夫）
+- `d-g-phalke`（D.G.帕克）
 - `e-barnard-lintott`（巴纳德·林托特）
 - `edgar-ainsworth`（埃德加·安斯沃思）
 - `empire-marketing-board`（帝国营销管理局）
@@ -1439,43 +1451,82 @@
 - `f-c-herrick`（F. C.赫里克）
 - `fad`（装饰艺术推广协会）
 - `fat-face`（圆润粗黑体）
+- `felice-nori-ch33`（菲利斯·诺里）
+- `folklore-taiwan-ch36`（民俗台湾）
 - `frank-newbould`（弗兰克·纽伯德）
 - `fred-taylor`（胡瑞德·泰勒）
+- `fukuhara-shinzo-ch36`（福原信三）
+- `gandhi-ch34`（甘地）
 - `general-history-of-quadrupeds`（四足动物通史）
 - `gerald-spencer-pryse`（杰拉尔德·普赖斯）
 - `giambattista-bodoni`（贾巴蒂斯塔·博多尼）
+- `gold-coast-leader`（黄金海岸领袖）
 - `grammar-of-ornament`（装饰法则）
 - `grotesques`（畸形字体）
+- `hanseong-sunbo`（汉城新闻报）
+- `hanseong-weekly-ch36`（汉城周刊）
 - `historia-general-nueva-espana`（新西班牙风物通志）
 - `history-of-british-birds`（英国鸟类史）
+- `illanga-lase-natal`（本命太阳）
 - `illustrazione-italiana`（意大利图画）
 - `iznik`（伊兹尼克）
 - `james-pryde`（詹姆斯·普瑞德）
 - `jan-toorop`（扬·托岁普）
 - `john-grierson`（约翰·格里尔逊）
+- `john-langalibalele-dube`（约翰·杜比）
 - `jose-batlle-y-ordonez`（何塞·巴特列·奥多涅斯）
 - `jozef-pilsudski`（约瑟夫·毕苏斯基）
 - `jugendstil`（青年风格）
 - `kenneth-shoesmith`（肯尼思·休史密斯）
+- `liangyou-huabao`（良友画报）
+- `lotus-film-company`（莲花电影公司）
 - `macdonald-gill`（唐纳德·吉尔）
+- `makerere-college`（马凯雷雷学院）
+- `margaret-trowell`（玛格丽特·特罗韦尔）
+- `menelik-ii-ch33`（莫纳利克二世）
+- `miller-hand-press`（米勒手动压油机）
+- `mobo-ch36`（现代男孩）
+- `modern-sketch-ch35`（时代漫画）
+- `modern-sketch-first-cover`（《时代漫画》创刊号封面）
+- `moga-ch36`（现代女孩）
+- `negro-factories-corporation`（黑人制造公司）
+- `negro-world-ch33`（黑人世界）
 - `nueva-coronica-buen-gobierno`（新历史与好政府）
+- `ohlange-institute`（欧兰芝研究所）
 - `otto-eckmann`（奥托·艾克曼）
+- `peripheral-capitalism-ch33`（外围资本主义）
 - `peter-behrens`（皮特·伯恩斯）
 - `philiki-etaireia`（友谊社）
 - `philips`（飞利浦）
+- `pinet-laprade-school`（皮内特-拉普拉特学校）
+- `raja-harishchandra`（哈里什昌德拉国王）
 - `red-vienna`（红色维也纳）
 - `sevres`（塞佛尔）
+- `shiseido-ch36`（资生堂）
+- `shiseido-monthly`（资生堂月刊）
+- `siamese-kingdom-exhibition`（1925年暹罗王国展览会）
 - `single-handle-plow`（单把犁）
 - `small-seal`（小篆）
+- `societe-commerciale-ouest-africain`（西非贸易公司）
 - `stephen-tallents`（史蒂芬·塔伦茨）
+- `swadeshi-movement-ch34`（抵制英国货运动）
+- `tabliers-roadside-stalls-ch33`（围裙（路边摊））
+- `tao-yuanqing`（陶元庆）
 - `thehejazrailway`（汉志铁路项目）
 - `thomas-bewick`（托马斯·比威克）
 - `tlingit`（特林吉特）
+- `tripoli-trade-fair`（的黎波里贸易展览会）
+- `tuan-goucheng-ch35`（图案过程）
 - `tuscan`（托斯卡纳体）
+- `united-africa-company-ch33`（非洲联合公司）
 - `ver-sacrum`（圣春）
+- `visit-morocco-poster-ch33`（访问摩洛哥）
+- `west-african-pilot-ch33`（西非飞行员）
 - `white-line`（白线）
 - `william-crawford`（威廉·克洛福德）
 - `william-nicholson`（威廉·尼科尔森）
+- `workers-herald-ch33`（工人先驱）
 - `writing-system`（书写系统）
+- `yanagi-soetsu-ch36`（柳宗悦）
 - `yiddish`（意第绪语）
 - `zaojun-calendar`（灶君月份牌）

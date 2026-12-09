@@ -10,7 +10,7 @@
 #   matched_by  对象名怎么对上卡的：title / name_en / name_original / override / none
 #               none 且 verdict=admit → 就是待建的那批
 meta:
-  generated_at: '2026-12-08'
+  generated_at: '2026-12-09'
   source:
   - 03-knowledge/intake/ch01.cases.jsonl
   - 03-knowledge/intake/ch02.cases.jsonl
@@ -35,8 +35,8 @@ meta:
     gap: 57
     admit_with_card: 685
     admit_without_card: 0
-  cards_on_disk: 6462
-  cards_with_evidence: 728
+  cards_on_disk: 6903
+  cards_with_evidence: 737
   duplicate_matches: {}
   orphan_cards:
   - 2-3-2v
@@ -73,6 +73,7 @@ meta:
   - aaron-douglas
   - ab-aerotransport
   - ab-svenska-mobelfabrikerna
+  - abayas
   - abbott-laboratories
   - abc-magazine
   - abcfm
@@ -92,6 +93,7 @@ meta:
   - academy-of-fine-arts-chile
   - acceptera
   - achille-mauzan
+  - achimoto-college
   - acier
   - acme-dalmonte
   - acta-studio
@@ -116,6 +118,7 @@ meta:
   - adrian-baraniecki
   - adrianfeint
   - adriano-olivetti
+  - adrianolanzoni
   - advertect
   - advertising-arts
   - advertising-constructors
@@ -125,6 +128,7 @@ meta:
   - aeroceramics
   - aerocycle
   - aeropittura
+  - african-arts-and-crafts-schools
   - aga-company
   - aga-cooker
   - agence-de-publicite-pour-la-paix
@@ -142,6 +146,7 @@ meta:
   - agustin-loera-y-chavez
   - agustin-pedro-justo
   - ah-tableware
+  - ahmad-shah
   - ahmcdonaldco
   - ahora-venezuela
   - ahreed
@@ -157,16 +162,24 @@ meta:
   - airstream-clipper
   - airzone
   - aixafem-el-feixisme
+  - akkawi
   - akke-kumlien
   - akradradiocorporation
   - akseli-gallen-kallela
   - akzidenz-grotesk
   - al-buffet-della-stazione
   - al-colombo
+  - al-inquilab
+  - al-misr-newspaper
+  - al-muqtataf
+  - al-nafir
   - al-waqai-al-misriyyah
+  - al-watan-iran
+  - ala-iran
   - ala-littoria
   - alabama-ship
   - alain-locke
+  - alazharuniversity
   - albert-de-dion
   - albert-gardner-dean
   - albert-gleizes
@@ -192,6 +205,7 @@ meta:
   - album-de-las-glorias-de-chile
   - album-mexicano
   - alcoa
+  - aldabburyusufmukarzal1923
   - aldo-magnelli
   - aleardo-terzi
   - alejandro-alfonzo-larrain
@@ -222,9 +236,11 @@ meta:
   - alexander-liberman
   - alexander-naumov
   - alexander-rodchenko
+  - alexander-saroukhan
   - alexander-tairov
   - alexander-vesnin
   - alexander-wilson-drake
+  - alexanderezer
   - alexandr-blok
   - alexandra-ekster
   - alexandre-horowitz
@@ -253,7 +269,10 @@ meta:
   - alfredo-mario-ferreiro
   - alfredo-zalce
   - alfredo-zayas
+  - alhilalthecrescent
   - alix-bryde
+  - aliyusuf
+  - alkashkulscrapbook
   - all-quiet-on-the-western-front
   - all-union-agricultural-exhibition
   - all-union-polygraphic-exhibition
@@ -263,15 +282,20 @@ meta:
   - alliedmotorinterests
   - alma-buscher
   - almada-negreiros
+  - almusawartheillustrated
   - alois-carigiet
   - alpargatas-sa
   - alpine-architecture
+  - alquds
+  - alsayyad1943
+  - altabii
   - altar-book
   - alva-myrdal
   - alvar-aalto
   - alvaro-medina
   - alvaro-obregon
   - alvin-lustig
+  - alwataniyya
   - am-cassandre
   - amalgamatedbrick
   - amazing-stories
@@ -299,7 +323,9 @@ meta:
   - americanbaldwinlocomotiveworks
   - americanbuickcompany
   - americangmmanagement
+  - amiayalon
   - amir-kabir
+  - amman
   - amnesty-for-political-prisoners
   - amo-factory
   - amoco
@@ -344,9 +370,11 @@ meta:
   - anglepoise
   - anglepoise-lamp
   - anglo-american-magazine
+  - angloiranianrailroad
   - angusandrobertson
   - anita-malfatti
   - anka-krizmanic
+  - ankaraconstruit
   - ann-lee
   - ann-swainson
   - anna-lesznai
@@ -399,6 +427,7 @@ meta:
   - antonio-valente
   - antonio-vanegas-arroyo
   - antonio-zamora
+  - antunalgamayyil
   - antykwa-poltawskiego
   - anuncios-keseven
   - anzac
@@ -419,6 +448,7 @@ meta:
   - arena-magazine
   - argentine-socialist-party
   - ari-verbeek
+  - ariehelhanani
   - ariel-editora
   - arkitekten
   - armand-albert-rateau
@@ -432,6 +462,7 @@ meta:
   - armas-lindgren
   - armchair-41
   - armchair-51
+  - armenians
   - armory-show
   - arne-korsmo
   - arnold-bocklin
@@ -489,6 +520,8 @@ meta:
   - arzberg
   - asa-packer
   - asher-b-durand
+  - ashkenazic
+  - ashkenazistyle
   - ashley-havinden
   - ashley-script
   - asko
@@ -501,12 +534,14 @@ meta:
   - aston-martin
   - astor
   - atanasio-soldati
+  - ataturk
   - atelier-fulgura
   - atelier-fur-kunstlerische-reklame
   - atelier-fur-reklame-grafik
   - atelier-martine
   - atelier-three
   - ateliers-modernes
+  - atelierskalfa
   - atenodoro-perez-y-soto
   - athabasca-ship
   - athelia
@@ -514,10 +549,12 @@ meta:
   - attilio-rossi
   - aubette
   - aubreybeardsley
+  - aubreybeardsley-ch32
   - auburn-automobile-company
   - auckland-gazette
   - aucklanduniversity
   - audac
+  - audaxe
   - audi
   - august-cernigoj
   - august-horch
@@ -555,24 +592,33 @@ meta:
   - autogire
   - autophon
   - avant-garde
+  - avigdor-hameiri
   - aviogram
   - avion
+  - aw-boon-haw
   - axel-salto
   - axel-wenner-gren
+  - ayalahdoe
+  - aydabir
   - aymar-embury
   - azatl
   - aztec-palace
   - b-and-g-goetschel
   - b-frank-palmer
   - b-kuppenheimer-and-company
+  - baalsamin
   - baba-housing-estate
   - babel-chile
   - bacardi
   - baco-wine
+  - baghlah
+  - bahidjahafez
+  - bahrain
   - bain-company
   - bakelite
   - bakemans
   - baldwin-locomotive
+  - balian
   - ballad-of-reading-gaol
   - ballarat-punch
   - baltars
@@ -591,6 +637,7 @@ meta:
   - bangkok-recorder
   - banjo
   - bank-of-australasia
+  - bantu-world-ch33
   - banzuke
   - bar-chicote
   - barbara-brukalska
@@ -602,6 +649,7 @@ meta:
   - barricada-chile
   - bart-de-ligt-house
   - bart-van-der-leck
+  - baruch
   - basantak
   - basil-blackwell
   - bassett-gray
@@ -631,8 +679,10 @@ meta:
   - beau-geste
   - beauty-the-new-business-tool
   - bed-in-a-car
+  - bedouins
   - bedrich-feuerstein
   - beggarstaff-brothers
+  - beirut
   - bela-cikos-sesia
   - bela-kun
   - bela-uitz
@@ -658,6 +708,8 @@ meta:
   - bent-knee
   - bentley
   - benz-patent-motorwagen
+  - berhanena-salam
+  - berlin-conference-ch33
   - berliner-illustrirte-zeitung
   - berlings
   - bernard-hall
@@ -683,6 +735,8 @@ meta:
   - betty-thatcher
   - beulah-louise-henry
   - bewe
+  - bezalel-ben-uri
+  - bezalel-school-original-ch32
   - bhai-ram-singh
   - bibendum
   - biblioteca-de-escritores-de-chile
@@ -703,6 +757,7 @@ meta:
   - birth-of-shakuntala
   - bizarre-girls
   - bizarre-ware
+  - black-byzantium-ch33
   - black-diamond
   - black-mountain-college
   - black-square
@@ -719,6 +774,7 @@ meta:
   - bo-copenhagen
   - boac
   - bochum-association
+  - bodoni
   - body-building-three-tiers
   - boedo-group
   - boeing
@@ -749,10 +805,14 @@ meta:
   - boris-iofan
   - boris-kushner
   - boris-kustodiev
+  - borisschatz
+  - borisshatz
   - borobudur
   - borrel-savary
   - bottle-of-suze
   - boul-mich
+  - boum
+  - bourla-brothers
   - boutet-de-monvel
   - boutique-italienne
   - bovril
@@ -802,6 +862,7 @@ meta:
   - buchergilde-gutenberg
   - bucherkreis
   - buckminster-fuller
+  - budko
   - buenilum
   - bugatti-type-13
   - buick
@@ -812,6 +873,7 @@ meta:
   - bulaq-press
   - bulletin-australia
   - bulletincompany
+  - bulletintheheart
   - bullock
   - bund-deutscher-gebrauchsgraphiker
   - bund-osterreichischer-gebrauchsgraphiker
@@ -952,6 +1014,7 @@ meta:
   - casa-modernista
   - casa-muzard
   - casa-tardan
+  - casablanca-school-of-fine-arts
   - cash-register
   - cassio-mboi
   - castlemaineartgallery
@@ -1024,10 +1087,53 @@ meta:
   - ch31-c610
   - ch31-c611
   - ch31-c631
+  - ch32-c067
+  - ch32-c075
+  - ch32-c078
+  - ch32-c081
+  - ch32-c086
+  - ch32-c107
+  - ch32-c108
+  - ch32-c135
+  - ch32-c136
+  - ch32-c137
+  - ch32-c138
+  - ch32-c150
+  - ch32-c163
+  - ch32-c171
+  - ch32-c172
+  - ch32-c173
+  - ch32-c174
+  - ch32-c238
+  - ch32-c241
+  - ch32-c290
+  - ch32-c302
+  - ch32-c356
+  - ch32-c357
+  - ch32-c361
+  - ch32-c386
+  - ch32-c387
+  - ch32-c419
+  - ch32-c451
+  - ch32-c469
+  - ch32-c470
+  - ch32-c471
+  - ch32-c500
+  - ch32-c514
+  - ch32-c515
+  - ch32-c549
+  - ch32-c553
+  - ch32-c554
+  - ch32-c601
+  - ch32-c613
+  - ch32-c614
+  - ch32-c616
+  - ch32-c622
   - chad-gadya
   - chandler-owen
   - chapters-arts-crafts
   - char-schneider
+  - charesrobertashbee
   - chariot-cabinet
   - charles-batchelor
   - charles-c-dawson
@@ -1060,6 +1166,7 @@ meta:
   - chateau-frontenac
   - chauncey-h-griffith
   - che
+  - chen-zhifo-ch35
   - chester-commodore
   - chevrolet
   - chevrolet-double-phaeton
@@ -1130,6 +1237,7 @@ meta:
   - clathamwagonplant
   - claude-fayette-bragdon
   - claude-monet
+  - clementbayard
   - clemente-islas-allende
   - cleveland-institute-of-art
   - climax-molybdenum
@@ -1156,6 +1264,7 @@ meta:
   - collierbeale
   - colliers-weekly
   - colonial-and-indian-exhibition
+  - colonial-development-act-1929
   - colonial-exhibition-semarang
   - colonial-industries-committee
   - colonial-revival
@@ -1183,6 +1292,7 @@ meta:
   - compagnia-nazionale-del-disco
   - compagnie-des-arts-francais
   - compagnie-des-messageries-aeriennes
+  - compagnie-francaise-afrique-occidentale
   - compagnie-francaise-d-architecture
   - compagnie-generale-transatlantique
   - companhia-de-moveis-curvados
@@ -1284,6 +1394,8 @@ meta:
   - cws-t1
   - cyrus-mccormick
   - d-appleton
+  - d-g-phalke
+  - dabo
   - daci-dalla
   - dada
   - dada-bulletin
@@ -1296,12 +1408,15 @@ meta:
   - dadabhai-naoroji
   - dadaco
   - daddy-what-did-you-do-in-the-war
+  - dafna
   - dagobert-peche
   - dahl
   - daily-herald
   - daily-southern-cross
   - daimlerbenz
   - dalila
+  - damascene-metalworking-ch32
+  - damascus-2
   - dammerstock-housing-exhibition
   - dan-beach-bradley
   - dane-gun
@@ -1313,8 +1428,10 @@ meta:
   - dante-giacosa
   - dantegabrielrosetti
   - dar-al-fonoun
+  - daralhilal
   - dard-hunter
   - darl-mat
+  - darraq
   - daryle-williams
   - das-englische-haus
   - das-neue-leben
@@ -1331,6 +1448,7 @@ meta:
   - david-w-kendall
   - davidjones
   - davidpayne
+  - davidtartakover
   - dawes-plan
   - dayton-engineering-laboratories
   - dc-1
@@ -1385,6 +1503,7 @@ meta:
   - designineverydaythings
   - designmuseum-danmark
   - deskey-vollmer
+  - deskillingofcarpetmakers
   - desoto
   - dessau
   - destroy-this-mad-brute
@@ -1426,6 +1545,7 @@ meta:
   - dino-alfieri
   - diogenes-de-campos-ayres
   - diogo-de-macedo
+  - dionbouton
   - direction
   - division-of-pictorial-publicity
   - dlia-golosa
@@ -1436,6 +1556,8 @@ meta:
   - dodge
   - dokumentum
   - dolores-del-rio
+  - dome-of-the-rock-model-wembley
+  - domeoftherockpotteries
   - dominion-illustrated
   - dominique
   - domiziano-rossi
@@ -1472,6 +1594,7 @@ meta:
   - drwilliamgrenfell
   - dryad-handicrafts
   - du-pont-rayon
+  - dubek
   - dubonnet-logo
   - duchen
   - dudley-phelps
@@ -1523,11 +1646,14 @@ meta:
   - ecole-martine
   - ecoleboulle
   - ecoledesbeauxarts
+  - ecoledesmetiers
   - ecoleduconseildesartsetmanufactures
   - ecoledumeuble
+  - ecolelibanaisedesartsetmetiers
   - ecolesmenageresregionales
   - ecoletechnique
   - ecran-chile
+  - eden
   - edenelectroplaters
   - edgar-ainsworth
   - edgar-anzola
@@ -1589,6 +1715,7 @@ meta:
   - edward-william-payton
   - edward-wormley
   - edwardhentylocomotive
+  - edwardkeithroach
   - edwin-austin-abbey
   - edwin-w-fuerst
   - ee-cummings
@@ -1666,8 +1793,10 @@ meta:
   - elephant-chair
   - elias-howe
   - eliel-saarinen
+  - eliezerbenyehuda
   - eliot-noyes
   - elise-djo-bourgeois
+  - elite-tobacco
   - elite-venezuela
   - elizabeth-de-saedeleer
   - elizabeth-frierson
@@ -1680,6 +1809,7 @@ meta:
   - ellenmcleod
   - elmar-berkovich
   - elmer-adler
+  - elmerrice
   - elmore
   - elvino-pocai
   - ely-jacques-kahn
@@ -1700,6 +1830,7 @@ meta:
   - emilio-basagoiti
   - emilio-lancia
   - emilio-pina
+  - emirabdullah
   - emma-allison
   - emmerico-hartwich-nunes
   - emmy-hennings
@@ -1720,8 +1851,11 @@ meta:
   - enrique-garcia-cabrera
   - enrique-laretta
   - enrique-riveron
+  - enschedezonen
   - ensenanza-objectiva
+  - entitledalfabe
   - eon
+  - ephraim-moshe-lilien-ch32
   - erasmus-mediaeval
   - erbar
   - erberto-carboni
@@ -1791,9 +1925,11 @@ meta:
   - estudios-norte
   - et-gregorie
   - ethel-reed
+  - etibank
   - etienne-kohlmann
   - etp
   - etr-200
+  - ettelaat
   - ettore-bugatti
   - etude-mouvement-art-decoratif
   - etude-mouvement-art-decoratif-allemagne
@@ -1804,6 +1940,7 @@ meta:
   - eugenio-quarti
   - europa-stern
   - europe
+  - europeanmodernism
   - eustaquio-pellicer
   - ev-kealy
   - eva-chair
@@ -1841,6 +1978,7 @@ meta:
   - fabritius
   - fad
   - fagus-factory
+  - faisal
   - falange-de-accion-cubana
   - falchi-chocolates
   - famae
@@ -1861,7 +1999,9 @@ meta:
   - federationofcanadianartists
   - federico-ribas
   - federico-seneca
+  - feininger
   - feiyingge-huabao
+  - felice-nori-ch33
   - felix-man
   - femina
   - feng-guifen
@@ -1934,6 +2074,7 @@ meta:
   - folha-carioca
   - folke-mannerstedt
   - folkhemmet
+  - folklore-taiwan-ch36
   - folkwangschule
   - fon-fon
   - fondo-de-cultura-economica
@@ -1970,6 +2111,7 @@ meta:
   - frana-smatek
   - francesc-dassis-gali
   - francesco-cangiullo
+  - francescogriffo
   - francis-bacon
   - francis-barraud
   - francis-bernard
@@ -1992,10 +2134,12 @@ meta:
   - francisco-pimentel
   - francisco-rivero-gil
   - francisco-santarini
+  - francismikhail
   - franco-albini
   - francois-jourdain
   - francois-kollar
   - franjo-bruck
+  - frank
   - frank-brangwyn
   - frank-crowninshield
   - frank-gilbreth
@@ -2022,6 +2166,7 @@ meta:
   - frantisek-troster
   - franz-jung
   - franz-kafka
+  - franz-krausz
   - franz-pfemfert
   - franz-schneider
   - franz-schuster
@@ -2052,6 +2197,7 @@ meta:
   - frederick-winslow-taylor
   - frederick-york-wolseley
   - frederik-wildhagen
+  - free-french-forces-ch32
   - french-embassy-pavilion
   - frente-a-frente
   - freskola
@@ -2076,6 +2222,7 @@ meta:
   - fronta
   - fruit-dish-and-glass
   - fufurifu
+  - fukuhara-shinzo-ch36
   - fukuzawa-yukichi
   - fulgencio-batista
   - fulvio-pennacchi
@@ -2091,6 +2238,7 @@ meta:
   - g-schuh
   - g-v-joshi
   - gaba-poster
+  - gabriel
   - gabriel-desire-laverdant
   - gabriel-fernandez-ledesma
   - gabriel-voisin
@@ -2103,9 +2251,12 @@ meta:
   - galerie-corray
   - galerie-dada
   - galerie-des-machines
+  - galerieslafayette
   - gallen-kallela-car-poster
   - galleria-il-milione
   - gamelan
+  - gandhi-ch34
+  - ganz
   - garcia-benito
   - garrett-morgan
   - gary-cooper
@@ -2209,6 +2360,7 @@ meta:
   - gerrit-pelt
   - gerrit-rietveld
   - gerry-powell
+  - gertsovitz
   - gestetner-duplicator
   - getulio-vargas
   - geza-farago
@@ -2220,6 +2372,7 @@ meta:
   - giancarlo-palanti
   - gianni-caproni
   - gibson-girl
+  - gideonofrat
   - gilbert-rohde
   - gilberto-fabregat
   - giles-tillotson
@@ -2238,6 +2391,7 @@ meta:
   - giovanni-papini
   - giovanni-pintori
   - giovanni-romano
+  - girlsinstitutes
   - giso-lamp
   - giulio-da-milano
   - giuseppe-garibaldi
@@ -2261,6 +2415,7 @@ meta:
   - gods-trombones
   - godwardcarburettorcompany
   - goelro
+  - gold-coast-leader
   - golden-cockerel
   - golden-gate-international-exposition
   - golden-hills-news
@@ -2285,6 +2440,7 @@ meta:
   - gottlieb-daimler
   - goudy-heavyface
   - goudy-old-style
+  - governmenthouse
   - governmentprinter
   - graal
   - grabhorn-press
@@ -2306,6 +2462,7 @@ meta:
   - grand-assembly
   - grand-rapids
   - grand-rapids-chair
+  - grandmosque
   - graphis
   - graphische-berufsschule
   - grasset
@@ -2320,6 +2477,7 @@ meta:
   - greta-lisa-jaderholm-snellman
   - greta-von-nessen
   - grete-schutte-lihotzky
+  - greteschuttelihotzky
   - greyhound
   - grid-proportion-system
   - grigori-borisov
@@ -2337,6 +2495,7 @@ meta:
   - guan-weinong
   - guerlain
   - guernica
+  - guffa
   - guido-andlovitz
   - guido-balsamo-stella
   - guido-frette
@@ -2390,6 +2549,10 @@ meta:
   - haandvaerkerskole
   - haderslev-klaedefabrik
   - hagglund-and-soner
+  - haifa
+  - haim
+  - haimnachmanbialik
+  - haimnahmanbialik
   - hajo-rose
   - hal-woolf
   - halftone
@@ -2398,6 +2561,7 @@ meta:
   - hall-of-gold-medals
   - hall-of-honor
   - halle-tea-service
+  - hama-iran
   - hamburger-illustrierte
   - hamilton-dryer
   - hammer-and-sickle
@@ -2431,6 +2595,9 @@ meta:
   - hans-tegner
   - hans-trommer
   - hans-wagula
+  - hanseong-sunbo
+  - hanseong-weekly-ch36
+  - hapoel
   - harald-aars
   - harald-nielsen
   - hardings-new-zealand-almanac
@@ -2459,6 +2626,7 @@ meta:
   - harvey-wiley-corbett
   - hashimoto-sadahide
   - hassellpress
+  - hatomerdatepalm
   - haus-am-horn
   - haus-neuerburg
   - haus-und-garten
@@ -2467,10 +2635,14 @@ meta:
   - havana-advertising-company
   - havana-lithographing
   - have-you-enrolled-as-a-volunteer
+  - havillandtigermoths
   - hawthornpress
   - hazel-burnham-slaughter
+  - headdresses
   - heal-and-sons
   - heaverthanairmachine
+  - hebrewalphabet
+  - hebron
   - hecla
   - hector-caceres
   - heinrich-blechner
@@ -2516,8 +2688,10 @@ meta:
   - henry-russell-hitchcock
   - henry-ruttan
   - henry-umbrella-and-parasol-company
+  - henrydreyfuss
   - henryk-berlewi
   - henryk-stazewski
+  - henrykberlewi
   - herbert-austin
   - herbert-bayer
   - herbert-hoover
@@ -2551,6 +2725,7 @@ meta:
   - hg-wells
   - hiawatha
   - high-voltage-ac
+  - highcommissioner
   - highland-park-plant
   - highway-no-19
   - hilda-reiss
@@ -2563,6 +2738,7 @@ meta:
   - hiram-maxim
   - his-masters-voice
   - hispano-suiza
+  - histadrut
   - historia-general-de-chile
   - hjalmar-olson
   - hk-frenzel
@@ -2574,6 +2750,7 @@ meta:
   - hoffmans
   - hogar-obrero-cooperativa
   - hogla
+  - hohlwein
   - holden
   - holdensmotorbodybuilders
   - holland-kitchen
@@ -2648,6 +2825,7 @@ meta:
   - ignacio-cumplido
   - ignacy-moscicki
   - igor-sikorsky
+  - ihaphulusigorey
   - iittala
   - il-a-gagne
   - il-duce
@@ -2657,6 +2835,7 @@ meta:
   - ilarie-voronca
   - ilia-zdanevich
   - iliad
+  - illanga-lase-natal
   - illinois-institute-of-technology
   - illustrated-australian-news
   - illustrated-history-san-mateo
@@ -2672,6 +2851,7 @@ meta:
   - ima
   - imagens-da-arte-popular-portuguesa
   - imago
+  - imamyahyamuhammad
   - imperial-airways
   - imperial-airways-exhibition
   - imperial-college-of-engineering
@@ -2681,6 +2861,7 @@ meta:
   - imprenta-mundial
   - imprenta-universo
   - imprenta-y-litografia-barcelona
+  - imprimerieduhautcommissariat
   - imprint
   - improved-washing-machine
   - imre-kner
@@ -2725,6 +2906,7 @@ meta:
   - international-time-recording
   - internationale-arbeiterhilfe
   - internationalharvester
+  - internationalsleepingcarcompany
   - interrupter-gear
   - interwoven
   - inuit
@@ -2734,27 +2916,35 @@ meta:
   - ioannis-metaxas
   - ionic-no-5
   - iquique
+  - iranebastanancientiran
+  - iraneemruztodaysiran
+  - iranenow
   - irene-pasinski
   - iri
   - irradiador
+  - irshay
   - irving-penn
   - isad
   - isaias-cabezon
   - isaias-mediana-angarita
   - isamu-noguchi
+  - isbankasi
   - isia
   - isidoro-ocampo
   - island-of-bali
   - ismael-neri
+  - ismaelpasha
   - isogiz
   - isokon
   - isosta
   - isotta-fraschini
   - isotype
+  - israelhirsch
   - isthmus-of-panama
   - istvan-irsai
   - italian-futurism
   - italo-balbo
+  - itten-bauhaus
   - itten-school
   - ivan-bilibin
   - ivan-malyutin
@@ -2763,6 +2953,9 @@ meta:
   - ivo-pannaggi
   - ivo-spincic
   - ixtle
+  - izmir
+  - izmirinternationalfair
+  - iznik-ch32
   - izo
   - iztaccihuatl
   - izumi-yosuke
@@ -2805,6 +2998,7 @@ meta:
   - jadviga-matkovska
   - jadwiga-hladki
   - jaeger-le-coultre
+  - jaffagate
   - jaguar
   - jaime-martins-barata
   - jaime-sadurni
@@ -2882,9 +3076,15 @@ meta:
   - jenaer-glaswerk
   - jeno-fejes
   - jens-bang
+  - jerusalem
+  - jerusalemymca
   - jerzy-gelbard
   - jesus-de-la-helguera
   - jesus-urueta
+  - jewishandzionist
+  - jewishwatchmancorps
+  - jewquajew
+  - jhughjschonfield
   - jiangnan-manufacturing-bureau
   - jillianbarnes
   - jindrich-halabala
@@ -2939,6 +3139,7 @@ meta:
   - john-holabird
   - john-kruesi
   - john-l-hooper
+  - john-langalibalele-dube
   - john-lockwood-kipling
   - john-millais
   - john-morse
@@ -3066,15 +3267,18 @@ meta:
   - juan-verdejo
   - juan-vicente-gomez
   - juanino-renau
+  - juansintes
   - juegos-deportivos-bolivarianos
   - jules-jean-louis-forain
   - jules-louis-breton
   - jules-salomon
   - julia-horova
   - julia-meech-pekarik
+  - juliadimashqiyasalmaraaljadida1921
   - julian-padron
   - julian-przybos
   - julianashton
+  - julianbharier
   - julieta-ortiz-gaitan
   - julio-ruelas
   - julio-torri
@@ -3084,13 +3288,16 @@ meta:
   - julius-streicher
   - junkers
   - junkers-j1
+  - junkersairlinecompanyofiran
   - jupp-wiertz
+  - jurjizaidan
   - juvenal-prado
   - jv-engehard
   - jwkilgour
   - k-p-c-de-bazel
   - kaare-klint
   - kabel
+  - kabir
   - kadett
   - kagawa-craft-school
   - kagr
@@ -3099,19 +3306,27 @@ meta:
   - kaj-bojesen
   - kaj-dessau
   - kakadu
+  - kalak
+  - kalaks
   - kalman-kando
   - kaloderma
+  - kamal-boullata
   - kamerny-theatre
+  - kampsax
   - kanazawa-industrial-school
   - kanban
   - kandem-lamp
+  - kandinsky
   - kang-youwei
+  - kansascity
   - kapai-boot
+  - karakashian
   - karel-capek
   - karel-honzik
   - karel-novak
   - karel-teige
   - karhula
+  - karkurt
   - karl-arnold
   - karl-arnold-werkbund-cartoon
   - karl-benz
@@ -3134,6 +3349,7 @@ meta:
   - kashinash-mistry
   - kastanakis-spachis
   - katarzyna-kobro
+  - katav
   - katherine-milhous
   - kato-lukats
   - kaurigum
@@ -3141,6 +3357,7 @@ meta:
   - kawkab-amrika
   - kay-fisker
   - kayak-and-umiak
+  - kayseri
   - kazimierz-podsadecki
   - kazimierz-zembrzuski
   - kazimir-malevich
@@ -3151,14 +3368,18 @@ meta:
   - kelvinator
   - kelvinatorelectricrefrigerator
   - kem-weber
+  - kemalataturk
   - kenneth-shoesmith
   - kerava-furniture-factory
   - keris
+  - ketercrown
   - kharkov-tractor-plant
   - kiaorajams
   - king-kong-bus
   - king-mongkut
+  - kingdavidhotel
   - kingdom-of-yugoslavia
+  - kingfaisali
   - kingswood-school
   - kino-fot
   - kino-glaz
@@ -3169,6 +3390,7 @@ meta:
   - kiwi-magazine
   - klange
   - klaus-grabe
+  - klee
   - kleinauto
   - klenzodetergent
   - klint-deck-chair
@@ -3204,11 +3426,15 @@ meta:
   - kriesler
   - kritisk-revy
   - kultur-lige
+  - kulturpark
+  - kuluprakisi
   - kumlien-typeface
+  - kunsthochschule
   - kurt-ekholm
   - kurt-korf
   - kurt-schwitters
   - kurt-tucholsky
+  - kutahya
   - kyn-taniya
   - l-amiral-cherche-une-maison-a-louer
   - l-and-p-sawyer
@@ -3310,6 +3536,7 @@ meta:
   - le-coeur-a-gaz
   - le-corbusier
   - le-figaro
+  - leadingnationalistparty
   - league-of-nations
   - league-of-revolutionary-artists-and-writers
   - leash-in-motion
@@ -3358,11 +3585,14 @@ meta:
   - lets-grumble
   - lettering-and-photography-in-advertising
   - lettre-ocean
+  - levant-region
+  - levantfair-2
   - levis-blue-jeans
   - lewis-jarvis-harvey
   - lewitt-him
   - leyshonwhitecommercialartschool
   - li-hongzhang
+  - liangyou-huabao
   - libbey-glass-company
   - liberalparty
   - libra
@@ -3373,12 +3603,14 @@ meta:
   - lillian-gilbreth
   - lilly-reich
   - limited-editions-club
+  - limprimerie-catholique
   - lincoln-motor-company
   - lincoln-zephyr
   - lincon-continental
   - lingel
   - lingotto
   - linn-boyd-benton
+  - linocut
   - linotype
   - linotype-machine
   - linterieurmoderne
@@ -3405,6 +3637,7 @@ meta:
   - llao-llao-hotel
   - lms
   - lner
+  - lobbycards
   - lois-gaigg
   - loja-saarinen
   - lombard-exhibition-decorative-arts
@@ -3419,11 +3652,14 @@ meta:
   - lord-gorrell
   - lord-kitchener
   - lord-northcliffe
+  - lordcromer
   - lorenzo-goni
   - los-andes-matches
   - los-panidas
   - los-pensadores
   - lot
+  - lot-biblical
+  - lotus-film-company
   - louis-aragon
   - louis-bleriot
   - louis-charles-breguet
@@ -3448,6 +3684,7 @@ meta:
   - lourival-fontes
   - lov
   - lprbean
+  - lsteinandcompany
   - lubok
   - lucho-aron-publicidad
   - lucia-moholy
@@ -3457,6 +3694,7 @@ meta:
   - lucien-dechaineaux
   - lucien-henry
   - lucien-vogel
+  - lucienbernhard
   - lucille-patterson-marsh
   - lucio-costa
   - lucius-richard-obrien
@@ -3469,6 +3707,8 @@ meta:
   - ludvika-smrckova
   - ludwig-hohlwein
   - ludwighohlwein
+  - ludwigmeidner
+  - lufthansa
   - luigi-caccia-dominioni
   - luigi-dalmonte-casoni
   - luigi-figini
@@ -3485,6 +3725,7 @@ meta:
   - luis-oviedo
   - luis-seoane
   - luis-troncoso
+  - lumiere
   - luminator
   - lund-humphries
   - lund-humphries-galleries
@@ -3532,7 +3773,10 @@ meta:
   - maire-gullichsen
   - maison-citrohan
   - maison-cubiste
+  - majles
   - majma-e-dar-al-sanayeh
+  - majmaedaralsanayeh
+  - makerere-college
   - makers-of-simple-furniture
   - malik-verlag
   - malletstevens
@@ -3587,6 +3831,7 @@ meta:
   - margaret-calkin-james
   - margaret-colvin
   - margaret-sangster
+  - margaret-trowell
   - margherita-sarfatti
   - marguerite-friedlander-wildenhain
   - marguerite-zorach
@@ -3684,6 +3929,8 @@ meta:
   - maximilian-vox
   - maximo-ramos
   - maxims-mexico
+  - maximshamir
+  - maxneufield
   - maxwell-chalmers
   - maxwellchalmersmotorcompany
   - may-revolution
@@ -3703,11 +3950,15 @@ meta:
   - mechanized-warfare
   - mechano-faktura
   - mechanomorphic-portraits
+  - medina
   - mehemed-fehmy-agha
   - mehemed-felemy-aga
   - mehmed-sefik-bey
+  - mehregan
+  - meiergurarie
   - mein-kampf
   - meinl-moor-poster
+  - meirgurarieh
   - melbourne-punch
   - melbournechaircompany
   - melbournehomeopathichospital
@@ -3715,8 +3966,10 @@ meta:
   - mele-cie
   - men-and-machines
   - menci-klement-crncic
+  - menelik-ii-ch33
   - menhart-antiqua
   - menhart-roman
+  - menorahlamp
   - menzieshotel
   - mercedes-benz
   - mercurio-advertising
@@ -3740,6 +3993,7 @@ meta:
   - mexican-general-advertising-company
   - mexicanidad
   - meyer-lansky
+  - meyerweisgal
   - michael-ettema
   - michael-faraday
   - michael-powolny
@@ -3762,6 +4016,7 @@ meta:
   - mihaly-biro
   - mikado-locomotive
   - mike-studio
+  - mikhail
   - mikhail-cheremnykh
   - mikhail-dlugach
   - mikhail-koltsov
@@ -3773,6 +4028,7 @@ meta:
   - milan-triennale
   - milca-mayerova
   - milk-marketing-board
+  - miller-hand-press
   - milner-gray
   - milo-beretta
   - miloslav-prokop
@@ -3784,16 +4040,19 @@ meta:
   - ministry-of-aeronautics
   - ministry-of-agriculture-industry-and-commerce
   - ministry-of-public-enlightenment-and-propaganda
+  - ministryofeducation
   - ministryoftradeandcommerce
   - minnesota-valley-canning
   - mino-rosso
   - minoru-yamasaki
   - minos-advertising
   - minos-symeonidis
+  - miqwe-ysrael
   - miroslav-feller
   - miroslav-krleza
   - mise-en-page
   - misha-black
+  - misrbank
   - miss-belga
   - miss-blanche
   - mission-civilisatrice
@@ -3801,6 +4060,7 @@ meta:
   - mistinguett
   - mitsukoshi
   - mk-travel-chair
+  - mobo-ch36
   - moby-dick
   - model-a
   - model-t
@@ -3809,16 +4069,24 @@ meta:
   - modern-american-design
   - modern-arms-factory
   - modern-german-applied-arts
+  - modern-sketch-ch35
+  - modern-sketch-first-cover
   - modern-typography-and-layout
   - moderna-advertising
   - modernistic
   - modernmaple
   - modiano
+  - moga-ch36
   - mogens-koch
+  - mohammad-ali
+  - mohammad-reza-pahlavi
+  - mohammadabdelwahab
+  - mohammadalishah
   - moholy-nagy-studio
   - moisei-ginzburg
   - moka-express
   - molodaya-gvardiya
+  - monarussell
   - monel
   - monitor-republicano
   - monotype
@@ -3849,15 +4117,18 @@ meta:
   - moscow-metro
   - moscow-school-of-painting-sculpture-and-architecture
   - mosdrev
+  - mosheraviv
   - mosselprom
   - mosselprom-trademark
   - mostra-aeronautica-1934
   - mostra-della-rivoluzione-fascista
   - moto-guzzi
   - motta
+  - mountlebanon
   - movimiento-nacional-socialista-1940
   - movimiento-nacional-socialista-de-chile
   - moving-assembly-line
+  - mozaffar-e-din-shah
   - mpi-typewriter
   - mr-peanut
   - mr10-chair
@@ -3869,6 +4140,7 @@ meta:
   - muckraking
   - muebleria-caviglia
   - muhammad-ali-pasha
+  - muhammadhejazi
   - muhely
   - mulgafred
   - multicolor
@@ -3880,6 +4152,7 @@ meta:
   - mundo-infantil
   - mundo-uruguay
   - municipal-theater-colombia
+  - munipfehim
   - munka
   - murphy-radio
   - museum-of-modern-art
@@ -3892,10 +4165,13 @@ meta:
   - n-w-ayer-son
   - nadezhda-lamanova
   - nanyang-industrial-exhibition
+  - naqsh
   - nargile
   - narkompros
   - naser-al-din-shah
+  - naseraldinshah
   - nash
+  - nasser-al-din-shah
   - natalia-goncharova
   - natalia-pinus
   - natalie-krebs
@@ -3919,7 +4195,9 @@ meta:
   - nederlandsche-jaarbeurs
   - negerkunst-poster
   - negro-artisan
+  - negro-factories-corporation
   - negro-typeface
+  - negro-world-ch33
   - nejmensi-byt
   - nejmensi-dum
   - nelson-boeira-faedrich
@@ -3961,6 +4239,7 @@ meta:
   - newbrunswick
   - newfoundland
   - newmancollege
+  - newmen
   - newport-pottery
   - newport-railway-workshops
   - newton-pottery
@@ -3971,6 +4250,7 @@ meta:
   - newzealandpotteries
   - neysa-mcmein
   - nicholas-ii
+  - nickelsilver
   - nicolaas-de-koo
   - nicolai-diulgheroff
   - nicolas-joseph-cugnot
@@ -4000,9 +4280,11 @@ meta:
   - nils-gustav-hahl
   - nimbus-motorcycle
   - nine-chains-to-the-moon
+  - nitzanbud
   - nkf
   - no-nik
   - noa-noa
+  - noah-hysler-rubin
   - nobel
   - noel-carrington
   - noelhoggard
@@ -4042,6 +4324,8 @@ meta:
   - nude-descending-a-staircase
   - nuestra-inferioridad-economica
   - nueva-era
+  - nurith-shiloh-cohen
+  - nurithkenaankedar
   - nylon
   - nyugat
   - o-cruzeiro
@@ -4060,6 +4344,9 @@ meta:
   - officeprovincialdelartisanatetdelapetiteindustries
   - officina-bodoni
   - officine-grafiche-ricordi
+  - ohannessian
+  - ohlange-institute
+  - ohwhadank
   - oil-cover
   - oil-sinclair
   - oiseau-bleu
@@ -4119,6 +4406,7 @@ meta:
   - oskar-kokoschka
   - oskar-schlemmer
   - oskar-wlach
+  - oskarlachs
   - osterreichischer-werkbund
   - osvaldo-teixeira
   - oswald-bruce-cooper
@@ -4132,6 +4420,7 @@ meta:
   - otkuda-posuda
   - ott-and-brewer
   - ottavio-luzzati
+  - otte-wallish
   - otti-berger
   - ottmar-mergenthaler
   - otto-antonini
@@ -4163,6 +4452,7 @@ meta:
   - pablo-petrowitsch
   - pablo-picasso
   - pacemaker
+  - pachterandhoffmannironworks
   - pacific-locomotive
   - pacifico-magazine
   - packard
@@ -4177,6 +4467,7 @@ meta:
   - palazzo-dellarte
   - pale-of-settlement
   - palmolive
+  - palmolive-ch32
   - pan-american-airways
   - pan-american-congress-of-architects
   - pan-american-union
@@ -4187,6 +4478,7 @@ meta:
   - pancho-villa
   - pander
   - panhard-levassor
+  - panhardlevassor
   - panorama-dp
   - panos-aravantinos
   - pantomima
@@ -4294,9 +4586,12 @@ meta:
   - perey-company
   - perfumeria-gal
   - perikles-vyzantios
+  - peripheral-capitalism-ch33
   - permanent-exhibition-of-greek-products
   - perpetua
+  - persian-imperial-bank-banknotes-ch32
   - perugia-shoe-advertisement
+  - pesachirshay
   - petates
   - peter-bang
   - peter-birkhauser
@@ -4306,6 +4601,7 @@ meta:
   - peugeot-401-eclipse
   - peugeot-402
   - peugeot-bebe
+  - peugeot-ch32
   - ph-lamp
   - phelps-dodge
   - phil-may
@@ -4358,6 +4654,7 @@ meta:
   - piggy-wiggly
   - piglets
   - pilkington-brothers
+  - pinet-laprade-school
   - pio-collivadino
   - pioneer
   - pioneer-ch31
@@ -4366,9 +4663,11 @@ meta:
   - piper-cub
   - pippo-rizzo
   - pipsan-swanson
+  - pirelli-ch32
   - pius-schlageter
   - piy-brioso
   - pkz
+  - plaitedbelts
   - plakat-studio
   - plan-ltd
   - plan-voisin-de-paris
@@ -4440,6 +4739,7 @@ meta:
   - primula
   - princeedwardisland
   - principles-of-scientific-management
+  - printemps
   - printing-is-invisible
   - printing-types
   - prinz-friedrich-wilhelm
@@ -4472,6 +4772,7 @@ meta:
   - putilov-factory
   - pynson-printers
   - pyramid-flatware
+  - qajar-dynasty
   - quaker-man
   - quaker-oats
   - quebec-colony
@@ -4508,6 +4809,7 @@ meta:
   - rafterpatterns
   - railwaysstudios
   - raimon-duran-reynals
+  - raja-harishchandra
   - raja-ravi-varma
   - ralph-steiner
   - ramon-allones
@@ -4559,7 +4861,9 @@ meta:
   - reguera
   - reklam
   - reklama-mechano
+  - rellischechter
   - rem-cough-syrup
+  - remington
   - remington-no-2
   - remo-muratore
   - removedor
@@ -4579,6 +4883,8 @@ meta:
   - rene-magritte
   - rene-zuber
   - reo
+  - republicanpeoplesparty
+  - resimliay
   - reuben-haley
   - revere-copper-and-brass
   - revista-de-antropofagia
@@ -4593,11 +4899,15 @@ meta:
   - revista-las-panidas
   - revista-moderna
   - revista-tipografica-chile
+  - revolutionarypeoplespartyrpp
   - revue-devetsil
   - rex
   - rex-whistler
   - rexism
   - rexist-party
+  - rezakhan
+  - rezashah
+  - rezashahpahlavi
   - rezinotrest
   - rhaughtonjames
   - rhmyttonco
@@ -4619,8 +4929,10 @@ meta:
   - richardjohnseddon
   - riemann-schule
   - rifaa-al-tahtawi
+  - riga
   - riihimaki
   - riihimaki-flower
+  - rimmonpomegranate
   - rin-rin
   - rinaldo-scandroglio
   - ring-neue-werbegestalter
@@ -4662,6 +4974,7 @@ meta:
   - roger-henri-expert
   - roger-marx
   - roger-parry
+  - rogerowen
   - rogersbatterylessradioreceivingsets
   - rolaco-mac
   - rolf-frey
@@ -4671,11 +4984,13 @@ meta:
   - romans-suta
   - romulo-gallegos
   - romulus
+  - ronaldstorrs
   - rondo-cubism
   - roo
   - rookwood-pottery
   - room-for-a-man
   - rorstrand
+  - rosalindrussell
   - rose-oneill
   - ross-bellah
   - rosta
@@ -4707,6 +5022,7 @@ meta:
   - rudolph-modley
   - rudolph-rasmussen
   - rudolph-von-larisch
+  - rudy-deutsch
   - ruhlmann-et-laurent
   - rumbos-chile
   - runar-engblom
@@ -4723,6 +5039,7 @@ meta:
   - russian-revolution-of-1905
   - ruth-reeves
   - ruth-schwarz-cowan
+  - ruzalyusufrosealyusuf
   - ryersonpress
   - s-1
   - s-55
@@ -4732,14 +5049,17 @@ meta:
   - s23-empire-flying-boat
   - s5-chair
   - s8-flying-boat
+  - saadbashazaghloul
   - sachplakat
   - sackville-gallery
+  - saddlebag
   - sae4
   - sailor-jack
   - saint-raphael-posters
   - saks-fifth-avenue
   - salon-arts-menagers-poster
   - salon-des-arts-menagers
+  - salonika
   - saludos-amigos
   - salvador-bartolozzi
   - sami-efendi
@@ -4750,11 +5070,14 @@ meta:
   - samuel-r-calthrop
   - samuel-thomas-gill
   - samuil-marshak
+  - sanayi-magazine
+  - sanbuq
   - sandeman
   - sandor-bortnyik
   - sandor-buchwald
   - sandrik
   - sanfranciscospanpacificexhibition
+  - sans-serif
   - santander
   - santiago-de-la-vega
   - santiago-nattino
@@ -4770,12 +5093,15 @@ meta:
   - savoia-marchetti
   - savoy-vase
   - saxbo
+  - sayfazad
   - scaem
   - scarab
   - scheepvaarthuis
   - scherrer-menswear-poster
   - schnitt-mit-dem-kuchenmesser
+  - schockenverlag
   - schoenheit-der-arbeit
+  - schonfield
   - school-of-decorative-arts-chile
   - school-of-fine-arts-munich
   - school-of-the-art-institute-of-chicago
@@ -4799,6 +5125,7 @@ meta:
   - secretariado-de-propaganda-nacional
   - secretariat-of-public-education
   - securit-radio
+  - sednaoui-department-store
   - seebrook-brothers
   - seix-barral
   - seiyojijo
@@ -4825,14 +5152,18 @@ meta:
   - sergei-witte
   - sergije-glumac
   - sergio-trujillo-magnenat
+  - serif
+  - serifs
   - serigraphy
   - seven-arts
   - seventy-five-hp
   - severo-pozzati
+  - sevketpamuk
   - seymour-chwast
   - shadow-typeface
   - shakers
   - shakespeare-head-press
+  - shamir-brothers
   - shanghai-cotton-mill
   - shanghai-mechanical-weaving-bureau
   - shape-of-things-to-come
@@ -4840,15 +5171,20 @@ meta:
   - shawcorrespondenceschool
   - shearer
   - sheila-levrant-de-bretteville
+  - sheilablair
   - sheldon-cheney
   - shell-mex
   - shell-oil
   - shell-poster
   - shelton-looms
+  - shenavivory
   - shenbao
   - sherwood-school-furniture
+  - shiseido-ch36
+  - shiseido-monthly
   - short-brothers
   - shotwelding
+  - siamese-kingdom-exhibition
   - sic-revue
   - sidney-a-jacobs
   - sidney-behler-waugh
@@ -4878,7 +5214,10 @@ meta:
   - singer-sewing-machines
   - single-handle-plow
   - sintrax-coffee-pot
+  - sir-harry-luke
   - sir-j-j-school-of-art
+  - sirarthurwauchope
+  - sirherbertsamuel
   - sivitanidios-school
   - sixt-illescas
   - sjoerd-de-roos
@@ -4907,6 +5246,7 @@ meta:
   - sociedad-union-de-los-tipografos
   - societa-ceramica-italia
   - societa-umanitaria
+  - societe-commerciale-ouest-africain
   - societe-des-artistes-decorateurs
   - society-and-economy-atlas
   - society-for-the-promotion-of-art
@@ -4939,6 +5279,7 @@ meta:
   - soviet-illustrated
   - soviet-pavilion-1925
   - soviet-pavilion-1937
+  - sovietstyle
   - sovkino
   - sp4b-armchair
   - spaf
@@ -4993,8 +5334,10 @@ meta:
   - stefan-sienicki
   - steglitzer-werkstatt
   - stehli-silk-corporation
+  - stein
   - stellar
   - stempel
+  - stenbergbrothers
   - stencil
   - stepan-makarov
   - stephane-mallarme
@@ -5011,9 +5354,11 @@ meta:
   - still-life-with-tenora
   - stjepan-hribar
   - stjohn
+  - stjohnthebaptist
   - stockholm-exhibition-1930
   - stockmann
   - stone-and-kimball
+  - storrs
   - stratford
   - streamlining
   - strobridge-lithographing
@@ -5038,8 +5383,12 @@ meta:
   - stutz
   - sucesos-chile
   - sudbury-town-station
+  - sudetenland
   - sugawara-seizo
+  - sulaymanfawzi
+  - sultanabdulhamidii
   - sulzer-brothers
+  - sumerbank
   - summa
   - summers-armchair
   - sun-fast
@@ -5051,6 +5400,7 @@ meta:
   - suprematism
   - suprematist-teapot
   - sur-argentina
+  - sureesrafil
   - surrealism
   - susan-carter
   - susan-compton
@@ -5069,6 +5419,7 @@ meta:
   - svijet
   - svomas
   - swadeshi
+  - swadeshi-movement-ch34
   - swallow-sidecar
   - swastika
   - swedish-grace
@@ -5086,7 +5437,9 @@ meta:
   - sz3-vacuum
   - sztuka
   - szymon-syrkus
+  - tabernacle-model-wembley
   - tabitha-babbitt
+  - tabliers-roadside-stalls-ch33
   - tadeusz-gronowski
   - tadeusz-peiper
   - tadeusz-stryjenski
@@ -5105,6 +5458,8 @@ meta:
   - tango-with-cows
   - tank
   - tannenberg
+  - tanzimat
+  - tao-yuanqing
   - tarsila-do-amaral
   - tarzan-y-el-tesoro-oculto
   - tasmanian-punch
@@ -5116,6 +5471,7 @@ meta:
   - tatra-97
   - tatra-v570
   - tatuzinho
+  - tcdd
   - te-demonio
   - te-hokioi
   - te-karere-o-niu-tireni
@@ -5126,10 +5482,13 @@ meta:
   - teatro-lutgardita
   - teautecollege
   - technical-manifesto-of-futurist-literature
+  - telaurence
+  - telefunken
   - telegrafo-mercantil
   - tempo
   - temppeli-vai-koppi
   - temuka
+  - tencommandments
   - tennessee-valley-authority
   - teodor-axentowicz
   - teodoro-bailey
@@ -5140,6 +5499,7 @@ meta:
   - teresa-zarnower
   - terra-roxa-e-outras-terras
   - texaco
+  - textualizing
   - the
   - the-aesthetic-tasks-of-technology
   - the-american-printer
@@ -5173,6 +5533,7 @@ meta:
   - the-new-yorker
   - the-next-call
   - the-non-objective-world
+  - the-ophir
   - the-overview
   - the-philistine
   - the-plaza-hotel
@@ -5184,35 +5545,75 @@ meta:
   - the-yellow-book
   - theaboriginesprogressiveassociation
   - theadamsfurniturecompany
+  - theaddingmachine
+  - theallianceisraeliteuniverselle
   - theaproctor
+  - theassociationofjewishcommercialartists
   - theaustralianaboriginesleague
   - theaustralianwomensweekly
+  - theaustrohungarians
+  - thebaghdad
+  - thebiblicalzioniststyle
+  - thebritishempireexhibition
   - thecafeaustralia
   - thecanadianhandicraftsguild
   - thecanadianprivatepressmovement
+  - thecitadel
   - thecommonwealthofaustralia
+  - thedaralmaarif
+  - theeasternorthodoxchurch
   - theecoleprovincialedesartsdomestiques
+  - thefacultyoffinearts
+  - theflyingcamel
+  - thegermans
+  - thegermantemplars
   - thegreatwestcanadianfestivals
   - theguildofallarts
+  - thehejazrailway
+  - thehistadrut
   - thehumphreyglasscompany
   - thehunt
   - theimperialrattancompany
   - thein
+  - theindustrialistsassociationofpalestine
+  - thejerusalemtypefoundry
+  - thejewishlaborunion
+  - thejewishnationalfund
   - thelonehand
+  - themanualtradeworkersunion
   - themetalcraftcompany
+  - themisrspinningandweavingcompany
+  - thenationalinstitutespavilion
+  - thenewbezalelacademyofartsandcrafts
+  - thenewhebrewtypography
   - thenewzealandillustratedmagazine
   - thenovascotiadepartmentoftradeandindustry
   - theo-ballmer
   - theo-gygas
   - theo-van-doesburg
+  - theodore-herzl
   - theodore-low-de-vinne
   - theodore-smith-miller
+  - theottomanrevivalism
+  - theovandoesburg
+  - theprojerusalemsociety
+  - thepullmancompany
+  - theredflagtextilefactory
+  - therenapark
   - thermis
   - theroyalcanadianacademyofarts
+  - thesanremoaccord
+  - thesanremoconference
+  - theschoolofartsandcrafts
+  - thesecondtemple
+  - thesixpointedstarofdavid
   - theslopercoupe
+  - thesongofsongs
   - thestandardtubecompany
+  - theteakettle
   - thetownofnapier
   - thetownofnewmarket
+  - theunitedcrafts
   - thevictoriaschoolofart
   - thewarposterservice
   - theweeklypress
@@ -5230,9 +5631,11 @@ meta:
   - thomas-livingstone-mitchell
   - thomas-nast
   - thomas-richards
+  - thomaslevy
   - thomaz-de-mello
   - thomson-engraving
   - thonet
+  - thonet-ch32
   - thonet-mundus
   - thor-kielland
   - thorowgood
@@ -5243,12 +5646,14 @@ meta:
   - tiffany-and-company
   - tigerteas
   - tiki
+  - tikrit
   - tillercombine
   - tillie-tariff-act
   - tim-gidal
   - time
   - time-recorder
   - times-new-roman
+  - timesroman
   - tin-goose
   - tip-artistica-de-mexico
   - tipografia-nacional
@@ -5293,7 +5698,9 @@ meta:
   - torvald-bindesboll
   - total-stage
   - touring-club-de-france
+  - towerofdavid
   - town-and-country
+  - town-and-industry
   - toyen
   - trabajo-chile
   - trabajo-uruguay
@@ -5319,6 +5726,7 @@ meta:
   - tricolor
   - tricolor-venezuela
   - triennale
+  - tripoli-trade-fair
   - tristan-tzara
   - triumph-mower
   - triumph-rotary-washer
@@ -5328,6 +5736,7 @@ meta:
   - truus-schroder-schrader
   - trylon-and-perisphere
   - tsquareclub
+  - tuan-goucheng-ch35
   - tuganaircraft
   - tugendhat-house
   - tullio-dalbisola
@@ -5370,6 +5779,7 @@ meta:
   - union-industrial-argentina
   - union-pacific-railroad
   - unit-one
+  - united-africa-company-ch33
   - united-shoe-machinery
   - united-states-steel
   - unitedkingdomcourt
@@ -5387,6 +5797,7 @@ meta:
   - upton-sinclair
   - urbe
   - urbino-porcelain
+  - urikupferschmidt
   - ursulaprunster
   - urupes
   - useful-household-objects-under-5
@@ -5483,6 +5894,7 @@ meta:
   - viruta-y-chicharron
   - visconti-di-modrone-erba
   - visit-helsinki
+  - visit-morocco-poster-ch33
   - vit-obrtel
   - vitebsk-art-institute
   - vitezslav-nezval
@@ -5533,6 +5945,9 @@ meta:
   - w-t-avery
   - wa-dwiggins
   - wadsworth-a-parker
+  - wafd
+  - wafdparty
+  - wagnerbrothers
   - waihi
   - waitomocaves
   - waka-hourua
@@ -5560,10 +5975,12 @@ meta:
   - walter-smith
   - walter-tiemann
   - walter-von-nessen
+  - waltercrane
   - waltergropius
   - walterjardine
   - wamassey
   - wanzer-lamp
+  - waqf
   - war-communism
   - war-of-the-pacific
   - ward-ritchie-press
@@ -5600,6 +6017,7 @@ meta:
   - weroberts
   - wesson-oil
   - west-african-pavilion
+  - west-african-pilot-ch33
   - west-indies-advertising-company
   - westinghouse
   - westinghouse-company
@@ -5630,6 +6048,7 @@ meta:
   - wilhelm-maybach
   - wilhelm-meyerhuber
   - wilhelm-wagenfeld
+  - wilhelmspitta
   - will-bradley
   - will-burtin
   - will-carqueville
@@ -5703,6 +6122,7 @@ meta:
   - wolfgang-tumpel
   - wolfgang-weber
   - wolfsburg
+  - wolpert
   - wolseley-shearing-machine
   - wolter-gahn
   - womansworld
@@ -5715,6 +6135,7 @@ meta:
   - worker-and-kolkhoz-woman
   - workers-club-model
   - workers-college
+  - workers-herald-ch33
   - workers-of-the-world-unite
   - works-progress-administration
   - workshop-on-contemporary-dress
@@ -5728,29 +6149,39 @@ meta:
   - wunder-des-lebens
   - wunderbund-1930-exhibition
   - xanti-schawinsky
+  - yaakovstark
   - yakov-ruklevsky
+  - yanagi-soetsu-ch36
   - yankee-clipper
   - yaqub-sanu
   - yasuo-kuniyoshi
+  - yedigun
   - yellow-coach-manufacturing-company
   - yermak
   - yevgeny-lancere
+  - yoelberlin
   - yomiuri-kawaraban
+  - young-turk-revolution
   - your-country-needs-you
   - your-money-worth
   - ypsilanti-reed
   - z-ponad
   - zagreb-museum-of-arts-and-crafts
+  - zaidan
   - zakhar-bykov
   - zakopane
   - zakopane-style
   - zang-tumb-tumb
   - zaojun-calendar
+  - zaruq
   - zasady-kompozycji-reklamowej
+  - zaslevsky
   - zaum
+  - zayitolive
   - zdenek-rossmann
   - zdenek-rykr
   - ze-carioca
+  - zeitlin
   - zeng-guofan
   - zenith-group
   - zenith-magazine
@@ -5765,6 +6196,7 @@ meta:
   - zig-zag
   - zig-zag-magazine
   - zijeme
+  - ziraatbankasi
   - zis-101
   - zivot
   - zlin
@@ -6170,10 +6602,10 @@ objects:
 - name: 巴勒斯坦
   verdict: pending
   type: place
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/publications/ch32-c360.md
+  evidence: 03-knowledge/evidence/publications/ch32-c360.md
+  status: source_backed
+  matched_by: title
 - name: 约旦
   verdict: pending
   type: place
@@ -8424,10 +8856,10 @@ objects:
 - name: 圣经
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/publications/ch32-c537.md
+  evidence: 03-knowledge/evidence/publications/ch32-c537.md
+  status: source_backed
+  matched_by: title
 - name: （图 4.05）
   verdict: reject
   type: term
@@ -11266,10 +11698,10 @@ objects:
 - name: 意第绪语
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/persons/yiddish.md
+  evidence: 03-knowledge/evidence/persons/yiddish.md
+  status: source_backed
+  matched_by: title
 - name: 中古高地德语
   verdict: reject
   type: term
@@ -14200,10 +14632,10 @@ objects:
 - name: 罗宾
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/persons/zeev-raban.md
+  evidence: 03-knowledge/evidence/persons/zeev-raban.md
+  status: source_backed
+  matched_by: title
 - name: （图8.13）
   verdict: reject
   type: term
@@ -14578,10 +15010,10 @@ objects:
 - name: 新闻
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/publications/ch32-c359.md
+  evidence: 03-knowledge/evidence/publications/ch32-c359.md
+  status: source_backed
+  matched_by: title
 - name: 图8.20
   verdict: reject
   type: term
@@ -19284,10 +19716,10 @@ objects:
 - name: 歌剧院
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/terms/theoperamograbi.md
+  evidence: 03-knowledge/evidence/terms/theoperamograbi.md
+  status: source_backed
+  matched_by: title
 - name: 亚历山大·斯泰因勒
   verdict: reject
   type: term
@@ -19739,10 +20171,10 @@ objects:
 - name: 应用艺术学校
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/institutions/kunstgewerbeschule.md
+  evidence: 03-knowledge/evidence/institutions/kunstgewerbeschule.md
+  status: source_backed
+  matched_by: title
 - name: 手柏林应用艺术博物馆负责人尤利乌斯·莱辛
   verdict: reject
   type: term
@@ -20502,10 +20934,10 @@ objects:
 - name: 黎明
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/publications/najlaabual.md
+  evidence: 03-knowledge/evidence/publications/najlaabual.md
+  status: source_backed
+  matched_by: title
 - name: 卡罗尔·西普拉
   verdict: reject
   type: term
@@ -22260,10 +22692,10 @@ objects:
 - name: 新艺术风格
   verdict: reject
   type: term
-  card: null
-  evidence: null
-  status: null
-  matched_by: none
+  card: 03-knowledge/units/terms/artnouveauinspired.md
+  evidence: 03-knowledge/evidence/terms/artnouveauinspired.md
+  status: source_backed
+  matched_by: title
 - name: 平面艺术家奥托·艾克曼
   verdict: reject
   type: term
