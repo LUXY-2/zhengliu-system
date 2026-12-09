@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-09",
-  "count": 6896,
+  "count": 6903,
   "by_type": {
     "event": 158,
-    "institution": 1563,
+    "institution": 1566,
     "person": 2920,
     "place": 100,
     "procedure": 19,
-    "publication": 789,
-    "term": 541,
+    "publication": 791,
+    "term": 543,
     "work": 806
   },
   "units": [
@@ -5587,6 +5587,18 @@
       "title": "航空快运公司",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/compagnie-des-messageries-aeriennes.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "compagnie-francaise-afrique-occidentale",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "法国西非公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/compagnie-francaise-afrique-occidentale.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -17341,6 +17353,18 @@
       "out_edges": 0
     },
     {
+      "ku": "societe-commerciale-ouest-africain",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "西非贸易公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/societe-commerciale-ouest-africain.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "societe-des-artistes-decorateurs",
       "type": "institution",
       "type_dir": "institutions",
@@ -19423,6 +19447,18 @@
       "title": "第一单元",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/unit-one.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "united-africa-company-ch33",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "非洲联合公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/united-africa-company-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -58081,6 +58117,18 @@
       "out_edges": 0
     },
     {
+      "ku": "black-byzantium-ch33",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "黑色拜占庭",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/black-byzantium-ch33.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "blast",
       "type": "publication",
       "type_dir": "publications",
@@ -59323,6 +59371,18 @@
       "title": "科利尔周刊",
       "sub_type": null,
       "path": "03-knowledge/units/publications/colliers-weekly.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "colonial-development-act-1929",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "殖民地发展法案",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/colonial-development-act-1929.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -71029,6 +71089,18 @@
       "out_edges": 0
     },
     {
+      "ku": "peripheral-capitalism-ch33",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "外围资本主义",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/peripheral-capitalism-ch33.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "perpetua",
       "type": "term",
       "type_dir": "terms",
@@ -72259,6 +72331,18 @@
       "title": "叙利亚紫",
       "sub_type": null,
       "path": "03-knowledge/units/terms/syrian-purple.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "tabliers-roadside-stalls-ch33",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "围裙（路边摊）",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/tabliers-roadside-stalls-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,

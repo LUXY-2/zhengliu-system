@@ -240,3 +240,80 @@ entries:
     line_end: 426
     quote: 海报《访问摩洛哥》正体现了这一点。该海报以一个带有尖塔的风格化建筑为主题形象，小船作为背景，还融入了大号无衬线字母
   note: c303：原文有独立对象及专属陈述，库内无同名卡。
+- name: 殖民地发展法案
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: &id007
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 18
+    line_end: 18
+    quote: 1929年通过了《殖民地发展法案》（the Colonial Development Act），但几乎没有一项资金用于本地工业
+  note: c019：原文有独立对象及专属陈述，库内无同名卡。
+- name: 外围资本主义
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: &id009
+    word_identity: true
+  evidence:
+  - line_start: 32
+    line_end: 32
+    quote: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系
+  note: c022：原文有独立对象及专属陈述，库内无同名卡。
+- name: 黑色拜占庭
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features: *id007
+  evidence:
+  - line_start: 44
+    line_end: 44
+    quote: 《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地进行手工生产的场景
+  note: c036：原文有独立对象及专属陈述，库内无同名卡。
+- name: 非洲联合公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: &id008
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 非洲联合公司（the United Africa Company）、法国西非公司（the Compagnie Française de l'Afrique
+      Occidentale）和西非贸易公司（the Société Commerciale de l'Ouest Africain）等三大公司垄断了西非与欧洲的贸易
+  note: c041：原文有独立对象及专属陈述，库内无同名卡。
+- name: 法国西非公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id008
+  evidence:
+  - line_start: 66
+    line_end: 66
+    quote: 作为三个贸易公司之一的法属西非公司（Compagnie Française de l'Afrique Occidentale），拥有自己的分销商或者贸易点网络系统，由此销售进口货物
+  note: c042：原文有独立对象及专属陈述，库内无同名卡。
+- name: 西非贸易公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features: *id008
+  evidence:
+  - line_start: 60
+    line_end: 60
+    quote: 非洲联合公司（the United Africa Company）、法国西非公司（the Compagnie Française de l'Afrique
+      Occidentale）和西非贸易公司（the Société Commerciale de l'Ouest Africain）等三大公司垄断了西非与欧洲的贸易
+  note: c043：原文有独立对象及专属陈述，库内无同名卡。
+- name: 围裙（路边摊）
+  expect: type:term
+  role: subject
+  verdict: admit
+  features: *id009
+  evidence:
+  - line_start: 66
+    line_end: 66
+    quote: 更多是通过路边的摊位进行销售，这在法属非洲殖民地被称为“围裙”（tabliers）
+  note: c047：原文有独立对象及专属陈述，库内无同名卡。

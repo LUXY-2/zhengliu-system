@@ -3257,6 +3257,13 @@
       "path": "03-knowledge/units/institutions/compagnie-des-messageries-aeriennes.md"
     },
     {
+      "id": "compagnie-francaise-afrique-occidentale",
+      "type": "institution",
+      "title": "法国西非公司",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/compagnie-francaise-afrique-occidentale.md"
+    },
+    {
       "id": "compagnie-francaise-d-architecture",
       "type": "institution",
       "title": "法国建筑公司",
@@ -10110,6 +10117,13 @@
       "path": "03-knowledge/units/institutions/societa-umanitaria.md"
     },
     {
+      "id": "societe-commerciale-ouest-africain",
+      "type": "institution",
+      "title": "西非贸易公司",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/societe-commerciale-ouest-africain.md"
+    },
+    {
       "id": "societe-des-artistes-decorateurs",
       "type": "institution",
       "title": "艺术家装饰协会",
@@ -11326,6 +11340,13 @@
       "title": "第一单元",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/unit-one.md"
+    },
+    {
+      "id": "united-africa-company-ch33",
+      "type": "institution",
+      "title": "非洲联合公司",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/united-africa-company-ch33.md"
     },
     {
       "id": "united-shoe-machinery",
@@ -33875,6 +33896,13 @@
       "path": "03-knowledge/units/publications/binnenhuis.md"
     },
     {
+      "id": "black-byzantium-ch33",
+      "type": "publication",
+      "title": "黑色拜占庭",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/black-byzantium-ch33.md"
+    },
+    {
       "id": "blast",
       "type": "publication",
       "title": "《爆炸》",
@@ -34601,6 +34629,13 @@
       "title": "科利尔周刊",
       "status": "source_backed",
       "path": "03-knowledge/units/publications/colliers-weekly.md"
+    },
+    {
+      "id": "colonial-development-act-1929",
+      "type": "publication",
+      "title": "殖民地发展法案",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/colonial-development-act-1929.md"
     },
     {
       "id": "colored-american-magazine",
@@ -41428,6 +41463,13 @@
       "path": "03-knowledge/units/terms/peignot.md"
     },
     {
+      "id": "peripheral-capitalism-ch33",
+      "type": "term",
+      "title": "外围资本主义",
+      "status": "source_backed",
+      "path": "03-knowledge/units/terms/peripheral-capitalism-ch33.md"
+    },
+    {
       "id": "perpetua",
       "type": "term",
       "title": "佩尔佩图阿",
@@ -42147,6 +42189,13 @@
       "title": "叙利亚紫",
       "status": "source_backed",
       "path": "03-knowledge/units/terms/syrian-purple.md"
+    },
+    {
+      "id": "tabliers-roadside-stalls-ch33",
+      "type": "term",
+      "title": "围裙（路边摊）",
+      "status": "source_backed",
+      "path": "03-knowledge/units/terms/tabliers-roadside-stalls-ch33.md"
     },
     {
       "id": "tanzimat",
