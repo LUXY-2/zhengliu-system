@@ -5168,7 +5168,7 @@
       "title": "ch33-africa::手工艺学校",
       "start": 91,
       "end": 120,
-      "count": 5
+      "count": 8
     },
     {
       "title": "ch33-africa::制造业的努力",
@@ -5330,7 +5330,7 @@
       "title": "ch34-asia-india::甘地与“印度土布”的政治",
       "start": 97,
       "end": 120,
-      "count": 1
+      "count": 2
     },
     {
       "title": "ch34-asia-india::工业化：英国政策",
@@ -5342,7 +5342,7 @@
       "title": "ch34-asia-india::工业化：印度的回应",
       "start": 145,
       "end": 168,
-      "count": 0
+      "count": 1
     },
     {
       "title": "ch34-asia-india::版式、印刷以及广告",
@@ -5486,7 +5486,7 @@
       "title": "ch35-asia-china::漫画和讽刺期刊",
       "start": 295,
       "end": 315,
-      "count": 2
+      "count": 3
     },
     {
       "title": "ch35-asia-china::新兴版画运动和宣传画",
@@ -5504,7 +5504,7 @@
       "title": "ch35-asia-china::手工艺与经济",
       "start": 330,
       "end": 355,
-      "count": 1
+      "count": 2
     },
     {
       "title": "ch35-asia-china::平面设计",
@@ -5600,7 +5600,7 @@
       "title": "ch36-asia-japan::民间艺术和新兴民间艺术",
       "start": 122,
       "end": 137,
-      "count": 1
+      "count": 2
     },
     {
       "title": "ch36-asia-japan::重工业和交通",
@@ -5666,7 +5666,7 @@
       "title": "ch36-asia-japan::海外的日本人",
       "start": 440,
       "end": 551,
-      "count": 3
+      "count": 4
     },
     {
       "title": "ch36-asia-japan::参考文献",
@@ -16667,6 +16667,7 @@
     }
   ],
   "unassigned": [
+    "a-g-fraser-ch33",
     "a-rakes-progress",
     "achimoto-college",
     "adrian-allinson",
@@ -16677,11 +16678,13 @@
     "arthur-lasenby-liberty",
     "aw-boon-haw",
     "bantu-world-ch33",
+    "basel-mission-ch33",
     "beggarstaff-brothers",
     "berhanena-salam",
     "berlin-conference-ch33",
     "black-byzantium-ch33",
     "casablanca-school-of-fine-arts",
+    "charkha-ch34",
     "charles-pears",
     "chen-zhifo-ch35",
     "colonial-development-act-1929",
@@ -16697,6 +16700,7 @@
     "fad",
     "fat-face",
     "felice-nori-ch33",
+    "folk-art-guild-ch36",
     "folklore-taiwan-ch36",
     "frank-newbould",
     "fred-taylor",
@@ -16723,6 +16727,8 @@
     "jozef-pilsudski",
     "jugendstil",
     "kenneth-shoesmith",
+    "korean-national-assembly-gazette-ch36",
+    "kwegyir-aggrey-ch33",
     "liangyou-huabao",
     "lotus-film-company",
     "macdonald-gill",
@@ -16747,6 +16753,7 @@
     "raja-harishchandra",
     "red-vienna",
     "sevres",
+    "shanghai-sketch-ch35",
     "shiseido-ch36",
     "shiseido-monthly",
     "siamese-kingdom-exhibition",
@@ -16757,6 +16764,7 @@
     "swadeshi-movement-ch34",
     "tabliers-roadside-stalls-ch33",
     "tao-yuanqing",
+    "tata-iron-steel-ch34",
     "thehejazrailway",
     "thomas-bewick",
     "tlingit",
@@ -16766,6 +16774,7 @@
     "united-africa-company-ch33",
     "ver-sacrum",
     "visit-morocco-poster-ch33",
+    "wake-up-siam-ch35",
     "west-african-pilot-ch33",
     "white-line",
     "william-crawford",

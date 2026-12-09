@@ -1,0 +1,10 @@
+# 行级判读：只属于本卡。
+meta:
+  ku_id: wake-up-siam-ch35
+  level: row_level
+  contract: 01-domain/evidence-schema.yml
+rows:
+- evidence_id: evd-wake-up-siam-ch35-001
+  claim_ids: [clm-wake-up-siam-ch35-01, clm-wake-up-siam-ch35-02]
+  stance: supports
+  support_review: 原文逐字给出，支持对应陈述。

@@ -35,7 +35,7 @@ meta:
     gap: 57
     admit_with_card: 685
     admit_without_card: 0
-  cards_on_disk: 6903
+  cards_on_disk: 6912
   cards_with_evidence: 737
   duplicate_matches: {}
   orphan_cards:
@@ -53,6 +53,7 @@ meta:
   - a-d-copier
   - a-d-gallery
   - a-florentine-tragedy
+  - a-g-fraser-ch33
   - a-game-in-hell
   - a-garoa
   - a-h-andrews
@@ -651,6 +652,7 @@ meta:
   - bart-van-der-leck
   - baruch
   - basantak
+  - basel-mission-ch33
   - basil-blackwell
   - bassett-gray
   - bata
@@ -1135,6 +1137,7 @@ meta:
   - char-schneider
   - charesrobertashbee
   - chariot-cabinet
+  - charkha-ch34
   - charles-batchelor
   - charles-c-dawson
   - charles-dana-gibson
@@ -2072,6 +2075,7 @@ meta:
   - fokker-e1
   - fokker-f7
   - folha-carioca
+  - folk-art-guild-ch36
   - folke-mannerstedt
   - folkhemmet
   - folklore-taiwan-ch36
@@ -3413,6 +3417,7 @@ meta:
   - konstantin-yuon
   - konstflitforeningen
   - kooperativa-forbundet
+  - korean-national-assembly-gazette-ch36
   - korting-matthiesen
   - kosmic-co
   - kosmos
@@ -3435,6 +3440,7 @@ meta:
   - kurt-schwitters
   - kurt-tucholsky
   - kutahya
+  - kwegyir-aggrey-ch33
   - kyn-taniya
   - l-amiral-cherche-une-maison-a-louer
   - l-and-p-sawyer
@@ -5166,6 +5172,7 @@ meta:
   - shamir-brothers
   - shanghai-cotton-mill
   - shanghai-mechanical-weaving-bureau
+  - shanghai-sketch-ch35
   - shape-of-things-to-come
   - sharkskin-commode
   - shawcorrespondenceschool
@@ -5464,6 +5471,7 @@ meta:
   - tarzan-y-el-tesoro-oculto
   - tasmanian-punch
   - tasmanianartsandcraftssociety
+  - tata-iron-steel-ch34
   - tatlin-at-home
   - tatra
   - tatra-11
@@ -5951,6 +5959,7 @@ meta:
   - waihi
   - waitomocaves
   - waka-hourua
+  - wake-up-siam-ch35
   - waldemar-george
   - walkabout
   - wallace-k-harrison

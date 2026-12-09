@@ -98,3 +98,27 @@ entries:
     line_end: 540
     quote: 《汉城报》更名为《汉城周刊》得以再次发行，该周刊以汉字及韩语字符混合体的形式发布
   note: 正文支持独立知识对象。
+- name: 民间艺术工会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features:
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 130
+    line_end: 130
+    quote: 工艺品工会和罗斯金的圣佐治工会，名为民间艺术工会
+  note: 本轮08：原文有独立对象及专属陈述，库内无同名卡。
+- name: 国会公报（韩国）
+  expect: type:publication
+  role: subject
+  verdict: admit
+  features:
+    text_form: true
+    bibliographic_identity: true
+  evidence:
+  - line_start: 540
+    line_end: 540
+    quote: 报纸《国会公报》则在1898年出现在公众的视野中。该报纸以韩文和汉字进行出版
+  note: 本轮09：原文有独立对象及专属陈述，库内无同名卡。

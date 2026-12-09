@@ -317,3 +317,36 @@ entries:
     line_end: 66
     quote: 更多是通过路边的摊位进行销售，这在法属非洲殖民地被称为“围裙”（tabliers）
   note: c047：原文有独立对象及专属陈述，库内无同名卡。
+- name: 崇真会
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features:
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 95
+    line_end: 95
+    quote: 崇真会（The Basel Mission）在黄金海岸的对许多分支机构对非洲儿童进行培训
+  note: 本轮01：原文有独立对象及专属陈述，库内无同名卡。
+- name: 瓦格依·阿格雷
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: &id010
+    single_natural_person: true
+  evidence:
+  - line_start: 101
+    line_end: 101
+    quote: 由瓦格依·阿格雷（Kwegyir Aggrey）博士和Rev. A. G. 弗雷泽（Rev. A. G. Fraser）于1924年共同创办
+  note: 本轮02：原文有独立对象及专属陈述，库内无同名卡。
+- name: 弗雷泽（阿奇莫塔学院）
+  expect: type:person
+  role: subject
+  verdict: admit
+  features: *id010
+  evidence:
+  - line_start: 101
+    line_end: 101
+    quote: 由瓦格依·阿格雷（Kwegyir Aggrey）博士和Rev. A. G. 弗雷泽（Rev. A. G. Fraser）于1924年共同创办
+  note: 本轮03：原文有独立对象及专属陈述，库内无同名卡。

@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-09",
-  "count": 6903,
+  "count": 6912,
   "by_type": {
     "event": 158,
-    "institution": 1566,
-    "person": 2920,
+    "institution": 1569,
+    "person": 2922,
     "place": 100,
     "procedure": 19,
-    "publication": 791,
-    "term": 543,
+    "publication": 794,
+    "term": 544,
     "work": 806
   },
   "units": [
@@ -3499,6 +3499,18 @@
       "title": "巴恩哈特兄弟和斯平德勒",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/barnhart-brothers-and-spindler.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "basel-mission-ch33",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "崇真会",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/basel-mission-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -8503,6 +8515,18 @@
       "title": "女神游乐厅",
       "sub_type": null,
       "path": "03-knowledge/units/institutions/Folies Bergere.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "folk-art-guild-ch36",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "民间艺术工会",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/folk-art-guild-ch36.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -18313,6 +18337,18 @@
       "out_edges": 0
     },
     {
+      "ku": "tata-iron-steel-ch34",
+      "type": "institution",
+      "type_dir": "institutions",
+      "title": "塔塔钢铁公司",
+      "sub_type": null,
+      "path": "03-knowledge/units/institutions/tata-iron-steel-ch34.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "tatra",
       "type": "institution",
       "type_dir": "institutions",
@@ -20707,6 +20743,18 @@
       "title": "科皮尔",
       "sub_type": null,
       "path": "03-knowledge/units/persons/a-d-copier.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "a-g-fraser-ch33",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "弗雷泽（阿奇莫塔学院）",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/a-g-fraser-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -41407,6 +41455,18 @@
       "title": "屈塔希亚",
       "sub_type": null,
       "path": "03-knowledge/units/persons/kutahya.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "kwegyir-aggrey-ch33",
+      "type": "person",
+      "type_dir": "persons",
+      "title": "瓦格依·阿格雷",
+      "sub_type": null,
+      "path": "03-knowledge/units/persons/kwegyir-aggrey-ch33.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,
@@ -62245,6 +62305,18 @@
       "out_edges": 0
     },
     {
+      "ku": "korean-national-assembly-gazette-ch36",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "国会公报（韩国）",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/korean-national-assembly-gazette-ch36.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "kosmos-magazine",
       "type": "publication",
       "type_dir": "publications",
@@ -64849,6 +64921,18 @@
       "out_edges": 0
     },
     {
+      "ku": "shanghai-sketch-ch35",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "上海漫画",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/shanghai-sketch-ch35.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "shape-of-things-to-come",
       "type": "publication",
       "type_dir": "publications",
@@ -66373,6 +66457,18 @@
       "out_edges": 0
     },
     {
+      "ku": "wake-up-siam-ch35",
+      "type": "publication",
+      "type_dir": "publications",
+      "title": "觉醒、暹罗",
+      "sub_type": null,
+      "path": "03-knowledge/units/publications/wake-up-siam-ch35.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
       "ku": "walkabout",
       "type": "publication",
       "type_dir": "publications",
@@ -67891,6 +67987,18 @@
       "title": "杉多尔体",
       "sub_type": null,
       "path": "03-knowledge/units/terms/centaur.md",
+      "status": "source_backed",
+      "status_source": "derived",
+      "evidence_rows": 1,
+      "out_edges": 0
+    },
+    {
+      "ku": "charkha-ch34",
+      "type": "term",
+      "type_dir": "terms",
+      "title": "纱车（印度手摇纺车）",
+      "sub_type": null,
+      "path": "03-knowledge/units/terms/charkha-ch34.md",
       "status": "source_backed",
       "status_source": "derived",
       "evidence_rows": 1,

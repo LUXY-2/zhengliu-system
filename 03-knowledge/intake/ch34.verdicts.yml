@@ -65,3 +65,26 @@ entries:
     line_end: 250
     quote: 德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）
   note: 正文支持独立知识对象。
+- name: 塔塔钢铁公司
+  expect: type:institution
+  role: subject
+  verdict: admit
+  features:
+    collective: true
+    charter_or_office_based: true
+  evidence:
+  - line_start: 157
+    line_end: 157
+    quote: 塔塔钢铁公司（Tata Iron and Steel Company, TISCO）是其中最为成功的
+  note: 本轮04：原文有独立对象及专属陈述，库内无同名卡。
+- name: 纱车（印度手摇纺车）
+  expect: type:term
+  role: subject
+  verdict: admit
+  features:
+    word_identity: true
+  evidence:
+  - line_start: 111
+    line_end: 111
+    quote: 后来成为民族象征的，名为“纱车”（charkha）的木质手摇纺车
+  note: 本轮05：原文有独立对象及专属陈述，库内无同名卡。

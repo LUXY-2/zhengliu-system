@@ -1328,7 +1328,7 @@
 | ch33-africa::简介 | L6–L35 | 3 |
 | ch33-africa::东非与西非：从手工业到制造业 | L36–L37 | 0 |
 | ch33-africa::手工业的实践 | L38–L90 | 5 |
-| ch33-africa::手工艺学校 | L91–L120 | 5 |
+| ch33-africa::手工艺学校 | L91–L120 | 8 |
 | ch33-africa::制造业的努力 | L121–L154 | 3 |
 | ch33-africa::法属北非：工艺品和商业 | L155–L190 | 1 |
 | ch33-africa::意大利属北非：殖民者和殖民化 | L191–L241 | 2 |
@@ -1355,9 +1355,9 @@
 | ch34-asia-india::抵制英国货运动 | L39–L54 | 1 |
 | ch34-asia-india::东方学专家和手工浪漫主义 | L55–L72 | 0 |
 | ch34-asia-india::国外设计师和印度消费者 | L73–L96 | 0 |
-| ch34-asia-india::甘地与“印度土布”的政治 | L97–L120 | 1 |
+| ch34-asia-india::甘地与“印度土布”的政治 | L97–L120 | 2 |
 | ch34-asia-india::工业化：英国政策 | L121–L144 | 0 |
-| ch34-asia-india::工业化：印度的回应 | L145–L168 | 0 |
+| ch34-asia-india::工业化：印度的回应 | L145–L168 | 1 |
 | ch34-asia-india::版式、印刷以及广告 | L169–L178 | 0 |
 | ch34-asia-india::广告 | L179–L188 | 0 |
 | ch34-asia-india::এ, এচ, জহরের অভিবাদন সহ প্রীতি উপহার। | L189–L247 | 0 |
@@ -1381,10 +1381,10 @@
 | ch35-asia-china::期刊杂志 | L217–L251 | 1 |
 | ch35-asia-china::出版业和五四运动 | L252–L288 | 3 |
 | ch35-asia-china::版式与字体 | L289–L294 | 0 |
-| ch35-asia-china::漫画和讽刺期刊 | L295–L315 | 2 |
+| ch35-asia-china::漫画和讽刺期刊 | L295–L315 | 3 |
 | ch35-asia-china::新兴版画运动和宣传画 | L316–L327 | 0 |
 | ch35-asia-china::暹罗 | L328–L329 | 0 |
-| ch35-asia-china::手工艺与经济 | L330–L355 | 1 |
+| ch35-asia-china::手工艺与经济 | L330–L355 | 2 |
 | ch35-asia-china::平面设计 | L356–L369 | 0 |
 | ch35-asia-china::参考书目 | L370–L371 | 0 |
 | ch35-asia-china::文献综述 | L372–L385 | 0 |
@@ -1400,7 +1400,7 @@
 | ch36-asia-japan::法国的影响 | L29–L40 | 0 |
 | ch36-asia-japan::工业合理化运动 | L41–L91 | 0 |
 | ch36-asia-japan::生活方式改革和西式产品 | L92–L121 | 0 |
-| ch36-asia-japan::民间艺术和新兴民间艺术 | L122–L137 | 1 |
+| ch36-asia-japan::民间艺术和新兴民间艺术 | L122–L137 | 2 |
 | ch36-asia-japan::重工业和交通 | L138–L193 | 0 |
 | ch36-asia-japan::平面设计 | L194–L211 | 0 |
 | ch36-asia-japan::平面设计的诞生 | L212–L239 | 0 |
@@ -1411,7 +1411,7 @@
 | ch36-asia-japan::maVo | L354–L381 | 0 |
 | ch36-asia-japan::广告和出版物中的摄影 | L382–L414 | 0 |
 | ch36-asia-japan::島津又ネキノ新作品展覧會 5月56日於札幌駅前ブランドホテル2階大宴會場 | L415–L439 | 0 |
-| ch36-asia-japan::海外的日本人 | L440–L551 | 3 |
+| ch36-asia-japan::海外的日本人 | L440–L551 | 4 |
 | ch36-asia-japan::参考文献 | L552–L553 | 0 |
 | ch36-asia-japan::文献综述 | L554–L569 | 0 |
 | ch36-asia-japan::著作 | L570–L855 | 0 |
@@ -1422,6 +1422,7 @@
 
 ## 未归属主题（理由逐条记在 _pending.yml）
 
+- `a-g-fraser-ch33`（弗雷泽（阿奇莫塔学院））
 - `a-rakes-progress`（浪子回头）
 - `achimoto-college`（阿奇莫塔学院）
 - `adrian-allinson`（艾德里安·阿林森）
@@ -1432,11 +1433,13 @@
 - `arthur-lasenby-liberty`（亚瑟·莱森比·利伯提）
 - `aw-boon-haw`（胡文虎）
 - `bantu-world-ch33`（班图世界）
+- `basel-mission-ch33`（崇真会）
 - `beggarstaff-brothers`（巴格斯大夫·布拉泽斯）
 - `berhanena-salam`（摄政王出版社）
 - `berlin-conference-ch33`（柏林会议）
 - `black-byzantium-ch33`（黑色拜占庭）
 - `casablanca-school-of-fine-arts`（卡萨布兰卡美术学院）
+- `charkha-ch34`（纱车（印度手摇纺车））
 - `charles-pears`（查尔斯·皮尔斯）
 - `chen-zhifo-ch35`（陈之佛）
 - `colonial-development-act-1929`（殖民地发展法案）
@@ -1452,6 +1455,7 @@
 - `fad`（装饰艺术推广协会）
 - `fat-face`（圆润粗黑体）
 - `felice-nori-ch33`（菲利斯·诺里）
+- `folk-art-guild-ch36`（民间艺术工会）
 - `folklore-taiwan-ch36`（民俗台湾）
 - `frank-newbould`（弗兰克·纽伯德）
 - `fred-taylor`（胡瑞德·泰勒）
@@ -1478,6 +1482,8 @@
 - `jozef-pilsudski`（约瑟夫·毕苏斯基）
 - `jugendstil`（青年风格）
 - `kenneth-shoesmith`（肯尼思·休史密斯）
+- `korean-national-assembly-gazette-ch36`（国会公报（韩国））
+- `kwegyir-aggrey-ch33`（瓦格依·阿格雷）
 - `liangyou-huabao`（良友画报）
 - `lotus-film-company`（莲花电影公司）
 - `macdonald-gill`（唐纳德·吉尔）
@@ -1502,6 +1508,7 @@
 - `raja-harishchandra`（哈里什昌德拉国王）
 - `red-vienna`（红色维也纳）
 - `sevres`（塞佛尔）
+- `shanghai-sketch-ch35`（上海漫画）
 - `shiseido-ch36`（资生堂）
 - `shiseido-monthly`（资生堂月刊）
 - `siamese-kingdom-exhibition`（1925年暹罗王国展览会）
@@ -1512,6 +1519,7 @@
 - `swadeshi-movement-ch34`（抵制英国货运动）
 - `tabliers-roadside-stalls-ch33`（围裙（路边摊））
 - `tao-yuanqing`（陶元庆）
+- `tata-iron-steel-ch34`（塔塔钢铁公司）
 - `thehejazrailway`（汉志铁路项目）
 - `thomas-bewick`（托马斯·比威克）
 - `tlingit`（特林吉特）
@@ -1521,6 +1529,7 @@
 - `united-africa-company-ch33`（非洲联合公司）
 - `ver-sacrum`（圣春）
 - `visit-morocco-poster-ch33`（访问摩洛哥）
+- `wake-up-siam-ch35`（觉醒、暹罗）
 - `west-african-pilot-ch33`（西非飞行员）
 - `white-line`（白线）
 - `william-crawford`（威廉·克洛福德）

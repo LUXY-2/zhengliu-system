@@ -2039,6 +2039,13 @@
       "path": "03-knowledge/units/institutions/barnhart-brothers-and-spindler.md"
     },
     {
+      "id": "basel-mission-ch33",
+      "type": "institution",
+      "title": "崇真会",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/basel-mission-ch33.md"
+    },
+    {
       "id": "bassett-gray",
       "type": "institution",
       "title": "巴西特-格雷",
@@ -4956,6 +4963,13 @@
       "title": "女神游乐厅",
       "status": "source_backed",
       "path": "03-knowledge/units/institutions/Folies Bergere.md"
+    },
+    {
+      "id": "folk-art-guild-ch36",
+      "type": "institution",
+      "title": "民间艺术工会",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/folk-art-guild-ch36.md"
     },
     {
       "id": "folkwangschule",
@@ -10677,6 +10691,13 @@
       "path": "03-knowledge/units/institutions/tasmanianartsandcraftssociety.md"
     },
     {
+      "id": "tata-iron-steel-ch34",
+      "type": "institution",
+      "title": "塔塔钢铁公司",
+      "status": "source_backed",
+      "path": "03-knowledge/units/institutions/tata-iron-steel-ch34.md"
+    },
+    {
       "id": "tatra",
       "type": "institution",
       "title": "塔特拉",
@@ -12075,6 +12096,13 @@
       "title": "科皮尔",
       "status": "source_backed",
       "path": "03-knowledge/units/persons/a-d-copier.md"
+    },
+    {
+      "id": "a-g-fraser-ch33",
+      "type": "person",
+      "title": "弗雷泽（阿奇莫塔学院）",
+      "status": "source_backed",
+      "path": "03-knowledge/units/persons/a-g-fraser-ch33.md"
     },
     {
       "id": "a-h-howard",
@@ -24150,6 +24178,13 @@
       "title": "屈塔希亚",
       "status": "source_backed",
       "path": "03-knowledge/units/persons/kutahya.md"
+    },
+    {
+      "id": "kwegyir-aggrey-ch33",
+      "type": "person",
+      "title": "瓦格依·阿格雷",
+      "status": "source_backed",
+      "path": "03-knowledge/units/persons/kwegyir-aggrey-ch33.md"
     },
     {
       "id": "kyn-taniya",
@@ -36304,6 +36339,13 @@
       "path": "03-knowledge/units/publications/kolnische-illustrierte.md"
     },
     {
+      "id": "korean-national-assembly-gazette-ch36",
+      "type": "publication",
+      "title": "国会公报（韩国）",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/korean-national-assembly-gazette-ch36.md"
+    },
+    {
       "id": "kosmos-magazine",
       "type": "publication",
       "title": "科斯摩斯",
@@ -37823,6 +37865,13 @@
       "path": "03-knowledge/units/publications/seventy-five-hp.md"
     },
     {
+      "id": "shanghai-sketch-ch35",
+      "type": "publication",
+      "title": "上海漫画",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/shanghai-sketch-ch35.md"
+    },
+    {
       "id": "shape-of-things-to-come",
       "type": "publication",
       "title": "即将到来之事的预兆形式",
@@ -38712,6 +38761,13 @@
       "path": "03-knowledge/units/publications/vytvarne-snahy.md"
     },
     {
+      "id": "wake-up-siam-ch35",
+      "type": "publication",
+      "title": "觉醒、暹罗",
+      "status": "source_backed",
+      "path": "03-knowledge/units/publications/wake-up-siam-ch35.md"
+    },
+    {
       "id": "walkabout",
       "type": "publication",
       "title": "徒步旅行",
@@ -39599,6 +39655,13 @@
       "title": "杉多尔体",
       "status": "source_backed",
       "path": "03-knowledge/units/terms/centaur.md"
+    },
+    {
+      "id": "charkha-ch34",
+      "type": "term",
+      "title": "纱车（印度手摇纺车）",
+      "status": "source_backed",
+      "path": "03-knowledge/units/terms/charkha-ch34.md"
     },
     {
       "id": "children-science-book-series",
